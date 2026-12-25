@@ -1,0 +1,10 @@
+nombre: { es: "Gráfico engañoso", en: "Misleading chart" }
+tipo: definicion
+definicion:
+  es: "Gráfico con los números bien que da una impresión falsa: ejes cortados, áreas que exageran o grupos de distinto tamaño comparados sin porcentajes."
+  en: "Chart with the right numbers that gives a false impression: cut axes, areas that exaggerate or groups of different sizes compared without percentages."
+ejemplo:
+  es: "Con el eje en 195, pasar de 200 a 210 parece multiplicar por tres."
+  en: "With the axis starting at 195, going from 200 to 210 looks like tripling."
+alias: { es: ["eje cortado"], en: ["truncated axis"] }
+relacionados: [diagrama-de-barras, histograma]

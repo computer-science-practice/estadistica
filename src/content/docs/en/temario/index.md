@@ -12,7 +12,7 @@ A full explanation of each topic in the subject.
 
 1. [Population, sample and types of sampling](tema-1/)
 2. [First steps with R](tema-2/)
-3. Tables and charts
+3. [Tables and charts](tema-3/)
 4. Measures of centre, spread and position
 
 ## Probability

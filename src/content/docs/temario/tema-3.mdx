@@ -1,0 +1,271 @@
+---
+title: 'Tema 3. Tablas y gráficos'
+description: 'Cómo resumir muchos datos: tablas de frecuencias, intervalos, diagramas de barras, histogramas, tablas de doble entrada y los trucos de los gráficos que engañan.'
+sidebar:
+  label: '3. Tablas y gráficos'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Datos from '@computer-science-practice/toolkit/components/Datos.astro';
+
+Nadie saca nada en claro leyendo 240 filas. Lo primero que se hace con unos datos es **contarlos y dibujarlos**. Muchas veces la respuesta ya se ve ahí, y casi siempre se ven los errores: un viaje de 500 minutos, un barrio escrito de dos maneras.
+
+## Tablas de frecuencias
+
+Se pregunta a 20 usuarios cuántos viajes hicieron ayer:
+
+$$
+3,\ 2,\ 5,\ 3,\ 1,\ 4,\ 3,\ 2,\ 3,\ 5,\ 2,\ 0,\ 3,\ 4,\ 1,\ 3,\ 2,\ 4,\ 3,\ 2
+$$
+
+<Explica concepto="frecuencia-absoluta-y-relativa">
+
+La **frecuencia absoluta** $n_i$ de un valor es cuántas veces aparece. La **frecuencia relativa** $f_i$ es qué parte del total representa:
+
+$$
+f_i = \dfrac{n_i}{n}
+$$
+
+Las absolutas suman $n$ y las relativas, 1. Multiplicada por 100, la relativa es un porcentaje.
+
+</Explica>
+
+<Explica concepto="frecuencias-acumuladas">
+
+La **frecuencia acumulada** de un valor cuenta los datos **menores o iguales** que él: la absoluta es $N_i = n_1 + n_2 + \dots + n_i$ y la relativa, $F_i = \dfrac{N_i}{n}$. Solo tiene sentido si los valores se pueden ordenar. La última absoluta es $n$ y la última relativa, 1.
+
+</Explica>
+
+| Viajes $x_i$ | $n_i$ | $f_i$ | $N_i$ | $F_i$ |
+|---:|---:|---:|---:|---:|
+| 0 | 1 | 0,05 | 1 | 0,05 |
+| 1 | 2 | 0,10 | 3 | 0,15 |
+| 2 | 5 | 0,25 | 8 | 0,40 |
+| 3 | 7 | 0,35 | 15 | 0,75 |
+| 4 | 3 | 0,15 | 18 | 0,90 |
+| 5 | 2 | 0,10 | 20 | 1 |
+| **Total** | **20** | **1** | | |
+
+De la tabla se lee, por ejemplo, que el 75 % hizo tres viajes o menos y que $20 - 8 = 12$ usuarios hicieron más de dos.
+
+En R, `table` cuenta, `prop.table` pasa a frecuencias relativas y `cumsum` acumula:
+
+```r
+ayer <- c(3, 2, 5, 3, 1, 4, 3, 2, 3, 5, 2, 0, 3, 4, 1, 3, 2, 4, 3, 2)
+table(ayer)
+prop.table(table(ayer))
+cumsum(table(ayer))
+```
+
+```text
+ayer
+0 1 2 3 4 5
+1 2 5 7 3 2
+ayer
+   0    1    2    3    4    5
+0.05 0.10 0.25 0.35 0.15 0.10
+ 0  1  2  3  4  5
+ 1  3  8 15 18 20
+```
+
+Con los datos de Ribabici:
+
+```r
+table(viajes$barrio)
+round(prop.table(table(viajes$barrio)), 3)
+```
+
+```text
+     Centro    Estacion      Puerto Universidad
+         89          76          33          42
+
+     Centro    Estacion      Puerto Universidad
+      0.371       0.317       0.138       0.175
+```
+
+## Datos agrupados
+
+La duración de un viaje casi nunca se repite: una tabla con cada valor tendría tantas filas como viajes.
+
+<Explica concepto="datos-agrupados-en-intervalos">
+
+Una variable continua, o una discreta con muchos valores, se agrupa en **intervalos** (o clases) que no se solapan y que cubren todos los datos. La **amplitud** de un intervalo es su longitud, y su punto medio es la **marca de clase**, que lo representa en los cálculos:
+
+$$
+c_i = \dfrac{L_{i-1} + L_i}{2}
+$$
+
+Al agrupar se pierde detalle: ya no se sabe dónde está cada dato dentro de su intervalo.
+
+</Explica>
+
+Cada dato tiene que caer en un solo intervalo, así que hay que decir a cuál van los bordes. Aquí se usa $[a, b)$: el extremo izquierdo entra y el derecho, no. R lo hace al revés, $(a, b]$, salvo que se escriba `right = FALSE`.
+
+¿Cuántos intervalos? No hay una regla exacta. Una guía es tomar cerca de $\sqrt{n}$, y lo normal es quedarse entre 5 y 15, con extremos redondos. Con pocos se esconde la forma; con muchos solo se ven saltos.
+
+```r
+tramos <- cut(viajes$duracion, breaks = c(0, 10, 20, 30, 40), right = FALSE)
+table(tramos)
+```
+
+```text
+tramos
+ [0,10) [10,20) [20,30) [30,40)
+     40     123      63      14
+```
+
+## Diagrama de barras
+
+<Explica concepto="diagrama-de-barras">
+
+En un **diagrama de barras** cada valor o grupo tiene una barra cuya **altura** es su frecuencia. Las barras van **separadas**. Es el gráfico de las variables cualitativas y de las discretas con pocos valores.
+
+</Explica>
+
+<Datos
+	tipo="barras"
+	categorias={['Centro', 'Estación', 'Universidad', 'Puerto']}
+	series={[{ valores: [89, 76, 42, 33] }]}
+	ejeY="viajes"
+	descripcion="Diagrama de barras de los viajes por barrio: Centro 89, Estación 76, Universidad 42 y Puerto 33."
+	pie="Viajes de la muestra según el barrio de salida."
+/>
+
+Si la variable es nominal, se ordenan de mayor a menor, que se lee mejor. Si es ordinal, se respeta su orden.
+
+```r
+barplot(sort(table(viajes$barrio), decreasing = TRUE), ylab = "viajes")
+```
+
+El **diagrama de sectores** (la "tarta") reparte un círculo: a cada grupo le toca un ángulo de $360 f_i$ grados. Comparar ángulos cuesta más que comparar alturas, así que casi siempre son mejores las barras.
+
+## Histograma
+
+<Explica concepto="histograma">
+
+Un **histograma** representa datos agrupados en intervalos con rectángulos **pegados**, porque el eje es continuo. Lo que representa la frecuencia es el **área**, no la altura.
+
+- Si todos los intervalos miden lo mismo, basta con que la altura sea la frecuencia.
+- Si no, la altura tiene que ser la **densidad**: la frecuencia relativa entre la amplitud,
+
+$$
+h_i = \dfrac{f_i}{a_i}
+$$
+
+Con densidades, el área total es 1.
+
+</Explica>
+
+<Datos
+	tipo="histograma"
+	limites={[0, 5, 10, 15, 20, 25, 30, 35, 40]}
+	alturas={[6, 35, 58, 64, 39, 25, 11, 2]}
+	cifras={true}
+	ejeX="duración (min)"
+	ejeY="viajes"
+	descripcion="Histograma de la duración de los viajes con ocho intervalos de cinco minutos. Frecuencias: 6, 35, 58, 64, 39, 25, 11 y 2."
+	pie="Duración de los 240 viajes de la muestra."
+/>
+
+```r
+hist(viajes$duracion, xlab = "duración (min)", main = "")
+```
+
+`hist` elige los intervalos; con `breaks` se deciden. Sin dibujar, se puede ver lo que ha contado:
+
+```r
+hist(viajes$duracion, plot = FALSE)$counts
+```
+
+```text
+[1]  6 35 58 64 39 25 11  2
+```
+
+Las dos primeras suman 41, y antes, hasta 10 minutos, salían 40: hay un viaje de justo 10 minutos, y `hist` lo cuenta con los de su izquierda.
+
+**Con intervalos desiguales.** De 100 viajes, 30 duraron de 0 a 10 minutos, 50 de 10 a 20 y 20 de 20 a 40. Las densidades son $\dfrac{0{,}3}{10} = 0{,}03$, $\dfrac{0{,}5}{10} = 0{,}05$ y $\dfrac{0{,}2}{20} = 0{,}01$. Si la última barra tuviera altura 20, con el doble de ancho parecería que hay más viajes largos que cortos.
+
+## La forma de los datos
+
+<Explica concepto="forma-de-una-distribucion">
+
+Un histograma enseña la **forma** de los datos:
+
+- **Simétrica:** los dos lados son parecidos.
+- **Asimétrica a la derecha** (o positiva): la cola larga está a la derecha. Es lo normal en tiempos, precios y sueldos.
+- **Asimétrica a la izquierda** (o negativa): la cola larga está a la izquierda.
+
+También se mira cuántos picos tiene. Con uno es **unimodal**; con dos, **bimodal**, y suele querer decir que se han mezclado dos grupos distintos.
+
+</Explica>
+
+La asimetría se nombra por **el lado de la cola**, no por el lado donde están casi todos los datos. La duración de los viajes es algo asimétrica a la derecha.
+
+## Dos variables cualitativas a la vez
+
+<Explica concepto="tabla-de-doble-entrada">
+
+Una **tabla de doble entrada** (o de contingencia) cruza dos variables: cada celda dice cuántos individuos están a la vez en su fila y en su columna. Los totales de las filas y de las columnas son las **frecuencias marginales**.
+
+Se puede dividir entre tres cosas distintas, y cada una contesta a una pregunta:
+
+- entre el **total general**: qué parte de todos son las dos cosas;
+- entre el **total de su fila**: dentro de esa fila, qué parte está en esa columna;
+- entre el **total de su columna**: dentro de esa columna, qué parte está en esa fila.
+
+</Explica>
+
+| | Festivo | Laborable | Total |
+|---|---:|---:|---:|
+| **Anual** | 26 | 124 | 150 |
+| **Ocasional** | 50 | 40 | 90 |
+| **Total** | 76 | 164 | 240 |
+
+De los viajes con abono anual, son en festivo $\dfrac{26}{150} \approx 0{,}173$: el 17,3 %. De los ocasionales, $\dfrac{50}{90} \approx 0{,}556$: el 55,6 %. Los ocasionales usan la bici sobre todo en festivo. Comparar 26 con 50 no bastaba, porque los grupos no son del mismo tamaño.
+
+```r
+cruce <- table(viajes$abono, viajes$jornada)
+addmargins(cruce)
+round(prop.table(cruce, 1), 3)    # 1: por filas; 2: por columnas
+```
+
+```text
+            festivo laborable Sum
+  anual          26       124 150
+  ocasional      50        40  90
+  Sum            76       164 240
+
+            festivo laborable
+  anual       0.173     0.827
+  ocasional   0.556     0.444
+```
+
+Se dibuja con **barras agrupadas**, mejor con porcentajes:
+
+<Datos
+	tipo="barras"
+	categorias={['Anual', 'Ocasional']}
+	series={[{ nombre: 'festivo', valores: [17.3, 55.6] }, { nombre: 'laborable', valores: [82.7, 44.4] }]}
+	ejeY="%"
+	descripcion="Barras agrupadas. Con abono anual, 17,3 % de los viajes en festivo y 82,7 % en laborable; ocasionales, 55,6 % y 44,4 %."
+	pie="Porcentaje de viajes en festivo y en laborable con cada abono."
+/>
+
+## Gráficos que engañan
+
+<Explica concepto="grafico-enganoso">
+
+Un gráfico puede tener todos los números bien y **engañar**. Los trucos más comunes:
+
+- **Cortar el eje de las barras:** si no empieza en 0, una diferencia pequeña parece enorme.
+- **Comparar frecuencias absolutas** de grupos de distinto tamaño.
+- **Dibujar objetos más grandes** en lugar de barras: el doble de alto y de ancho es cuatro veces más área.
+- **Elegir el trozo de tiempo** que conviene.
+- **Intervalos desiguales** con la frecuencia como altura.
+
+</Explica>
+
+Un ejemplo: las reclamaciones pasan de 200 a 210. Si el eje empieza en 195, la segunda barra mide $15$ y la primera, $5$: el triple. La subida real es del $\dfrac{10}{200} \cdot 100 = 5$ %.
+
+En un gráfico de líneas, en cambio, sí puede tener sentido no empezar en 0, porque se mira la pendiente y no la altura. Hay que avisarlo.

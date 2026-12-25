@@ -1,0 +1,13 @@
+nombre: { es: "Tabla de doble entrada", en: "Two-way table" }
+tipo: definicion
+definicion:
+  es: "Tabla que cruza dos variables cualitativas; cada celda cuenta los individuos que están en su fila y en su columna."
+  en: "Table that crosses two qualitative variables; each cell counts the individuals that are in its row and in its column."
+ejemplo:
+  es: "De 90 viajes ocasionales, 50 en festivo: el 55,6 % de su fila."
+  en: "Of 90 casual trips, 50 on holidays: 55,6 % of its row."
+alias: { es: ["tabla de contingencia", "frecuencia marginal", "porcentaje por filas"], en: ["contingency table", "marginal frequency", "row percentage"] }
+relacionados: [frecuencia-absoluta-y-relativa]
+errores:
+  - es: "Dividir entre el total general cuando se pregunta por una parte de una fila."
+    en: "Dividing by the grand total when the question is about part of a row."

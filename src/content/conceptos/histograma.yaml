@@ -1,0 +1,14 @@
+nombre: { es: "Histograma", en: "Histogram" }
+tipo: definicion
+definicion:
+  es: "Rectángulos pegados sobre los intervalos de una variable continua; el área de cada uno representa su frecuencia."
+  en: "Touching rectangles over the intervals of a continuous variable; the area of each one represents its frequency."
+formula: "h_i = \\dfrac{f_i}{a_i}"
+ejemplo:
+  es: "Si el 20 % de los datos está en un intervalo de amplitud 20, su densidad es 0,01."
+  en: "If 20 % of the data lie in an interval of width 20, its density is 0,01."
+alias: { es: ["densidad", "hist"], en: ["density", "hist"] }
+relacionados: [datos-agrupados-en-intervalos, forma-de-una-distribucion, diagrama-de-barras]
+errores:
+  - es: "Poner la frecuencia como altura con intervalos desiguales."
+    en: "Using the frequency as height with unequal intervals."

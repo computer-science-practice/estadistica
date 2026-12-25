@@ -1,0 +1,13 @@
+nombre: { es: "Diagrama de barras", en: "Bar chart" }
+tipo: definicion
+definicion:
+  es: "Barras separadas, una por valor o grupo, con altura igual a la frecuencia; para variables cualitativas o discretas con pocos valores."
+  en: "Separate bars, one per value or group, with height equal to the frequency; for qualitative variables or discrete ones with few values."
+ejemplo:
+  es: "Los viajes por barrio de salida."
+  en: "The trips by starting district."
+alias: { es: ["barplot", "diagrama de sectores", "barras agrupadas"], en: ["barplot", "pie chart", "grouped bars"] }
+relacionados: [histograma, grafico-enganoso]
+errores:
+  - es: "Empezar el eje en un número distinto de 0."
+    en: "Starting the axis at a number other than 0."

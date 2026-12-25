@@ -1,0 +1,271 @@
+---
+title: 'Topic 3. Tables and charts'
+description: 'How to summarise many data: frequency tables, intervals, bar charts, histograms, two-way tables and the tricks of misleading charts.'
+sidebar:
+  label: '3. Tables and charts'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Datos from '@computer-science-practice/toolkit/components/Datos.astro';
+
+Nobody learns anything by reading 240 rows. The first thing to do with data is to **count them and draw them**. The answer can often be seen right there, and errors almost always show up: a trip of 500 minutes, a district spelt in two ways.
+
+## Frequency tables
+
+We ask 20 users how many trips they made yesterday:
+
+$$
+3,\ 2,\ 5,\ 3,\ 1,\ 4,\ 3,\ 2,\ 3,\ 5,\ 2,\ 0,\ 3,\ 4,\ 1,\ 3,\ 2,\ 4,\ 3,\ 2
+$$
+
+<Explica concepto="frecuencia-absoluta-y-relativa">
+
+The **absolute frequency** $n_i$ of a value is how many times it appears. The **relative frequency** $f_i$ is what part of the total it represents:
+
+$$
+f_i = \dfrac{n_i}{n}
+$$
+
+The absolute ones add up to $n$ and the relative ones, to 1. Multiplied by 100, the relative frequency is a percentage.
+
+</Explica>
+
+<Explica concepto="frecuencias-acumuladas">
+
+The **cumulative frequency** of a value counts the data **less than or equal to** it: the absolute one is $N_i = n_1 + n_2 + \dots + n_i$ and the relative one, $F_i = \dfrac{N_i}{n}$. It only makes sense if the values can be put in order. The last absolute one is $n$ and the last relative one, 1.
+
+</Explica>
+
+| Trips $x_i$ | $n_i$ | $f_i$ | $N_i$ | $F_i$ |
+|---:|---:|---:|---:|---:|
+| 0 | 1 | 0,05 | 1 | 0,05 |
+| 1 | 2 | 0,10 | 3 | 0,15 |
+| 2 | 5 | 0,25 | 8 | 0,40 |
+| 3 | 7 | 0,35 | 15 | 0,75 |
+| 4 | 3 | 0,15 | 18 | 0,90 |
+| 5 | 2 | 0,10 | 20 | 1 |
+| **Total** | **20** | **1** | | |
+
+The table tells us, for example, that 75 % made three trips or fewer and that $20 - 8 = 12$ users made more than two.
+
+In R, `table` counts, `prop.table` turns counts into relative frequencies and `cumsum` accumulates:
+
+```r
+yesterday <- c(3, 2, 5, 3, 1, 4, 3, 2, 3, 5, 2, 0, 3, 4, 1, 3, 2, 4, 3, 2)
+table(yesterday)
+prop.table(table(yesterday))
+cumsum(table(yesterday))
+```
+
+```text
+yesterday
+0 1 2 3 4 5
+1 2 5 7 3 2
+yesterday
+   0    1    2    3    4    5
+0.05 0.10 0.25 0.35 0.15 0.10
+ 0  1  2  3  4  5
+ 1  3  8 15 18 20
+```
+
+With the Ribabici data:
+
+```r
+table(trips$district)
+round(prop.table(table(trips$district)), 3)
+```
+
+```text
+    Centre    Harbour    Station University
+        89         33         76         42
+
+    Centre    Harbour    Station University
+     0.371      0.138      0.317      0.175
+```
+
+## Grouped data
+
+The duration of a trip is hardly ever repeated: a table with every value would have as many rows as trips.
+
+<Explica concepto="datos-agrupados-en-intervalos">
+
+A continuous variable, or a discrete one with many values, is grouped into **intervals** (or classes) that do not overlap and that cover all the data. The **width** of an interval is its length, and its midpoint is the **class mark**, which represents it in calculations:
+
+$$
+c_i = \dfrac{L_{i-1} + L_i}{2}
+$$
+
+Grouping loses detail: we no longer know where each value lies inside its interval.
+
+</Explica>
+
+Each value must fall in a single interval, so we have to say where the edges go. Here we use $[a, b)$: the left end is included and the right one is not. R does the opposite, $(a, b]$, unless you write `right = FALSE`.
+
+How many intervals? There is no exact rule. One guide is to take about $\sqrt{n}$, and it is normal to stay between 5 and 15, with round ends. Too few hide the shape; too many show only jumps.
+
+```r
+bins <- cut(trips$duration, breaks = c(0, 10, 20, 30, 40), right = FALSE)
+table(bins)
+```
+
+```text
+bins
+ [0,10) [10,20) [20,30) [30,40)
+     40     123      63      14
+```
+
+## Bar chart
+
+<Explica concepto="diagrama-de-barras">
+
+In a **bar chart** each value or group has a bar whose **height** is its frequency. The bars are **separated**. It is the chart for qualitative variables and for discrete ones with few values.
+
+</Explica>
+
+<Datos
+	tipo="barras"
+	categorias={['Centre', 'Station', 'University', 'Harbour']}
+	series={[{ valores: [89, 76, 42, 33] }]}
+	ejeY="trips"
+	descripcion="Bar chart of the trips by district: Centre 89, Station 76, University 42 and Harbour 33."
+	pie="Trips in the sample by starting district."
+/>
+
+If the variable is nominal, sort the bars from tallest to shortest, which is easier to read. If it is ordinal, keep its order.
+
+```r
+barplot(sort(table(trips$district), decreasing = TRUE), ylab = "trips")
+```
+
+A **pie chart** divides a circle: each group gets an angle of $360 f_i$ degrees. Comparing angles is harder than comparing heights, so bars are almost always better.
+
+## Histogram
+
+<Explica concepto="histograma">
+
+A **histogram** represents data grouped into intervals with rectangles that **touch**, because the axis is continuous. What represents the frequency is the **area**, not the height.
+
+- If all the intervals have the same width, it is enough for the height to be the frequency.
+- If not, the height must be the **density**: the relative frequency divided by the width,
+
+$$
+h_i = \dfrac{f_i}{a_i}
+$$
+
+With densities, the total area is 1.
+
+</Explica>
+
+<Datos
+	tipo="histograma"
+	limites={[0, 5, 10, 15, 20, 25, 30, 35, 40]}
+	alturas={[6, 35, 58, 64, 39, 25, 11, 2]}
+	cifras={true}
+	ejeX="duration (min)"
+	ejeY="trips"
+	descripcion="Histogram of the duration of the trips with eight five-minute intervals. Frequencies: 6, 35, 58, 64, 39, 25, 11 and 2."
+	pie="Duration of the 240 trips in the sample."
+/>
+
+```r
+hist(trips$duration, xlab = "duration (min)", main = "")
+```
+
+`hist` chooses the intervals; `breaks` lets you decide them. Without drawing, you can see what it has counted:
+
+```r
+hist(trips$duration, plot = FALSE)$counts
+```
+
+```text
+[1]  6 35 58 64 39 25 11  2
+```
+
+The first two add up to 41, and before, up to 10 minutes, there were 40: there is one trip of exactly 10 minutes, and `hist` counts it with those on its left.
+
+**With unequal intervals.** Of 100 trips, 30 lasted from 0 to 10 minutes, 50 from 10 to 20 and 20 from 20 to 40. The densities are $\dfrac{0{,}3}{10} = 0{,}03$, $\dfrac{0{,}5}{10} = 0{,}05$ and $\dfrac{0{,}2}{20} = 0{,}01$. If the last bar had height 20, being twice as wide it would look as if there were more long trips than short ones.
+
+## The shape of the data
+
+<Explica concepto="forma-de-una-distribucion">
+
+A histogram shows the **shape** of the data:
+
+- **Symmetric:** both sides are similar.
+- **Skewed to the right** (or positively): the long tail is on the right. This is normal for times, prices and salaries.
+- **Skewed to the left** (or negatively): the long tail is on the left.
+
+We also look at how many peaks it has. With one it is **unimodal**; with two, **bimodal**, which usually means that two different groups have been mixed.
+
+</Explica>
+
+Skewness is named after **the side of the tail**, not after the side where most of the data are. The duration of the trips is slightly skewed to the right.
+
+## Two qualitative variables at once
+
+<Explica concepto="tabla-de-doble-entrada">
+
+A **two-way table** (or contingency table) crosses two variables: each cell says how many individuals are in its row and in its column at the same time. The totals of the rows and of the columns are the **marginal frequencies**.
+
+We can divide by three different things, and each one answers a question:
+
+- by the **grand total**: what part of everyone is both things;
+- by the **total of its row**: within that row, what part is in that column;
+- by the **total of its column**: within that column, what part is in that row.
+
+</Explica>
+
+| | Holiday | Weekday | Total |
+|---|---:|---:|---:|
+| **Annual** | 26 | 124 | 150 |
+| **Casual** | 50 | 40 | 90 |
+| **Total** | 76 | 164 | 240 |
+
+Of the trips with an annual pass, $\dfrac{26}{150} \approx 0{,}173$ are on holidays: 17,3 %. Of the casual ones, $\dfrac{50}{90} \approx 0{,}556$: 55,6 %. Casual users ride mostly on holidays. Comparing 26 with 50 was not enough, because the groups are not the same size.
+
+```r
+cross <- table(trips$pass, trips$daytype)
+addmargins(cross)
+round(prop.table(cross, 1), 3)    # 1: by rows; 2: by columns
+```
+
+```text
+         holiday weekday Sum
+  annual      26     124 150
+  casual      50      40  90
+  Sum         76     164 240
+
+         holiday weekday
+  annual   0.173   0.827
+  casual   0.556   0.444
+```
+
+It is drawn with **grouped bars**, preferably with percentages:
+
+<Datos
+	tipo="barras"
+	categorias={['Annual', 'Casual']}
+	series={[{ nombre: 'holiday', valores: [17.3, 55.6] }, { nombre: 'weekday', valores: [82.7, 44.4] }]}
+	ejeY="%"
+	descripcion="Grouped bars. With an annual pass, 17,3 % of the trips on holidays and 82,7 % on weekdays; casual, 55,6 % and 44,4 %."
+	pie="Percentage of holiday and weekday trips with each pass."
+/>
+
+## Misleading charts
+
+<Explica concepto="grafico-enganoso">
+
+A chart can have all its numbers right and still **mislead**. The most common tricks:
+
+- **Cutting the axis of the bars:** if it does not start at 0, a small difference looks huge.
+- **Comparing absolute frequencies** of groups of different sizes.
+- **Drawing larger objects** instead of bars: twice as tall and twice as wide is four times the area.
+- **Choosing the stretch of time** that suits you.
+- **Unequal intervals** with the frequency as height.
+
+</Explica>
+
+An example: complaints go from 200 to 210. If the axis starts at 195, the second bar measures $15$ and the first, $5$: three times as much. The real rise is $\dfrac{10}{200} \cdot 100 = 5$ %.
+
+In a line chart, on the other hand, it can make sense not to start at 0, because we look at the slope and not at the height. The reader must be warned.

@@ -1,0 +1,11 @@
+nombre: { es: "Frecuencia absoluta y relativa", en: "Absolute and relative frequency" }
+tipo: definicion
+definicion:
+  es: "La absoluta $n_i$ dice cuántas veces aparece un valor; la relativa $f_i$, qué parte del total es."
+  en: "The absolute one, $n_i$, says how many times a value appears; the relative one, $f_i$, what part of the total it is."
+formula: "f_i = \\dfrac{n_i}{n}"
+ejemplo:
+  es: "Si 5 de 20 usuarios hicieron 2 viajes, $n_i = 5$ y $f_i = 0{,}25$."
+  en: "If 5 out of 20 users made 2 trips, $n_i = 5$ and $f_i = 0{,}25$."
+alias: { es: ["tabla de frecuencias", "porcentaje", "table"], en: ["frequency table", "percentage", "table"] }
+relacionados: [frecuencias-acumuladas, diagrama-de-barras]

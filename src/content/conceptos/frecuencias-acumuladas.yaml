@@ -1,0 +1,14 @@
+nombre: { es: "Frecuencia acumulada", en: "Cumulative frequency" }
+tipo: definicion
+definicion:
+  es: "Cuántos datos ($N_i$), o qué parte de ellos ($F_i$), son menores o iguales que un valor."
+  en: "How many data ($N_i$), or what part of them ($F_i$), are less than or equal to a value."
+formula: "F_i = \\dfrac{N_i}{n}"
+ejemplo:
+  es: "Con absolutas 1, 2 y 5, las acumuladas son 1, 3 y 8."
+  en: "With absolute frequencies 1, 2 and 5, the cumulative ones are 1, 3 and 8."
+alias: { es: ["cumsum"], en: ["cumsum"] }
+relacionados: [frecuencia-absoluta-y-relativa]
+errores:
+  - es: "Usarlas con una variable nominal, que no tiene orden."
+    en: "Using them with a nominal variable, which has no order."

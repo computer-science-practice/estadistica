@@ -1,0 +1,14 @@
+nombre: { es: "Datos agrupados en intervalos", en: "Data grouped into intervals" }
+tipo: metodo
+definicion:
+  es: "Los valores se reparten en intervalos que no se solapan; el punto medio de cada uno es su marca de clase."
+  en: "The values are divided into intervals that do not overlap; the midpoint of each one is its class mark."
+formula: "c_i = \\dfrac{L_{i-1} + L_i}{2}"
+ejemplo:
+  es: "El intervalo $[10, 20)$ tiene amplitud 10 y marca de clase 15."
+  en: "The interval $[10, 20)$ has width 10 and class mark 15."
+alias: { es: ["clase", "marca de clase", "amplitud", "cut"], en: ["class", "class mark", "width", "cut"] }
+relacionados: [histograma]
+errores:
+  - es: "No decir en qué intervalo entran los bordes."
+    en: "Not saying in which interval the edges are included."

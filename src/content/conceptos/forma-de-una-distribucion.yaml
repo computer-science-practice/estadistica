@@ -1,0 +1,13 @@
+nombre: { es: "Forma de los datos", en: "Shape of the data" }
+tipo: definicion
+definicion:
+  es: "Simétrica, asimétrica a la derecha o a la izquierda, según dónde esté la cola larga, y con uno o más picos."
+  en: "Symmetric, skewed to the right or to the left, depending on where the long tail is, and with one or more peaks."
+ejemplo:
+  es: "Los sueldos son asimétricos a la derecha: pocos ganan muchísimo."
+  en: "Salaries are skewed to the right: a few earn a great deal."
+alias: { es: ["asimetría", "simetría", "unimodal", "bimodal"], en: ["skewness", "symmetry", "unimodal", "bimodal"] }
+relacionados: [histograma]
+errores:
+  - es: "Nombrar la asimetría por el lado donde están casi todos los datos."
+    en: "Naming the skewness after the side where most of the data are."
