@@ -1,0 +1,13 @@
+nombre: { es: "Población y muestra", en: "Population and sample" }
+tipo: definicion
+definicion:
+  es: "La población es el conjunto completo que se quiere estudiar; la muestra, la parte que se observa."
+  en: "The population is the complete set we want to study; the sample, the part that is observed."
+ejemplo:
+  es: "De 48 000 usuarios se pregunta a 500: $N = 48\\,000$ y $n = 500$."
+  en: "Out of 48 000 users, 500 are asked: $N = 48\\,000$ and $n = 500$."
+alias: { es: ["población", "muestra", "censo", "individuo"], en: ["population", "sample", "census", "individual"] }
+relacionados: [parametro-y-estadistico, muestreo-aleatorio-simple]
+errores:
+  - es: "Dar por hecho que la población son personas: si se estudian viajes, son los viajes."
+    en: "Assuming that the population is people: if trips are studied, it is the trips."

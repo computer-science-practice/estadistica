@@ -1,0 +1,11 @@
+nombre: { es: "Muestreo aleatorio simple", en: "Simple random sampling" }
+tipo: metodo
+definicion:
+  es: "Se sortean $n$ individuos de la población, todos con la misma probabilidad, y también todos los grupos de $n$."
+  en: "$n$ individuals of the population are drawn, all with the same probability, and so are all groups of $n$."
+formula: "P(\\text{salir}) = \\dfrac{n}{N}"
+ejemplo:
+  es: "Con $N = 200$ y $n = 10$, cada uno sale con probabilidad $\\dfrac{10}{200} = 0{,}05$."
+  en: "With $N = 200$ and $n = 10$, each one is chosen with probability $\\dfrac{10}{200} = 0{,}05$."
+alias: { es: ["con reposición", "sin reposición"], en: ["with replacement", "without replacement"] }
+relacionados: [muestreo-sistematico, muestreo-estratificado, sesgo]

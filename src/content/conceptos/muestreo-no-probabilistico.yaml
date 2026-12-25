@@ -1,0 +1,10 @@
+nombre: { es: "Muestreo no probabilístico", en: "Non-probability sampling" }
+tipo: definicion
+definicion:
+  es: "No se sabe qué probabilidad tiene cada individuo de salir, así que no se puede medir el error."
+  en: "We do not know how likely each individual is to be chosen, so the error cannot be measured."
+ejemplo:
+  es: "Una encuesta abierta en la web, que contesta quien quiere."
+  en: "An open survey on a website, answered by whoever wants to."
+alias: { es: ["muestreo de conveniencia", "muestreo por cuotas", "bola de nieve"], en: ["convenience sampling", "quota sampling", "snowball sampling"] }
+relacionados: [sesgo, muestreo-aleatorio-simple]

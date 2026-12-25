@@ -1,0 +1,14 @@
+nombre: { es: "Muestreo sistemático", en: "Systematic sampling" }
+tipo: metodo
+definicion:
+  es: "Se toma uno de cada $k$ individuos de una lista, empezando en uno elegido al azar entre los $k$ primeros."
+  en: "One in every $k$ individuals of a list is taken, starting at one chosen at random among the first $k$."
+formula: "k = \\dfrac{N}{n}"
+ejemplo:
+  es: "Con $N = 600$ y $n = 30$, $k = 20$; si se empieza en el 7, siguen el 27, el 47…"
+  en: "With $N = 600$ and $n = 30$, $k = 20$; starting at 7, then come 27, 47…"
+alias: { es: ["salto de muestreo"], en: ["sampling step"] }
+relacionados: [muestreo-aleatorio-simple]
+errores:
+  - es: "Usarlo con una lista que tiene un ritmo igual al salto."
+    en: "Using it with a list whose rhythm matches the step."

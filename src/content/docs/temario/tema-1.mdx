@@ -1,0 +1,182 @@
+---
+title: 'Tema 1. Población, muestra y tipos de muestreo'
+description: 'Qué estudia la estadística: población y muestra, parámetro y estadístico, tipos de variables, cómo se elige una muestra y qué errores hay que evitar.'
+sidebar:
+  label: '1. Población, muestra y tipos de muestreo'
+  order: 1
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Ribabici, el servicio de bicicletas públicas de Ribanova, quiere saber si sus usuarios están contentos. Tiene 48 000. Preguntar a todos sería caro y lento, así que pregunta a 500 y saca conclusiones de los 48 000. Casi todo en estadística tiene esta forma: mirar una parte para hablar del todo, sabiendo cuánto se puede uno equivocar.
+
+## Población y muestra
+
+<Explica concepto="poblacion-y-muestra">
+
+La **población** es el conjunto completo del que se quiere saber algo. Cada elemento es un **individuo**, aunque no sea una persona: puede ser un viaje, una bicicleta o un día. La **muestra** es la parte de la población que se observa de verdad, y su número de individuos, $n$, es el **tamaño** de la muestra. El tamaño de la población se escribe $N$.
+
+En el ejemplo, la población son los 48 000 usuarios ($N = 48\,000$) y la muestra, los 500 a los que se pregunta ($n = 500$).
+
+Si se observa toda la población, se hace un **censo**.
+
+</Explica>
+
+La población depende de la pregunta. Si Ribabici quiere saber cuánto dura un viaje, la población son los viajes, no los usuarios. Conviene escribirla antes de recoger datos: "los usuarios con abono anual en activo este mes" es una población clara; "la gente que usa bicis", no.
+
+**Por qué no se hace siempre un censo.** Cuesta más, tarda más y a veces es imposible: para saber cuántos kilómetros aguanta un neumático hay que gastarlo. Además, una muestra pequeña y bien elegida suele dar mejor información que un censo mal hecho.
+
+## Parámetros y estadísticos
+
+<Explica concepto="parametro-y-estadistico">
+
+Un **parámetro** es un número que describe a la población: es fijo, pero casi siempre desconocido. Un **estadístico** es un número que se calcula con la muestra: se conoce, pero cambia de una muestra a otra.
+
+La nota media que pondrían los 48 000 usuarios es un parámetro. La nota media de los 500 encuestados es un estadístico. Si mañana se eligen otros 500, el parámetro es el mismo y el estadístico sale un poco distinto.
+
+</Explica>
+
+Los parámetros se suelen escribir con letras griegas y los estadísticos, con latinas:
+
+| | Parámetro (población) | Estadístico (muestra) |
+|---|---|---|
+| Media | $\mu$ | $\bar{x}$ |
+| Desviación típica | $\sigma$ | $s$ |
+| Proporción | $p$ | $\hat{p}$ |
+
+## Las dos ramas de la estadística
+
+<Explica concepto="estadistica-descriptiva-e-inferencial">
+
+La **estadística descriptiva** resume los datos que se tienen, con tablas, gráficos y números, sin ir más allá. La **estadística inferencial** usa la muestra para decir algo de la población, y mide la confianza que merece.
+
+- "El 62 % de los 500 encuestados está satisfecho" es descriptiva: es verdad de esos 500.
+- "Entre el 58 % y el 66 % de los usuarios está satisfecho, con una confianza del 95 %" es inferencial.
+
+</Explica>
+
+Los temas 3 y 4 son de descriptiva; los 5 a 9 preparan la probabilidad que hace falta, y desde el 10 todo es inferencia.
+
+## Tipos de variables
+
+Una **variable** es una característica que se mide en cada individuo y que cambia de uno a otro. De qué tipo es decide qué se puede calcular con ella y qué gráfico le va bien.
+
+<Explica concepto="tipos-de-variables">
+
+- **Cualitativas** (o categóricas): dicen a qué grupo pertenece el individuo.
+  - **Nominales:** los grupos no tienen un orden. El barrio en el que empieza un viaje.
+  - **Ordinales:** sí lo tienen. La opinión "malo, regular, bueno".
+- **Cuantitativas** (o numéricas): son cantidades, y tiene sentido operar con ellas.
+  - **Discretas:** solo toman valores separados, casi siempre porque se cuentan. El número de viajes de un día.
+  - **Continuas:** pueden tomar cualquier valor de un intervalo, porque se miden. La duración de un viaje.
+
+</Explica>
+
+**Que se escriba con números no la hace cuantitativa.** El código postal, el número de una estación o el identificador de un usuario son nominales: la media de dos códigos postales no significa nada. La prueba es preguntarse si tiene sentido sumar o hacer la media.
+
+Una variable continua se anota siempre redondeada (una duración, en minutos o con un decimal), pero sigue siendo continua: lo que cuenta es lo que se mide, no cómo se apunta.
+
+En una tabla de datos, cada fila es un individuo y cada columna, una variable. Estos son los tres primeros viajes de los [datos de Ribabici](../../tablas/):
+
+| viaje | abono | barrio | electrica | distancia | duracion | valoracion |
+|---|---|---|---|---|---|---|
+| 1 | anual | Estacion | no | 2,2 | 13,6 | 4 |
+| 2 | anual | Centro | no | 3,8 | 16,6 | 4 |
+| 3 | anual | Centro | si | 2,6 | 12,9 | 5 |
+
+El abono, el barrio y si la bicicleta es eléctrica son nominales; la valoración de 1 a 5, ordinal; la distancia y la duración, cuantitativas continuas. El número de viaje solo identifica la fila.
+
+## Elegir la muestra al azar
+
+Una muestra es útil si es **representativa**: si se parece a la población en lo que se estudia. La forma de conseguirlo no es elegir a los que parecen típicos, sino dejar que decida el azar.
+
+<Explica concepto="muestreo-aleatorio-simple">
+
+En un **muestreo aleatorio simple** todos los individuos tienen la misma probabilidad de salir, y también todos los grupos de $n$ individuos. Se numera la población y se sortean $n$ números.
+
+Puede hacerse **sin reposición** (nadie sale dos veces, lo normal) o **con reposición** (cada elegido vuelve al sorteo). Si la población es mucho más grande que la muestra, casi no hay diferencia.
+
+La probabilidad de que un individuo concreto esté en una muestra sin reposición es $\dfrac{n}{N}$. En el ejemplo, $\dfrac{500}{48\,000} \approx 0{,}0104$.
+
+</Explica>
+
+<Explica concepto="muestreo-sistematico">
+
+En un **muestreo sistemático** se ordena la población, se calcula el **salto** $k = \dfrac{N}{n}$, se sortea un punto de partida entre $1$ y $k$ y desde ahí se toma uno de cada $k$.
+
+Con $N = 600$ bicicletas y $n = 30$, el salto es $k = 20$. Si sale el $7$, se revisan la $7$, la $27$, la $47$… hasta la $587$.
+
+Es muy cómodo, pero falla si la lista tiene un ritmo que coincide con el salto: si se toma un día de cada $7$, siempre es el mismo día de la semana.
+
+</Explica>
+
+<Explica concepto="muestreo-estratificado">
+
+En un **muestreo estratificado** se divide la población en grupos que se parecen por dentro, los **estratos**, y se sortea una muestra **en cada uno**. Lo habitual es repartir la muestra en proporción al tamaño de cada estrato: al estrato $i$, con $N_i$ individuos, le tocan
+
+$$
+n_i = n \cdot \frac{N_i}{N}.
+$$
+
+Ribabici tiene $30\,000$ usuarios con abono anual y $18\,000$ ocasionales. Para una muestra de $500$ se sortean $500 \cdot \dfrac{30\,000}{48\,000} = 312{,}5$ anuales y $187{,}5$ ocasionales: $313$ y $187$, por ejemplo.
+
+Asegura que ningún grupo se quede fuera y, si los estratos son distintos entre sí, da resultados más precisos que el aleatorio simple con el mismo tamaño.
+
+</Explica>
+
+<Explica concepto="muestreo-por-conglomerados">
+
+En un **muestreo por conglomerados** la población ya está dividida en grupos, los **conglomerados**, cada uno parecido a la población entera. Se sortean **unos pocos grupos** y se observa a todos sus individuos (o a una muestra de ellos).
+
+Para revisar las bicicletas, Ribabici sortea $8$ de sus $90$ estaciones y mira todas las que hay en ellas. Es más barato: no hay que recorrer toda la ciudad.
+
+</Explica>
+
+Estratos y conglomerados se confunden con facilidad:
+
+| | Estratificado | Por conglomerados |
+|---|---|---|
+| De qué grupos se toman datos | De todos | Solo de los que salen en el sorteo |
+| Cómo conviene que sean los grupos | Parecidos por dentro y distintos entre sí | Variados por dentro y parecidos entre sí |
+| Para qué se usa | Para ganar precisión | Para gastar menos |
+
+## Cuando no decide el azar
+
+<Explica concepto="muestreo-no-probabilistico">
+
+En un **muestreo no probabilístico** no se sabe qué probabilidad tiene cada individuo de salir, así que no se puede medir el error.
+
+- **De conveniencia:** se toma a quien está más a mano, como los usuarios de la estación de al lado de la oficina.
+- **De voluntarios:** responde quien quiere, como en una encuesta abierta en la web.
+- **Por cuotas:** se busca a un número fijo de personas de cada tipo, pero quien pregunta elige a cuáles.
+- **De bola de nieve:** cada encuestado propone a otros. Se usa con grupos difíciles de localizar.
+
+</Explica>
+
+<Explica concepto="sesgo">
+
+Hay **sesgo** cuando el procedimiento se desvía siempre hacia el mismo lado. No es mala suerte: se repetiría en cada muestra.
+
+- **De selección:** una parte de la población no puede salir. Si solo se pregunta por la aplicación, faltan los que usan tarjeta.
+- **De no respuesta:** los que no contestan son distintos de los que contestan. Los enfadados suelen responder más.
+- **De respuesta:** la pregunta o la situación empujan a una contestación. "¿Está de acuerdo en que el servicio ha mejorado mucho?" no es una pregunta neutral.
+
+**Una muestra más grande no quita el sesgo.** Preguntar a $10\,000$ personas en la estación equivocada da una respuesta equivocada con mucha seguridad.
+
+</Explica>
+
+El **error de muestreo** es otra cosa: la diferencia que hay entre una muestra y la población solo por el azar. Existe siempre, aunque todo se haga bien, y sí se hace pequeño al aumentar $n$. Los temas 10 y 11 enseñan a medirlo.
+
+## Observar o experimentar
+
+<Explica concepto="estudio-observacional-y-experimento">
+
+En un **estudio observacional** se mide lo que pasa sin intervenir. En un **experimento**, quien investiga decide qué recibe cada individuo, y lo reparte al azar.
+
+Los usuarios que llevan casco tienen menos lesiones graves. ¿Es por el casco, o porque quien lo lleva va también más despacio? Con datos observados no se puede separar: la prudencia es una **variable de confusión**, relacionada con las dos cosas.
+
+En un experimento, el reparto al azar iguala los grupos en todo lo demás, y la diferencia se puede atribuir a lo que se ha cambiado. Es lo que hace una **prueba A/B**: se enseña al azar una de dos versiones de una pantalla y se compara el resultado.
+
+</Explica>
+
+Por eso se dice que **correlación no implica causa**: dos cosas que cambian juntas pueden depender de una tercera. Solo un experimento bien repartido permite hablar de causas con tranquilidad.

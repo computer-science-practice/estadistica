@@ -1,0 +1,65 @@
+---
+title: Statistics
+description: Study material for learning statistics (describing data, probability, confidence intervals, hypothesis tests, ANOVA and regression), by hand and with R, for Computer Science degree students.
+tableOfContents: false
+---
+
+Statistics draws conclusions from data that vary: how long a trip really takes when each one takes a different time, whether a change
+to a website improves sales or it was just chance, how many bikes will be needed tomorrow. In computing it is behind machine learning,
+performance testing, A/B experiments and any decision made with data.
+
+The subject has four parts: **describing** the data at hand, measuring uncertainty with **probability**, using a sample to say something
+about the whole population (**inference**) and relating some variables to others (**regression**).
+
+Each method is explained first by hand, to understand it, and then with **R**, a free language made for statistics. You do not need to
+know how to program: topic 2 starts from scratch. A single example runs through the subject, the public bike service of an invented
+city, with [data you can download](tablas/).
+
+The derivatives and integrals of [Calculus](https://computer-science-practice.github.io/calculo/en/) are handy for topics 7 and 9,
+although what is used is recalled.
+
+Depending on the university, this subject has other names, such as "Probabilidad y Estadística" or "Métodos Estadísticos" in Spanish.
+The content may also vary: compare it with the syllabus of your own course.
+
+## What you will find
+
+- **Lessons**: the full explanation of each topic, with examples worked by hand and with R, and graphs.
+- **Concepts**: one card per definition, formula or method. Linked terms in the text open a small window
+  with the definition, without leaving the page.
+- **Summary**: each topic on one page, for revision.
+- **[Tables and data](tablas/)**: the normal, t, chi-squared and F tables, and the data of the example.
+
+Each topic builds on the previous ones, so it is best to follow the order.
+
+## The topics
+
+### Describing data
+
+1. [Population, sample and types of sampling](temario/tema-1/) · [summary](resumen/tema-1/) · [exercises](ejercicios/tema-1/) · [exam](ejercicios/tema-1/examen/)
+2. First steps with R
+3. Tables and charts
+4. Measures of centre, spread and position
+
+### Probability
+
+5. Events, counting and probability
+6. Conditional probability and Bayes' theorem
+7. Random variables: expectation and variance
+8. Discrete models: binomial, geometric and Poisson
+9. Continuous models: uniform, exponential and normal
+
+### Inference
+
+10. Distribution of the mean and the central limit theorem
+11. Confidence intervals
+12. Hypothesis testing
+13. Two-sample tests
+14. Contingency tables and the chi-squared test
+15. Analysis of variance (ANOVA)
+
+### Regression
+
+16. Correlation and simple linear regression
+17. Inference and diagnostics in regression
+18. Multiple linear regression
+

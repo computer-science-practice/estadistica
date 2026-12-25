@@ -1,0 +1,13 @@
+nombre: { es: "Tipos de variables", en: "Types of variables" }
+tipo: definicion
+definicion:
+  es: "Cualitativas (nominales u ordinales) si dicen un grupo; cuantitativas (discretas o continuas) si son cantidades."
+  en: "Qualitative (nominal or ordinal) if they name a group; quantitative (discrete or continuous) if they are amounts."
+ejemplo:
+  es: "El barrio es nominal; la valoración, ordinal; los viajes al día, discreta; la duración, continua."
+  en: "The district is nominal; the rating, ordinal; the trips per day, discrete; the duration, continuous."
+alias: { es: ["variable nominal", "variable ordinal", "variable discreta", "variable continua"], en: ["nominal variable", "ordinal variable", "discrete variable", "continuous variable"] }
+relacionados: [poblacion-y-muestra]
+errores:
+  - es: "Tratar como cantidad un número que solo identifica, como un código postal."
+    en: "Treating as an amount a number that only identifies, such as a postcode."

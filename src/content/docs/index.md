@@ -1,0 +1,65 @@
+---
+title: Estadística
+description: Material de refuerzo para aprender estadística (describir datos, probabilidad, intervalos de confianza, contrastes, ANOVA y regresión), a mano y con R, para el Grado en Ingeniería Informática.
+tableOfContents: false
+---
+
+La estadística saca conclusiones de datos que varían: cuánto dura de verdad un viaje si cada uno dura distinto, si un cambio en una web
+mejora las ventas o ha sido casualidad, cuántas bicicletas harán falta mañana. En informática está detrás del aprendizaje automático, de
+las pruebas de rendimiento, de los experimentos A/B y de cualquier decisión tomada con datos.
+
+La asignatura tiene cuatro partes: **describir** los datos que se tienen, medir la incertidumbre con la **probabilidad**, usar una muestra
+para decir algo de toda la población (**inferencia**) y relacionar unas variables con otras (**regresión**).
+
+Cada método se explica primero a mano, para entenderlo, y después con **R**, un lenguaje libre hecho para la estadística. No hace falta
+saber programar: el tema 2 empieza desde cero. Un mismo ejemplo recorre la asignatura, el servicio de bicicletas públicas de una ciudad
+inventada, con unos [datos que se pueden descargar](tablas/).
+
+Para los temas 7 y 9 vienen bien las derivadas y las integrales de [Cálculo](https://computer-science-practice.github.io/calculo/), aunque
+se recuerda lo que se usa.
+
+Según la universidad, esta materia tiene otros nombres, como "Probabilidad y Estadística" o "Métodos Estadísticos". El contenido
+también puede variar: compáralo con la guía docente de tu asignatura.
+
+## Qué vas a encontrar
+
+- **Temario**: la explicación completa de cada tema, con ejemplos resueltos a mano y con R, y gráficas.
+- **Conceptos**: una ficha por definición, fórmula o método. Los términos enlazados del texto abren
+  una ventanita con la definición, sin salir de la página.
+- **Resumen**: cada tema en una página, para repasar.
+- **[Tablas y datos](tablas/)**: las tablas normal, t, chi-cuadrado y F, y los datos del ejemplo.
+
+Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
+
+## Los temas
+
+### Describir datos
+
+1. [Población, muestra y tipos de muestreo](temario/tema-1/) · [resumen](resumen/tema-1/) · [ejercicios](ejercicios/tema-1/) · [examen](ejercicios/tema-1/examen/)
+2. Primeros pasos con R
+3. Tablas y gráficos
+4. Medidas de centro, dispersión y posición
+
+### Probabilidad
+
+5. Sucesos, recuento y probabilidad
+6. Probabilidad condicionada y teorema de Bayes
+7. Variables aleatorias: esperanza y varianza
+8. Modelos discretos: binomial, geométrica y Poisson
+9. Modelos continuos: uniforme, exponencial y normal
+
+### Inferencia
+
+10. Distribución de la media y teorema del límite central
+11. Intervalos de confianza
+12. Contraste de hipótesis
+13. Contrastes con dos muestras
+14. Tablas de contingencia y prueba chi-cuadrado
+15. Análisis de la varianza (ANOVA)
+
+### Regresión
+
+16. Correlación y regresión lineal simple
+17. Inferencia y diagnóstico en la regresión
+18. Regresión lineal múltiple
+

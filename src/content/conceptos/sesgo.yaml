@@ -1,0 +1,13 @@
+nombre: { es: "Sesgo", en: "Bias" }
+tipo: definicion
+definicion:
+  es: "Error de un procedimiento que se desvía siempre hacia el mismo lado; no se corrige aumentando la muestra."
+  en: "Error of a procedure that always deviates to the same side; it is not fixed by enlarging the sample."
+ejemplo:
+  es: "Preguntar solo por la aplicación deja fuera a los que usan tarjeta."
+  en: "Asking only through the app leaves out those who use a card."
+alias: { es: ["sesgo de selección", "sesgo de no respuesta", "error de muestreo"], en: ["selection bias", "non-response bias", "sampling error"] }
+relacionados: [muestreo-no-probabilistico, estudio-observacional-y-experimento]
+errores:
+  - es: "Creer que una muestra enorme es buena sin mirar cómo se ha elegido."
+    en: "Believing that a huge sample is good without looking at how it was chosen."

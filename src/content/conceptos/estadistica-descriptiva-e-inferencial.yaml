@@ -1,0 +1,10 @@
+nombre: { es: "Estadística descriptiva e inferencial", en: "Descriptive and inferential statistics" }
+tipo: definicion
+definicion:
+  es: "La descriptiva resume los datos que se tienen; la inferencial usa una muestra para decir algo de la población."
+  en: "Descriptive statistics summarises the data at hand; inferential statistics uses a sample to say something about the population."
+ejemplo:
+  es: "\"El 62 % de los 500 encuestados está satisfecho\" es descriptiva."
+  en: "\"62 % of the 500 respondents are satisfied\" is descriptive."
+alias: { es: ["inferencia", "estadística descriptiva"], en: ["inference", "descriptive statistics"] }
+relacionados: [poblacion-y-muestra, parametro-y-estadistico]

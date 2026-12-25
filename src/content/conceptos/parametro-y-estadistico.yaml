@@ -1,0 +1,10 @@
+nombre: { es: "Parámetro y estadístico", en: "Parameter and statistic" }
+tipo: definicion
+definicion:
+  es: "Un parámetro es un número de la población, fijo y casi siempre desconocido; un estadístico se calcula con la muestra y cambia con ella."
+  en: "A parameter is a number of the population, fixed and almost always unknown; a statistic is computed from the sample and changes with it."
+ejemplo:
+  es: "La media de los 48 000 usuarios, $\\mu$, es un parámetro; la de los 500 encuestados, $\\bar{x}$, un estadístico."
+  en: "The mean of the 48 000 users, $\\mu$, is a parameter; that of the 500 respondents, $\\bar{x}$, a statistic."
+alias: { es: ["parámetro", "estadístico"], en: ["parameter", "statistic"] }
+relacionados: [poblacion-y-muestra, estadistica-descriptiva-e-inferencial]

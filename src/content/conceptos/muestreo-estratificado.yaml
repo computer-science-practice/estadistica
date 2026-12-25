@@ -1,0 +1,11 @@
+nombre: { es: "Muestreo estratificado", en: "Stratified sampling" }
+tipo: metodo
+definicion:
+  es: "Se divide la población en estratos parecidos por dentro y se sortea una muestra en cada uno, normalmente proporcional a su tamaño."
+  en: "The population is divided into strata that are similar inside and a sample is drawn in each one, usually in proportion to its size."
+formula: "n_i = n \\cdot \\dfrac{N_i}{N}"
+ejemplo:
+  es: "Con 300 de 1000 individuos en un estrato y $n = 50$, le tocan $50 \\cdot \\dfrac{300}{1000} = 15$."
+  en: "With 300 out of 1000 individuals in a stratum and $n = 50$, it gets $50 \\cdot \\dfrac{300}{1000} = 15$."
+alias: { es: ["estrato", "reparto proporcional"], en: ["stratum", "proportional allocation"] }
+relacionados: [muestreo-por-conglomerados, muestreo-aleatorio-simple]

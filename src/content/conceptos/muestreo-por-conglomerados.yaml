@@ -1,0 +1,13 @@
+nombre: { es: "Muestreo por conglomerados", en: "Cluster sampling" }
+tipo: metodo
+definicion:
+  es: "Se sortean unos pocos grupos ya formados, cada uno parecido a la población, y se observa a sus individuos."
+  en: "A few existing groups, each similar to the population, are drawn and their individuals are observed."
+ejemplo:
+  es: "Se sortean 8 de las 90 estaciones y se revisan todas sus bicicletas."
+  en: "8 of the 90 stations are drawn and all their bikes are checked."
+alias: { es: ["conglomerado"], en: ["cluster"] }
+relacionados: [muestreo-estratificado, muestreo-aleatorio-simple]
+errores:
+  - es: "Confundirlo con el estratificado, en el que se toman datos de todos los grupos."
+    en: "Confusing it with stratified sampling, in which data are taken from every group."

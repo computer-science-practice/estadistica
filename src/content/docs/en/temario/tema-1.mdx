@@ -1,0 +1,182 @@
+---
+title: 'Topic 1. Population, sample and types of sampling'
+description: 'What statistics studies: population and sample, parameter and statistic, types of variables, how to choose a sample and which mistakes to avoid.'
+sidebar:
+  label: '1. Population, sample and types of sampling'
+  order: 1
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Ribabici, the public bike service of Ribanova, wants to know whether its users are happy. It has 48 000. Asking all of them would be expensive and slow, so it asks 500 and draws conclusions about the 48 000. Almost everything in statistics looks like this: looking at a part to talk about the whole, knowing how wrong one may be.
+
+## Population and sample
+
+<Explica concepto="poblacion-y-muestra">
+
+The **population** is the complete set we want to know something about. Each element is an **individual**, even if it is not a person: it can be a trip, a bike or a day. The **sample** is the part of the population that is actually observed, and its number of individuals, $n$, is the sample **size**. The size of the population is written $N$.
+
+In the example, the population is the 48 000 users ($N = 48\,000$) and the sample, the 500 who are asked ($n = 500$).
+
+If the whole population is observed, it is a **census**.
+
+</Explica>
+
+The population depends on the question. If Ribabici wants to know how long a trip takes, the population is the trips, not the users. It is best to write it down before collecting data: "users with an annual pass who are active this month" is a clear population; "people who use bikes" is not.
+
+**Why we do not always do a census.** It costs more, takes longer and is sometimes impossible: to know how many kilometres a tyre lasts, you have to wear it out. Besides, a small, well-chosen sample often gives better information than a badly done census.
+
+## Parameters and statistics
+
+<Explica concepto="parametro-y-estadistico">
+
+A **parameter** is a number that describes the population: it is fixed, but almost always unknown. A **statistic** is a number computed from the sample: it is known, but it changes from one sample to another.
+
+The mean score that the 48 000 users would give is a parameter. The mean score of the 500 respondents is a statistic. If another 500 are chosen tomorrow, the parameter is the same and the statistic comes out slightly different.
+
+</Explica>
+
+Parameters are usually written with Greek letters and statistics with Latin ones:
+
+| | Parameter (population) | Statistic (sample) |
+|---|---|---|
+| Mean | $\mu$ | $\bar{x}$ |
+| Standard deviation | $\sigma$ | $s$ |
+| Proportion | $p$ | $\hat{p}$ |
+
+## The two branches of statistics
+
+<Explica concepto="estadistica-descriptiva-e-inferencial">
+
+**Descriptive statistics** summarises the data at hand, with tables, charts and numbers, without going any further. **Inferential statistics** uses the sample to say something about the population, and measures how much confidence it deserves.
+
+- "62 % of the 500 respondents are satisfied" is descriptive: it is true of those 500.
+- "Between 58 % and 66 % of users are satisfied, with 95 % confidence" is inferential.
+
+</Explica>
+
+Topics 3 and 4 are descriptive; topics 5 to 9 prepare the probability we need, and from topic 10 on everything is inference.
+
+## Types of variables
+
+A **variable** is a characteristic measured on each individual that changes from one to another. Its type decides what can be computed with it and which chart suits it.
+
+<Explica concepto="tipos-de-variables">
+
+- **Qualitative** (or categorical): they say which group the individual belongs to.
+  - **Nominal:** the groups have no order. The district where a trip starts.
+  - **Ordinal:** they do. The opinion "bad, fair, good".
+- **Quantitative** (or numerical): they are amounts, and it makes sense to operate with them.
+  - **Discrete:** they only take separate values, almost always because they are counted. The number of trips in a day.
+  - **Continuous:** they can take any value in an interval, because they are measured. The duration of a trip.
+
+</Explica>
+
+**Being written with digits does not make it quantitative.** A postcode, the number of a station or a user's identifier are nominal: the mean of two postcodes means nothing. The test is to ask whether adding or averaging makes sense.
+
+A continuous variable is always recorded rounded (a duration, in minutes or with one decimal), but it is still continuous: what counts is what is measured, not how it is written down.
+
+In a data table, each row is an individual and each column, a variable. These are the first three trips in the [Ribabici data](../../tablas/):
+
+| trip | pass | district | electric | distance | duration | rating |
+|---|---|---|---|---|---|---|
+| 1 | annual | Station | no | 2,2 | 13,6 | 4 |
+| 2 | annual | Centre | no | 3,8 | 16,6 | 4 |
+| 3 | annual | Centre | yes | 2,6 | 12,9 | 5 |
+
+The pass, the district and whether the bike is electric are nominal; the rating from 1 to 5, ordinal; the distance and the duration, continuous quantitative. The trip number only identifies the row.
+
+## Choosing the sample at random
+
+A sample is useful if it is **representative**: if it resembles the population in what is being studied. The way to achieve this is not to choose those who look typical, but to let chance decide.
+
+<Explica concepto="muestreo-aleatorio-simple">
+
+In **simple random sampling** every individual has the same probability of being chosen, and so does every group of $n$ individuals. The population is numbered and $n$ numbers are drawn.
+
+It can be done **without replacement** (nobody is chosen twice, the usual way) or **with replacement** (each one chosen goes back into the draw). If the population is much larger than the sample, there is hardly any difference.
+
+The probability that a given individual is in a sample without replacement is $\dfrac{n}{N}$. In the example, $\dfrac{500}{48\,000} \approx 0{,}0104$.
+
+</Explica>
+
+<Explica concepto="muestreo-sistematico">
+
+In **systematic sampling** the population is ordered, the **step** $k = \dfrac{N}{n}$ is computed, a starting point between $1$ and $k$ is drawn, and from there one in every $k$ is taken.
+
+With $N = 600$ bikes and $n = 30$, the step is $k = 20$. If $7$ is drawn, bikes $7$, $27$, $47$… up to $587$ are checked.
+
+It is very convenient, but it fails if the list has a rhythm that matches the step: if one day in every $7$ is taken, it is always the same day of the week.
+
+</Explica>
+
+<Explica concepto="muestreo-estratificado">
+
+In **stratified sampling** the population is divided into groups that are similar inside, the **strata**, and a sample is drawn **in each one**. The usual way is to share out the sample in proportion to the size of each stratum: stratum $i$, with $N_i$ individuals, gets
+
+$$
+n_i = n \cdot \frac{N_i}{N}.
+$$
+
+Ribabici has $30\,000$ users with an annual pass and $18\,000$ casual ones. For a sample of $500$, we draw $500 \cdot \dfrac{30\,000}{48\,000} = 312{,}5$ annual and $187{,}5$ casual users: $313$ and $187$, for example.
+
+It makes sure that no group is left out and, if the strata differ from one another, it gives more precise results than simple random sampling with the same size.
+
+</Explica>
+
+<Explica concepto="muestreo-por-conglomerados">
+
+In **cluster sampling** the population is already divided into groups, the **clusters**, each similar to the whole population. **A few groups** are drawn and all their individuals (or a sample of them) are observed.
+
+To check the bikes, Ribabici draws $8$ of its $90$ stations and looks at every bike in them. It is cheaper: there is no need to go all over the city.
+
+</Explica>
+
+Strata and clusters are easily confused:
+
+| | Stratified | Cluster |
+|---|---|---|
+| Which groups data are taken from | All of them | Only those drawn |
+| What the groups should be like | Similar inside and different from one another | Varied inside and similar to one another |
+| What it is used for | To gain precision | To spend less |
+
+## When chance does not decide
+
+<Explica concepto="muestreo-no-probabilistico">
+
+In **non-probability sampling** we do not know how likely each individual is to be chosen, so the error cannot be measured.
+
+- **Convenience:** whoever is closest to hand is taken, such as the users of the station next to the office.
+- **Volunteers:** whoever wants to answers, as in an open survey on the website.
+- **Quotas:** a fixed number of people of each type is sought, but the interviewer chooses which ones.
+- **Snowball:** each respondent suggests others. It is used with groups that are hard to reach.
+
+</Explica>
+
+<Explica concepto="sesgo">
+
+There is **bias** when the procedure always deviates to the same side. It is not bad luck: it would happen again in every sample.
+
+- **Selection bias:** a part of the population cannot be chosen. If we only ask through the app, those who use a card are missing.
+- **Non-response bias:** those who do not answer are different from those who do. Angry users tend to answer more.
+- **Response bias:** the question or the situation pushes towards an answer. "Do you agree that the service has improved a lot?" is not a neutral question.
+
+**A larger sample does not remove bias.** Asking $10\,000$ people at the wrong station gives a wrong answer with great assurance.
+
+</Explica>
+
+**Sampling error** is something else: the difference between a sample and the population due only to chance. It is always there, even if everything is done well, and it does get smaller as $n$ grows. Topics 10 and 11 show how to measure it.
+
+## Observing or experimenting
+
+<Explica concepto="estudio-observacional-y-experimento">
+
+In an **observational study** we measure what happens without intervening. In an **experiment**, the researcher decides what each individual receives, and assigns it at random.
+
+Users who wear a helmet have fewer serious injuries. Is it because of the helmet, or because those who wear one also ride more slowly? With observed data we cannot separate them: being careful is a **confounding variable**, related to both things.
+
+In an experiment, random assignment makes the groups equal in everything else, and the difference can be attributed to what was changed. That is what an **A/B test** does: one of two versions of a screen is shown at random and the results are compared.
+
+</Explica>
+
+That is why we say that **correlation does not imply causation**: two things that change together may depend on a third one. Only a well-assigned experiment lets us talk about causes with confidence.

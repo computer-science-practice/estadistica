@@ -1,0 +1,39 @@
+---
+title: Summary
+description: Statistics summaries for revision.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+A condensed version of each topic, for revision.
+
+## Describing data
+
+1. [Population, sample and types of sampling](tema-1/)
+2. First steps with R
+3. Tables and charts
+4. Measures of centre, spread and position
+
+## Probability
+
+5. Events, counting and probability
+6. Conditional probability and Bayes' theorem
+7. Random variables: expectation and variance
+8. Discrete models: binomial, geometric and Poisson
+9. Continuous models: uniform, exponential and normal
+
+## Inference
+
+10. Distribution of the mean and the central limit theorem
+11. Confidence intervals
+12. Hypothesis testing
+13. Two-sample tests
+14. Contingency tables and the chi-squared test
+15. Analysis of variance (ANOVA)
+
+## Regression
+
+16. Correlation and simple linear regression
+17. Inference and diagnostics in regression
+18. Multiple linear regression

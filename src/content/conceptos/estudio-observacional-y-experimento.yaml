@@ -1,0 +1,13 @@
+nombre: { es: "Estudio observacional y experimento", en: "Observational study and experiment" }
+tipo: definicion
+definicion:
+  es: "En un estudio observacional se mide sin intervenir; en un experimento se decide al azar qué recibe cada individuo."
+  en: "In an observational study we measure without intervening; in an experiment, what each individual receives is decided at random."
+ejemplo:
+  es: "Una prueba A/B es un experimento: la versión que ve cada usuario se sortea."
+  en: "An A/B test is an experiment: the version each user sees is drawn at random."
+alias: { es: ["variable de confusión", "prueba A/B", "correlación y causa"], en: ["confounding variable", "A/B test", "correlation and causation"] }
+relacionados: [sesgo]
+errores:
+  - es: "Sacar causas de un estudio observacional."
+    en: "Drawing causes from an observational study."

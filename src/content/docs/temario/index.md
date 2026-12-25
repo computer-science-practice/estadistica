@@ -1,0 +1,39 @@
+---
+title: Temario
+description: Temario de Estadística, tema a tema.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Explicación completa de cada tema de la asignatura.
+
+## Describir datos
+
+1. [Población, muestra y tipos de muestreo](tema-1/)
+2. Primeros pasos con R
+3. Tablas y gráficos
+4. Medidas de centro, dispersión y posición
+
+## Probabilidad
+
+5. Sucesos, recuento y probabilidad
+6. Probabilidad condicionada y teorema de Bayes
+7. Variables aleatorias: esperanza y varianza
+8. Modelos discretos: binomial, geométrica y Poisson
+9. Modelos continuos: uniforme, exponencial y normal
+
+## Inferencia
+
+10. Distribución de la media y teorema del límite central
+11. Intervalos de confianza
+12. Contraste de hipótesis
+13. Contrastes con dos muestras
+14. Tablas de contingencia y prueba chi-cuadrado
+15. Análisis de la varianza (ANOVA)
+
+## Regresión
+
+16. Correlación y regresión lineal simple
+17. Inferencia y diagnóstico en la regresión
+18. Regresión lineal múltiple
