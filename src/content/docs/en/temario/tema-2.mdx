@@ -1,0 +1,320 @@
+---
+title: 'Topic 2. First steps with R'
+description: 'R from scratch for statistics: vectors, operations, missing data, data frames, files and the help, with what R really returns.'
+sidebar:
+  label: '2. First steps with R'
+  order: 2
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+**R** is a free language designed for statistics. In this subject it is used as a very powerful calculator: you write an instruction and it answers. You do not need to know how to program.
+
+This topic teaches just enough to understand the following ones. Do it with R open: it is installed from [cran.r-project.org](https://cran.r-project.org/), and almost everyone uses it with the program [RStudio](https://posit.co/download/rstudio-desktop/). There are also versions that run in the browser, linked in Resources.
+
+## R as a calculator
+
+In each box, first comes what you write and below, what R answers. The `[1]` at the start only says that the line begins with the first result.
+
+```r
+(12 + 5) / 2
+2^10
+sqrt(81)
+```
+
+```text
+[1] 8.5
+[1] 1024
+[1] 9
+```
+
+R uses a **decimal point**: `3.5`, not `3,5`. The comma separates the arguments of a function. Names are case-sensitive, and whatever follows `#` is a comment, which R does not read.
+
+<Explica concepto="asignacion-en-r">
+
+To store a value, you give it a name with the arrow `<-`. When storing, R answers nothing; when you type the name, it shows what is inside.
+
+```r
+price <- 1.5
+price * 4
+```
+
+```text
+[1] 6
+```
+
+The name may contain letters, numbers, dots and underscores, but no spaces, and it cannot start with a number. If you assign again, the previous value is lost.
+
+</Explica>
+
+## Vectors
+
+The data of a variable go together in a vector.
+
+<Explica concepto="vector-de-r">
+
+A **vector** is an ordered list of values of the same type. It is created with `c()`, from "combine". Operations are done **on all the elements at once**.
+
+```r
+times <- c(12, 7, 25, 18, 9)
+times
+times / 60          # in hours
+length(times)       # how many there are
+```
+
+```text
+[1] 12  7 25 18  9
+[1] 0.2000000 0.1166667 0.4166667 0.3000000 0.1500000
+[1] 5
+```
+
+If numbers and texts are mixed, R turns everything into text, because a vector has only one type:
+
+```r
+c(3, "yes", 8)
+```
+
+```text
+[1] "3"   "yes" "8"
+```
+
+</Explica>
+
+There are short ways to create vectors: `1:5` are the integers from 1 to 5, `seq` makes sequences and `rep` repeats.
+
+```r
+1:5
+seq(0, 1, by = 0.25)
+rep(c("no", "yes"), times = c(2, 3))
+```
+
+```text
+[1] 1 2 3 4 5
+[1] 0.00 0.25 0.50 0.75 1.00
+[1] "no"  "no"  "yes" "yes" "yes"
+```
+
+<Explica concepto="funciones-de-r">
+
+A **function** takes **arguments** in parentheses and returns a result. Arguments can be given in order or by name, with `=`.
+
+```r
+sum(times)
+mean(times)
+sort(times, decreasing = TRUE)
+round(20 / 3, digits = 2)
+```
+
+```text
+[1] 71
+[1] 14.2
+[1] 25 18 12  9  7
+[1] 6.67
+```
+
+Functions used all the time with a vector `x`: `sum`, `length`, `mean`, `min`, `max`, `range`, `sort`, `cumsum` (cumulative sums) and `round`.
+
+To find out what one does and which arguments it has, `?mean` opens its help.
+
+</Explica>
+
+## Choosing elements
+
+<Explica concepto="seleccion-en-r">
+
+Square brackets choose elements of a vector: by **position**, removing positions with a minus sign, or with a **condition**.
+
+```r
+times[2]
+times[c(1, 3)]
+times[-1]           # all but the first
+times > 10
+times[times > 10]
+```
+
+```text
+[1] 7
+[1] 12 25
+[1]  7 25 18  9
+[1]  TRUE FALSE  TRUE  TRUE FALSE
+[1] 12 25 18
+```
+
+The condition returns a vector of `TRUE` and `FALSE`, and the brackets keep the `TRUE` ones. We compare with `==` (equal, with **two** signs), `!=`, `<`, `<=`, `>` and `>=`, and combine with `&` (and) and `|` (or).
+
+</Explica>
+
+`TRUE` counts as 1 and `FALSE` as 0. That is why `sum` of a condition **counts** those that meet it and `mean` gives their **proportion**:
+
+```r
+sum(times > 10)
+mean(times > 10)
+```
+
+```text
+[1] 3
+[1] 0.6
+```
+
+## Missing data
+
+<Explica concepto="dato-ausente-na">
+
+A missing value is written `NA`. It is neither a zero nor a text: it means "not known", and any calculation that uses it gives `NA`.
+
+```r
+kilometres <- c(3.1, NA, 2.4, 5)
+mean(kilometres)
+mean(kilometres, na.rm = TRUE)
+sum(is.na(kilometres))
+```
+
+```text
+[1] NA
+[1] 3.5
+[1] 1
+```
+
+`na.rm = TRUE` removes the missing ones before computing. It is wise to look first at how many there are: if many are missing, the result may have a [[sesgo|bias]].
+
+</Explica>
+
+## Data tables
+
+<Explica concepto="data-frame">
+
+A **data frame** is a data table: each column is a variable and each row, an individual. Columns can be of different types, but all have the same number of rows.
+
+```r
+bikes <- data.frame(
+  model = c("A", "B", "C", "D"),
+  weight = c(18.2, 24.5, 17.9, 23.8),
+  electric = c("no", "yes", "no", "yes")
+)
+bikes
+bikes$weight
+mean(bikes$weight)
+```
+
+```text
+  model weight electric
+1     A   18.2       no
+2     B   24.5      yes
+3     C   17.9       no
+4     D   23.8      yes
+[1] 18.2 24.5 17.9 23.8
+[1] 21.1
+```
+
+With `$` you extract a column, which is a vector.
+
+</Explica>
+
+The brackets of a data frame have two parts, `[rows, columns]`. If one is left empty, all are taken; the comma stays.
+
+```r
+bikes[2, ]                          # row 2
+bikes[bikes$electric == "yes", ]    # the rows that meet a condition
+bikes[bikes$weight < 20, "model"]    # one column of those rows
+```
+
+```text
+  model weight electric
+2     B   24.5      yes
+  model weight electric
+2     B   24.5      yes
+4     D   23.8      yes
+[1] "A" "C"
+```
+
+`subset(bikes, electric == "yes")` does the same as the second instruction and is easier to read.
+
+## Loading a file
+
+<Explica concepto="cargar-datos-en-r">
+
+A `.csv` file stores a table as text, with the columns separated by commas. It is loaded with `read.csv`, and it is wise to look at it straight away with `str` and `head`.
+
+```r
+trips <- read.csv("trips.csv")
+str(trips)
+head(trips, 3)
+```
+
+```text
+'data.frame':	240 obs. of  8 variables:
+ $ trip    : int  1 2 3 4 5 6 7 8 9 10 ...
+ $ pass    : chr  "annual" "annual" "annual" "casual" ...
+ $ district: chr  "Station" "Centre" "Centre" "Centre" ...
+ $ daytype : chr  "weekday" "holiday" "weekday" "holiday" ...
+ $ electric: chr  "no" "no" "yes" "yes" ...
+ $ distance: num  2.2 3.8 2.6 2.7 3.5 5.8 2.2 2.2 2.1 2.6 ...
+ $ duration: num  13.6 16.6 12.9 17.6 22.2 32.9 15.1 9.9 14.5 22.2 ...
+ $ rating  : int  4 4 5 3 4 4 3 5 3 3 ...
+  trip   pass district daytype electric distance duration rating
+1    1 annual  Station weekday       no      2.2     13.6      4
+2    2 annual   Centre holiday       no      3.8     16.6      4
+3    3 annual   Centre weekday      yes      2.6     12.9      5
+```
+
+`str` says how many rows and columns there are and the type of each one: `int` (integers), `num` (numbers) and `chr` (texts).
+
+R looks for the file in the **working directory**, which is shown by `getwd()` and changed with `setwd()` or in the *Session* menu of RStudio.
+
+</Explica>
+
+Many files made in Spain separate the columns with semicolons and write decimals with a comma. For those there is `read.csv2`. If a single column comes out when loading, this is almost always the reason.
+
+The [Ribabici data](../../tablas/) are loaded like this, and from now on we assume that `trips` and `days` are loaded.
+
+## Factors
+
+<Explica concepto="factor-de-r">
+
+A **factor** is a qualitative variable stored with the list of its groups, the **levels**. The order of the levels matters: tables and charts follow it.
+
+```r
+brakes <- c("good", "bad", "fair", "good", "fair", "good")
+levels(factor(brakes))
+brakes <- factor(brakes, levels = c("bad", "fair", "good"))
+table(brakes)
+```
+
+```text
+[1] "bad"  "fair" "good"
+brakes
+ bad fair good
+   1    2    3
+```
+
+If nothing is said, the levels go in alphabetical order, which for an ordinal variable is hardly ever the right one.
+
+</Explica>
+
+## Asking the data questions
+
+With all this we can already answer real questions:
+
+```r
+sum(trips$electric == "yes")                       # trips on electric bikes
+mean(trips$duration[trips$district == "Harbour"])    # mean duration in the harbour
+max(trips$distance)
+tapply(trips$duration, trips$pass, mean)
+```
+
+```text
+[1] 90
+[1] 19.93636
+[1] 6.5
+  annual   casual
+14.96000 20.94111
+```
+
+`tapply(values, groups, function)` applies the function to each group: here, the mean duration with each type of pass. It is one of the most useful instructions to start looking at data.
+
+## The most common errors
+
+- **`object 'x' not found`:** that name does not exist. It is misspelt, or the line that creates it has not been run.
+- **`could not find function`:** the function is misspelt. `Mean` is not `mean`.
+- **A `+` appears and R does not answer:** a parenthesis or some quotes are not closed. Close them, or press Esc to start again.
+- **One `=` where two are needed:** `x == 3` asks whether it is 3; `x = 3` gives it that value.

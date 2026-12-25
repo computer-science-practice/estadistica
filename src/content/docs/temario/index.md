@@ -11,7 +11,7 @@ Explicación completa de cada tema de la asignatura.
 ## Describir datos
 
 1. [Población, muestra y tipos de muestreo](tema-1/)
-2. Primeros pasos con R
+2. [Primeros pasos con R](tema-2/)
 3. Tablas y gráficos
 4. Medidas de centro, dispersión y posición
 

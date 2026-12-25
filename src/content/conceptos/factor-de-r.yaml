@@ -1,0 +1,13 @@
+nombre: { es: "Factor", en: "Factor" }
+tipo: definicion
+definicion:
+  es: "Variable cualitativa guardada con la lista ordenada de sus grupos, los niveles."
+  en: "Qualitative variable stored with the ordered list of its groups, the levels."
+ejemplo:
+  es: "`factor(x, levels = c(\"mal\", \"regular\", \"bien\"))`"
+  en: "`factor(x, levels = c(\"bad\", \"fair\", \"good\"))`"
+alias: { es: ["nivel de un factor", "levels"], en: ["level of a factor", "levels"] }
+relacionados: [tipos-de-variables, data-frame]
+errores:
+  - es: "Dejar los niveles en orden alfabético en una variable ordinal."
+    en: "Leaving the levels in alphabetical order for an ordinal variable."

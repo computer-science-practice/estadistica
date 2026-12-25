@@ -1,0 +1,13 @@
+nombre: { es: "Dato ausente (NA)", en: "Missing value (NA)" }
+tipo: definicion
+definicion:
+  es: "`NA` marca un dato que falta; los cálculos que lo usan dan `NA`, salvo que se quite con `na.rm = TRUE`."
+  en: "`NA` marks a missing value; calculations that use it give `NA`, unless it is removed with `na.rm = TRUE`."
+ejemplo:
+  es: "`mean(c(2, NA, 4), na.rm = TRUE)` da `3`."
+  en: "`mean(c(2, NA, 4), na.rm = TRUE)` gives `3`."
+alias: { es: ["NA", "na.rm", "is.na"], en: ["NA", "na.rm", "is.na"] }
+relacionados: [vector-de-r, sesgo]
+errores:
+  - es: "Tratarlo como un cero."
+    en: "Treating it as a zero."

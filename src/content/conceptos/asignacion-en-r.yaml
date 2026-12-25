@@ -1,0 +1,13 @@
+nombre: { es: "Asignación en R", en: "Assignment in R" }
+tipo: definicion
+definicion:
+  es: "Guardar un valor con un nombre mediante la flecha `<-`; si el nombre ya existía, el valor anterior se pierde."
+  en: "Storing a value under a name with the arrow `<-`; if the name already existed, the previous value is lost."
+ejemplo:
+  es: "`precio <- 1.5` guarda 1,5 en `precio`."
+  en: "`price <- 1.5` stores 1,5 in `price`."
+alias: { es: ["variable de R", "flecha de asignación"], en: ["R variable", "assignment arrow"] }
+relacionados: [vector-de-r]
+errores:
+  - es: "Usar coma decimal: en R se escribe `1.5`."
+    en: "Using a decimal comma: in R it is written `1.5`."

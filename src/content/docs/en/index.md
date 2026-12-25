@@ -36,7 +36,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 ### Describing data
 
 1. [Population, sample and types of sampling](temario/tema-1/) · [summary](resumen/tema-1/) · [exercises](ejercicios/tema-1/) · [exam](ejercicios/tema-1/examen/)
-2. First steps with R
+2. [First steps with R](temario/tema-2/) · [summary](resumen/tema-2/) · [exercises](ejercicios/tema-2/) · [exam](ejercicios/tema-2/examen/)
 3. Tables and charts
 4. Measures of centre, spread and position
 

@@ -1,0 +1,13 @@
+nombre: { es: "Vector", en: "Vector" }
+tipo: definicion
+definicion:
+  es: "Lista ordenada de valores del mismo tipo, creada con `c()`; las operaciones se hacen con todos a la vez."
+  en: "Ordered list of values of the same type, created with `c()`; operations are done on all of them at once."
+ejemplo:
+  es: "`c(1, 2, 3) * 10` da `10 20 30`."
+  en: "`c(1, 2, 3) * 10` gives `10 20 30`."
+alias: { es: ["c()", "seq", "rep"], en: ["c()", "seq", "rep"] }
+relacionados: [seleccion-en-r, funciones-de-r, data-frame]
+errores:
+  - es: "Mezclar números y textos: todo pasa a ser texto."
+    en: "Mixing numbers and texts: everything becomes text."

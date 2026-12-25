@@ -1,0 +1,13 @@
+nombre: { es: "Cargar datos en R", en: "Loading data in R" }
+tipo: metodo
+definicion:
+  es: "`read.csv` lee una tabla de un archivo de la carpeta de trabajo; `str` y `head` enseñan cómo ha quedado."
+  en: "`read.csv` reads a table from a file in the working directory; `str` and `head` show how it turned out."
+ejemplo:
+  es: "`viajes <- read.csv(\"viajes.csv\")`"
+  en: "`trips <- read.csv(\"trips.csv\")`"
+alias: { es: ["read.csv", "read.csv2", "carpeta de trabajo", "csv"], en: ["read.csv", "read.csv2", "working directory", "csv"] }
+relacionados: [data-frame]
+errores:
+  - es: "Usar `read.csv` con un archivo separado por punto y coma: es `read.csv2`."
+    en: "Using `read.csv` with a file separated by semicolons: it is `read.csv2`."

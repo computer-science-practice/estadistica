@@ -1,0 +1,10 @@
+nombre: { es: "Función de R", en: "R function" }
+tipo: definicion
+definicion:
+  es: "Instrucción que recibe argumentos entre paréntesis y devuelve un resultado; `?nombre` abre su ayuda."
+  en: "Instruction that takes arguments in parentheses and returns a result; `?name` opens its help."
+ejemplo:
+  es: "`round(6.6667, digits = 2)` da `6.67`."
+  en: "`round(6.6667, digits = 2)` gives `6.67`."
+alias: { es: ["argumento", "ayuda de R", "tapply"], en: ["argument", "R help", "tapply"] }
+relacionados: [vector-de-r]

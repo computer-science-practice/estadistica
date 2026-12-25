@@ -1,0 +1,13 @@
+nombre: { es: "Selección con corchetes", en: "Selection with brackets" }
+tipo: metodo
+definicion:
+  es: "`x[…]` elige elementos por su posición, los quita con un menos o se queda con los que cumplen una condición."
+  en: "`x[…]` chooses elements by position, removes them with a minus sign or keeps those that meet a condition."
+ejemplo:
+  es: "Con `x <- c(12, 7, 25)`, `x[x > 10]` da `12 25`."
+  en: "With `x <- c(12, 7, 25)`, `x[x > 10]` gives `12 25`."
+alias: { es: ["corchetes", "condición", "TRUE y FALSE"], en: ["brackets", "condition", "TRUE and FALSE"] }
+relacionados: [vector-de-r, data-frame]
+errores:
+  - es: "Escribir `=` en lugar de `==` en la condición."
+    en: "Writing `=` instead of `==` in the condition."

@@ -11,7 +11,7 @@ A condensed version of each topic, for revision.
 ## Describing data
 
 1. [Population, sample and types of sampling](tema-1/)
-2. First steps with R
+2. [First steps with R](tema-2/)
 3. Tables and charts
 4. Measures of centre, spread and position
 

@@ -1,0 +1,320 @@
+---
+title: 'Tema 2. Primeros pasos con R'
+description: 'R desde cero para hacer estadística: vectores, operaciones, datos que faltan, tablas de datos, archivos y la ayuda, con lo que R devuelve de verdad.'
+sidebar:
+  label: '2. Primeros pasos con R'
+  order: 2
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+**R** es un lenguaje libre pensado para la estadística. En esta asignatura se usa como una calculadora muy potente: se escribe una instrucción y contesta. No hace falta saber programar.
+
+Este tema enseña lo justo para entender los siguientes. Hazlo con R abierto: se instala desde [cran.r-project.org](https://cran.r-project.org/), y casi todo el mundo lo usa con el programa [RStudio](https://posit.co/download/rstudio-desktop/). También hay versiones que funcionan en el navegador, enlazadas en Recursos.
+
+## R como calculadora
+
+En cada recuadro, primero va lo que se escribe y debajo, lo que contesta R. El `[1]` del principio solo dice que esa línea empieza por el primer resultado.
+
+```r
+(12 + 5) / 2
+2^10
+sqrt(81)
+```
+
+```text
+[1] 8.5
+[1] 1024
+[1] 9
+```
+
+R usa **punto decimal**: `3.5`, no `3,5`. La coma separa los argumentos de una función. Los nombres distinguen mayúsculas de minúsculas, y lo que va detrás de `#` es un comentario, que R no lee.
+
+<Explica concepto="asignacion-en-r">
+
+Para guardar un valor se le pone un nombre con la flecha `<-`. Al guardar, R no contesta nada; al escribir el nombre, enseña lo que hay dentro.
+
+```r
+precio <- 1.5
+precio * 4
+```
+
+```text
+[1] 6
+```
+
+El nombre puede llevar letras, números, puntos y guiones bajos, pero no espacios, y no puede empezar por un número. Si se vuelve a asignar, el valor anterior se pierde.
+
+</Explica>
+
+## Vectores
+
+Los datos de una variable van juntos en un vector.
+
+<Explica concepto="vector-de-r">
+
+Un **vector** es una lista ordenada de valores del mismo tipo. Se crea con `c()`, de "combinar". Las operaciones se hacen **con todos los elementos a la vez**.
+
+```r
+tiempos <- c(12, 7, 25, 18, 9)
+tiempos
+tiempos / 60          # en horas
+length(tiempos)       # cuántos hay
+```
+
+```text
+[1] 12  7 25 18  9
+[1] 0.2000000 0.1166667 0.4166667 0.3000000 0.1500000
+[1] 5
+```
+
+Si se mezclan números y textos, R lo convierte todo en texto, porque un vector solo tiene un tipo:
+
+```r
+c(3, "si", 8)
+```
+
+```text
+[1] "3"  "si" "8"
+```
+
+</Explica>
+
+Hay formas cortas de crear vectores: `1:5` son los enteros del 1 al 5, `seq` hace sucesiones y `rep` repite.
+
+```r
+1:5
+seq(0, 1, by = 0.25)
+rep(c("no", "si"), times = c(2, 3))
+```
+
+```text
+[1] 1 2 3 4 5
+[1] 0.00 0.25 0.50 0.75 1.00
+[1] "no" "no" "si" "si" "si"
+```
+
+<Explica concepto="funciones-de-r">
+
+Una **función** recibe **argumentos** entre paréntesis y devuelve un resultado. Los argumentos se pueden dar por orden o por su nombre, con `=`.
+
+```r
+sum(tiempos)
+mean(tiempos)
+sort(tiempos, decreasing = TRUE)
+round(20 / 3, digits = 2)
+```
+
+```text
+[1] 71
+[1] 14.2
+[1] 25 18 12  9  7
+[1] 6.67
+```
+
+Funciones que se usan sin parar con un vector `x`: `sum`, `length`, `mean`, `min`, `max`, `range`, `sort`, `cumsum` (sumas acumuladas) y `round`.
+
+Para saber qué hace una y qué argumentos tiene, `?mean` abre su ayuda.
+
+</Explica>
+
+## Elegir elementos
+
+<Explica concepto="seleccion-en-r">
+
+Con corchetes se eligen elementos de un vector: por su **posición**, quitando posiciones con un menos o con una **condición**.
+
+```r
+tiempos[2]
+tiempos[c(1, 3)]
+tiempos[-1]           # todos menos el primero
+tiempos > 10
+tiempos[tiempos > 10]
+```
+
+```text
+[1] 7
+[1] 12 25
+[1]  7 25 18  9
+[1]  TRUE FALSE  TRUE  TRUE FALSE
+[1] 12 25 18
+```
+
+La condición devuelve un vector de `TRUE` y `FALSE`, y los corchetes se quedan con los `TRUE`. Se comparan con `==` (igual, con **dos** signos), `!=`, `<`, `<=`, `>` y `>=`, y se combinan con `&` (y) y `|` (o).
+
+</Explica>
+
+`TRUE` cuenta como 1 y `FALSE`, como 0. Por eso `sum` de una condición **cuenta** los que la cumplen y `mean` da su **proporción**:
+
+```r
+sum(tiempos > 10)
+mean(tiempos > 10)
+```
+
+```text
+[1] 3
+[1] 0.6
+```
+
+## Datos que faltan
+
+<Explica concepto="dato-ausente-na">
+
+Un dato que falta se escribe `NA`. No es un cero ni un texto: significa "no se sabe", y cualquier cálculo que lo use da `NA`.
+
+```r
+kilometros <- c(3.1, NA, 2.4, 5)
+mean(kilometros)
+mean(kilometros, na.rm = TRUE)
+sum(is.na(kilometros))
+```
+
+```text
+[1] NA
+[1] 3.5
+[1] 1
+```
+
+`na.rm = TRUE` quita los que faltan antes de calcular. Conviene mirar antes cuántos son: si faltan muchos, el resultado puede tener un [[sesgo]].
+
+</Explica>
+
+## Tablas de datos
+
+<Explica concepto="data-frame">
+
+Un **data frame** es una tabla de datos: cada columna es una variable y cada fila, un individuo. Las columnas pueden ser de tipos distintos, pero todas tienen el mismo número de filas.
+
+```r
+bicis <- data.frame(
+  modelo = c("A", "B", "C", "D"),
+  peso = c(18.2, 24.5, 17.9, 23.8),
+  electrica = c("no", "si", "no", "si")
+)
+bicis
+bicis$peso
+mean(bicis$peso)
+```
+
+```text
+  modelo peso electrica
+1      A 18.2        no
+2      B 24.5        si
+3      C 17.9        no
+4      D 23.8        si
+[1] 18.2 24.5 17.9 23.8
+[1] 21.1
+```
+
+Con `$` se saca una columna, que es un vector.
+
+</Explica>
+
+Los corchetes de un data frame llevan dos partes, `[filas, columnas]`. Si una se deja vacía, se toman todas; la coma no se quita.
+
+```r
+bicis[2, ]                          # la fila 2
+bicis[bicis$electrica == "si", ]    # las filas que cumplen algo
+bicis[bicis$peso < 20, "modelo"]    # una columna de esas filas
+```
+
+```text
+  modelo peso electrica
+2      B 24.5        si
+  modelo peso electrica
+2      B 24.5        si
+4      D 23.8        si
+[1] "A" "C"
+```
+
+`subset(bicis, electrica == "si")` hace lo mismo que la segunda instrucción y se lee mejor.
+
+## Cargar un archivo
+
+<Explica concepto="cargar-datos-en-r">
+
+Un archivo `.csv` guarda una tabla como texto, con las columnas separadas por comas. Se carga con `read.csv` y conviene mirarlo enseguida con `str` y `head`.
+
+```r
+viajes <- read.csv("viajes.csv")
+str(viajes)
+head(viajes, 3)
+```
+
+```text
+'data.frame':	240 obs. of  8 variables:
+ $ viaje     : int  1 2 3 4 5 6 7 8 9 10 ...
+ $ abono     : chr  "anual" "anual" "anual" "ocasional" ...
+ $ barrio    : chr  "Estacion" "Centro" "Centro" "Centro" ...
+ $ jornada   : chr  "laborable" "festivo" "laborable" "festivo" ...
+ $ electrica : chr  "no" "no" "si" "si" ...
+ $ distancia : num  2.2 3.8 2.6 2.7 3.5 5.8 2.2 2.2 2.1 2.6 ...
+ $ duracion  : num  13.6 16.6 12.9 17.6 22.2 32.9 15.1 9.9 14.5 22.2 ...
+ $ valoracion: int  4 4 5 3 4 4 3 5 3 3 ...
+  viaje abono   barrio   jornada electrica distancia duracion valoracion
+1     1 anual Estacion laborable        no       2.2     13.6          4
+2     2 anual   Centro   festivo        no       3.8     16.6          4
+3     3 anual   Centro laborable        si       2.6     12.9          5
+```
+
+`str` dice cuántas filas y columnas hay y de qué tipo es cada una: `int` (enteros), `num` (números) y `chr` (textos).
+
+R busca el archivo en la **carpeta de trabajo**, que se consulta con `getwd()` y se cambia con `setwd()` o en el menú *Session* de RStudio.
+
+</Explica>
+
+Muchos archivos hechos en España separan las columnas con punto y coma y escriben los decimales con coma. Para esos está `read.csv2`. Si al cargar sale una sola columna, casi siempre es por esto.
+
+Los [datos de Ribabici](../../tablas/) se cargan así, y desde ahora se da por hecho que `viajes` y `dias` están cargados.
+
+## Factores
+
+<Explica concepto="factor-de-r">
+
+Un **factor** es una variable cualitativa guardada con la lista de sus grupos, los **niveles**. Importa el orden de los niveles: es el que siguen las tablas y los gráficos.
+
+```r
+frenos <- c("bien", "mal", "regular", "bien", "regular", "bien")
+levels(factor(frenos))
+frenos <- factor(frenos, levels = c("mal", "regular", "bien"))
+table(frenos)
+```
+
+```text
+[1] "bien"    "mal"     "regular"
+frenos
+    mal regular    bien
+      1       2       3
+```
+
+Si no se dice nada, los niveles van en orden alfabético, que en una variable ordinal casi nunca es el bueno.
+
+</Explica>
+
+## Preguntar cosas a los datos
+
+Con lo anterior ya se puede contestar a preguntas de verdad:
+
+```r
+sum(viajes$electrica == "si")                       # viajes en eléctrica
+mean(viajes$duracion[viajes$barrio == "Puerto"])    # duración media en el puerto
+max(viajes$distancia)
+tapply(viajes$duracion, viajes$abono, mean)
+```
+
+```text
+[1] 90
+[1] 19.93636
+[1] 6.5
+    anual ocasional
+ 14.96000  20.94111
+```
+
+`tapply(valores, grupos, función)` aplica la función a cada grupo: aquí, la duración media con cada tipo de abono. Es una de las instrucciones más útiles para empezar a mirar unos datos.
+
+## Los errores más frecuentes
+
+- **`object 'x' not found`:** ese nombre no existe. Está mal escrito, o no se ha ejecutado la línea que lo crea.
+- **`could not find function`:** la función está mal escrita. `Mean` no es `mean`.
+- **Sale un `+` y R no contesta:** falta cerrar un paréntesis o unas comillas. Se cierran, o se pulsa Esc para empezar de nuevo.
+- **Un `=` donde van dos:** `x == 3` pregunta si vale 3; `x = 3` le da ese valor.

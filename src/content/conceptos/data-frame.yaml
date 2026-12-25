@@ -1,0 +1,13 @@
+nombre: { es: "Data frame", en: "Data frame" }
+tipo: definicion
+definicion:
+  es: "Tabla de datos con una variable por columna y un individuo por fila; `$` saca una columna y `[filas, columnas]`, una parte."
+  en: "Data table with one variable per column and one individual per row; `$` extracts a column and `[rows, columns]`, a part."
+ejemplo:
+  es: "`bicis[bicis$peso < 20, ]` son las filas con peso menor que 20."
+  en: "`bikes[bikes$weight < 20, ]` are the rows with weight below 20."
+alias: { es: ["tabla de datos", "subset"], en: ["data table", "subset"] }
+relacionados: [seleccion-en-r, cargar-datos-en-r, tipos-de-variables]
+errores:
+  - es: "Olvidar la coma al elegir filas."
+    en: "Forgetting the comma when choosing rows."
