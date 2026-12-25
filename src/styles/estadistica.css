@@ -1,0 +1,14 @@
+/* Estilos propios de Estadística. */
+
+/* Paleta: el verde oliva de su logo (tono 68). Más claro en modo oscuro y más oscuro en modo claro, para que el texto de acento tenga contraste. Los grises son los de Starlight. */
+:root {
+	--sl-color-accent-low: hsl(68, 45%, 12%);
+	--sl-color-accent: hsl(68, 48%, 48%);
+	--sl-color-accent-high: hsl(68, 60%, 78%);
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: hsl(68, 55%, 88%);
+	--sl-color-accent: hsl(69, 60%, 23%);
+	--sl-color-accent-high: hsl(70, 60%, 15%);
+}
