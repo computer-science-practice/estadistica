@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- sesgo
+enunciado:
+  es: Ribabici quiere saber por qué hay gente que no usa el servicio y encuesta a 5000 usuarios. ¿Qué
+    falla?
+  en: Ribabici wants to know why some people do not use the service and surveys 5000 users. What is wrong?
+opciones:
+- texto:
+    es: Una encuesta no sirve para preguntar los motivos
+    en: A survey is no good for asking about reasons
+  porque:
+    es: Sirve, si se pregunta a quien toca.
+    en: It is, if the right people are asked.
+- texto:
+    es: Los que no lo usan, que son la población, no pueden salir
+    en: Those who do not use it, the population, cannot be chosen
+  correcta: true
+  porque:
+    es: Es un sesgo de selección.
+    en: It is a selection bias.
+- texto:
+    es: Habría que hacer un censo de los usuarios
+    en: A census of the users would be needed
+  porque:
+    es: Seguirían faltando los que no lo son.
+    en: Those who are not users would still be missing.
+- texto:
+    es: La muestra es pequeña para una ciudad entera
+    en: The sample is small for a whole city
+  porque:
+    es: 5000 son muchos; el fallo es otro.
+    en: 5000 is a lot; the flaw is another.
+pistas:
+- es: Escribe cuál es la población.
+  en: Write down what the population is.
+explicacion:
+  es: La población son los que no usan el servicio, y ninguno está en la muestra ([[sesgo|sesgo de selección]]).
+  en: The population is those who do not use the service, and none of them is in the sample ([[sesgo|selection
+    bias]]).

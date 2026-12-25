@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- estudio-observacional-y-experimento
+enunciado:
+  es: Los barrios con más estaciones de bicicletas tienen menos coches. ¿Se puede concluir que las estaciones
+    quitan coches?
+  en: The districts with more bike stations have fewer cars. Can we conclude that the stations reduce
+    the number of cars?
+opciones:
+- texto:
+    es: 'No: los barrios céntricos pueden tener más estaciones y menos coches por otra razón'
+    en: 'No: central districts may have more stations and fewer cars for another reason'
+  correcta: true
+  porque:
+    es: Sería una variable de confusión.
+    en: It would be a confounding variable.
+- texto:
+    es: 'Sí: las dos cosas van juntas en todos los barrios que se han estudiado'
+    en: 'Yes: both things go together in all the districts that have been studied'
+  porque:
+    es: Ir juntas no dice cuál causa cuál.
+    en: Going together does not say which causes which.
+- texto:
+    es: 'No: en estadística nunca se puede hablar de causas de nada'
+    en: 'No: in statistics one can never talk about the causes of anything'
+  porque:
+    es: Con un experimento sí se puede.
+    en: With an experiment, one can.
+- texto:
+    es: Sí, si se han mirado bastantes barrios para que no sea casualidad
+    en: Yes, if enough districts were looked at for it not to be chance
+  porque:
+    es: Más datos no convierten una relación en causa.
+    en: More data do not turn a relationship into a cause.
+pistas:
+- es: ¿Ha decidido alguien al azar dónde poner las estaciones?
+  en: Did anyone decide at random where to put the stations?
+explicacion:
+  es: 'Es un [[estudio-observacional-y-experimento|estudio observacional]]: la relación puede venir de
+    otra variable.'
+  en: 'It is an [[estudio-observacional-y-experimento|observational study]]: the relationship may come
+    from another variable.'

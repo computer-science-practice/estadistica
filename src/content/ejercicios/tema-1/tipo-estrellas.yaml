@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-variables
+enunciado:
+  es: '¿De qué tipo es esta variable: la valoración de un viaje con una, dos, tres, cuatro o cinco estrellas?'
+  en: 'What type of variable is this: the rating of a trip with one, two, three, four or five stars?'
+opciones:
+- texto:
+    es: Cualitativa nominal
+    en: Nominal qualitative
+  porque:
+    es: No nombra grupos sin orden.
+    en: It does not name groups without an order.
+- texto:
+    es: Cuantitativa discreta
+    en: Discrete quantitative
+  porque:
+    es: No es una cantidad que se cuente.
+    en: It is not an amount that is counted.
+- texto:
+    es: Cuantitativa continua
+    en: Continuous quantitative
+  porque:
+    es: No es una medida que pueda tomar cualquier valor.
+    en: It is not a measurement that can take any value.
+- texto:
+    es: Cualitativa ordinal
+    en: Ordinal qualitative
+  correcta: true
+  porque:
+    es: Los grupos tienen un orden.
+    en: The groups have an order.
+pistas:
+- es: ¿Hay la misma distancia entre una y dos estrellas que entre cuatro y cinco?
+  en: Is the distance between one and two stars the same as between four and five?
+explicacion:
+  es: Las estrellas ordenan las opiniones, pero no miden una cantidad ([[tipos-de-variables|tipos de variables]]).
+  en: Stars put opinions in order, but they do not measure an amount ([[tipos-de-variables|types of variables]]).

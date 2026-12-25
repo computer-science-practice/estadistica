@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- muestreo-aleatorio-simple
+enunciado:
+  es: En un muestreo sin reposición, ¿cuántas veces puede salir el mismo individuo?
+  en: In sampling without replacement, how many times can the same individual be chosen?
+opciones:
+- texto:
+    es: Dos como mucho
+    en: Twice at most
+  porque:
+    es: No vuelve al sorteo ni una vez.
+    en: They do not go back into the draw even once.
+- texto:
+    es: Tantas como el azar decida
+    en: As many as chance decides
+  porque:
+    es: Eso pasa con reposición.
+    en: That happens with replacement.
+- texto:
+    es: Ninguna, si la población es grande
+    en: None, if the population is large
+  porque:
+    es: Cualquiera puede salir.
+    en: Anyone can be chosen.
+- texto:
+    es: Una como mucho
+    en: Once at most
+  correcta: true
+  porque:
+    es: El que sale no vuelve al sorteo.
+    en: Whoever is chosen does not go back into the draw.
+pistas:
+- es: Reponer es devolver al sorteo.
+  en: To replace is to put back into the draw.
+explicacion:
+  es: Sin reposición no hay repetidos ([[muestreo-aleatorio-simple|muestreo aleatorio simple]]).
+  en: Without replacement there are no repeats ([[muestreo-aleatorio-simple|simple random sampling]]).

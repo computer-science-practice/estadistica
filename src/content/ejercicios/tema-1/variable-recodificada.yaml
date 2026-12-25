@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-variables
+enunciado:
+  es: La duración de los viajes se cambia por "corto", "medio" o "largo". ¿Qué se pierde?
+  en: The duration of the trips is replaced by "short", "medium" or "long". What is lost?
+opciones:
+- texto:
+    es: Pasa de continua a discreta y ya no se pueden contar los viajes
+    en: It goes from continuous to discrete and the trips can no longer be counted
+  porque:
+    es: Las categorías no son cantidades.
+    en: The categories are not amounts.
+- texto:
+    es: Pasa de continua a nominal y ya no se pueden ordenar los viajes
+    en: It goes from continuous to nominal and the trips can no longer be ordered
+  porque:
+    es: Corto, medio y largo tienen orden.
+    en: Short, medium and long have an order.
+- texto:
+    es: No se pierde nada, porque los viajes siguen siendo los mismos
+    en: Nothing is lost, because the trips are still the same
+  porque:
+    es: Ya no se distingue uno de 11 minutos de uno de 14.
+    en: A trip of 11 minutes can no longer be told from one of 14.
+- texto:
+    es: Pasa de continua a ordinal y ya no se puede hacer su media
+    en: It goes from continuous to ordinal and its mean can no longer be computed
+  correcta: true
+  porque:
+    es: El orden queda; la cantidad, no.
+    en: The order remains; the amount does not.
+pistas:
+- es: ¿Se puede sumar "corto" y "largo"?
+  en: Can we add "short" and "long"?
+explicacion:
+  es: Agrupar simplifica, pero no tiene vuelta atrás ([[tipos-de-variables|tipos de variables]]).
+  en: Grouping simplifies, but there is no way back ([[tipos-de-variables|types of variables]]).

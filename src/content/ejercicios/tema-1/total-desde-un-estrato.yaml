@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- muestreo-estratificado
+enunciado:
+  es: En una muestra estratificada proporcional se han elegido 18 de los 270 usuarios del puerto. ¿Cuántos
+    se han elegido en el centro, que tiene 1050?
+  en: In a proportional stratified sample, 18 of the 270 users in the harbour were chosen. How many were
+    chosen in the centre, which has 1050?
+respuesta:
+  valor: '70'
+pistas:
+- es: La fracción elegida es la misma en todos los estratos.
+  en: The fraction chosen is the same in every stratum.
+explicacion:
+  es: Se elige $\dfrac{18}{270} = \dfrac{1}{15}$, y $\dfrac{1050}{15} = 70$ ([[muestreo-estratificado|reparto
+    proporcional]]).
+  en: $\dfrac{18}{270} = \dfrac{1}{15}$ is chosen, and $\dfrac{1050}{15} = 70$ ([[muestreo-estratificado|proportional
+    allocation]]).

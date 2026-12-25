@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- muestreo-no-probabilistico
+enunciado:
+  es: Un encuestador tiene que entrevistar a 30 mujeres y 30 hombres, a los que elija él en la calle.
+    ¿Qué muestreo es?
+  en: An interviewer has to talk to 30 women and 30 men, whoever they choose in the street. Which sampling
+    is it?
+opciones:
+- texto:
+    es: Aleatorio simple, porque pasa cualquiera
+    en: Simple random, because anyone may walk by
+  porque:
+    es: No todos pasan por esa calle.
+    en: Not everyone walks down that street.
+- texto:
+    es: Estratificado, porque hay dos grupos
+    en: Stratified, because there are two groups
+  porque:
+    es: Faltaría sortear dentro de cada grupo.
+    en: The draw within each group is missing.
+- texto:
+    es: Por conglomerados, porque se va a una calle
+    en: Cluster, because they go to one street
+  porque:
+    es: La calle no se ha sorteado.
+    en: The street was not drawn.
+- texto:
+    es: Por cuotas, porque no decide el azar
+    en: Quota, because chance does not decide
+  correcta: true
+  porque:
+    es: Se fija cuántos, pero los elige una persona.
+    en: The number is fixed, but a person chooses them.
+pistas:
+- es: Se parece al estratificado, pero ¿quién elige?
+  en: It looks like stratified sampling, but who chooses?
+explicacion:
+  es: 'Las cuotas imitan a los estratos sin sorteo: es [[muestreo-no-probabilistico|no probabilístico]].'
+  en: 'Quotas imitate strata without a draw: it is [[muestreo-no-probabilistico|non-probability sampling]].'

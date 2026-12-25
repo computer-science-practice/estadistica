@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- muestreo-sistematico
+enunciado:
+  es: En una lista de 900 viajes se hace un muestreo sistemático de 60 que empieza en el 11. ¿Cuál es
+    el último de la muestra?
+  en: From a list of 900 trips, a systematic sample of 60 starting at number 11 is taken. Which one is
+    the last in the sample?
+respuesta:
+  valor: '896'
+pistas:
+- es: Del primero al último hay 59 saltos.
+  en: From the first to the last there are 59 steps.
+explicacion:
+  es: $11 + 59 \cdot 15 = 896$ ([[muestreo-sistematico|muestreo sistemático]]).
+  en: $11 + 59 \cdot 15 = 896$ ([[muestreo-sistematico|systematic sampling]]).

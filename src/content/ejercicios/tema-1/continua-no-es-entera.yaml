@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-variables
+enunciado:
+  es: ¿Verdadero o falso? La distancia recorrida en un viaje es una variable cuantitativa discreta.
+  en: True or false? The distance covered on a trip is a discrete quantitative variable.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Se cuenta o se mide?
+  en: Is it counted or measured?
+explicacion:
+  es: 'Se mide y puede valer cualquier número positivo: es continua ([[tipos-de-variables|tipos de variables]]).'
+  en: 'It is measured and can be any positive number: it is continuous ([[tipos-de-variables|types of
+    variables]]).'

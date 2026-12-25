@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-variables
+enunciado:
+  es: '¿De qué tipo es esta variable: el nivel de estudios de un usuario (primarios, secundarios, superiores)?'
+  en: 'What type of variable is this: a user''s level of education (primary, secondary, higher)?'
+opciones:
+- texto:
+    es: Cualitativa ordinal
+    en: Ordinal qualitative
+  correcta: true
+  porque:
+    es: Los grupos tienen un orden.
+    en: The groups have an order.
+- texto:
+    es: Cuantitativa discreta
+    en: Discrete quantitative
+  porque:
+    es: No es una cantidad que se cuente.
+    en: It is not an amount that is counted.
+- texto:
+    es: Cuantitativa continua
+    en: Continuous quantitative
+  porque:
+    es: No es una medida que pueda tomar cualquier valor.
+    en: It is not a measurement that can take any value.
+- texto:
+    es: Cualitativa nominal
+    en: Nominal qualitative
+  porque:
+    es: No nombra grupos sin orden.
+    en: It does not name groups without an order.
+pistas:
+- es: Pregúntate si es una cantidad y, si lo es, si se cuenta o se mide.
+  en: Ask yourself whether it is an amount and, if so, whether it is counted or measured.
+explicacion:
+  es: Son grupos, y van de menos a más ([[tipos-de-variables|tipos de variables]]).
+  en: They are groups, and they go from less to more ([[tipos-de-variables|types of variables]]).

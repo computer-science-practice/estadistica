@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- parametro-y-estadistico
+enunciado:
+  es: Se eligen dos muestras distintas de la misma población. ¿Qué puede cambiar de una a otra?
+  en: Two different samples are chosen from the same population. What may change from one to the other?
+opciones:
+- texto:
+    es: Ninguna, si las dos se eligen al azar
+    en: Neither, if both are chosen at random
+  porque:
+    es: El azar hace que cambien.
+    en: Chance makes them change.
+- texto:
+    es: La media de la población, pero no la de la muestra
+    en: The mean of the population, but not that of the sample
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: Las dos medias, porque los datos son otros
+    en: Both means, because the data are different
+  porque:
+    es: La población no ha cambiado.
+    en: The population has not changed.
+- texto:
+    es: La media de la muestra, pero no la de la población
+    en: The mean of the sample, but not that of the population
+  correcta: true
+  porque:
+    es: El estadístico cambia; el parámetro es fijo.
+    en: The statistic changes; the parameter is fixed.
+pistas:
+- es: ¿Cuál de los dos números depende de quién salga?
+  en: Which of the two numbers depends on who is chosen?
+explicacion:
+  es: $\bar{x}$ depende de la muestra; $\mu$, no ([[parametro-y-estadistico|parámetro y estadístico]]).
+  en: $\bar{x}$ depends on the sample; $\mu$ does not ([[parametro-y-estadistico|parameter and statistic]]).

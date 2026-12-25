@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- muestreo-por-conglomerados
+enunciado:
+  es: ¿En qué caso da mal resultado sortear 3 barrios y encuestar a todos sus usuarios?
+  en: In which case does it work badly to draw 3 districts and survey all their users?
+opciones:
+- texto:
+    es: Si los barrios tienen muchos usuarios
+    en: If the districts have many users
+  porque:
+    es: Da más datos, no peores.
+    en: It gives more data, not worse.
+- texto:
+    es: Si en cada barrio hay usuarios de todo tipo
+    en: If there are all kinds of users in each district
+  porque:
+    es: Es lo que conviene.
+    en: That is what we want.
+- texto:
+    es: Si los barrios son muy distintos unos de otros
+    en: If the districts are very different from one another
+  correcta: true
+  porque:
+    es: Con 3 no se ve la variedad de la ciudad.
+    en: With 3, the variety of the city is not seen.
+- texto:
+    es: Si todos los barrios se parecen entre sí
+    en: If all the districts are alike
+  porque:
+    es: Entonces 3 representan bien a todos.
+    en: Then 3 represent all of them well.
+pistas:
+- es: Cada grupo debería ser como una ciudad en pequeño.
+  en: Each group should be like a small-scale city.
+explicacion:
+  es: Los [[muestreo-por-conglomerados|conglomerados]] deben ser variados por dentro y parecidos entre
+    sí.
+  en: '[[muestreo-por-conglomerados|Clusters]] should be varied inside and similar to one another.'

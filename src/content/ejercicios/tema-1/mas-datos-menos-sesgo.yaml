@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sesgo
+enunciado:
+  es: ¿Verdadero o falso? Un sesgo se corrige aumentando el tamaño de la muestra.
+  en: True or false? A bias is fixed by increasing the size of the sample.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: El sesgo está en cómo se eligen los individuos.
+  en: Bias lies in how the individuals are chosen.
+explicacion:
+  es: Con más datos baja el error debido al azar, pero el [[sesgo]] se repite igual.
+  en: With more data the error due to chance decreases, but the [[sesgo|bias]] is repeated just the same.

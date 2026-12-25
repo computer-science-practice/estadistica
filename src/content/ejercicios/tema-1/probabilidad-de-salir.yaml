@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- muestreo-aleatorio-simple
+enunciado:
+  es: Se eligen 30 bicicletas de 240 con un muestreo aleatorio simple sin reposición. ¿Qué probabilidad
+    tiene cada una de salir?
+  en: 30 bikes out of 240 are chosen by simple random sampling without replacement. What is the probability
+    that a given one is chosen?
+respuesta:
+  valor: 1/8
+pistas:
+- es: 'Todas tienen la misma: elegidas entre total.'
+  en: 'They all have the same one: chosen over total.'
+explicacion:
+  es: $\dfrac{30}{240} = \dfrac{1}{8}$ ([[muestreo-aleatorio-simple|muestreo aleatorio simple]]).
+  en: $\dfrac{30}{240} = \dfrac{1}{8}$ ([[muestreo-aleatorio-simple|simple random sampling]]).

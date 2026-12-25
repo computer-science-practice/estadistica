@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-variables
+enunciado:
+  es: '¿De qué tipo es esta variable: el código postal de un usuario?'
+  en: 'What type of variable is this: a user''s postcode?'
+opciones:
+- texto:
+    es: Cualitativa ordinal
+    en: Ordinal qualitative
+  porque:
+    es: No son grupos ordenados.
+    en: They are not ordered groups.
+- texto:
+    es: Cuantitativa continua
+    en: Continuous quantitative
+  porque:
+    es: No es una medida que pueda tomar cualquier valor.
+    en: It is not a measurement that can take any value.
+- texto:
+    es: Cuantitativa discreta
+    en: Discrete quantitative
+  porque:
+    es: No es una cantidad que se cuente.
+    en: It is not an amount that is counted.
+- texto:
+    es: Cualitativa nominal
+    en: Nominal qualitative
+  correcta: true
+  porque:
+    es: Nombra grupos sin un orden.
+    en: It names groups without an order.
+pistas:
+- es: ¿Tendría sentido hacer la media de dos códigos postales?
+  en: Would it make sense to average two postcodes?
+explicacion:
+  es: 'Se escribe con cifras, pero solo dice una zona: no se puede operar con él ([[tipos-de-variables|tipos
+    de variables]]).'
+  en: 'It is written with digits, but it only names an area: we cannot operate with it ([[tipos-de-variables|types
+    of variables]]).'

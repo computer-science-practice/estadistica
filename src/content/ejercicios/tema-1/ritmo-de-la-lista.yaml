@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- muestreo-sistematico
+enunciado:
+  es: En la lista de viajes de cada día hay siempre 24 filas, una por hora, y se toma una fila de cada
+    24. ¿Qué problema hay?
+  en: The list of trips always has 24 rows per day, one per hour, and one row in every 24 is taken. What
+    is the problem?
+opciones:
+- texto:
+    es: Que se elige la misma fila varias veces
+    en: That the same row is chosen several times
+  porque:
+    es: Cada fila sale una vez como mucho.
+    en: Each row is chosen once at most.
+- texto:
+    es: Ninguno, porque la primera fila se sortea
+    en: None, because the first row is drawn
+  porque:
+    es: Solo decide de qué hora serán todas.
+    en: It only decides which hour they will all be from.
+- texto:
+    es: Todas las filas elegidas son de la misma hora
+    en: All the chosen rows are from the same hour
+  correcta: true
+  porque:
+    es: El salto coincide con el ritmo de la lista.
+    en: The step matches the rhythm of the list.
+- texto:
+    es: Que el salto debería ser un número impar
+    en: That the step should be an odd number
+  porque:
+    es: Con 25 iría bien, pero no por ser impar.
+    en: 25 would do, but not because it is odd.
+pistas:
+- es: Si la primera es de las 8, ¿de qué hora es la siguiente?
+  en: If the first is from 8 o'clock, what hour is the next one from?
+explicacion:
+  es: El [[muestreo-sistematico|muestreo sistemático]] falla cuando la lista tiene un ritmo igual al salto.
+  en: '[[muestreo-sistematico|Systematic sampling]] fails when the list has a rhythm equal to the step.'

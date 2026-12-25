@@ -1,0 +1,15 @@
+---
+title: Ejercicios
+description: Ejercicios interactivos de Estadística.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Ejercicios interactivos, cada uno ligado a los conceptos que practica. Unos son de tipo test, a veces sobre código de R y lo que
+devuelve; en otros escribes tú el resultado, que se corrige al momento. Cuando se piden decimales, no redondees hasta el final: usa la calculadora de la
+página y las [tablas](../tablas/).
+
+## Describir datos
+
+1. [Población, muestra y tipos de muestreo](tema-1/) · [examen](tema-1/examen/)

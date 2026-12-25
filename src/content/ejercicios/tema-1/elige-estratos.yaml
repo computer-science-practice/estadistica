@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- muestreo-estratificado
+enunciado:
+  es: Los abonados anuales y los ocasionales opinan muy distinto, y se quiere que los dos grupos salgan
+    en su justa medida. ¿Qué muestreo conviene?
+  en: Annual and casual users have very different opinions, and both groups should appear in due proportion.
+    Which sampling is best?
+opciones:
+- texto:
+    es: De conveniencia, en una estación con mucha gente
+    en: Convenience, at a busy station
+  porque:
+    es: No asegura nada.
+    en: It ensures nothing.
+- texto:
+    es: Aleatorio simple, con cualquier tamaño de muestra
+    en: Simple random, with any sample size
+  porque:
+    es: Con mala suerte, un grupo saldría poco.
+    en: With bad luck, one group would hardly appear.
+- texto:
+    es: Estratificado, con los tipos de abono como estratos
+    en: Stratified, with the types of pass as strata
+  correcta: true
+  porque:
+    es: Sortea en los dos grupos.
+    en: It draws in both groups.
+- texto:
+    es: Por conglomerados, con los tipos de abono como grupos
+    en: Cluster, with the types of pass as groups
+  porque:
+    es: Saldría un solo tipo de abono.
+    en: Only one type of pass would come out.
+pistas:
+- es: Los grupos se parecen por dentro y son distintos entre sí.
+  en: The groups are similar inside and different from each other.
+explicacion:
+  es: Es justo la situación de los [[muestreo-estratificado|estratos]].
+  en: It is precisely the situation for [[muestreo-estratificado|strata]].

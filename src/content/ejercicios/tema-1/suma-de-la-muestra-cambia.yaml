@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- parametro-y-estadistico
+enunciado:
+  es: ¿Cuál de estos números es un parámetro?
+  en: Which of these numbers is a parameter?
+opciones:
+- texto:
+    es: El número de bicicletas elegidas para calcular ese porcentaje
+    en: The number of bikes chosen to compute that percentage
+  porque:
+    es: Es el tamaño de la muestra.
+    en: It is the size of the sample.
+- texto:
+    es: La media de los porcentajes de tres muestras de 80 bicicletas
+    en: The mean of the percentages of three samples of 80 bikes
+  porque:
+    es: También se calcula con muestras.
+    en: It is also computed from samples.
+- texto:
+    es: El porcentaje de eléctricas entre 80 bicicletas elegidas al azar
+    en: The percentage of electric ones among 80 bikes chosen at random
+  porque:
+    es: Es de una muestra.
+    en: It belongs to a sample.
+- texto:
+    es: El porcentaje de eléctricas entre todas las bicicletas del servicio
+    en: The percentage of electric ones among all the bikes of the service
+  correcta: true
+  porque:
+    es: Se refiere a toda la población.
+    en: It refers to the whole population.
+pistas:
+- es: Busca el que no cambiaría con otra muestra.
+  en: Look for the one that would not change with another sample.
+explicacion:
+  es: Un [[parametro-y-estadistico|parámetro]] describe a toda la población.
+  en: A [[parametro-y-estadistico|parameter]] describes the whole population.

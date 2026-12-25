@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estadistica-descriptiva-e-inferencial
+enunciado:
+  es: Con 400 viajes al azar **de agosto**, ¿de qué se puede sacar una conclusión?
+  en: With 400 random trips **from August**, what can we draw a conclusion about?
+opciones:
+- texto:
+    es: De los viajes de todo el año
+    en: The trips of the whole year
+  porque:
+    es: En agosto el tiempo y los usuarios son otros.
+    en: In August the weather and the users are different.
+- texto:
+    es: Solo de esos 400 viajes
+    en: Only those 400 trips
+  porque:
+    es: 'Se puede ir más allá: se eligieron al azar.'
+    en: 'We can go further: they were chosen at random.'
+- texto:
+    es: De los viajes de cualquier ciudad
+    en: The trips of any city
+  porque:
+    es: Ninguno de otra ciudad podía salir.
+    en: None from another city could be chosen.
+- texto:
+    es: De los viajes de agosto
+    en: The trips in August
+  correcta: true
+  porque:
+    es: Es la población de la que salió la muestra.
+    en: It is the population the sample came from.
+pistas:
+- es: ¿Qué viajes podían haber salido en el sorteo?
+  en: Which trips could have come up in the draw?
+explicacion:
+  es: La [[estadistica-descriptiva-e-inferencial|inferencia]] alcanza a la población de la que se ha sorteado,
+    no más.
+  en: '[[estadistica-descriptiva-e-inferencial|Inference]] reaches the population the draw was made from,
+    no further.'

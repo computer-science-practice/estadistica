@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- poblacion-y-muestra
+enunciado:
+  es: ¿Cuándo se hace un censo?
+  en: When is a census done?
+opciones:
+- texto:
+    es: Cuando se elige la muestra al azar
+    en: When the sample is chosen at random
+  porque:
+    es: Eso es un muestreo.
+    en: That is sampling.
+- texto:
+    es: Cuando se observa toda la población
+    en: When the whole population is observed
+  correcta: true
+  porque:
+    es: Es la definición.
+    en: That is the definition.
+- texto:
+    es: Cuando la muestra es muy grande
+    en: When the sample is very large
+  porque:
+    es: Si falta alguien, sigue siendo una muestra.
+    en: If someone is missing, it is still a sample.
+- texto:
+    es: Cuando se pregunta a personas
+    en: When people are asked
+  porque:
+    es: Se puede hacer un censo de bicicletas.
+    en: There can be a census of bikes.
+pistas:
+- es: Piensa en el censo de un país.
+  en: Think of a country's census.
+explicacion:
+  es: En un censo no queda nadie sin observar ([[poblacion-y-muestra|población y muestra]]).
+  en: In a census nobody is left unobserved ([[poblacion-y-muestra|population and sample]]).

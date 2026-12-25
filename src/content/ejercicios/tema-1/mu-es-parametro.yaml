@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- parametro-y-estadistico
+enunciado:
+  es: ¿Verdadero o falso? $\mu$ representa la media de la muestra.
+  en: True or false? $\mu$ stands for the mean of the sample.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Las letras griegas se usan para la población.
+  en: Greek letters are used for the population.
+explicacion:
+  es: $\mu$ es la media de la población, un parámetro; la de la muestra es $\bar{x}$ ([[parametro-y-estadistico|parámetro
+    y estadístico]]).
+  en: $\mu$ is the mean of the population, a parameter; that of the sample is $\bar{x}$ ([[parametro-y-estadistico|parameter
+    and statistic]]).

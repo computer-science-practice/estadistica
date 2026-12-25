@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- muestreo-estratificado
+enunciado:
+  es: Los viajes de un mes son 6000 en el centro, 3000 en el puerto y 1000 en la universidad. En una muestra
+    estratificada proporcional de 250, ¿cuántos son del puerto?
+  en: The trips of a month are 6000 in the centre, 3000 in the harbour and 1000 at the university. In
+    a proportional stratified sample of 250, how many are from the harbour?
+respuesta:
+  valor: '75'
+pistas:
+- es: Suma primero todos los viajes.
+  en: First add up all the trips.
+explicacion:
+  es: $250 \cdot \dfrac{3000}{10000} = 75$ ([[muestreo-estratificado|reparto proporcional]]).
+  en: $250 \cdot \dfrac{3000}{10000} = 75$ ([[muestreo-estratificado|proportional allocation]]).

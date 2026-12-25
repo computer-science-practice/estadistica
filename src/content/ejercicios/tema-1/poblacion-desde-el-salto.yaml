@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- muestreo-sistematico
+enunciado:
+  es: En un muestreo sistemático de 80 facturas se ha tomado una de cada 35. ¿Cuántas facturas hay?
+  en: In a systematic sample of 80 invoices, one in every 35 was taken. How many invoices are there?
+respuesta:
+  valor: '2800'
+etiqueta:
+  es: $N =$
+  en: $N =$
+pistas:
+- es: Despeja $N$ en $k = \dfrac{N}{n}$.
+  en: Solve for $N$ in $k = \dfrac{N}{n}$.
+explicacion:
+  es: $N = 35 \cdot 80 = 2800$ ([[muestreo-sistematico|muestreo sistemático]]).
+  en: $N = 35 \cdot 80 = 2800$ ([[muestreo-sistematico|systematic sampling]]).

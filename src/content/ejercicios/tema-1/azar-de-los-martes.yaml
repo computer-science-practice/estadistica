@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- muestreo-aleatorio-simple
+enunciado:
+  es: Para elegir 100 viajes del año se sortea un día y se toman 100 viajes seguidos de ese día. ¿Es un
+    muestreo aleatorio simple?
+  en: To choose 100 trips of the year, one day is drawn and 100 consecutive trips of that day are taken.
+    Is it simple random sampling?
+opciones:
+- texto:
+    es: 'No: dos viajes de días distintos nunca pueden salir juntos'
+    en: 'No: two trips from different days can never be chosen together'
+  correcta: true
+  porque:
+    es: Todos los grupos de 100 deben poder salir.
+    en: Every group of 100 must be possible.
+- texto:
+    es: 'No: en un muestreo aleatorio simple no puede haber viajes seguidos'
+    en: 'No: in simple random sampling there cannot be consecutive trips'
+  porque:
+    es: Pueden salir, por azar.
+    en: They can come up, by chance.
+- texto:
+    es: 'Sí: el día se ha sorteado y cualquier día puede salir'
+    en: 'Yes: the day was drawn and any day can come up'
+  porque:
+    es: 'No basta: faltan grupos posibles.'
+    en: 'That is not enough: some groups are impossible.'
+- texto:
+    es: 'Sí: cada viaje tiene alguna probabilidad de salir'
+    en: 'Yes: each trip has some probability of being chosen'
+  porque:
+    es: Hace falta, además, que valga para los grupos.
+    en: It must also hold for groups.
+pistas:
+- es: La definición habla también de los grupos de $n$ individuos.
+  en: The definition also talks about groups of $n$ individuals.
+explicacion:
+  es: En el [[muestreo-aleatorio-simple|aleatorio simple]] cualquier grupo de 100 viajes tiene la misma
+    probabilidad.
+  en: In [[muestreo-aleatorio-simple|simple random sampling]] any group of 100 trips has the same probability.

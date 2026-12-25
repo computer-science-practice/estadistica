@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- poblacion-y-muestra
+enunciado:
+  es: De las 1200 bicicletas de Ribabici se revisan 60 para saber cuántas tienen mal los frenos. ¿Cuál
+    es la población?
+  en: Out of the 1200 bikes of Ribabici, 60 are checked to find out how many have bad brakes. What is
+    the population?
+opciones:
+- texto:
+    es: Los usuarios del servicio
+    en: The users of the service
+  porque:
+    es: Se estudian bicicletas, no personas.
+    en: Bikes are studied, not people.
+- texto:
+    es: Las 1200 bicicletas del servicio
+    en: The 1200 bikes of the service
+  correcta: true
+  porque:
+    es: Es el conjunto del que se quiere saber algo.
+    en: It is the set we want to know something about.
+- texto:
+    es: Las 60 bicicletas revisadas
+    en: The 60 bikes checked
+  porque:
+    es: Eso es la muestra.
+    en: That is the sample.
+- texto:
+    es: Las bicicletas con mal los frenos
+    en: The bikes with bad brakes
+  porque:
+    es: Eso es lo que se quiere contar.
+    en: That is what we want to count.
+pistas:
+- es: ¿De qué conjunto completo se quiere sacar la conclusión?
+  en: About which complete set do we want to draw the conclusion?
+explicacion:
+  es: Se miran 60, pero la pregunta es sobre las 1200 ([[poblacion-y-muestra|población y muestra]]).
+  en: 60 are looked at, but the question is about the 1200 ([[poblacion-y-muestra|population and sample]]).

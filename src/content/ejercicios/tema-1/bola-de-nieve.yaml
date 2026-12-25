@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- muestreo-no-probabilistico
+enunciado:
+  es: Para estudiar a los repartidores que usan bicicletas públicas, cada entrevistado presenta a dos
+    compañeros. ¿Cuál es el inconveniente principal?
+  en: To study delivery riders who use public bikes, each respondent introduces two colleagues. What is
+    the main drawback?
+opciones:
+- texto:
+    es: La muestra será siempre demasiado pequeña
+    en: The sample will always be too small
+  porque:
+    es: Puede crecer mucho y muy deprisa.
+    en: It can grow a lot, and very fast.
+- texto:
+    es: Todos contestarán lo mismo que el primero
+    en: They will all answer the same as the first one
+  porque:
+    es: No tiene por qué.
+    en: Not necessarily.
+- texto:
+    es: No se podrán hacer gráficos con las respuestas
+    en: No charts can be made with the replies
+  porque:
+    es: Los datos se resumen igual.
+    en: The data are summarised just the same.
+- texto:
+    es: Saldrán sobre todo los que tienen más contactos
+    en: Mostly those with more contacts will be chosen
+  correcta: true
+  porque:
+    es: Los aislados casi no pueden salir.
+    en: The isolated ones can hardly be chosen.
+pistas:
+- es: ¿Quién no será propuesto por nadie?
+  en: Who will not be suggested by anyone?
+explicacion:
+  es: 'Es una muestra de bola de nieve: útil para llegar a grupos difíciles, pero [[muestreo-no-probabilistico|no
+    probabilística]].'
+  en: 'It is a snowball sample: useful to reach hard-to-find groups, but [[muestreo-no-probabilistico|not
+    a probability sample]].'

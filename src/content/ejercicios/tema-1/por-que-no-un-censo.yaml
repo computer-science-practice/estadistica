@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- poblacion-y-muestra
+enunciado:
+  es: Un fabricante quiere saber cuántos kilómetros aguantan sus neumáticos hasta romperse. ¿Por qué no
+    hace un censo?
+  en: A manufacturer wants to know how many kilometres its tyres last until they break. Why not do a census?
+opciones:
+- texto:
+    es: Porque los kilómetros son una variable continua
+    en: Because kilometres are a continuous variable
+  porque:
+    es: Eso no impide hacerlo.
+    en: That does not prevent it.
+- texto:
+    es: Porque un censo siempre tiene más sesgo
+    en: Because a census always has more bias
+  porque:
+    es: No lo tiene por ser un censo.
+    en: It does not have it for being a census.
+- texto:
+    es: Porque la población es desconocida
+    en: Because the population is unknown
+  porque:
+    es: El fabricante sabe cuántos hace.
+    en: The manufacturer knows how many it makes.
+- texto:
+    es: Porque se quedaría sin neumáticos que vender
+    en: Because there would be no tyres left to sell
+  correcta: true
+  porque:
+    es: La prueba destruye lo que mide.
+    en: The test destroys what it measures.
+pistas:
+- es: Piensa en qué le pasa a cada neumático que se prueba.
+  en: Think of what happens to each tyre tested.
+explicacion:
+  es: Si medir destruye, hay que conformarse con una [[poblacion-y-muestra|muestra]].
+  en: If measuring destroys, one has to settle for a [[poblacion-y-muestra|sample]].

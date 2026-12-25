@@ -1,0 +1,15 @@
+---
+title: Exercises
+description: Interactive exercises for Statistics.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Interactive exercises, each linked to the concepts it practises. Some are multiple choice, sometimes about R code and what it
+returns; in others you write the result, which is checked instantly. When decimals are asked for, do not round until the end: use the calculator on
+the page and the [tables](../tablas/).
+
+## Describing data
+
+1. [Population, sample and types of sampling](tema-1/) · [exam](tema-1/examen/)

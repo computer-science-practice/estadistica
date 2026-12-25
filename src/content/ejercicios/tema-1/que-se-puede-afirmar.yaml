@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estudio-observacional-y-experimento
+enunciado:
+  es: Los usuarios con abono anual hacen viajes más cortos que los ocasionales. ¿Qué se puede afirmar
+    con estos datos?
+  en: Users with an annual pass make shorter trips than casual ones. What can be stated with these data?
+opciones:
+- texto:
+    es: Que tener abono anual hace que los viajes sean más cortos
+    en: That having an annual pass makes the trips shorter
+  porque:
+    es: 'Cada uno eligió su abono: no hubo reparto al azar.'
+    en: 'Each user chose their pass: there was no random assignment.'
+- texto:
+    es: Que, si todos tuvieran abono anual, los viajes serían más cortos
+    en: That, if everyone had an annual pass, the trips would be shorter
+  porque:
+    es: Es la misma conclusión de causa.
+    en: It is the same causal conclusion.
+- texto:
+    es: Que hay una relación entre el abono y la duración, sin saber su causa
+    en: That there is a relationship between pass and duration, without knowing its cause
+  correcta: true
+  porque:
+    es: Es lo que permite un estudio observacional.
+    en: It is what an observational study allows.
+- texto:
+    es: Que los datos están mal, porque el abono no influye en pedalear
+    en: That the data are wrong, because the pass does not affect cycling
+  porque:
+    es: La relación existe, venga de donde venga.
+    en: The relationship exists, wherever it comes from.
+pistas:
+- es: ¿Alguien repartió los abonos al azar?
+  en: Did anyone hand out the passes at random?
+explicacion:
+  es: Con un [[estudio-observacional-y-experimento|estudio observacional]] se ven relaciones, no causas.
+  en: An [[estudio-observacional-y-experimento|observational study]] shows relationships, not causes.

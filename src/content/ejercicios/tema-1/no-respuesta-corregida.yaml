@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- muestreo-aleatorio-simple
+enunciado:
+  es: Se necesitan 300 respuestas y suele contestar el 60 % de los encuestados. ¿A cuántos hay que enviar
+    la encuesta?
+  en: 300 replies are needed and 60 % of those surveyed usually answer. To how many must the survey be
+    sent?
+respuesta:
+  valor: '500'
+pistas:
+- es: El 60 % de los enviados tiene que ser 300.
+  en: 60 % of those sent must be 300.
+explicacion:
+  es: '$\dfrac{300}{0{,}6} = 500$. Ojo: así se consigue el tamaño, pero no se quita el [[sesgo|sesgo de
+    no respuesta]] ([[muestreo-aleatorio-simple|muestreo aleatorio simple]]).'
+  en: '$\dfrac{300}{0{,}6} = 500$. Careful: this achieves the size, but it does not remove [[sesgo|non-response
+    bias]] ([[muestreo-aleatorio-simple|simple random sampling]]).'

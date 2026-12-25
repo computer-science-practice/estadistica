@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- sesgo
+enunciado:
+  es: ¿Qué error se hace más pequeño al aumentar una muestra bien elegida?
+  en: Which error gets smaller when a well-chosen sample is enlarged?
+opciones:
+- texto:
+    es: El error de muestreo, que se debe al azar
+    en: The sampling error, which is due to chance
+  correcta: true
+  porque:
+    es: Con más datos, el azar se compensa.
+    en: With more data, chance evens out.
+- texto:
+    es: El sesgo de respuesta, que se debe a la pregunta
+    en: The response bias, which is due to the question
+  porque:
+    es: La pregunta sigue siendo mala.
+    en: The question is still bad.
+- texto:
+    es: El error al medir, que se debe al aparato
+    en: The measuring error, which is due to the device
+  porque:
+    es: Un reloj que adelanta, adelanta siempre.
+    en: A clock that runs fast always runs fast.
+- texto:
+    es: El sesgo de selección, que se debe a la lista
+    en: The selection bias, which is due to the list
+  porque:
+    es: Los que faltan en la lista siguen faltando.
+    en: Those missing from the list are still missing.
+pistas:
+- es: ¿Cuál de ellos cambia de signo de una muestra a otra?
+  en: Which of them changes sign from one sample to another?
+explicacion:
+  es: El azar se compensa; el [[sesgo]], no.
+  en: Chance evens out; [[sesgo|bias]] does not.

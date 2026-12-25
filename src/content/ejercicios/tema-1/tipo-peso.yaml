@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-variables
+enunciado:
+  es: '¿De qué tipo es esta variable: el peso de una bicicleta?'
+  en: 'What type of variable is this: the weight of a bike?'
+opciones:
+- texto:
+    es: Cuantitativa continua
+    en: Continuous quantitative
+  correcta: true
+  porque:
+    es: 'Se mide: puede tomar cualquier valor de un intervalo.'
+    en: 'It is measured: it can take any value in an interval.'
+- texto:
+    es: Cualitativa nominal
+    en: Nominal qualitative
+  porque:
+    es: No nombra grupos sin orden.
+    en: It does not name groups without an order.
+- texto:
+    es: Cualitativa ordinal
+    en: Ordinal qualitative
+  porque:
+    es: No son grupos ordenados.
+    en: They are not ordered groups.
+- texto:
+    es: Cuantitativa discreta
+    en: Discrete quantitative
+  porque:
+    es: No es una cantidad que se cuente.
+    en: It is not an amount that is counted.
+pistas:
+- es: Pregúntate si es una cantidad y, si lo es, si se cuenta o se mide.
+  en: Ask yourself whether it is an amount and, if so, whether it is counted or measured.
+explicacion:
+  es: El peso se mide y puede valer cualquier número de un intervalo ([[tipos-de-variables|tipos de variables]]).
+  en: Weight is measured and can be any number in an interval ([[tipos-de-variables|types of variables]]).

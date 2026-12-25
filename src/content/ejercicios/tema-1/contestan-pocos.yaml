@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- sesgo
+enunciado:
+  es: Se envía una encuesta a 2000 usuarios al azar y contestan 90, casi todos con quejas. ¿Qué es lo
+    más prudente?
+  en: A survey is sent to 2000 random users and 90 reply, almost all with complaints. What is the most
+    prudent conclusion?
+opciones:
+- texto:
+    es: Darla por buena, porque se envió al azar
+    en: To accept it, because it was sent at random
+  porque:
+    es: El azar decidió a quién se envía, no quién contesta.
+    en: Chance decided who received it, not who replied.
+- texto:
+    es: Sospechar que los que contestan no se parecen al resto
+    en: To suspect that those who reply are unlike the rest
+  correcta: true
+  porque:
+    es: Es el sesgo de no respuesta.
+    en: It is non-response bias.
+- texto:
+    es: Repartir las quejas entre los 2000 encuestados
+    en: To spread the complaints over the 2000 surveyed
+  porque:
+    es: Supone que los demás no tienen ninguna.
+    en: It assumes the others have none.
+- texto:
+    es: Concluir que casi todos los usuarios tienen quejas
+    en: To conclude that almost all users have complaints
+  porque:
+    es: Los contentos contestan menos.
+    en: Happy users reply less.
+pistas:
+- es: ¿Quién se molesta en contestar?
+  en: Who takes the trouble to reply?
+explicacion:
+  es: Se eligió bien a quién preguntar, pero falta el 95,5 % de las respuestas ([[sesgo|sesgo de no respuesta]]).
+  en: The people to ask were well chosen, but 95,5 % of the replies are missing ([[sesgo|non-response
+    bias]]).

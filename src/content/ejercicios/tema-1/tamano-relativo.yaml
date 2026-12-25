@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- muestreo-aleatorio-simple
+enunciado:
+  es: En un sorteo sin reposición, una bicicleta tiene probabilidad $0{,}04$ de salir, y se eligen 34.
+    ¿Cuántas bicicletas hay?
+  en: In a draw without replacement, a bike has probability $0{,}04$ of being chosen, and 34 are chosen.
+    How many bikes are there?
+respuesta:
+  valor: '850'
+etiqueta:
+  es: $N =$
+  en: $N =$
+pistas:
+- es: $\dfrac{n}{N} = 0{,}04$.
+  en: $\dfrac{n}{N} = 0{,}04$.
+explicacion:
+  es: $N = \dfrac{34}{0{,}04} = 850$ ([[muestreo-aleatorio-simple|muestreo aleatorio simple]]).
+  en: $N = \dfrac{34}{0{,}04} = 850$ ([[muestreo-aleatorio-simple|simple random sampling]]).

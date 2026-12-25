@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sesgo
+enunciado:
+  es: Una encuesta abierta en redes la contestan 120 000 personas; otra, a 1000 elegidas al azar, la contestan
+    casi todas. ¿Cuál informa mejor sobre toda la ciudad?
+  en: An open survey on social media is answered by 120 000 people; another, of 1000 chosen at random,
+    is answered by almost all of them. Which one tells us more about the whole city?
+opciones:
+- texto:
+    es: La de 120 000, porque con tantas respuestas los errores se compensan
+    en: The one with 120 000, because with so many replies the errors even out
+  porque:
+    es: El sesgo no se compensa.
+    en: Bias does not even out.
+- texto:
+    es: Ninguna, porque para hablar de toda la ciudad hace falta un censo
+    en: Neither, because a census is needed to talk about the whole city
+  porque:
+    es: Una buena muestra basta.
+    en: A good sample is enough.
+- texto:
+    es: Las dos igual, porque las dos son muestras de la misma ciudad
+    en: Both the same, because both are samples of the same city
+  porque:
+    es: No están elegidas igual.
+    en: They were not chosen in the same way.
+- texto:
+    es: La de 1000, porque la eligió el azar y casi no faltan respuestas
+    en: The one with 1000, because chance chose it and hardly any replies are missing
+  correcta: true
+  porque:
+    es: Su error se puede medir y es pequeño.
+    en: Its error can be measured and is small.
+pistas:
+- es: Compara cómo se ha llegado a cada persona.
+  en: Compare how each person was reached.
+explicacion:
+  es: Importa más cómo se elige que cuántos son ([[sesgo]]).
+  en: How they are chosen matters more than how many they are ([[sesgo|bias]]).

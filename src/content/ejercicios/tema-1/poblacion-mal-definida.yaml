@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- poblacion-y-muestra
+enunciado:
+  es: Se quiere estudiar "el tiempo de espera de una bicicleta en la estación del puerto en hora punta".
+    ¿Cuál es el individuo?
+  en: We want to study "the waiting time for a bike at the harbour station at rush hour". What is the
+    individual?
+opciones:
+- texto:
+    es: Cada espera de alguien en esa estación y a esa hora
+    en: Each wait by someone at that station and time
+  correcta: true
+  porque:
+    es: Es lo que se mide una vez y da un dato.
+    en: It is what is measured once and gives one value.
+- texto:
+    es: El tiempo que pasa hasta que llega la bicicleta
+    en: The time until the bike arrives
+  porque:
+    es: Esa es la variable.
+    en: That is the variable.
+- texto:
+    es: Cada bicicleta que hay en el puerto
+    en: Each bike in the harbour
+  porque:
+    es: El tiempo es de quien espera.
+    en: The time belongs to whoever waits.
+- texto:
+    es: La estación del puerto
+    en: The harbour station
+  porque:
+    es: Solo hay una, y daría muchos datos.
+    en: There is only one, and it would give many values.
+pistas:
+- es: ¿Qué sería una fila de la tabla de datos?
+  en: What would a row of the data table be?
+explicacion:
+  es: Cada fila es una espera; el tiempo es la variable ([[poblacion-y-muestra|población e individuo]]).
+  en: Each row is a wait; the time is the variable ([[poblacion-y-muestra|population and individual]]).

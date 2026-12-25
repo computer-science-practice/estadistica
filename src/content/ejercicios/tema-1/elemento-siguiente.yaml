@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- muestreo-sistematico
+enunciado:
+  es: En una lista de 900 viajes se hace un muestreo sistemático de 60. Al sortear el primero sale el
+    11. ¿Qué viaje es el tercero de la muestra?
+  en: From a list of 900 trips, a systematic sample of 60 is taken. The first one drawn is number 11.
+    Which trip is the third in the sample?
+respuesta:
+  valor: '41'
+pistas:
+- es: Calcula el salto y súmalo dos veces.
+  en: Compute the step and add it twice.
+explicacion:
+  es: '$k = \dfrac{900}{60} = 15$: $11$, $26$, $41$ ([[muestreo-sistematico|muestreo sistemático]]).'
+  en: '$k = \dfrac{900}{60} = 15$: $11$, $26$, $41$ ([[muestreo-sistematico|systematic sampling]]).'

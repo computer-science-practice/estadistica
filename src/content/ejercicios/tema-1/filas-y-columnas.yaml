@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-variables
+enunciado:
+  es: En una tabla de datos, ¿qué son las columnas?
+  en: In a data table, what are the columns?
+opciones:
+- texto:
+    es: Las variables
+    en: The variables
+  correcta: true
+  porque:
+    es: Cada columna es una característica.
+    en: Each column is a characteristic.
+- texto:
+    es: Las muestras
+    en: The samples
+  porque:
+    es: La muestra es toda la tabla.
+    en: The sample is the whole table.
+- texto:
+    es: Los parámetros
+    en: The parameters
+  porque:
+    es: Los parámetros son de la población.
+    en: Parameters belong to the population.
+- texto:
+    es: Los individuos
+    en: The individuals
+  porque:
+    es: Son las filas.
+    en: They are the rows.
+pistas:
+- es: 'Piensa en los datos de los viajes: una columna es la duración.'
+  en: 'Think of the trip data: one column is the duration.'
+explicacion:
+  es: Una fila por individuo y una columna por [[tipos-de-variables|variable]].
+  en: One row per individual and one column per [[tipos-de-variables|variable]].

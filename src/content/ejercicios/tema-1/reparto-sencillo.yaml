@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- muestreo-estratificado
+enunciado:
+  es: De los usuarios, 700 son anuales y 300 ocasionales. Se quiere una muestra estratificada proporcional
+    de 50. ¿Cuántos anuales hay que elegir?
+  en: Of the users, 700 are annual and 300 casual. A proportional stratified sample of 50 is wanted. How
+    many annual users must be chosen?
+respuesta:
+  valor: '35'
+pistas:
+- es: Los anuales son $\dfrac{700}{1000}$ del total.
+  en: Annual users are $\dfrac{700}{1000}$ of the total.
+explicacion:
+  es: $50 \cdot \dfrac{700}{1000} = 35$ ([[muestreo-estratificado|muestreo estratificado]]).
+  en: $50 \cdot \dfrac{700}{1000} = 35$ ([[muestreo-estratificado|stratified sampling]]).

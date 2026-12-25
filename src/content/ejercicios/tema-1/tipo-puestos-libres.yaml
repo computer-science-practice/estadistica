@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-variables
+enunciado:
+  es: '¿De qué tipo es esta variable: los puestos libres de una estación a las 9:00?'
+  en: 'What type of variable is this: the free docks of a station at 9:00?'
+opciones:
+- texto:
+    es: Cuantitativa continua
+    en: Continuous quantitative
+  porque:
+    es: No es una medida que pueda tomar cualquier valor.
+    en: It is not a measurement that can take any value.
+- texto:
+    es: Cualitativa ordinal
+    en: Ordinal qualitative
+  porque:
+    es: No son grupos ordenados.
+    en: They are not ordered groups.
+- texto:
+    es: Cuantitativa discreta
+    en: Discrete quantitative
+  correcta: true
+  porque:
+    es: 'Se cuenta: solo toma valores separados.'
+    en: 'It is counted: it only takes separate values.'
+- texto:
+    es: Cualitativa nominal
+    en: Nominal qualitative
+  porque:
+    es: No nombra grupos sin orden.
+    en: It does not name groups without an order.
+pistas:
+- es: Pregúntate si es una cantidad y, si lo es, si se cuenta o se mide.
+  en: Ask yourself whether it is an amount and, if so, whether it is counted or measured.
+explicacion:
+  es: Se cuentan, así que solo pueden ser 0, 1, 2… ([[tipos-de-variables|tipos de variables]]).
+  en: They are counted, so they can only be 0, 1, 2… ([[tipos-de-variables|types of variables]]).

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- muestreo-estratificado
+enunciado:
+  es: De 200 bicicletas eléctricas y 1000 normales, se sortea una muestra de 60 con aleatorio simple.
+    ¿Qué puede pasar que no pasaría con una estratificada proporcional?
+  en: From 200 electric bikes and 1000 regular ones, a sample of 60 is drawn by simple random sampling.
+    What may happen that would not happen with a proportional stratified one?
+opciones:
+- texto:
+    es: Que salgan muchas menos de 10 eléctricas
+    en: That far fewer than 10 electric ones are chosen
+  correcta: true
+  porque:
+    es: Con estratos saldrían 10 justas.
+    en: With strata, exactly 10 would be chosen.
+- texto:
+    es: Que la muestra no se pueda usar para estimar
+    en: That the sample cannot be used to estimate
+  porque:
+    es: Sirve, aunque con más error.
+    en: It can, although with more error.
+- texto:
+    es: Que haya un sesgo contra las eléctricas
+    en: That there is a bias against the electric ones
+  porque:
+    es: Todas tienen la misma probabilidad.
+    en: They all have the same probability.
+- texto:
+    es: Que una bicicleta salga dos veces
+    en: That a bike is chosen twice
+  porque:
+    es: Sin reposición no pasa en ninguna.
+    en: Without replacement it does not happen in either.
+pistas:
+- es: Calcula cuántas eléctricas tocan con estratos.
+  en: Work out how many electric ones there would be with strata.
+explicacion:
+  es: En proporción tocan $60 \cdot \dfrac{200}{1200} = 10$. El azar puede dar 5 o 16 ([[muestreo-estratificado|muestreo
+    estratificado]]).
+  en: In proportion there would be $60 \cdot \dfrac{200}{1200} = 10$. Chance may give 5 or 16 ([[muestreo-estratificado|stratified
+    sampling]]).

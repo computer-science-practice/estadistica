@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tipos-de-variables
+enunciado:
+  es: De estas variables, ¿cuántas son cualitativas? Barrio, número de averías, día de la semana, kilómetros
+    recorridos, talla del casco (S, M, L).
+  en: How many of these variables are qualitative? District, number of faults, day of the week, kilometres
+    covered, helmet size (S, M, L).
+respuesta:
+  valor: '3'
+pistas:
+- es: Descarta las que son cantidades.
+  en: Rule out those that are amounts.
+explicacion:
+  es: Barrio, día de la semana y talla nombran grupos; las averías y los kilómetros son cantidades ([[tipos-de-variables|tipos
+    de variables]]).
+  en: District, day of the week and size name groups; faults and kilometres are amounts ([[tipos-de-variables|types
+    of variables]]).

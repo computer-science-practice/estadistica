@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estudio-observacional-y-experimento
+enunciado:
+  es: Se quiere saber si un mensaje de aviso hace que se devuelvan antes las bicicletas. ¿Qué diseño permite
+    hablar de causa?
+  en: We want to know whether a reminder message makes people return the bikes earlier. Which design lets
+    us talk about a cause?
+opciones:
+- texto:
+    es: Enviarlo a quien lo pida y compararlo con los que no lo piden
+    en: Send it to those who ask for it and compare with those who do not
+  porque:
+    es: Los que lo piden ya son más cuidadosos.
+    en: Those who ask for it are already more careful.
+- texto:
+    es: Enviar el mensaje a la mitad de los usuarios, elegida al azar, y comparar
+    en: Send the message to half the users, chosen at random, and compare
+  correcta: true
+  porque:
+    es: Los grupos solo se diferencian en el mensaje.
+    en: The groups differ only in the message.
+- texto:
+    es: Enviarlo a los del centro y compararlo con los del puerto
+    en: Send it to those in the centre and compare with those in the harbour
+  porque:
+    es: Los barrios ya eran distintos.
+    en: The districts were already different.
+- texto:
+    es: Enviarlo a todos y comparar con lo que pasaba el año anterior
+    en: Send it to everyone and compare with what happened the year before
+  porque:
+    es: De un año a otro cambian más cosas.
+    en: Other things change from one year to the next.
+pistas:
+- es: Los dos grupos deben ser iguales en todo lo demás.
+  en: The two groups must be equal in everything else.
+explicacion:
+  es: El reparto al azar iguala los grupos ([[estudio-observacional-y-experimento|experimento]]).
+  en: Random assignment makes the groups equal ([[estudio-observacional-y-experimento|experiment]]).

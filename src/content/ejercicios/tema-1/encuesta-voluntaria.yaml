@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- muestreo-no-probabilistico
+enunciado:
+  es: En la portada de la web hay una encuesta y contesta quien quiere. ¿Qué tipo de muestra se obtiene?
+  en: There is a survey on the home page and whoever wants to answers. What kind of sample is obtained?
+opciones:
+- texto:
+    es: De voluntarios, que no es probabilística
+    en: Volunteers, which is not a probability sample
+  correcta: true
+  porque:
+    es: No se sabe quién contestará.
+    en: We do not know who will answer.
+- texto:
+    es: Estratificada, porque hay usuarios de todo tipo
+    en: Stratified, because there are all kinds of users
+  porque:
+    es: No se ha sorteado en ningún grupo.
+    en: No draw was made in any group.
+- texto:
+    es: Sistemática, porque se recogen por orden
+    en: Systematic, because they are collected in order
+  porque:
+    es: No hay salto ni punto de partida al azar.
+    en: There is no step or random starting point.
+- texto:
+    es: Aleatoria simple, porque no se elige a nadie
+    en: Simple random, because nobody is chosen
+  porque:
+    es: No elegir no es sortear.
+    en: Not choosing is not drawing at random.
+pistas:
+- es: ¿Ha intervenido el azar?
+  en: Did chance play a part?
+explicacion:
+  es: 'Cada uno decide si contesta: es un [[muestreo-no-probabilistico|muestreo no probabilístico]].'
+  en: 'Each person decides whether to answer: it is [[muestreo-no-probabilistico|non-probability sampling]].'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- sesgo
+enunciado:
+  es: ¿Qué pregunta de una encuesta está mejor redactada?
+  en: Which survey question is better worded?
+opciones:
+- texto:
+    es: ¿Le molesta que haya tantas bicicletas rotas?
+    en: Does it bother you that there are so many broken bikes?
+  porque:
+    es: Da por hecho que hay muchas.
+    en: It assumes that there are many.
+- texto:
+    es: ¿Cómo valora el estado de las bicicletas, de 1 a 5?
+    en: How do you rate the condition of the bikes, from 1 to 5?
+  correcta: true
+  porque:
+    es: No empuja a ninguna respuesta.
+    en: It does not push towards any answer.
+- texto:
+    es: ¿Son las bicicletas cómodas y baratas?
+    en: Are the bikes comfortable and cheap?
+  porque:
+    es: Pregunta dos cosas a la vez.
+    en: It asks two things at once.
+- texto:
+    es: ¿Está de acuerdo en que las bicicletas están muy bien?
+    en: Do you agree that the bikes are in very good condition?
+  porque:
+    es: Invita a decir que sí.
+    en: It invites a yes.
+pistas:
+- es: Busca la que no sugiere la respuesta.
+  en: Look for the one that does not suggest the answer.
+explicacion:
+  es: Una pregunta que sugiere la respuesta produce [[sesgo|sesgo de respuesta]].
+  en: A question that suggests the answer causes [[sesgo|response bias]].

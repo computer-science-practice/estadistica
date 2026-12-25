@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- muestreo-sistematico
+enunciado:
+  es: De 1000 facturas se quiere una muestra sistemática de 64. $\dfrac{1000}{64}$ no es entero y se toma
+    como salto el entero de abajo. Si se empieza en el 15 y se recorre toda la lista, ¿cuántas facturas
+    salen?
+  en: A systematic sample of 64 is wanted from 1000 invoices. $\dfrac{1000}{64}$ is not an integer and
+    the integer below is taken as the step. Starting at 15 and going through the whole list, how many
+    invoices are chosen?
+respuesta:
+  valor: '66'
+pistas:
+- es: El salto es 15. Cuenta cuántos múltiplos caben hasta 1000.
+  en: The step is 15. Count how many multiples fit up to 1000.
+explicacion:
+  es: 'Salen $15, 30, 45, \dots, 990$: son $\dfrac{990}{15} = 66$. Al redondear hacia abajo salen algunas
+    más ([[muestreo-sistematico|muestreo sistemático]]).'
+  en: 'We get $15, 30, 45, \dots, 990$: that is $\dfrac{990}{15} = 66$. Rounding down gives a few more
+    ([[muestreo-sistematico|systematic sampling]]).'

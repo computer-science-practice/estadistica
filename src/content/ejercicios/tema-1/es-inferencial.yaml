@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- estadistica-descriptiva-e-inferencial
+enunciado:
+  es: ¿Cuál de estas frases es de estadística inferencial?
+  en: Which of these sentences belongs to inferential statistics?
+opciones:
+- texto:
+    es: '"El viaje más largo de los 200 duró 71 minutos"'
+    en: '"The longest of the 200 trips took 71 minutes"'
+  porque:
+    es: Es un dato de la muestra.
+    en: It is a fact about the sample.
+- texto:
+    es: '"Estimamos que el 40 % de todos los viajes es en eléctrica"'
+    en: '"We estimate that 40 % of all trips are electric"'
+  correcta: true
+  porque:
+    es: Pasa de la muestra a la población.
+    en: It goes from the sample to the population.
+- texto:
+    es: '"De los 200 viajes observados, 80 fueron en eléctrica"'
+    en: '"Of the 200 trips observed, 80 were electric"'
+  porque:
+    es: Solo describe la muestra.
+    en: It only describes the sample.
+- texto:
+    es: '"Este gráfico enseña la duración de los 200 viajes"'
+    en: '"This chart shows the duration of the 200 trips"'
+  porque:
+    es: Un gráfico de los datos es descriptivo.
+    en: A chart of the data is descriptive.
+pistas:
+- es: Busca la que habla de viajes que no se han mirado.
+  en: Look for the one about trips that were not observed.
+explicacion:
+  es: La [[estadistica-descriptiva-e-inferencial|inferencia]] dice algo de toda la población.
+  en: '[[estadistica-descriptiva-e-inferencial|Inference]] says something about the whole population.'

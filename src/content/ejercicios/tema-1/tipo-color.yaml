@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-variables
+enunciado:
+  es: '¿De qué tipo es esta variable: el color de la bicicleta?'
+  en: 'What type of variable is this: the colour of the bike?'
+opciones:
+- texto:
+    es: Cualitativa nominal
+    en: Nominal qualitative
+  correcta: true
+  porque:
+    es: Nombra grupos sin un orden.
+    en: It names groups without an order.
+- texto:
+    es: Cuantitativa continua
+    en: Continuous quantitative
+  porque:
+    es: No es una medida que pueda tomar cualquier valor.
+    en: It is not a measurement that can take any value.
+- texto:
+    es: Cualitativa ordinal
+    en: Ordinal qualitative
+  porque:
+    es: No son grupos ordenados.
+    en: They are not ordered groups.
+- texto:
+    es: Cuantitativa discreta
+    en: Discrete quantitative
+  porque:
+    es: No es una cantidad que se cuente.
+    en: It is not an amount that is counted.
+pistas:
+- es: Pregúntate si es una cantidad y, si lo es, si se cuenta o se mide.
+  en: Ask yourself whether it is an amount and, if so, whether it is counted or measured.
+explicacion:
+  es: Los colores son grupos y ninguno va antes que otro ([[tipos-de-variables|tipos de variables]]).
+  en: Colours are groups and none comes before another ([[tipos-de-variables|types of variables]]).

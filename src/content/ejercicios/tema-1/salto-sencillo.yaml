@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- muestreo-sistematico
+enunciado:
+  es: Con un muestreo sistemático se quieren elegir 40 viajes de una lista de 1000. ¿Cuál es el salto?
+  en: With systematic sampling, 40 trips are to be chosen from a list of 1000. What is the step?
+respuesta:
+  valor: '25'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: $k = \dfrac{N}{n}$.
+  en: $k = \dfrac{N}{n}$.
+explicacion:
+  es: '$k = \dfrac{1000}{40} = 25$: se toma uno de cada 25 ([[muestreo-sistematico|muestreo sistemático]]).'
+  en: '$k = \dfrac{1000}{40} = 25$: one in every 25 is taken ([[muestreo-sistematico|systematic sampling]]).'

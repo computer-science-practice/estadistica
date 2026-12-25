@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- muestreo-por-conglomerados
+enunciado:
+  es: Se sortean 5 de los 40 barrios y se encuesta a todos los usuarios de esos 5. ¿Qué muestreo es?
+  en: 5 of the 40 districts are drawn and all the users in those 5 are surveyed. Which sampling is it?
+opciones:
+- texto:
+    es: Sistemático
+    en: Systematic
+  porque:
+    es: No hay una lista con un salto.
+    en: There is no list with a step.
+- texto:
+    es: Aleatorio simple
+    en: Simple random
+  porque:
+    es: Se sortean barrios, no usuarios.
+    en: Districts are drawn, not users.
+- texto:
+    es: Por conglomerados
+    en: Cluster
+  correcta: true
+  porque:
+    es: Se sortean grupos enteros.
+    en: Whole groups are drawn.
+- texto:
+    es: Estratificado
+    en: Stratified
+  porque:
+    es: Se tomarían datos de los 40 barrios.
+    en: Data would be taken from the 40 districts.
+pistas:
+- es: ¿Qué es lo que se sortea?
+  en: What is it that is drawn?
+explicacion:
+  es: Se sortean grupos y se miran enteros ([[muestreo-por-conglomerados|conglomerados]]).
+  en: Groups are drawn and observed whole ([[muestreo-por-conglomerados|clusters]]).

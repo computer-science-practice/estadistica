@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- parametro-y-estadistico
+enunciado:
+  es: La edad media de 200 usuarios elegidos al azar es 34 años. ¿Qué es ese 34?
+  en: The mean age of 200 users chosen at random is 34 years. What is that 34?
+opciones:
+- texto:
+    es: Un individuo
+    en: An individual
+  porque:
+    es: Los individuos son los usuarios.
+    en: The individuals are the users.
+- texto:
+    es: Una variable
+    en: A variable
+  porque:
+    es: La variable es la edad de cada uno.
+    en: The variable is the age of each one.
+- texto:
+    es: Un estadístico
+    en: A statistic
+  correcta: true
+  porque:
+    es: Se ha calculado con la muestra.
+    en: It was computed from the sample.
+- texto:
+    es: Un parámetro
+    en: A parameter
+  porque:
+    es: Sería la edad media de todos los usuarios.
+    en: That would be the mean age of all users.
+pistas:
+- es: ¿Se ha calculado con toda la población o con una parte?
+  en: Was it computed from the whole population or from a part?
+explicacion:
+  es: Los números de la muestra son [[parametro-y-estadistico|estadísticos]] y cambian de una muestra
+    a otra.
+  en: The numbers of a sample are [[parametro-y-estadistico|statistics]] and change from one sample to
+    another.

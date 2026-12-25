@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-variables
+enunciado:
+  es: '¿De qué tipo es esta variable: la duración de un viaje, apuntada en minutos enteros?'
+  en: 'What type of variable is this: the duration of a trip, recorded in whole minutes?'
+opciones:
+- texto:
+    es: Cualitativa ordinal
+    en: Ordinal qualitative
+  porque:
+    es: No son grupos ordenados.
+    en: They are not ordered groups.
+- texto:
+    es: Cuantitativa discreta
+    en: Discrete quantitative
+  porque:
+    es: No es una cantidad que se cuente.
+    en: It is not an amount that is counted.
+- texto:
+    es: Cuantitativa continua
+    en: Continuous quantitative
+  correcta: true
+  porque:
+    es: 'Se mide: puede tomar cualquier valor de un intervalo.'
+    en: 'It is measured: it can take any value in an interval.'
+- texto:
+    es: Cualitativa nominal
+    en: Nominal qualitative
+  porque:
+    es: No nombra grupos sin orden.
+    en: It does not name groups without an order.
+pistas:
+- es: Lo que decide es lo que se mide, no cómo se apunta.
+  en: What decides is what is measured, not how it is recorded.
+explicacion:
+  es: El tiempo es continuo aunque se redondee al apuntarlo ([[tipos-de-variables|tipos de variables]]).
+  en: Time is continuous even if it is rounded when recorded ([[tipos-de-variables|types of variables]]).

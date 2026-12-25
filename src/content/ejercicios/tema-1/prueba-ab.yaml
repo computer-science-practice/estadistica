@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estudio-observacional-y-experimento
+enunciado:
+  es: A cada visitante se le enseña al azar el botón verde o el azul y se compara cuántos se dan de alta.
+    ¿Qué es?
+  en: Each visitor is shown at random the green button or the blue one, and we compare how many sign up.
+    What is it?
+opciones:
+- texto:
+    es: Un muestreo por cuotas
+    en: Quota sampling
+  porque:
+    es: No se busca un número fijo de cada tipo.
+    en: No fixed number of each type is sought.
+- texto:
+    es: Un experimento
+    en: An experiment
+  correcta: true
+  porque:
+    es: Se decide, al azar, qué recibe cada uno.
+    en: What each one receives is decided at random.
+- texto:
+    es: Un censo
+    en: A census
+  porque:
+    es: No se observa a toda la población.
+    en: The whole population is not observed.
+- texto:
+    es: Un estudio observacional
+    en: An observational study
+  porque:
+    es: 'Se interviene: no solo se mira.'
+    en: 'There is an intervention: we do not just look.'
+pistas:
+- es: ¿Quién decide qué botón ve cada uno?
+  en: Who decides which button each one sees?
+explicacion:
+  es: 'Es una prueba A/B: un [[estudio-observacional-y-experimento|experimento]] con reparto al azar.'
+  en: 'It is an A/B test: an [[estudio-observacional-y-experimento|experiment]] with random assignment.'

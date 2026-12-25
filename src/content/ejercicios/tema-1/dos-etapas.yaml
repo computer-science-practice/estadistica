@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- muestreo-por-conglomerados
+enunciado:
+  es: Se sortean 12 estaciones de 90 y, en cada una, 5 bicicletas de las 20 que tiene. ¿Qué probabilidad
+    tiene una bicicleta concreta de salir?
+  en: 12 stations out of 90 are drawn and, in each one, 5 bikes out of its 20. What is the probability
+    that a given bike is chosen?
+respuesta:
+  valor: 1/30
+pistas:
+- es: 'Tiene que salir su estación y, después, ella: multiplica las dos fracciones.'
+  en: 'Its station has to be drawn and then the bike itself: multiply the two fractions.'
+explicacion:
+  es: $\dfrac{12}{90} \cdot \dfrac{5}{20} = \dfrac{1}{30}$ ([[muestreo-por-conglomerados|conglomerados]]
+    con una muestra dentro).
+  en: $\dfrac{12}{90} \cdot \dfrac{5}{20} = \dfrac{1}{30}$ ([[muestreo-por-conglomerados|clusters]] with
+    a sample inside).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-variables
+enunciado:
+  es: En `viajes.csv`, ¿qué columna no aporta información como variable, aunque sea un número?
+  en: In `trips.csv`, which column gives no information as a variable, even though it is a number?
+opciones:
+- texto:
+    es: La columna `valoracion`, que solo va de 1 a 5
+    en: The column `rating`, which only goes from 1 to 5
+  porque:
+    es: Es ordinal, y dice mucho.
+    en: It is ordinal, and it says a lot.
+- texto:
+    es: La columna `distancia`, que tiene decimales
+    en: The column `distance`, which has decimals
+  porque:
+    es: Es una cantidad que se mide.
+    en: It is an amount that is measured.
+- texto:
+    es: La columna `duracion`, que depende de la distancia
+    en: The column `duration`, which depends on the distance
+  porque:
+    es: Esa relación es justo lo interesante.
+    en: That relationship is precisely what is interesting.
+- texto:
+    es: La columna `viaje`, que solo numera las filas
+    en: The column `trip`, which only numbers the rows
+  correcta: true
+  porque:
+    es: Es un identificador.
+    en: It is an identifier.
+pistas:
+- es: ¿Qué número se podría cambiar por otro sin perder nada?
+  en: Which number could be changed for another without losing anything?
+explicacion:
+  es: 'Un identificador es [[tipos-de-variables|nominal]]: distingue filas y nada más.'
+  en: 'An identifier is [[tipos-de-variables|nominal]]: it tells rows apart and nothing else.'

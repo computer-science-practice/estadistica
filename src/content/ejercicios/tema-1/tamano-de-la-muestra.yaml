@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- poblacion-y-muestra
+enunciado:
+  es: De los 3500 viajes de un día se estudian 140 elegidos al azar. ¿Cuánto vale $n$?
+  en: Out of the 3500 trips of a day, 140 chosen at random are studied. What is $n$?
+respuesta:
+  valor: '140'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: $n$ es el tamaño de la muestra; $N$, el de la población.
+  en: $n$ is the size of the sample; $N$, that of the population.
+explicacion:
+  es: La muestra tiene 140 viajes; la población, $N = 3500$ ([[poblacion-y-muestra|población y muestra]]).
+  en: The sample has 140 trips; the population, $N = 3500$ ([[poblacion-y-muestra|population and sample]]).

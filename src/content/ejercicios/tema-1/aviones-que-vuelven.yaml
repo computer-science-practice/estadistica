@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sesgo
+enunciado:
+  es: En el taller se apunta dónde están dañadas las bicicletas que llegan rodando, para reforzar esas
+    partes. ¿Qué error hay?
+  en: The workshop records where the bikes that arrive on their own wheels are damaged, in order to reinforce
+    those parts. What is the mistake?
+opciones:
+- texto:
+    es: Faltan las que no pueden llegar, que tienen los daños peores
+    en: Those that cannot get there, with the worst damage, are missing
+  correcta: true
+  porque:
+    es: Solo se ven las que "sobreviven".
+    en: Only the "survivors" are seen.
+- texto:
+    es: El daño es una variable cualitativa y no se puede estudiar
+    en: Damage is a qualitative variable and cannot be studied
+  porque:
+    es: Se puede contar cuántas tienen cada daño.
+    en: We can count how many have each kind of damage.
+- texto:
+    es: Habría que apuntar solo las bicicletas eléctricas
+    en: Only electric bikes should be recorded
+  porque:
+    es: Dejaría fuera a más bicicletas.
+    en: It would leave out more bikes.
+- texto:
+    es: Las que llegan son demasiadas para apuntarlas todas
+    en: There are too many arriving to record them all
+  porque:
+    es: Si fuera un problema, bastaría una muestra.
+    en: If that were a problem, a sample would do.
+pistas:
+- es: ¿Qué bicicletas no aparecen nunca en esa lista?
+  en: Which bikes never appear on that list?
+explicacion:
+  es: 'Es un [[sesgo|sesgo de selección]]: los daños que impiden rodar no se ven, y son los que hay que
+    reforzar.'
+  en: 'It is a [[sesgo|selection bias]]: damage that stops a bike from rolling is not seen, and that is
+    what must be reinforced.'

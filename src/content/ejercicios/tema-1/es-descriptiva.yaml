@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estadistica-descriptiva-e-inferencial
+enunciado:
+  es: '"En la muestra, 45 de los 60 viajes fueron en bicicleta eléctrica". ¿Es estadística descriptiva
+    o inferencial?'
+  en: '"In the sample, 45 of the 60 trips were on an electric bike". Is it descriptive or inferential
+    statistics?'
+opciones:
+- texto:
+    es: 'Inferencial: usa una muestra de la población'
+    en: 'Inferential: it uses a sample of the population'
+  porque:
+    es: Usa una muestra, pero no pasa de ella.
+    en: It uses a sample, but it does not go beyond it.
+- texto:
+    es: 'Descriptiva: solo cuenta lo que hay en los datos'
+    en: 'Descriptive: it only tells what is in the data'
+  correcta: true
+  porque:
+    es: No dice nada de los demás viajes.
+    en: It says nothing about the other trips.
+pistas:
+- es: ¿Habla de los viajes observados o de todos?
+  en: Does it talk about the observed trips or about all of them?
+explicacion:
+  es: Resume los 60 viajes y no generaliza ([[estadistica-descriptiva-e-inferencial|descriptiva e inferencial]]).
+  en: It summarises the 60 trips and does not generalise ([[estadistica-descriptiva-e-inferencial|descriptive
+    and inferential]]).

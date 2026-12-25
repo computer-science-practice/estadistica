@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- muestreo-estratificado
+enunciado:
+  es: En una empresa hay 130 técnicos, 50 comerciales y 20 directivos. Se hace una muestra estratificada
+    proporcional de 40. ¿Cuántos técnicos más que comerciales hay en ella?
+  en: A company has 130 technicians, 50 sales staff and 20 managers. A proportional stratified sample
+    of 40 is taken. How many more technicians than sales staff are there in it?
+respuesta:
+  valor: '16'
+pistas:
+- es: Calcula cuántos tocan a cada estrato.
+  en: Work out how many go to each stratum.
+explicacion:
+  es: '$40 \cdot \dfrac{130}{200} = 26$ y $40 \cdot \dfrac{50}{200} = 10$: hay $26 - 10 = 16$ más ([[muestreo-estratificado|reparto
+    proporcional]]).'
+  en: '$40 \cdot \dfrac{130}{200} = 26$ and $40 \cdot \dfrac{50}{200} = 10$: there are $26 - 10 = 16$
+    more ([[muestreo-estratificado|proportional allocation]]).'

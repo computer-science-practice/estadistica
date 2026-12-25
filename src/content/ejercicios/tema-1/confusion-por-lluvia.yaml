@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estudio-observacional-y-experimento
+enunciado:
+  es: Los días con más paraguas perdidos en las estaciones hay menos viajes. ¿Cuál es la variable de confusión
+    más probable?
+  en: On the days with more umbrellas lost at the stations there are fewer trips. What is the most likely
+    confounding variable?
+opciones:
+- texto:
+    es: El número de viajes, que baja cuando hay paraguas
+    en: The number of trips, which falls when there are umbrellas
+  porque:
+    es: Es una de las dos variables.
+    en: It is one of the two variables.
+- texto:
+    es: El número de estaciones, que es el mismo todos los días
+    en: The number of stations, which is the same every day
+  porque:
+    es: Si no cambia, no puede explicar nada.
+    en: If it does not change, it cannot explain anything.
+- texto:
+    es: El precio de los paraguas, que no depende de los viajes
+    en: The price of umbrellas, which does not depend on the trips
+  porque:
+    es: Tendría que influir en los viajes.
+    en: It would have to influence the trips.
+- texto:
+    es: La lluvia, que hace llevar paraguas y no coger la bicicleta
+    en: Rain, which makes people carry umbrellas and not take a bike
+  correcta: true
+  porque:
+    es: Está relacionada con las dos cosas.
+    en: It is related to both things.
+pistas:
+- es: Tiene que influir en las dos variables.
+  en: It must influence both variables.
+explicacion:
+  es: Una [[estudio-observacional-y-experimento|variable de confusión]] mueve las dos cosas a la vez.
+  en: A [[estudio-observacional-y-experimento|confounding variable]] moves both things at once.
