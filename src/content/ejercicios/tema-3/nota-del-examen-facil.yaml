@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- forma-de-una-distribucion
+enunciado:
+  es: En un examen fácil casi todos sacan más de 7 y unos pocos sacan notas muy bajas. ¿Qué forma tendrá
+    el histograma?
+  en: In an easy exam almost everyone gets more than 7 and a few get very low marks. What shape will the
+    histogram have?
+opciones:
+- texto:
+    es: Asimétrica a la derecha
+    en: Skewed to the right
+  porque:
+    es: A la derecha está el montón, no la cola.
+    en: The bulk is on the right, not the tail.
+- texto:
+    es: Simétrica
+    en: Symmetric
+  porque:
+    es: Los dos lados son muy distintos.
+    en: The two sides are very different.
+- texto:
+    es: Asimétrica a la izquierda
+    en: Skewed to the left
+  correcta: true
+  porque:
+    es: La cola son las pocas notas bajas.
+    en: The tail is the few low marks.
+- texto:
+    es: Bimodal
+    en: Bimodal
+  porque:
+    es: Unos pocos no forman un segundo pico.
+    en: A few do not form a second peak.
+pistas:
+- es: ¿Hacia dónde se alarga la cola?
+  en: Which way does the tail stretch?
+explicacion:
+  es: La cola se alarga hacia las notas bajas, a la izquierda ([[forma-de-una-distribucion|asimetría]]).
+  en: The tail stretches towards the low marks, on the left ([[forma-de-una-distribucion|skewness]]).

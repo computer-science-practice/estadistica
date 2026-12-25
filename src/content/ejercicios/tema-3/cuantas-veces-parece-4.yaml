@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- grafico-enganoso
+enunciado:
+  es: Dos barras representan $30$ y $33$, pero el eje empieza en $29$. ¿Cuántas veces más alta se dibuja
+    la segunda que la primera?
+  en: Two bars represent $30$ and $33$, but the axis starts at $29$. How many times taller is the second
+    one drawn than the first?
+respuesta:
+  valor: '4'
+pistas:
+- es: Calcula lo que se ve de cada barra.
+  en: Work out what is seen of each bar.
+explicacion:
+  es: 'Se ven $33 - 29 = 4$ y $30 - 29 = 1$: el cociente es $4$, cuando el de verdad es $1{,}1$ ([[grafico-enganoso|eje
+    cortado]]).'
+  en: 'We see $33 - 29 = 4$ and $30 - 29 = 1$: the ratio is $4$, when the real one is $1{,}1$ ([[grafico-enganoso|truncated
+    axis]]).'

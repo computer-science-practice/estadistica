@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- grafico-enganoso
+enunciado:
+  es: Para enseñar que los viajes se han duplicado, se dibuja una bici **el doble de alta y el doble de
+    ancha**. ¿Cuántas veces más área ocupa?
+  en: To show that trips have doubled, a bike is drawn **twice as tall and twice as wide**. How many times
+    more area does it take up?
+respuesta:
+  valor: '4'
+pistas:
+- es: Multiplica lo que crece cada lado.
+  en: Multiply what each side grows by.
+explicacion:
+  es: '$2 \cdot 2 = 4$: parece que se han cuadruplicado ([[grafico-enganoso|gráficos que engañan]]).'
+  en: '$2 \cdot 2 = 4$: it looks as if they had quadrupled ([[grafico-enganoso|misleading charts]]).'

@@ -1,0 +1,67 @@
+tipo: test
+dificultad: baja
+conceptos:
+- forma-de-una-distribucion
+enunciado:
+  es: ¿Qué forma tienen estos datos?
+  en: What shape do these data have?
+figura:
+  datos:
+    tipo: histograma
+    descripcion:
+      es: 'Histograma. [0, 10): 30; [10, 20): 42; [20, 30): 20; [30, 40): 9; [40, 50): 4; [50, 60): 1.'
+      en: 'Histogram. [0, 10): 30; [10, 20): 42; [20, 30): 20; [30, 40): 9; [40, 50): 4; [50, 60): 1.'
+    limites:
+    - 0
+    - 10
+    - 20
+    - 30
+    - 40
+    - 50
+    - 60
+    alturas:
+    - 30
+    - 42
+    - 20
+    - 9
+    - 4
+    - 1
+    ejeX:
+      es: espera (s)
+      en: wait (s)
+    ejeY:
+      es: frecuencia
+      en: frequency
+    cifras: true
+opciones:
+- texto:
+    es: Asimétrica a la derecha
+    en: Skewed to the right
+  correcta: true
+  porque:
+    es: La cola larga está a la derecha.
+    en: The long tail is on the right.
+- texto:
+    es: Bimodal
+    en: Bimodal
+  porque:
+    es: Solo hay un pico.
+    en: There is only one peak.
+- texto:
+    es: Simétrica
+    en: Symmetric
+  porque:
+    es: Un lado baja mucho más despacio.
+    en: One side goes down much more slowly.
+- texto:
+    es: Asimétrica a la izquierda
+    en: Skewed to the left
+  porque:
+    es: Ahí está el pico, no la cola.
+    en: That is where the peak is, not the tail.
+pistas:
+- es: Busca la cola larga.
+  en: Look for the long tail.
+explicacion:
+  es: La asimetría se nombra por el lado de la cola ([[forma-de-una-distribucion|forma]]).
+  en: Skewness is named after the side of the tail ([[forma-de-una-distribucion|shape]]).

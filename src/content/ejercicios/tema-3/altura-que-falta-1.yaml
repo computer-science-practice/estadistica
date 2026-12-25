@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- histograma
+enunciado:
+  es: En un histograma de densidades con intervalos $[0, 10)$, $[10, 20)$ y $[20, 40)$, las dos primeras
+    alturas son $0{,}04$ y $0{,}035$. ¿Cuál es la tercera?
+  en: In a density histogram with intervals $[0, 10)$, $[10, 20)$ and $[20, 40)$, the first two heights
+    are $0{,}04$ and $0{,}035$. What is the third?
+respuesta:
+  valor: 1/80
+etiqueta:
+  es: $h_3 =$
+  en: $h_3 =$
+decimales: 4
+pistas:
+- es: El área total es 1.
+  en: The total area is 1.
+explicacion:
+  es: Las dos primeras áreas son $0{,}4$ y $0{,}35$. Queda $0{,}25$ para una base de $20$, así que la
+    altura es $0{,}0125$ ([[histograma]]).
+  en: The first two areas are $0{,}4$ and $0{,}35$. That leaves $0{,}25$ for a base of $20$, so the height
+    is $0{,}0125$ ([[histograma|histogram]]).

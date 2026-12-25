@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- datos-agrupados-en-intervalos
+enunciado:
+  es: ¿Cuál es la marca de clase del intervalo $[2{,}5, 3{,}5)$?
+  en: What is the class mark of the interval $[2{,}5, 3{,}5)$?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $c_i =$
+  en: $c_i =$
+decimales: 4
+pistas:
+- es: Es el punto medio.
+  en: It is the midpoint.
+explicacion:
+  es: $c_i = \dfrac{2{,}5 + 3{,}5}{2} = 3$ ([[datos-agrupados-en-intervalos|marca de clase]]).
+  en: $c_i = \dfrac{2{,}5 + 3{,}5}{2} = 3$ ([[datos-agrupados-en-intervalos|class mark]]).

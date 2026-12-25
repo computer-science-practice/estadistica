@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- frecuencia-absoluta-y-relativa
+enunciado:
+  es: En una muestra de $45$ bicicletas, la frecuencia relativa de las que tienen los frenos gastados
+    es $0{,}6$. ¿Cuántas son?
+  en: In a sample of $45$ bikes, the relative frequency of those with worn brakes is $0{,}6$. How many
+    are there?
+respuesta:
+  valor: '27'
+pistas:
+- es: Es esa parte del total.
+  en: It is that part of the total.
+explicacion:
+  es: $n_i = f_i \cdot n = 0{,}6 \cdot 45 = 27$ ([[frecuencia-absoluta-y-relativa|frecuencias]]).
+  en: $n_i = f_i \cdot n = 0{,}6 \cdot 45 = 27$ ([[frecuencia-absoluta-y-relativa|frequencies]]).

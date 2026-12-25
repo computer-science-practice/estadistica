@@ -1,0 +1,74 @@
+tipo: test
+dificultad: media
+conceptos:
+- forma-de-una-distribucion
+enunciado:
+  es: Las duraciones de los viajes de una estación salen con esta forma. ¿Qué explicación es la más razonable?
+  en: The durations of the trips from a station come out with this shape. Which explanation is the most
+    reasonable?
+figura:
+  datos:
+    tipo: histograma
+    descripcion:
+      es: 'Histograma. [0, 5): 12; [5, 10): 38; [10, 15): 17; [15, 20): 6; [20, 25): 19; [25, 30): 33;
+        [30, 35): 9.'
+      en: 'Histogram. [0, 5): 12; [5, 10): 38; [10, 15): 17; [15, 20): 6; [20, 25): 19; [25, 30): 33;
+        [30, 35): 9.'
+    limites:
+    - 0
+    - 5
+    - 10
+    - 15
+    - 20
+    - 25
+    - 30
+    - 35
+    alturas:
+    - 12
+    - 38
+    - 17
+    - 6
+    - 19
+    - 33
+    - 9
+    ejeX:
+      es: duración (min)
+      en: duration (min)
+    ejeY:
+      es: frecuencia
+      en: frequency
+    cifras: true
+opciones:
+- texto:
+    es: Hay muchos errores al apuntar
+    en: There are many recording errors
+  porque:
+    es: Los errores no suelen formar un segundo pico tan claro.
+    en: Errors do not usually form such a clear second peak.
+- texto:
+    es: Los datos son simétricos
+    en: The data are symmetric
+  porque:
+    es: Eso no explicaría los dos picos.
+    en: That would not explain the two peaks.
+- texto:
+    es: Se han mezclado dos tipos de viaje
+    en: Two types of trip have been mixed
+  correcta: true
+  porque:
+    es: Por ejemplo, los del trabajo y los de paseo.
+    en: For example, commuting and leisure trips.
+- texto:
+    es: La muestra es demasiado pequeña
+    en: The sample is too small
+  porque:
+    es: Son 134 viajes y los dos picos son muy claros.
+    en: There are 134 trips and both peaks are very clear.
+pistas:
+- es: ¿Cuántos picos hay?
+  en: How many peaks are there?
+explicacion:
+  es: Dos picos suelen indicar dos grupos distintos; conviene separarlos ([[forma-de-una-distribucion|forma
+    bimodal]]).
+  en: Two peaks usually point to two different groups; it is wise to separate them ([[forma-de-una-distribucion|bimodal
+    shape]]).

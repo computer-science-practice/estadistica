@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- datos-agrupados-en-intervalos
+enunciado:
+  es: Con los intervalos $[0, 10)$, $[10, 20)$ y $[20, 30)$, ¿en cuál entra un viaje de 20 minutos justos?
+  en: With the intervals $[0, 10)$, $[10, 20)$ and $[20, 30)$, which one contains a trip of exactly 20
+    minutes?
+opciones:
+- texto:
+    es: En $[10, 20)$
+    en: In $[10, 20)$
+  porque:
+    es: El paréntesis deja fuera el 20.
+    en: The round bracket leaves 20 out.
+- texto:
+    es: En $[20, 30)$
+    en: In $[20, 30)$
+  correcta: true
+  porque:
+    es: El corchete incluye el extremo.
+    en: The square bracket includes the end.
+- texto:
+    es: En los dos
+    en: In both
+  porque:
+    es: Cada dato va en uno solo.
+    en: Each value goes in just one.
+- texto:
+    es: En ninguno
+    en: In none
+  porque:
+    es: Los intervalos cubren hasta 30.
+    en: The intervals reach up to 30.
+pistas:
+- es: Mira qué extremo lleva corchete.
+  en: Look at which end has a square bracket.
+explicacion:
+  es: $[20, 30)$ empieza en el 20, incluido ([[datos-agrupados-en-intervalos|intervalos]]).
+  en: $[20, 30)$ starts at 20, included ([[datos-agrupados-en-intervalos|intervals]]).

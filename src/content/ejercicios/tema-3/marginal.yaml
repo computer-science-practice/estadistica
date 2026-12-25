@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-doble-entrada
+enunciado:
+  es: ¿Cuál es la frecuencia marginal del abono ocasional?
+  en: What is the marginal frequency of the casual pass?
+figura:
+  codigo:
+    es: '           anual  ocasional
+
+      hasta 30      42         38
+
+      más de 30     75         25'
+    en: '          annual  casual
+
+      up to 30      42      38
+
+      over 30       75      25'
+respuesta:
+  valor: '63'
+pistas:
+- es: Es el total de su columna.
+  en: It is the total of its column.
+explicacion:
+  es: $38 + 25 = 63$ ([[tabla-de-doble-entrada|frecuencia marginal]]).
+  en: $38 + 25 = 63$ ([[tabla-de-doble-entrada|marginal frequency]]).

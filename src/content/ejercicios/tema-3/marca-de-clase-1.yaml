@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- datos-agrupados-en-intervalos
+enunciado:
+  es: ¿Cuál es la marca de clase del intervalo $[10, 20)$?
+  en: What is the class mark of the interval $[10, 20)$?
+respuesta:
+  valor: '15'
+etiqueta:
+  es: $c_i =$
+  en: $c_i =$
+decimales: 4
+pistas:
+- es: Es el punto medio.
+  en: It is the midpoint.
+explicacion:
+  es: $c_i = \dfrac{10 + 20}{2} = 15$ ([[datos-agrupados-en-intervalos|marca de clase]]).
+  en: $c_i = \dfrac{10 + 20}{2} = 15$ ([[datos-agrupados-en-intervalos|class mark]]).

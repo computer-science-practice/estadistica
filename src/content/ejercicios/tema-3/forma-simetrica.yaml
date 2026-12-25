@@ -1,0 +1,65 @@
+tipo: test
+dificultad: baja
+conceptos:
+- forma-de-una-distribucion
+enunciado:
+  es: ¿Qué forma tienen estos datos?
+  en: What shape do these data have?
+figura:
+  datos:
+    tipo: histograma
+    descripcion:
+      es: 'Histograma. [10, 12): 6; [12, 14): 19; [14, 16): 31; [16, 18): 20; [18, 20): 6.'
+      en: 'Histogram. [10, 12): 6; [12, 14): 19; [14, 16): 31; [16, 18): 20; [18, 20): 6.'
+    limites:
+    - 10
+    - 12
+    - 14
+    - 16
+    - 18
+    - 20
+    alturas:
+    - 6
+    - 19
+    - 31
+    - 20
+    - 6
+    ejeX:
+      es: peso (kg)
+      en: weight (kg)
+    ejeY:
+      es: frecuencia
+      en: frequency
+    cifras: true
+opciones:
+- texto:
+    es: Aproximadamente simétrica
+    en: Approximately symmetric
+  correcta: true
+  porque:
+    es: Los dos lados son parecidos.
+    en: Both sides are similar.
+- texto:
+    es: Asimétrica a la izquierda
+    en: Skewed to the left
+  porque:
+    es: No hay una cola más larga.
+    en: Neither tail is longer.
+- texto:
+    es: Bimodal
+    en: Bimodal
+  porque:
+    es: Solo hay un pico, en el centro.
+    en: There is only one peak, in the centre.
+- texto:
+    es: Asimétrica a la derecha
+    en: Skewed to the right
+  porque:
+    es: No hay una cola más larga.
+    en: Neither tail is longer.
+pistas:
+- es: Imagina que doblas el dibujo por el centro.
+  en: Imagine folding the drawing in half.
+explicacion:
+  es: A los dos lados del centro las alturas casi coinciden ([[forma-de-una-distribucion|forma]]).
+  en: On both sides of the centre the heights nearly match ([[forma-de-una-distribucion|shape]]).

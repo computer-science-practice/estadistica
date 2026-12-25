@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- frecuencias-acumuladas
+enunciado:
+  es: ¿Qué parte de los días hubo $3$ averías o menos?
+  en: On what part of the days were there $3$ faults or fewer?
+figura:
+  codigo:
+    es: 'averías  1  2   3   4  5
+
+      días     3  9  15  18  5'
+    en: 'faults  1  2   3   4  5
+
+      days    3  9  15  18  5'
+respuesta:
+  valor: 27/50
+etiqueta:
+  es: $F_i =$
+  en: $F_i =$
+decimales: 4
+pistas:
+- es: Acumula hasta ese valor y divide entre el total.
+  en: Accumulate up to that value and divide by the total.
+explicacion:
+  es: $F_i = \dfrac{3 + 9 + 15}{50} = \dfrac{27}{50} \approx 0{,}54$ ([[frecuencias-acumuladas|relativa
+    acumulada]]).
+  en: $F_i = \dfrac{3 + 9 + 15}{50} = \dfrac{27}{50} \approx 0{,}54$ ([[frecuencias-acumuladas|cumulative
+    relative]]).

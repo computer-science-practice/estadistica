@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- histograma
+enunciado:
+  es: En un histograma de densidades con intervalos $[20, 30)$, $[30, 50)$ y $[50, 60)$, las dos primeras
+    alturas son $0{,}02$ y $0{,}03$. ¿Cuál es la tercera?
+  en: In a density histogram with intervals $[20, 30)$, $[30, 50)$ and $[50, 60)$, the first two heights
+    are $0{,}02$ and $0{,}03$. What is the third?
+respuesta:
+  valor: 1/50
+etiqueta:
+  es: $h_3 =$
+  en: $h_3 =$
+decimales: 4
+pistas:
+- es: El área total es 1.
+  en: The total area is 1.
+explicacion:
+  es: Las dos primeras áreas son $0{,}2$ y $0{,}6$. Queda $0{,}2$ para una base de $10$, así que la altura
+    es $0{,}02$ ([[histograma]]).
+  en: The first two areas are $0{,}2$ and $0{,}6$. That leaves $0{,}2$ for a base of $10$, so the height
+    is $0{,}02$ ([[histograma|histogram]]).

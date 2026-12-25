@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tabla-de-doble-entrada
+enunciado:
+  es: Según esta salida, ¿qué afirmación es correcta?
+  en: According to this output, which statement is correct?
+figura:
+  codigo:
+    es: "> round(prop.table(table(viajes$abono, viajes$jornada), 2), 3)\n            festivo laborable\n\
+      \  anual       0.342     0.756\n  ocasional   0.658     0.244"
+    en: "> round(prop.table(table(trips$pass, trips$daytype), 2), 3)\n         holiday weekday\n  annual\
+      \   0.342   0.756\n  casual   0.658   0.244"
+opciones:
+- texto:
+    es: Casi dos de cada tres viajes ocasionales son en festivo
+    en: Almost two out of three casual trips are on holidays
+  porque:
+    es: Eso saldría de las filas, con un 1.
+    en: That would come from the rows, with a 1.
+- texto:
+    es: Hay más viajes en festivo que en laborable
+    en: There are more holiday trips than weekday trips
+  porque:
+    es: La tabla no dice cuántos viajes tiene cada columna.
+    en: The table does not say how many trips each column has.
+- texto:
+    es: El 65,8 % de todos los viajes es ocasional y en festivo
+    en: 65,8 % of all the trips are casual and on holidays
+  porque:
+    es: La tabla entera no suma 1.
+    en: The whole table does not add up to 1.
+- texto:
+    es: Casi dos de cada tres viajes en festivo son ocasionales
+    en: Almost two out of three holiday trips are casual
+  correcta: true
+  porque:
+    es: 'Cada columna suma 1: se mira dentro de los festivos.'
+    en: 'Each column adds up to 1: we look inside the holidays.'
+pistas:
+- es: El 2 hace que sumen 1 las columnas.
+  en: The 2 makes the columns add up to 1.
+explicacion:
+  es: '$\dfrac{50}{76} \approx 0{,}658$: la parte de ocasionales entre los festivos ([[tabla-de-doble-entrada|porcentaje
+    por columnas]]).'
+  en: '$\dfrac{50}{76} \approx 0{,}658$: the part of casual ones among the holiday trips ([[tabla-de-doble-entrada|column
+    percentage]]).'

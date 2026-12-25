@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- tabla-de-doble-entrada
+enunciado:
+  es: De $150$ usuarios, el $80$ % tiene abono anual y, **de esos**, el $15$ % usa la bici a diario. ¿Cuántos
+    usuarios tienen abono anual y la usan a diario?
+  en: Of $150$ users, $80$ % have an annual pass and, **of those**, $15$ % ride every day. How many users
+    have an annual pass and ride every day?
+respuesta:
+  valor: '18'
+pistas:
+- es: Calcula primero cuántos tienen abono anual.
+  en: First work out how many have an annual pass.
+explicacion:
+  es: $150 \cdot 0{,}8 = 120$ anuales, y de ellos $120 \cdot 0{,}15 = 18$ ([[tabla-de-doble-entrada|porcentaje
+    por filas]]).
+  en: $150 \cdot 0{,}8 = 120$ annual ones, and of them $120 \cdot 0{,}15 = 18$ ([[tabla-de-doble-entrada|row
+    percentage]]).

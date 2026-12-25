@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- grafico-enganoso
+enunciado:
+  es: Dos barras representan $52$ y $56$, pero el eje empieza en $50$. ¿Cuántas veces más alta se dibuja
+    la segunda que la primera?
+  en: Two bars represent $52$ and $56$, but the axis starts at $50$. How many times taller is the second
+    one drawn than the first?
+respuesta:
+  valor: '3'
+pistas:
+- es: Calcula lo que se ve de cada barra.
+  en: Work out what is seen of each bar.
+explicacion:
+  es: 'Se ven $56 - 50 = 6$ y $52 - 50 = 2$: el cociente es $3$, cuando el de verdad es $1{,}0769$ ([[grafico-enganoso|eje
+    cortado]]).'
+  en: 'We see $56 - 50 = 6$ and $52 - 50 = 2$: the ratio is $3$, when the real one is $1{,}0769$ ([[grafico-enganoso|truncated
+    axis]]).'

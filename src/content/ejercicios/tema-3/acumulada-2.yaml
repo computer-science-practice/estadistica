@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- frecuencias-acumuladas
+enunciado:
+  es: La tabla da cuántos días hubo 1, 2, 3… averías. ¿Cuál es la frecuencia acumulada del valor $4$?
+  en: The table gives how many days there were 1, 2, 3… faults. What is the cumulative frequency of the
+    value $4$?
+figura:
+  codigo:
+    es: 'averías  1  2   3  4  5
+
+      días     2  6  11  8  3'
+    en: 'faults  1  2   3  4  5
+
+      days    2  6  11  8  3'
+respuesta:
+  valor: '27'
+etiqueta:
+  es: $N_i =$
+  en: $N_i =$
+pistas:
+- es: Suma las frecuencias hasta ese valor, incluido.
+  en: Add the frequencies up to that value, included.
+explicacion:
+  es: $2 + 6 + 11 + 8 = 27$ días con $4$ averías o menos ([[frecuencias-acumuladas|frecuencia acumulada]]).
+  en: $2 + 6 + 11 + 8 = 27$ days with $4$ faults or fewer ([[frecuencias-acumuladas|cumulative frequency]]).

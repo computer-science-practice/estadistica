@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- frecuencia-absoluta-y-relativa
+enunciado:
+  es: De $90$ viajes, $63$ acabaron en el Puerto. ¿Cuál es la frecuencia relativa de ese destino?
+  en: Of $90$ trips, $63$ ended in the Harbour. What is the relative frequency of that destination?
+respuesta:
+  valor: 7/10
+etiqueta:
+  es: $f_i =$
+  en: $f_i =$
+decimales: 4
+pistas:
+- es: Divide la absoluta entre el total.
+  en: Divide the absolute frequency by the total.
+explicacion:
+  es: $f_i = \dfrac{63}{90} = 0{,}7$ ([[frecuencia-absoluta-y-relativa|frecuencia relativa]]).
+  en: $f_i = \dfrac{63}{90} = 0{,}7$ ([[frecuencia-absoluta-y-relativa|relative frequency]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- histograma
+enunciado:
+  es: Un histograma de densidades tiene cinco intervalos de amplitud 4. ¿Cuánto suman sus cinco **alturas**?
+  en: A density histogram has five intervals of width 4. What do its five **heights** add up to?
+respuesta:
+  valor: 0,25
+decimales: 4
+pistas:
+- es: Las áreas suman 1 y todas las bases miden lo mismo.
+  en: The areas add up to 1 and all the bases measure the same.
+explicacion:
+  es: 'Si $s$ es la suma de las alturas, el área total es $4s$, que vale 1: $s = \dfrac{1}{4} = 0{,}25$
+    ([[histograma|densidad]]).'
+  en: 'If $s$ is the sum of the heights, the total area is $4s$, which is 1: $s = \dfrac{1}{4} = 0{,}25$
+    ([[histograma|density]]).'

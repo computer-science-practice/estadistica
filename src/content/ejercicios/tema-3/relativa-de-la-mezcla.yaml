@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- frecuencia-absoluta-y-relativa
+enunciado:
+  es: En una estación, 30 de 50 usuarios están contentos; en otra, 45 de 150. ¿Cuál es la frecuencia relativa
+    de los contentos entre las dos juntas?
+  en: At one station, 30 of 50 users are happy; at another, 45 of 150. What is the relative frequency
+    of happy users in the two together?
+respuesta:
+  valor: 0,375
+decimales: 4
+pistas:
+- es: 'No hagas la media de las dos proporciones: junta los recuentos.'
+  en: 'Do not average the two proportions: add the counts.'
+explicacion:
+  es: $\dfrac{30 + 45}{50 + 150} = \dfrac{75}{200} = 0{,}375$. La media de $0{,}6$ y $0{,}3$ daría $0{,}45$,
+    que trata igual a los dos grupos ([[frecuencia-absoluta-y-relativa|frecuencias]]).
+  en: $\dfrac{30 + 45}{50 + 150} = \dfrac{75}{200} = 0{,}375$. Averaging $0{,}6$ and $0{,}3$ would give
+    $0{,}45$, which treats both groups equally ([[frecuencia-absoluta-y-relativa|frequencies]]).

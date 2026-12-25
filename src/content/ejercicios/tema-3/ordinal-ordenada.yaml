@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- diagrama-de-barras
+enunciado:
+  es: ¿En qué orden se dibujan las barras de la valoración (mala, regular, buena, excelente)?
+  en: In what order are the bars of the rating (poor, fair, good, excellent) drawn?
+opciones:
+- texto:
+    es: Da igual el orden
+    en: The order does not matter
+  porque:
+    es: Se perdería el paso de malo a bueno.
+    en: The step from poor to excellent would be lost.
+- texto:
+    es: De la más alta a la más baja
+    en: From tallest to shortest
+  porque:
+    es: Eso conviene con variables nominales.
+    en: That suits nominal variables.
+- texto:
+    es: En orden alfabético
+    en: In alphabetical order
+  porque:
+    es: No ayuda a leer nada.
+    en: It does not help to read anything.
+- texto:
+    es: En el orden de la escala
+    en: In the order of the scale
+  correcta: true
+  porque:
+    es: La variable es ordinal.
+    en: The variable is ordinal.
+pistas:
+- es: ¿Los grupos tienen un orden propio?
+  en: Do the groups have an order of their own?
+explicacion:
+  es: Si la variable es ordinal, se respeta su orden ([[diagrama-de-barras|barras]]).
+  en: If the variable is ordinal, its order is kept ([[diagrama-de-barras|bars]]).

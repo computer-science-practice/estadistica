@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- grafico-enganoso
+enunciado:
+  es: Dos barras representan $200$ y $210$, pero el eje empieza en $195$. ¿Cuántas veces más alta se dibuja
+    la segunda que la primera?
+  en: Two bars represent $200$ and $210$, but the axis starts at $195$. How many times taller is the second
+    one drawn than the first?
+respuesta:
+  valor: '3'
+pistas:
+- es: Calcula lo que se ve de cada barra.
+  en: Work out what is seen of each bar.
+explicacion:
+  es: 'Se ven $210 - 195 = 15$ y $200 - 195 = 5$: el cociente es $3$, cuando el de verdad es $1{,}05$
+    ([[grafico-enganoso|eje cortado]]).'
+  en: 'We see $210 - 195 = 15$ and $200 - 195 = 5$: the ratio is $3$, when the real one is $1{,}05$ ([[grafico-enganoso|truncated
+    axis]]).'

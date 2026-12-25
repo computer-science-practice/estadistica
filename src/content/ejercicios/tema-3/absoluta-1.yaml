@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- frecuencia-absoluta-y-relativa
+enunciado:
+  es: 'En unos días se apuntaron estas averías de una estación: $2;\ 1;\ 3;\ 2;\ 2;\ 0;\ 1;\ 2;\ 4;\ 3$.
+    ¿Cuál es la frecuencia absoluta del valor $2$?'
+  en: 'On some days, these faults were recorded at a station: $2;\ 1;\ 3;\ 2;\ 2;\ 0;\ 1;\ 2;\ 4;\ 3$.
+    What is the absolute frequency of the value $2$?'
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $n_i =$
+  en: $n_i =$
+pistas:
+- es: Cuenta cuántas veces aparece.
+  en: Count how many times it appears.
+explicacion:
+  es: El $2$ aparece $4$ veces entre los $10$ datos ([[frecuencia-absoluta-y-relativa|frecuencia absoluta]]).
+  en: $2$ appears $4$ times among the $10$ values ([[frecuencia-absoluta-y-relativa|absolute frequency]]).

@@ -1,0 +1,39 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- histograma
+enunciado:
+  es: ¿Cuántas bicicletas hay en la muestra?
+  en: How many bikes are there in the sample?
+figura:
+  datos:
+    tipo: histograma
+    descripcion:
+      es: 'Histograma. [15, 17): 8; [17, 19): 22; [19, 21): 15; [21, 23): 5.'
+      en: 'Histogram. [15, 17): 8; [17, 19): 22; [19, 21): 15; [21, 23): 5.'
+    limites:
+    - 15
+    - 17
+    - 19
+    - 21
+    - 23
+    alturas:
+    - 8
+    - 22
+    - 15
+    - 5
+    ejeX:
+      es: peso (kg)
+      en: weight (kg)
+    ejeY:
+      es: frecuencia
+      en: frequency
+    cifras: true
+respuesta:
+  valor: '50'
+pistas:
+- es: Cada altura es una frecuencia absoluta.
+  en: Each height is an absolute frequency.
+explicacion:
+  es: $8 + 22 + 15 + 5 = 50$ ([[histograma]]).
+  en: $8 + 22 + 15 + 5 = 50$ ([[histograma|histogram]]).

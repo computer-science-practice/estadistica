@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- frecuencias-acumuladas
+enunciado:
+  es: Con estas frecuencias acumuladas, ¿cuántos usuarios hicieron **más de** $3$ viajes?
+  en: With these cumulative frequencies, how many users made **more than** $3$ trips?
+figura:
+  codigo:
+    es: 'viajes  1   2   3   4   5
+
+      Ni      8  21  45  58  60'
+    en: 'trips  1   2   3   4   5
+
+      Ni     8  21  45  58  60'
+respuesta:
+  valor: '15'
+pistas:
+- es: La última acumulada es el total.
+  en: The last cumulative frequency is the total.
+explicacion:
+  es: 'Hay $60$ usuarios y $45$ hicieron $3$ o menos: $60 - 45 = 15$ ([[frecuencias-acumuladas|acumuladas]]).'
+  en: 'There are $60$ users and $45$ made $3$ or fewer: $60 - 45 = 15$ ([[frecuencias-acumuladas|cumulative]]).'

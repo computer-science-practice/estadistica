@@ -1,0 +1,37 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- histograma
+enunciado:
+  es: El histograma está hecho con densidades y resume $75$ datos. ¿Cuántos hay en $[15, 25)$?
+  en: The histogram is made with densities and summarises $75$ values. How many are there in $[15, 25)$?
+figura:
+  datos:
+    tipo: histograma
+    descripcion:
+      es: 'Histograma. [10, 15): 0,08; [15, 25): 0,04; [25, 50): 0,008.'
+      en: 'Histogram. [10, 15): 0,08; [15, 25): 0,04; [25, 50): 0,008.'
+    limites:
+    - 10
+    - 15
+    - 25
+    - 50
+    alturas:
+    - 0.08
+    - 0.04
+    - 0.008
+    ejeX:
+      es: duración (min)
+      en: duration (min)
+    ejeY:
+      es: densidad
+      en: density
+    cifras: true
+respuesta:
+  valor: '30'
+pistas:
+- es: 'La frecuencia relativa es el área: base por altura.'
+  en: 'The relative frequency is the area: base times height.'
+explicacion:
+  es: El área es $0{,}04 \cdot 10 = 0{,}4$, y $0{,}4 \cdot 75 = 30$ ([[histograma|densidad]]).
+  en: The area is $0{,}04 \cdot 10 = 0{,}4$, and $0{,}4 \cdot 75 = 30$ ([[histograma|density]]).

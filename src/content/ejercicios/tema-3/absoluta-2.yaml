@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- frecuencia-absoluta-y-relativa
+enunciado:
+  es: 'En unos días se apuntaron estas averías de una estación: $5;\ 4;\ 5;\ 3;\ 5;\ 4;\ 1;\ 2;\ 5;\ 4;\
+    3;\ 5$. ¿Cuál es la frecuencia absoluta del valor $5$?'
+  en: 'On some days, these faults were recorded at a station: $5;\ 4;\ 5;\ 3;\ 5;\ 4;\ 1;\ 2;\ 5;\ 4;\
+    3;\ 5$. What is the absolute frequency of the value $5$?'
+respuesta:
+  valor: '5'
+etiqueta:
+  es: $n_i =$
+  en: $n_i =$
+pistas:
+- es: Cuenta cuántas veces aparece.
+  en: Count how many times it appears.
+explicacion:
+  es: El $5$ aparece $5$ veces entre los $12$ datos ([[frecuencia-absoluta-y-relativa|frecuencia absoluta]]).
+  en: $5$ appears $5$ times among the $12$ values ([[frecuencia-absoluta-y-relativa|absolute frequency]]).

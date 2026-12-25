@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- grafico-enganoso
+enunciado:
+  es: ¿En cuál de estos casos puede ser razonable que el eje vertical **no** empiece en 0?
+  en: In which of these cases may it be reasonable for the vertical axis **not** to start at 0?
+opciones:
+- texto:
+    es: Una línea con la temperatura de cada hora
+    en: A line with the temperature at each hour
+  correcta: true
+  porque:
+    es: Se mira cómo sube y baja, no la altura.
+    en: We look at how it rises and falls, not at the height.
+- texto:
+    es: Unas barras con los viajes de cada barrio
+    en: Bars with the trips of each district
+  porque:
+    es: La longitud de la barra es el dato.
+    en: The length of the bar is the datum.
+- texto:
+    es: Unas barras agrupadas con porcentajes
+    en: Grouped bars with percentages
+  porque:
+    es: También se comparan longitudes.
+    en: Lengths are compared here too.
+- texto:
+    es: Un histograma de las distancias
+    en: A histogram of the distances
+  porque:
+    es: Cuenta el área, que cambiaría.
+    en: The area counts, and it would change.
+pistas:
+- es: ¿En cuál se compara una longitud o un área?
+  en: In which one do we compare a length or an area?
+explicacion:
+  es: En una línea importa la pendiente; en barras e histogramas, la longitud o el área ([[grafico-enganoso|gráficos
+    que engañan]]).
+  en: In a line what matters is the slope; in bars and histograms, the length or the area ([[grafico-enganoso|misleading
+    charts]]).

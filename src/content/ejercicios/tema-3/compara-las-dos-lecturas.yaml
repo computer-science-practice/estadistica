@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tabla-de-doble-entrada
+enunciado:
+  es: De 60 viajes de noche, 12 acabaron en multa; de 400 de día, 40. ¿Qué afirmación es correcta?
+  en: Of 60 night trips, 12 ended in a fine; of 400 day trips, 40. Which statement is correct?
+opciones:
+- texto:
+    es: 'No se puede comparar: los grupos son distintos'
+    en: 'We cannot compare: the groups are different'
+  porque:
+    es: Para eso sirven los porcentajes.
+    en: That is what percentages are for.
+- texto:
+    es: 'La multa es más frecuente de noche: 20 % frente a 10 %'
+    en: 'Fines are more frequent at night: 20 % against 10 %'
+  correcta: true
+  porque:
+    es: Cada recuento se divide entre su grupo.
+    en: Each count is divided by its group.
+- texto:
+    es: La mayoría de las multas se pone de noche
+    en: Most fines are given at night
+  porque:
+    es: De las 52 multas, 40 son de día.
+    en: Of the 52 fines, 40 are by day.
+- texto:
+    es: 'La multa es más frecuente de día: 40 frente a 12'
+    en: 'Fines are more frequent by day: 40 against 12'
+  porque:
+    es: Hay muchos más viajes de día.
+    en: There are many more day trips.
+pistas:
+- es: Calcula la parte de multas en cada grupo.
+  en: Work out the part of fines in each group.
+explicacion:
+  es: $\dfrac{12}{60} = 0{,}2$ y $\dfrac{40}{400} = 0{,}1$ ([[tabla-de-doble-entrada|porcentaje por filas]]).
+  en: $\dfrac{12}{60} = 0{,}2$ and $\dfrac{40}{400} = 0{,}1$ ([[tabla-de-doble-entrada|row percentage]]).

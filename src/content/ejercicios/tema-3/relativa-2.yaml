@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- frecuencia-absoluta-y-relativa
+enunciado:
+  es: De $120$ viajes, $18$ acabaron en el Puerto. ¿Cuál es la frecuencia relativa de ese destino?
+  en: Of $120$ trips, $18$ ended in the Harbour. What is the relative frequency of that destination?
+respuesta:
+  valor: 3/20
+etiqueta:
+  es: $f_i =$
+  en: $f_i =$
+decimales: 4
+pistas:
+- es: Divide la absoluta entre el total.
+  en: Divide the absolute frequency by the total.
+explicacion:
+  es: $f_i = \dfrac{18}{120} = 0{,}15$ ([[frecuencia-absoluta-y-relativa|frecuencia relativa]]).
+  en: $f_i = \dfrac{18}{120} = 0{,}15$ ([[frecuencia-absoluta-y-relativa|relative frequency]]).

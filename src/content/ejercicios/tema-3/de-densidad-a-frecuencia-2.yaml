@@ -1,0 +1,39 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- histograma
+enunciado:
+  es: El histograma está hecho con densidades y resume $160$ datos. ¿Cuántos hay en $[25, 45)$?
+  en: The histogram is made with densities and summarises $160$ values. How many are there in $[25, 45)$?
+figura:
+  datos:
+    tipo: histograma
+    descripcion:
+      es: 'Histograma. [0, 5): 0,06; [5, 15): 0,04; [15, 25): 0,02; [25, 45): 0,005.'
+      en: 'Histogram. [0, 5): 0,06; [5, 15): 0,04; [15, 25): 0,02; [25, 45): 0,005.'
+    limites:
+    - 0
+    - 5
+    - 15
+    - 25
+    - 45
+    alturas:
+    - 0.06
+    - 0.04
+    - 0.02
+    - 0.005
+    ejeX:
+      es: duración (min)
+      en: duration (min)
+    ejeY:
+      es: densidad
+      en: density
+    cifras: true
+respuesta:
+  valor: '16'
+pistas:
+- es: 'La frecuencia relativa es el área: base por altura.'
+  en: 'The relative frequency is the area: base times height.'
+explicacion:
+  es: El área es $0{,}005 \cdot 20 = 0{,}1$, y $0{,}1 \cdot 160 = 16$ ([[histograma|densidad]]).
+  en: The area is $0{,}005 \cdot 20 = 0{,}1$, and $0{,}1 \cdot 160 = 16$ ([[histograma|density]]).

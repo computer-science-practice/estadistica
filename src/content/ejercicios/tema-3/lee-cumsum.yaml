@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- frecuencias-acumuladas
+enunciado:
+  es: ¿Cuántos viajes de la muestra se valoraron con un 3 o menos?
+  en: How many trips in the sample were rated 3 or less?
+figura:
+  codigo:
+    es: "> cumsum(table(viajes$valoracion))\n  1   2   3   4   5\n  1  15  73 173 240"
+    en: "> cumsum(table(trips$rating))\n  1   2   3   4   5\n  1  15  73 173 240"
+respuesta:
+  valor: '73'
+pistas:
+- es: La salida ya está acumulada.
+  en: The output is already accumulated.
+explicacion:
+  es: 'Debajo del 3 pone 73: los que valen 1, 2 o 3 ([[frecuencias-acumuladas|cumsum]]).'
+  en: 'Below the 3 it says 73: those rated 1, 2 or 3 ([[frecuencias-acumuladas|cumsum]]).'

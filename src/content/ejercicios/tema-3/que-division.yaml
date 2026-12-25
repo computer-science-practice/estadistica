@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tabla-de-doble-entrada
+enunciado:
+  es: Una tabla cruza el barrio (filas) y si la bici es eléctrica (columnas). Se quiere saber **en qué
+    barrio** se usan más las eléctricas, en proporción. ¿Entre qué se divide?
+  en: A table crosses the district (rows) and whether the bike is electric (columns). We want to know
+    **in which district** electric bikes are used more, in proportion. What do we divide by?
+opciones:
+- texto:
+    es: Entre el total de cada fila
+    en: By the total of each row
+  correcta: true
+  porque:
+    es: Da la parte de eléctricas en cada barrio.
+    en: It gives the part of electric bikes in each district.
+- texto:
+    es: 'No se divide: basta el recuento'
+    en: 'We do not divide: the count is enough'
+  porque:
+    es: Un barrio grande tendría siempre más.
+    en: A large district would always have more.
+- texto:
+    es: Entre el total general
+    en: By the grand total
+  porque:
+    es: También depende del tamaño del barrio.
+    en: It also depends on the size of the district.
+- texto:
+    es: Entre el total de cada columna
+    en: By the total of each column
+  porque:
+    es: Mezclaría el uso con el tamaño del barrio.
+    en: It would mix the use with the size of the district.
+pistas:
+- es: Se comparan barrios, y cada barrio es una fila.
+  en: We compare districts, and each district is a row.
+explicacion:
+  es: Para comparar filas, cada una se divide entre su total ([[tabla-de-doble-entrada|doble entrada]]).
+  en: To compare rows, each one is divided by its total ([[tabla-de-doble-entrada|two-way table]]).

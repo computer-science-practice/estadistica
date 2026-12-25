@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- forma-de-una-distribucion
+enunciado:
+  es: Con 3 intervalos unos datos parecen simétricos; con 12 aparecen dos picos claros. Hay 900 datos.
+    ¿Qué es lo más razonable?
+  en: With 3 intervals some data look symmetric; with 12, two clear peaks appear. There are 900 values.
+    What is the most reasonable conclusion?
+opciones:
+- texto:
+    es: Hay que promediar los dos histogramas
+    en: The two histograms must be averaged
+  porque:
+    es: 'Eso no se hace: se elige un número razonable.'
+    en: 'That is not done: a reasonable number is chosen.'
+- texto:
+    es: La forma cambia cada vez que se mira
+    en: The shape changes every time you look
+  porque:
+    es: Los datos son los mismos; cambia el detalle.
+    en: The data are the same; the detail changes.
+- texto:
+    es: Son bimodales, y con 3 intervalos no se veía
+    en: They are bimodal, and 3 intervals did not show it
+  correcta: true
+  porque:
+    es: Con 900 datos, 12 intervalos no son demasiados.
+    en: With 900 values, 12 intervals are not too many.
+- texto:
+    es: Son simétricos, y con 12 hay demasiados saltos
+    en: They are symmetric, and 12 gives too many jumps
+  porque:
+    es: 'Tocan unos 75 datos por intervalo: no son saltos del azar.'
+    en: 'There are some 75 values per interval: these are not chance jumps.'
+pistas:
+- es: ¿Cuántos datos tocan, de media, en cada intervalo?
+  en: How many values are there per interval, on average?
+explicacion:
+  es: Pocos intervalos esconden la [[forma-de-una-distribucion|forma]]; hay que probar varios.
+  en: Few intervals hide the [[forma-de-una-distribucion|shape]]; try several.

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- tabla-de-doble-entrada
+enunciado:
+  es: '`table(viajes$abono, viajes$electrica)` tiene los abonos en las filas. ¿Qué instrucción da, **para
+    cada abono**, la proporción de viajes en eléctrica?'
+  en: '`table(trips$pass, trips$electric)` has the passes in the rows. Which instruction gives, **for
+    each pass**, the proportion of electric trips?'
+opciones:
+- texto:
+    es: '`prop.table(table(viajes$abono, viajes$electrica), 2)`'
+    en: '`prop.table(table(trips$pass, trips$electric), 2)`'
+  porque:
+    es: El 2 divide entre los totales de las columnas.
+    en: The 2 divides by the column totals.
+- texto:
+    es: '`table(viajes$abono, viajes$electrica) / 2`'
+    en: '`table(trips$pass, trips$electric) / 2`'
+  porque:
+    es: Solo parte los recuentos por la mitad.
+    en: It just halves the counts.
+- texto:
+    es: '`prop.table(table(viajes$abono, viajes$electrica), 1)`'
+    en: '`prop.table(table(trips$pass, trips$electric), 1)`'
+  correcta: true
+  porque:
+    es: El 1 pide que sume 1 cada fila.
+    en: The 1 asks for each row to add up to 1.
+- texto:
+    es: '`prop.table(table(viajes$abono, viajes$electrica))`'
+    en: '`prop.table(table(trips$pass, trips$electric))`'
+  porque:
+    es: Divide entre todos los viajes.
+    en: It divides by all the trips.
+pistas:
+- es: Cada fila es un abono y tiene que sumar 1.
+  en: Each row is a pass and must add up to 1.
+explicacion:
+  es: 'El segundo argumento dice qué suma 1: las filas (1) o las columnas (2) ([[tabla-de-doble-entrada|doble
+    entrada]]).'
+  en: 'The second argument says what adds up to 1: the rows (1) or the columns (2) ([[tabla-de-doble-entrada|two-way
+    table]]).'

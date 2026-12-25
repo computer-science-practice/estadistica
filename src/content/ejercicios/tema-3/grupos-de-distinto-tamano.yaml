@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- grafico-enganoso
+enunciado:
+  es: 'Un cartel dice: "Los socios anuales tienen más accidentes: 60, frente a 45 de los ocasionales".
+    Los anuales hacen cinco veces más viajes. ¿Qué falla?'
+  en: 'A poster says: "Annual members have more accidents: 60, against 45 for casual users". Annual members
+    make five times as many trips. What is wrong?'
+opciones:
+- texto:
+    es: 'Nada: 60 es más que 45'
+    en: 'Nothing: 60 is more than 45'
+  porque:
+    es: Por viaje, los anuales tienen muchos menos.
+    en: Per trip, annual members have far fewer.
+- texto:
+    es: Debería usar un histograma
+    en: It should use a histogram
+  porque:
+    es: El problema no es el dibujo.
+    en: The drawing is not the problem.
+- texto:
+    es: Los números 60 y 45 son mentira
+    en: The numbers 60 and 45 are false
+  porque:
+    es: Pueden ser verdad y aun así engañar.
+    en: They may be true and still mislead.
+- texto:
+    es: Compara recuentos, no proporciones
+    en: It compares counts, not proportions
+  correcta: true
+  porque:
+    es: Hay que dividir entre los viajes de cada uno.
+    en: Each one must be divided by its number of trips.
+pistas:
+- es: ¿Cuántos accidentes hay por cada mil viajes?
+  en: How many accidents are there per thousand trips?
+explicacion:
+  es: Con grupos de distinto tamaño se comparan proporciones ([[grafico-enganoso|gráficos que engañan]]).
+  en: With groups of different sizes we compare proportions ([[grafico-enganoso|misleading charts]]).

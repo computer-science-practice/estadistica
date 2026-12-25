@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grafico-enganoso
+enunciado:
+  es: ¿Qué efecto tiene en un diagrama de barras que el eje no empiece en 0?
+  en: What effect does it have on a bar chart if the axis does not start at 0?
+opciones:
+- texto:
+    es: Esconde las diferencias
+    en: It hides the differences
+  porque:
+    es: Hace lo contrario.
+    en: It does the opposite.
+- texto:
+    es: Cambia los datos
+    en: It changes the data
+  porque:
+    es: Los números siguen siendo los mismos.
+    en: The numbers are still the same.
+- texto:
+    es: Exagera las diferencias
+    en: It exaggerates the differences
+  correcta: true
+  porque:
+    es: Se compara solo la punta de las barras.
+    en: Only the tips of the bars are compared.
+- texto:
+    es: Ninguno, si se escriben las cifras
+    en: None, if the figures are written
+  porque:
+    es: La impresión falsa sigue ahí.
+    en: The false impression is still there.
+pistas:
+- es: Piensa en 200 y 210 con el eje desde 195.
+  en: Think of 200 and 210 with the axis starting at 195.
+explicacion:
+  es: La vista compara longitudes, y con el eje cortado ya no son proporcionales a los datos ([[grafico-enganoso|gráficos
+    que engañan]]).
+  en: The eye compares lengths, and with a cut axis they are no longer proportional to the data ([[grafico-enganoso|misleading
+    charts]]).

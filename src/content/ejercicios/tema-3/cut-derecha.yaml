@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- datos-agrupados-en-intervalos
+enunciado:
+  es: ¿En qué grupo pone R el 20 con `cut(20, breaks = c(0, 10, 20, 30))`?
+  en: In which group does R put 20 with `cut(20, breaks = c(0, 10, 20, 30))`?
+opciones:
+- texto:
+    es: En `[20,30)`
+    en: In `[20,30)`
+  porque:
+    es: Eso saldría con `right = FALSE`.
+    en: That would come out with `right = FALSE`.
+- texto:
+    es: En `(10,20]`
+    en: In `(10,20]`
+  correcta: true
+  porque:
+    es: Si no se dice nada, entra el extremo derecho.
+    en: If nothing is said, the right end is included.
+- texto:
+    es: 'En ninguno: da `NA`'
+    en: 'In none: it gives `NA`'
+  porque:
+    es: El 20 está dentro de los límites.
+    en: 20 is inside the limits.
+- texto:
+    es: En `(20,30]`
+    en: In `(20,30]`
+  porque:
+    es: El paréntesis deja fuera el 20.
+    en: The round bracket leaves 20 out.
+pistas:
+- es: Recuerda qué extremo incluye R.
+  en: Remember which end R includes.
+explicacion:
+  es: '`cut` usa intervalos $(a, b]$, salvo con `right = FALSE` ([[datos-agrupados-en-intervalos|intervalos]]).'
+  en: '`cut` uses intervals $(a, b]$, unless `right = FALSE` ([[datos-agrupados-en-intervalos|intervals]]).'

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- tabla-de-doble-entrada
+enunciado:
+  es: ¿Qué significa el 0,4 de esta salida de R?
+  en: What does the 0,4 in this R output mean?
+figura:
+  codigo:
+    es: "> prop.table(table(viajes$abono, viajes$electrica), 1)\n                   no        si\n  anual\
+      \     0.6000000 0.4000000\n  ocasional 0.6666667 0.3333333"
+    en: "> prop.table(table(trips$pass, trips$electric), 1)\n                no       yes\n  annual 0.6000000\
+      \ 0.4000000\n  casual 0.6666667 0.3333333"
+opciones:
+- texto:
+    es: El 40 % de los usuarios tiene abono anual
+    en: 40 % of users have an annual pass
+  porque:
+    es: La tabla cuenta viajes, y ese total no sale en ella.
+    en: The table counts trips, and that total does not appear in it.
+- texto:
+    es: El 40 % de los viajes con abono anual fue en eléctrica
+    en: 40 % of the trips with an annual pass were on electric bikes
+  correcta: true
+  porque:
+    es: Cada fila suma 1, así que se mira dentro del abono.
+    en: Each row adds up to 1, so we look inside the pass.
+- texto:
+    es: El 40 % de los viajes en eléctrica fue con abono anual
+    en: 40 % of the electric trips were with an annual pass
+  porque:
+    es: Eso saldría dividiendo por columnas.
+    en: That would come from dividing by columns.
+- texto:
+    es: El 40 % de todos los viajes fue en eléctrica y con abono anual
+    en: 40 % of all the trips were electric and with an annual pass
+  porque:
+    es: Entonces sumaría 1 toda la tabla.
+    en: Then the whole table would add up to 1.
+pistas:
+- es: Mira qué suma 1.
+  en: Look at what adds up to 1.
+explicacion:
+  es: Con `prop.table(…, 1)` las filas suman 1 ([[tabla-de-doble-entrada|porcentaje por filas]]).
+  en: With `prop.table(…, 1)` the rows add up to 1 ([[tabla-de-doble-entrada|row percentage]]).

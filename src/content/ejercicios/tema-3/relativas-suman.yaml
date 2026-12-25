@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- frecuencia-absoluta-y-relativa
+enunciado:
+  es: ¿Verdadero o falso? Las frecuencias relativas de todos los valores de una variable suman siempre
+    $n$, el número de datos.
+  en: True or false? The relative frequencies of all the values of a variable always add up to $n$, the
+    number of data.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Entre qué se ha dividido?
+  en: What have we divided by?
+explicacion:
+  es: Suman 1; las que suman $n$ son las absolutas ([[frecuencia-absoluta-y-relativa|frecuencias]]).
+  en: They add up to 1; the ones that add up to $n$ are the absolute ones ([[frecuencia-absoluta-y-relativa|frequencies]]).

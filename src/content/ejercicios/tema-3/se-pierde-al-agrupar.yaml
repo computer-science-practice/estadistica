@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- datos-agrupados-en-intervalos
+enunciado:
+  es: Solo se tiene una tabla de duraciones agrupadas de 10 en 10 minutos. ¿Qué **no** se puede saber
+    con seguridad?
+  en: We only have a table of durations grouped in tens of minutes. What can **not** be known for certain?
+opciones:
+- texto:
+    es: Cuántos viajes hay en total
+    en: How many trips there are in total
+  porque:
+    es: Es la suma de las frecuencias.
+    en: It is the sum of the frequencies.
+- texto:
+    es: Cuántos viajes duraron menos de 15 minutos
+    en: How many trips lasted less than 15 minutes
+  correcta: true
+  porque:
+    es: El 15 cae dentro de un intervalo.
+    en: 15 falls inside an interval.
+- texto:
+    es: Qué intervalo tiene más viajes
+    en: Which interval has the most trips
+  porque:
+    es: Se ve en la tabla.
+    en: It can be seen in the table.
+- texto:
+    es: Cuántos viajes duraron menos de 20 minutos
+    en: How many trips lasted less than 20 minutes
+  porque:
+    es: 'El 20 es un borde: se suman los dos primeros intervalos.'
+    en: '20 is an edge: add the first two intervals.'
+pistas:
+- es: ¿Qué número no coincide con un borde?
+  en: Which number does not match an edge?
+explicacion:
+  es: Dentro de un intervalo ya no se sabe dónde está cada dato ([[datos-agrupados-en-intervalos|datos
+    agrupados]]).
+  en: Inside an interval we no longer know where each value is ([[datos-agrupados-en-intervalos|grouped
+    data]]).

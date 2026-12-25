@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tabla-de-doble-entrada
+enunciado:
+  es: De los viajes con aviso de avería, ¿qué parte fue en bici eléctrica?
+  en: Of the trips with a fault report, what part were on electric bikes?
+figura:
+  codigo:
+    es: '           con aviso  sin aviso
+
+      eléctrica         30         90
+
+      mecánica          12         28'
+    en: '            report  no report
+
+      electric        30         90
+
+      mechanical      12         28'
+respuesta:
+  valor: 0,7143
+decimales: 4
+pistas:
+- es: Ahora el total son los viajes con aviso.
+  en: Now the total is the trips with a report.
+explicacion:
+  es: 'Se divide entre el total de su columna: $\dfrac{30}{30 + 12} \approx 0{,}7143$ ([[tabla-de-doble-entrada|porcentaje
+    por columnas]]).'
+  en: 'Divide by the total of its column: $\dfrac{30}{30 + 12} \approx 0{,}7143$ ([[tabla-de-doble-entrada|column
+    percentage]]).'

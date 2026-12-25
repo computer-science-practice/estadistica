@@ -1,0 +1,36 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- diagrama-de-barras
+enunciado:
+  es: Según el gráfico, ¿cuántos viajes más salieron de la Estación que del Puerto?
+  en: According to the chart, how many more trips started at the Station than at the Harbour?
+figura:
+  datos:
+    tipo: barras
+    descripcion:
+      es: 'Viajes por barrio: Centro 52, Estación 47, Puerto 19.'
+      en: 'Trips by district: Centre 52, Station 47, Harbour 19.'
+    categorias:
+    - es: Centro
+      en: Centre
+    - es: Estación
+      en: Station
+    - es: Puerto
+      en: Harbour
+    series:
+    - valores:
+      - 52
+      - 47
+      - 19
+    ejeY:
+      es: viajes
+      en: trips
+respuesta:
+  valor: '28'
+pistas:
+- es: Lee las dos alturas y réstalas.
+  en: Read the two heights and subtract them.
+explicacion:
+  es: $47 - 19 = 28$ ([[diagrama-de-barras|diagrama de barras]]).
+  en: $47 - 19 = 28$ ([[diagrama-de-barras|bar chart]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- datos-agrupados-en-intervalos
+enunciado:
+  es: Un histograma de 60 datos con 50 intervalos sale lleno de picos y huecos. ¿Qué conviene hacer?
+  en: A histogram of 60 values with 50 intervals comes out full of spikes and gaps. What should be done?
+opciones:
+- texto:
+    es: Cambiar a un diagrama de sectores
+    en: Switch to a pie chart
+  porque:
+    es: Tendría 50 trozos.
+    en: It would have 50 slices.
+- texto:
+    es: Usar más intervalos, unos 100
+    en: Use more intervals, about 100
+  porque:
+    es: Habría todavía más huecos.
+    en: There would be even more gaps.
+- texto:
+    es: Quitar los datos de los picos
+    en: Remove the data in the spikes
+  porque:
+    es: Los datos no tienen la culpa.
+    en: The data are not to blame.
+- texto:
+    es: Usar menos intervalos, unos 8
+    en: Use fewer intervals, about 8
+  correcta: true
+  porque:
+    es: $\sqrt{60} \approx 7{,}7$.
+    en: $\sqrt{60} \approx 7{,}7$.
+pistas:
+- es: Hay casi tantos intervalos como datos.
+  en: There are almost as many intervals as data.
+explicacion:
+  es: Una guía es tomar cerca de $\sqrt{n}$ [[datos-agrupados-en-intervalos|intervalos]].
+  en: One guide is to take about $\sqrt{n}$ [[datos-agrupados-en-intervalos|intervals]].

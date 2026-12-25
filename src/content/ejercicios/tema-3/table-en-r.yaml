@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- frecuencia-absoluta-y-relativa
+enunciado:
+  es: ¿Qué instrucción de R cuenta cuántas veces aparece cada valor de `x`?
+  en: Which R instruction counts how many times each value of `x` appears?
+opciones:
+- texto:
+    es: '`sum(x)`'
+    en: '`sum(x)`'
+  porque:
+    es: Suma los valores.
+    en: It adds up the values.
+- texto:
+    es: '`length(x)`'
+    en: '`length(x)`'
+  porque:
+    es: Dice cuántos datos hay en total.
+    en: It says how many data there are in total.
+- texto:
+    es: '`table(x)`'
+    en: '`table(x)`'
+  correcta: true
+  porque:
+    es: Da las frecuencias absolutas.
+    en: It gives the absolute frequencies.
+- texto:
+    es: '`sort(x)`'
+    en: '`sort(x)`'
+  porque:
+    es: Los ordena, no los cuenta.
+    en: It sorts them, it does not count them.
+pistas:
+- es: El resultado es una tabla.
+  en: The result is a table.
+explicacion:
+  es: '`table` hace la tabla de [[frecuencia-absoluta-y-relativa|frecuencias absolutas]].'
+  en: '`table` makes the table of [[frecuencia-absoluta-y-relativa|absolute frequencies]].'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- grafico-enganoso
+enunciado:
+  es: Un gráfico cortado hace que las averías parezcan el triple, pero han pasado de 400 a 420. ¿Qué tanto
+    por ciento han subido de verdad?
+  en: A cut chart makes faults look tripled, but they have gone from 400 to 420. By what percentage have
+    they really risen?
+respuesta:
+  valor: '5'
+etiqueta:
+  es: $\% =$
+  en: $\% =$
+pistas:
+- es: Divide lo que suben entre lo que había.
+  en: Divide the rise by the starting value.
+explicacion:
+  es: $\dfrac{420 - 400}{400} \cdot 100 = 5$ ([[grafico-enganoso|gráficos que engañan]]).
+  en: $\dfrac{420 - 400}{400} \cdot 100 = 5$ ([[grafico-enganoso|misleading charts]]).

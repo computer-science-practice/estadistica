@@ -1,0 +1,63 @@
+tipo: test
+dificultad: alta
+conceptos:
+- histograma
+enunciado:
+  es: En este dibujo, las alturas son **frecuencias**, no densidades. ¿Dónde se concentran más los datos?
+  en: In this drawing the heights are **frequencies**, not densities. Where are the data most concentrated?
+figura:
+  datos:
+    tipo: histograma
+    descripcion:
+      es: 'Histograma. [0, 10): 30; [10, 20): 36; [20, 60): 40.'
+      en: 'Histogram. [0, 10): 30; [10, 20): 36; [20, 60): 40.'
+    limites:
+    - 0
+    - 10
+    - 20
+    - 60
+    alturas:
+    - 30
+    - 36
+    - 40
+    ejeX:
+      es: espera (min)
+      en: wait (min)
+    ejeY:
+      es: frecuencia
+      en: frequency
+    cifras: true
+opciones:
+- texto:
+    es: Entre 20 y 60
+    en: Between 20 and 60
+  porque:
+    es: 'Hay 40, pero en 40 minutos: 1 por minuto.'
+    en: 'There are 40, but over 40 minutes: 1 per minute.'
+- texto:
+    es: Igual en los tres
+    en: The same in all three
+  porque:
+    es: Los tres cocientes son distintos.
+    en: The three quotients are different.
+- texto:
+    es: Entre 10 y 20
+    en: Between 10 and 20
+  correcta: true
+  porque:
+    es: Hay 3,6 por minuto, más que en los otros.
+    en: There are 3,6 per minute, more than in the others.
+- texto:
+    es: Entre 0 y 10
+    en: Between 0 and 10
+  porque:
+    es: Hay 3 por minuto.
+    en: There are 3 per minute.
+pistas:
+- es: Divide cada frecuencia entre la anchura de su intervalo.
+  en: Divide each frequency by the width of its interval.
+explicacion:
+  es: '$\dfrac{30}{10} = 3$, $\dfrac{36}{10} = 3{,}6$ y $\dfrac{40}{40} = 1$: el dibujo engaña porque
+    los intervalos no son iguales ([[histograma]]).'
+  en: '$\dfrac{30}{10} = 3$, $\dfrac{36}{10} = 3{,}6$ and $\dfrac{40}{40} = 1$: the drawing misleads because
+    the intervals are not equal ([[histograma|histogram]]).'

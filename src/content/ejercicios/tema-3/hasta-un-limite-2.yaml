@@ -1,0 +1,41 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- histograma
+- frecuencias-acumuladas
+enunciado:
+  es: ¿Qué parte de los datos es menor que $4$?
+  en: What part of the data is less than $4$?
+figura:
+  datos:
+    tipo: histograma
+    descripcion:
+      es: 'Histograma. [0, 2): 9; [2, 4): 21; [4, 6): 14; [6, 8): 6.'
+      en: 'Histogram. [0, 2): 9; [2, 4): 21; [4, 6): 14; [6, 8): 6.'
+    limites:
+    - 0
+    - 2
+    - 4
+    - 6
+    - 8
+    alturas:
+    - 9
+    - 21
+    - 14
+    - 6
+    ejeX:
+      es: distancia (km)
+      en: distance (km)
+    ejeY:
+      es: frecuencia
+      en: frequency
+    cifras: true
+respuesta:
+  valor: 0,6
+decimales: 4
+pistas:
+- es: Suma los rectángulos de la izquierda y divide entre el total.
+  en: Add the rectangles on the left and divide by the total.
+explicacion:
+  es: $\dfrac{9 + 21}{50} \approx 0{,}6$ ([[histograma]]).
+  en: $\dfrac{9 + 21}{50} \approx 0{,}6$ ([[histograma|histogram]]).

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- datos-agrupados-en-intervalos
+enunciado:
+  es: Con los mismos datos y los mismos cortes, `hist` cuenta 41 viajes hasta 10 minutos y `cut` con `right
+    = FALSE` cuenta 40. ¿Por qué?
+  en: With the same data and the same breaks, `hist` counts 41 trips up to 10 minutes and `cut` with `right
+    = FALSE` counts 40. Why?
+opciones:
+- texto:
+    es: '`hist` redondea las duraciones'
+    en: '`hist` rounds the durations'
+  porque:
+    es: No cambia los datos.
+    en: It does not change the data.
+- texto:
+    es: Hay un viaje de justo 10 minutos
+    en: There is a trip of exactly 10 minutes
+  correcta: true
+  porque:
+    es: '`hist` lo mete en el primer intervalo y `cut`, en el segundo.'
+    en: '`hist` puts it in the first interval and `cut`, in the second.'
+- texto:
+    es: '`hist` cuenta dos veces los bordes'
+    en: '`hist` counts the edges twice'
+  porque:
+    es: Cada dato va en un solo intervalo.
+    en: Each value goes in a single interval.
+- texto:
+    es: '`cut` pierde siempre el primer dato'
+    en: '`cut` always loses the first value'
+  porque:
+    es: No pierde ninguno.
+    en: It does not lose any.
+pistas:
+- es: ¿Qué extremo incluye cada uno?
+  en: Which end does each one include?
+explicacion:
+  es: '`hist` usa $(a, b]$ y `right = FALSE` pide $[a, b)$ ([[datos-agrupados-en-intervalos|intervalos]]).'
+  en: '`hist` uses $(a, b]$ and `right = FALSE` asks for $[a, b)$ ([[datos-agrupados-en-intervalos|intervals]]).'

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tabla-de-doble-entrada
+enunciado:
+  es: ¿Qué instrucción da **cuántos** viajes hay de cada combinación de barrio y jornada?
+  en: Which instruction gives **how many** trips there are for each combination of district and type of
+    day?
+opciones:
+- texto:
+    es: '`prop.table(table(viajes$barrio))`'
+    en: '`prop.table(table(trips$district))`'
+  porque:
+    es: Da proporciones y solo de los barrios.
+    en: It gives proportions, and only for districts.
+- texto:
+    es: '`table(viajes$barrio, viajes$jornada)`'
+    en: '`table(trips$district, trips$daytype)`'
+  correcta: true
+  porque:
+    es: Cruza las dos variables y cuenta.
+    en: It crosses the two variables and counts.
+- texto:
+    es: '`cumsum(table(viajes$jornada))`'
+    en: '`cumsum(table(trips$daytype))`'
+  porque:
+    es: Acumula una sola variable.
+    en: It accumulates a single variable.
+- texto:
+    es: '`tapply(viajes$barrio, viajes$jornada, mean)`'
+    en: '`tapply(trips$district, trips$daytype, mean)`'
+  porque:
+    es: No se puede hacer la media de los barrios.
+    en: We cannot average districts.
+pistas:
+- es: Se cuentan dos variables a la vez.
+  en: Two variables are counted at once.
+explicacion:
+  es: '`table` con dos variables hace la [[tabla-de-doble-entrada|tabla de doble entrada]].'
+  en: '`table` with two variables makes the [[tabla-de-doble-entrada|two-way table]].'

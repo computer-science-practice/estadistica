@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tabla-de-doble-entrada
+enunciado:
+  es: De los viajes en bici eléctrica, ¿qué parte acabó con un aviso de avería?
+  en: Of the trips on electric bikes, what part ended with a fault report?
+figura:
+  codigo:
+    es: '           con aviso  sin aviso
+
+      eléctrica         24         56
+
+      mecánica          45         15'
+    en: '            report  no report
+
+      electric        24         56
+
+      mechanical      45         15'
+respuesta:
+  valor: 0,3
+decimales: 4
+pistas:
+- es: ¿Entre qué total hay que dividir? Solo importan las eléctricas.
+  en: Which total must you divide by? Only the electric ones matter.
+explicacion:
+  es: 'Se divide entre el total de su fila: $\dfrac{24}{24 + 56} \approx 0{,}3$ ([[tabla-de-doble-entrada|porcentaje
+    por filas]]).'
+  en: 'Divide by the total of its row: $\dfrac{24}{24 + 56} \approx 0{,}3$ ([[tabla-de-doble-entrada|row
+    percentage]]).'

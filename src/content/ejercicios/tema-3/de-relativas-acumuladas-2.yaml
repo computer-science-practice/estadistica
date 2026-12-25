@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- frecuencias-acumuladas
+enunciado:
+  es: La tabla da la frecuencia relativa **acumulada** de los viajes semanales de $120$ usuarios. ¿Cuántos
+    hicieron 3 o 4 viajes?
+  en: The table gives the **cumulative** relative frequency of the weekly trips of $120$ users. How many
+    made 3 or 4 trips?
+figura:
+  codigo:
+    es: 'viajes     1    2     3     4  5
+
+      Fi      0,05  0,3  0,55  0,85  1'
+    en: 'trips     1    2     3     4  5
+
+      Fi     0,05  0,3  0,55  0,85  1'
+respuesta:
+  valor: '66'
+pistas:
+- es: Resta las acumuladas del 4 y del 2.
+  en: Subtract the cumulative values of 4 and 2.
+explicacion:
+  es: $(0{,}85 - 0{,}3) \cdot 120 = 66$ ([[frecuencias-acumuladas|acumuladas]]).
+  en: $(0{,}85 - 0{,}3) \cdot 120 = 66$ ([[frecuencias-acumuladas|cumulative]]).

@@ -14,3 +14,4 @@ página y las [tablas](../tablas/).
 
 1. [Población, muestra y tipos de muestreo](tema-1/) · [examen](tema-1/examen/)
 2. [Primeros pasos con R](tema-2/) · [examen](tema-2/examen/)
+3. [Tablas y gráficos](tema-3/) · [examen](tema-3/examen/)

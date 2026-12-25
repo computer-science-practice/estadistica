@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- diagrama-de-barras
+enunciado:
+  es: ¿Qué instrucción dibuja las barras de los barrios **de la más alta a la más baja**?
+  en: Which instruction draws the bars of the districts **from tallest to shortest**?
+opciones:
+- texto:
+    es: '`barplot(viajes$barrio, decreasing = TRUE)`'
+    en: '`barplot(trips$district, decreasing = TRUE)`'
+  porque:
+    es: Falta contar con `table`.
+    en: Counting with `table` is missing.
+- texto:
+    es: '`barplot(sort(table(viajes$barrio), decreasing = TRUE))`'
+    en: '`barplot(sort(table(trips$district), decreasing = TRUE))`'
+  correcta: true
+  porque:
+    es: Cuenta, ordena y dibuja.
+    en: It counts, sorts and draws.
+- texto:
+    es: '`barplot(table(sort(viajes$barrio, decreasing = TRUE)))`'
+    en: '`barplot(table(sort(trips$district, decreasing = TRUE)))`'
+  porque:
+    es: Ordena los nombres, y `table` los vuelve a poner por el alfabeto.
+    en: It sorts the names, and `table` puts them back in alphabetical order.
+- texto:
+    es: '`hist(sort(viajes$barrio, decreasing = TRUE))`'
+    en: '`hist(sort(trips$district, decreasing = TRUE))`'
+  porque:
+    es: '`hist` es para números.'
+    en: '`hist` is for numbers.'
+pistas:
+- es: Primero se cuenta y después se ordenan los recuentos.
+  en: First count, then sort the counts.
+explicacion:
+  es: Se ordena la tabla de frecuencias, no los datos ([[diagrama-de-barras|barras]]).
+  en: We sort the frequency table, not the data ([[diagrama-de-barras|bars]]).

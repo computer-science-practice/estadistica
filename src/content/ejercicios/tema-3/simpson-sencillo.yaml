@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tabla-de-doble-entrada
+enunciado:
+  es: Con eléctricas, el 30 % de los viajes de festivo son largos y el 20 % de los de laborable; con mecánicas,
+    el 15 % y el 10 %. ¿Qué se puede asegurar?
+  en: With electric bikes, 30 % of the holiday trips and 20 % of the weekday trips are long; with mechanical
+    ones, 15 % and 10 %. What can be guaranteed?
+opciones:
+- texto:
+    es: Hay más viajes en eléctrica que en mecánica
+    en: There are more electric trips than mechanical ones
+  porque:
+    es: Los porcentajes no dicen el tamaño de los grupos.
+    en: Percentages do not tell the size of the groups.
+- texto:
+    es: El 25 % de los viajes en eléctrica son largos
+    en: 25 % of the electric trips are long
+  porque:
+    es: Depende de cuántos haya de cada día.
+    en: It depends on how many there are of each day.
+- texto:
+    es: Con cada tipo de bici hay más largos en festivo
+    en: With each type of bike there are more long ones on holidays
+  correcta: true
+  porque:
+    es: En proporción, 30 frente a 20 y 15 frente a 10.
+    en: In proportion, 30 against 20 and 15 against 10.
+- texto:
+    es: La mitad de los viajes largos son en festivo
+    en: Half of the long trips are on holidays
+  porque:
+    es: No se sabe cuántos viajes hay.
+    en: We do not know how many trips there are.
+pistas:
+- es: Los porcentajes no dicen cuántos viajes hay en cada grupo.
+  en: Percentages do not say how many trips there are in each group.
+explicacion:
+  es: Para juntar grupos hacen falta los recuentos ([[tabla-de-doble-entrada|doble entrada]]).
+  en: To combine groups we need the counts ([[tabla-de-doble-entrada|two-way table]]).

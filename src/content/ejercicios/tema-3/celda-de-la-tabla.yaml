@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-doble-entrada
+enunciado:
+  es: ¿Cuántos usuarios de más de 30 años tienen abono anual?
+  en: How many users over 30 have an annual pass?
+figura:
+  codigo:
+    es: '           anual  ocasional
+
+      hasta 30      42         38
+
+      más de 30     75         25'
+    en: '          annual  casual
+
+      up to 30      42      38
+
+      over 30       75      25'
+respuesta:
+  valor: '75'
+pistas:
+- es: Cruza la fila con la columna.
+  en: Cross the row with the column.
+explicacion:
+  es: Está en la segunda fila y la primera columna ([[tabla-de-doble-entrada|tabla de doble entrada]]).
+  en: It is in the second row and first column ([[tabla-de-doble-entrada|two-way table]]).

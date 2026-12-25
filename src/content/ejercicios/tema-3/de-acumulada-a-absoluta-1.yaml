@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- frecuencias-acumuladas
+enunciado:
+  es: La tabla da las frecuencias **acumuladas** de los viajes diarios de unos usuarios. ¿Cuántos hicieron
+    exactamente $3$ viajes?
+  en: The table gives the **cumulative** frequencies of the daily trips of some users. How many made exactly
+    $3$ trips?
+figura:
+  codigo:
+    es: 'viajes  1   2   3   4   5
+
+      Ni      5  12  26  31  40'
+    en: 'trips  1   2   3   4   5
+
+      Ni     5  12  26  31  40'
+respuesta:
+  valor: '14'
+etiqueta:
+  es: $n_i =$
+  en: $n_i =$
+pistas:
+- es: Quita los que ya estaban contados en el valor anterior.
+  en: Remove those already counted at the previous value.
+explicacion:
+  es: '$n_i = N_i - N_{i-1}$: $26 - 12 = 14$ ([[frecuencias-acumuladas|acumuladas]]).'
+  en: '$n_i = N_i - N_{i-1}$: $26 - 12 = 14$ ([[frecuencias-acumuladas|cumulative]]).'

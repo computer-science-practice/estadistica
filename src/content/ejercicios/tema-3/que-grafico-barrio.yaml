@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diagrama-de-barras
+enunciado:
+  es: ¿Qué gráfico conviene para enseñar cuántos viajes salen de cada barrio?
+  en: Which chart suits showing how many trips start in each district?
+opciones:
+- texto:
+    es: Un diagrama de barras
+    en: A bar chart
+  correcta: true
+  porque:
+    es: El barrio es una variable cualitativa.
+    en: The district is a qualitative variable.
+- texto:
+    es: Un histograma de densidades
+    en: A density histogram
+  porque:
+    es: No hay intervalos entre los que repartir.
+    en: There are no intervals to divide by.
+- texto:
+    es: Un histograma
+    en: A histogram
+  porque:
+    es: Es para variables continuas, con intervalos.
+    en: It is for continuous variables, with intervals.
+- texto:
+    es: Una curva de frecuencias acumuladas
+    en: A cumulative frequency curve
+  porque:
+    es: Los barrios no tienen orden.
+    en: Districts have no order.
+pistas:
+- es: ¿De qué tipo es la variable?
+  en: What type of variable is it?
+explicacion:
+  es: Una barra separada por cada grupo ([[diagrama-de-barras|diagrama de barras]]).
+  en: One separate bar for each group ([[diagrama-de-barras|bar chart]]).

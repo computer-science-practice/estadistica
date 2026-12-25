@@ -1,0 +1,95 @@
+tipo: test
+dificultad: alta
+conceptos:
+- histograma
+enunciado:
+  es: Los datos son 2, 3, 3, 4, 7, 8, 8, 9 y 9. ¿Cuál es su histograma con intervalos $[a, b)$ de amplitud
+    2 desde el 2?
+  en: The data are 2, 3, 3, 4, 7, 8, 8, 9 and 9. Which is their histogram with intervals $[a, b)$ of width
+    2 starting at 2?
+opciones:
+- texto:
+    es: Este, con 3, 1, 3 y 2
+    en: This one, with 3, 1, 3 and 2
+  figura:
+    datos:
+      tipo: histograma
+      descripcion:
+        es: 'Histograma. [2, 4): 3; [4, 6): 1; [6, 8): 3; [8, 10): 2.'
+        en: 'Histogram. [2, 4): 3; [4, 6): 1; [6, 8): 3; [8, 10): 2.'
+      limites:
+      - 2
+      - 4
+      - 6
+      - 8
+      - 10
+      alturas:
+      - 3
+      - 1
+      - 3
+      - 2
+      ejeX: x
+      ejeY: n
+      cifras: true
+  porque:
+    es: Los dos 8 van en el último intervalo.
+    en: Both 8s go in the last interval.
+- texto:
+    es: Este, con 4, 0, 3 y 2
+    en: This one, with 4, 0, 3 and 2
+  figura:
+    datos:
+      tipo: histograma
+      descripcion:
+        es: 'Histograma. [2, 4): 4; [4, 6): 0; [6, 8): 3; [8, 10): 2.'
+        en: 'Histogram. [2, 4): 4; [4, 6): 0; [6, 8): 3; [8, 10): 2.'
+      limites:
+      - 2
+      - 4
+      - 6
+      - 8
+      - 10
+      alturas:
+      - 4
+      - 0
+      - 3
+      - 2
+      ejeX: x
+      ejeY: n
+      cifras: true
+  porque:
+    es: Cuenta los bordes a la izquierda, como $(a, b]$.
+    en: It counts the edges on the left, like $(a, b]$.
+- texto:
+    es: El de este dibujo
+    en: The one in this drawing
+  figura:
+    datos:
+      tipo: histograma
+      descripcion:
+        es: 'Histograma. [2, 4): 3; [4, 6): 1; [6, 8): 1; [8, 10): 4.'
+        en: 'Histogram. [2, 4): 3; [4, 6): 1; [6, 8): 1; [8, 10): 4.'
+      limites:
+      - 2
+      - 4
+      - 6
+      - 8
+      - 10
+      alturas:
+      - 3
+      - 1
+      - 1
+      - 4
+      ejeX: x
+      ejeY: n
+      cifras: true
+  correcta: true
+  porque:
+    es: Hay 3, 1, 1 y 4 datos.
+    en: There are 3, 1, 1 and 4 values.
+pistas:
+- es: Coloca el 4 y los 8, que están en los bordes.
+  en: Place the 4 and the 8s, which are on the edges.
+explicacion:
+  es: '$[2, 4)$: 2, 3 y 3; $[4, 6)$: 4; $[6, 8)$: 7; $[8, 10)$: 8, 8, 9 y 9 ([[histograma]]).'
+  en: '$[2, 4)$: 2, 3 and 3; $[4, 6)$: 4; $[6, 8)$: 7; $[8, 10)$: 8, 8, 9 and 9 ([[histograma|histogram]]).'

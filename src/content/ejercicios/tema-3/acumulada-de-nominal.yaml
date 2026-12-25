@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- frecuencias-acumuladas
+enunciado:
+  es: ¿Con cuál de estas variables **no** tiene sentido la frecuencia acumulada?
+  en: For which of these variables does the cumulative frequency make **no** sense?
+opciones:
+- texto:
+    es: La duración agrupada
+    en: The grouped duration
+  porque:
+    es: Los intervalos van en orden.
+    en: The intervals go in order.
+- texto:
+    es: El barrio de salida
+    en: The starting district
+  correcta: true
+  porque:
+    es: No hay barrios "menores o iguales" que otro.
+    en: No district is "less than or equal to" another.
+- texto:
+    es: La valoración de 1 a 5
+    en: The rating from 1 to 5
+  porque:
+    es: Tiene orden.
+    en: It has an order.
+- texto:
+    es: El número de viajes de ayer
+    en: The number of trips yesterday
+  porque:
+    es: Son números.
+    en: They are numbers.
+pistas:
+- es: Acumular es contar los que son menores o iguales.
+  en: Accumulating is counting those less than or equal to it.
+explicacion:
+  es: Hace falta que los valores se puedan ordenar ([[frecuencias-acumuladas|acumuladas]]).
+  en: The values must have an order ([[frecuencias-acumuladas|cumulative]]).

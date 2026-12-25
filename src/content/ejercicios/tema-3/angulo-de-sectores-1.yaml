@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- diagrama-de-barras
+enunciado:
+  es: En un diagrama de sectores, ¿cuántos grados le tocan a un grupo con $45$ de los $120$ datos?
+  en: In a pie chart, how many degrees does a group with $45$ of the $120$ values get?
+respuesta:
+  valor: '135'
+pistas:
+- es: El círculo entero son 360 grados.
+  en: The whole circle is 360 degrees.
+explicacion:
+  es: $360 \cdot \dfrac{45}{120} = 135$ grados ([[diagrama-de-barras|sectores]]).
+  en: $360 \cdot \dfrac{45}{120} = 135$ degrees ([[diagrama-de-barras|pie chart]]).

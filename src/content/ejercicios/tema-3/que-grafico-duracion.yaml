@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- histograma
+enunciado:
+  es: ¿Qué gráfico conviene para ver cómo se reparten las duraciones de 5000 viajes?
+  en: Which chart suits seeing how the durations of 5000 trips are spread?
+opciones:
+- texto:
+    es: Un histograma
+    en: A histogram
+  correcta: true
+  porque:
+    es: La duración es continua.
+    en: Duration is continuous.
+- texto:
+    es: Un diagrama con una barra por viaje
+    en: A chart with one bar per trip
+  porque:
+    es: Serían 5000 barras.
+    en: There would be 5000 bars.
+- texto:
+    es: Un diagrama de sectores
+    en: A pie chart
+  porque:
+    es: Es para unos pocos grupos.
+    en: It is for a few groups.
+- texto:
+    es: Una tabla de doble entrada
+    en: A two-way table
+  porque:
+    es: No es un gráfico y cruza dos variables.
+    en: It is not a chart and it crosses two variables.
+pistas:
+- es: Hay muchos valores distintos y casi ninguno se repite.
+  en: There are many different values and hardly any is repeated.
+explicacion:
+  es: Se agrupa en intervalos y se dibujan rectángulos pegados ([[histograma]]).
+  en: The data are grouped into intervals and touching rectangles are drawn ([[histograma|histogram]]).

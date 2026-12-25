@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- tabla-de-doble-entrada
+enunciado:
+  es: De los usuarios con casco, 36 son el 45 % y tienen luces. Los que no llevan casco son 120. ¿Cuántos
+    usuarios hay en la tabla?
+  en: Of the users with a helmet, 36 are 45 % and have lights. Those without a helmet are 120. How many
+    users are there in the table?
+respuesta:
+  valor: '200'
+pistas:
+- es: Averigua primero cuántos llevan casco.
+  en: First find out how many wear a helmet.
+explicacion:
+  es: Con casco hay $\dfrac{36}{0{,}45} = 80$, y en total $80 + 120 = 200$ ([[tabla-de-doble-entrada|frecuencias
+    marginales]]).
+  en: With a helmet there are $\dfrac{36}{0{,}45} = 80$, and in total $80 + 120 = 200$ ([[tabla-de-doble-entrada|marginal
+    frequencies]]).

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- frecuencias-acumuladas
+enunciado:
+  es: ¿Cuántos viajes de la muestra se valoraron **exactamente** con un 4?
+  en: How many trips in the sample were rated **exactly** 4?
+figura:
+  codigo:
+    es: "> cumsum(table(viajes$valoracion))\n  1   2   3   4   5\n  1  15  73 173 240"
+    en: "> cumsum(table(trips$rating))\n  1   2   3   4   5\n  1  15  73 173 240"
+respuesta:
+  valor: '100'
+pistas:
+- es: Resta la acumulada anterior.
+  en: Subtract the previous cumulative frequency.
+explicacion:
+  es: $173 - 73 = 100$ ([[frecuencias-acumuladas|acumuladas]]).
+  en: $173 - 73 = 100$ ([[frecuencias-acumuladas|cumulative]]).
