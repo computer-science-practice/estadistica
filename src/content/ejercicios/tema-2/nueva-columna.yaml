@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- data-frame
+enunciado:
+  es: ¿Con qué instrucciones se crea una columna `horas` y se obtiene su suma?
+  en: Which instructions create a column `hours` and give its sum?
+opciones:
+- texto:
+    es: '`horas <- viajes$duracion / 60; sum(viajes$horas)`'
+    en: '`hours <- trips$duration / 60; sum(trips$hours)`'
+  porque:
+    es: '`horas` queda fuera de la tabla.'
+    en: '`hours` is left outside the table.'
+- texto:
+    es: '`viajes$horas <- viajes$duracion / 60; sum(viajes$horas)`'
+    en: '`trips$hours <- trips$duration / 60; sum(trips$hours)`'
+  correcta: true
+  porque:
+    es: Hace justo lo que se pide.
+    en: It does exactly what is asked.
+- texto:
+    es: '`viajes$horas <- sum(viajes$duracion) / 60; sum(viajes$horas)`'
+    en: '`trips$hours <- sum(trips$duration) / 60; sum(trips$hours)`'
+  porque:
+    es: Pone el total en todas las filas y lo suma 240 veces.
+    en: It puts the total in every row and adds it 240 times.
+- texto:
+    es: '`viajes$horas == viajes$duracion / 60; sum(viajes$horas)`'
+    en: '`trips$hours == trips$duration / 60; sum(trips$hours)`'
+  porque:
+    es: Compara en vez de asignar.
+    en: It compares instead of assigning.
+pistas:
+- es: La columna se crea asignándole valores con `$`.
+  en: The column is created by assigning values to it with `$`.
+explicacion:
+  es: Al asignar a `viajes$horas`, la columna se añade a la tabla ([[data-frame|data frame]]).
+  en: Assigning to `trips$hours` adds the column to the table ([[data-frame|data frame]]).

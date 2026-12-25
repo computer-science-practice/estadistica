@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- asignacion-en-r
+enunciado:
+  es: ¿Cuál de estas asignaciones funciona en R?
+  en: Which of these assignments works in R?
+opciones:
+- texto:
+    es: '`peso_total <- 84.5`'
+    en: '`total_weight <- 84.5`'
+  correcta: true
+  porque:
+    es: El nombre y el punto decimal son correctos.
+    en: The name and the decimal point are correct.
+- texto:
+    es: '`peso total <- 84.5`'
+    en: '`total weight <- 84.5`'
+  porque:
+    es: El nombre tiene un espacio.
+    en: The name has a space.
+- texto:
+    es: '`2peso <- 84.5`'
+    en: '`2weight <- 84.5`'
+  porque:
+    es: El nombre empieza por un número.
+    en: The name starts with a number.
+- texto:
+    es: '`peso_total <- 84,5`'
+    en: '`total_weight <- 84,5`'
+  porque:
+    es: Los decimales van con punto.
+    en: Decimals go with a point.
+pistas:
+- es: Mira el nombre y el número.
+  en: Look at the name and the number.
+explicacion:
+  es: Los nombres no llevan espacios ni empiezan por número, y el separador decimal es el punto ([[asignacion-en-r|asignación]]).
+  en: Names have no spaces and do not start with a number, and the decimal separator is the point ([[asignacion-en-r|assignment]]).

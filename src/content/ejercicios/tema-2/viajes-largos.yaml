@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- seleccion-en-r
+enunciado:
+  es: ¿Con qué instrucción se cuentan los viajes de más de 30 minutos?
+  en: Which instruction counts the trips longer than 30 minutes?
+opciones:
+- texto:
+    es: '`sum(viajes$duracion[viajes$duracion > 30])`'
+    en: '`sum(trips$duration[trips$duration > 30])`'
+  porque:
+    es: Suma sus minutos, no los cuenta.
+    en: It adds up their minutes, it does not count them.
+- texto:
+    es: '`length(viajes$duracion > 30)`'
+    en: '`length(trips$duration > 30)`'
+  porque:
+    es: Cuenta todos, los `TRUE` y los `FALSE`.
+    en: It counts all of them, the `TRUE` and the `FALSE`.
+- texto:
+    es: '`mean(viajes$duracion > 30)`'
+    en: '`mean(trips$duration > 30)`'
+  porque:
+    es: Da la proporción.
+    en: It gives the proportion.
+- texto:
+    es: '`sum(viajes$duracion > 30)`'
+    en: '`sum(trips$duration > 30)`'
+  correcta: true
+  porque:
+    es: Hace justo lo que se pide.
+    en: It does exactly what is asked.
+pistas:
+- es: Cada `TRUE` cuenta como 1.
+  en: Each `TRUE` counts as 1.
+explicacion:
+  es: La suma de una condición cuenta los que la cumplen ([[seleccion-en-r|condiciones]]).
+  en: The sum of a condition counts those that meet it ([[seleccion-en-r|conditions]]).

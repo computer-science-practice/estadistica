@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- data-frame
+enunciado:
+  es: ¿Con qué instrucción se obtiene la fila completa del viaje más largo en minutos?
+  en: Which instruction gives the whole row of the longest trip in minutes?
+opciones:
+- texto:
+    es: '`viajes[max(viajes$duracion), ]`'
+    en: '`trips[max(trips$duration), ]`'
+  porque:
+    es: Usa la duración como si fuera un número de fila.
+    en: It uses the duration as if it were a row number.
+- texto:
+    es: '`viajes$duracion[max(viajes$duracion)]`'
+    en: '`trips$duration[max(trips$duration)]`'
+  porque:
+    es: También confunde un valor con una posición.
+    en: It also mistakes a value for a position.
+- texto:
+    es: '`max(viajes$duracion)`'
+    en: '`max(trips$duration)`'
+  porque:
+    es: Da la duración, no la fila.
+    en: It gives the duration, not the row.
+- texto:
+    es: '`viajes[viajes$duracion == max(viajes$duracion), ]`'
+    en: '`trips[trips$duration == max(trips$duration), ]`'
+  correcta: true
+  porque:
+    es: Hace justo lo que se pide.
+    en: It does exactly what is asked.
+pistas:
+- es: Busca las filas en las que la duración es igual al máximo.
+  en: Look for the rows where the duration equals the maximum.
+explicacion:
+  es: La condición es `TRUE` solo en la fila del máximo ([[data-frame|data frame]]).
+  en: The condition is `TRUE` only in the row of the maximum ([[data-frame|data frame]]).

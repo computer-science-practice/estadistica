@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- asignacion-en-r
+enunciado:
+  es: Se escribe `Tiempos <- c(4, 8)` y después `mean(tiempos)`. R contesta `object 'tiempos' not found`.
+    ¿Por qué?
+  en: You write `Times <- c(4, 8)` and then `mean(times)`. R answers `object 'times' not found`. Why?
+opciones:
+- texto:
+    es: Porque falta escribir `na.rm = TRUE`
+    en: Because `na.rm = TRUE` is missing
+  porque:
+    es: No falta ningún dato.
+    en: No data are missing.
+- texto:
+    es: Porque la media necesita más de dos datos
+    en: Because the mean needs more than two values
+  porque:
+    es: Con dos funciona.
+    en: It works with two.
+- texto:
+    es: Porque hay que cargar antes una biblioteca
+    en: Because a library must be loaded first
+  porque:
+    es: '`mean` viene con R.'
+    en: '`mean` comes with R.'
+- texto:
+    es: Porque R distingue mayúsculas de minúsculas
+    en: Because R is case-sensitive
+  correcta: true
+  porque:
+    es: '`Tiempos` y `tiempos` son dos nombres.'
+    en: '`Times` and `times` are two names.'
+pistas:
+- es: Compara los dos nombres letra a letra.
+  en: Compare the two names letter by letter.
+explicacion:
+  es: El nombre tiene que ser idéntico al que se usó en la [[asignacion-en-r|asignación]].
+  en: The name must be identical to the one used in the [[asignacion-en-r|assignment]].

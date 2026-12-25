@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- vector-de-r
+enunciado:
+  es: ¿Cuántos elementos tiene `rep(c(1, 2, 3), times = 4)`?
+  en: How many elements does `rep(c(1, 2, 3), times = 4)` have?
+respuesta:
+  valor: '12'
+pistas:
+- es: Repite el vector entero cuatro veces.
+  en: It repeats the whole vector four times.
+explicacion:
+  es: '$3 \cdot 4 = 12$: `1 2 3 1 2 3 1 2 3 1 2 3` ([[vector-de-r|vectores]]).'
+  en: '$3 \cdot 4 = 12$: `1 2 3 1 2 3 1 2 3 1 2 3` ([[vector-de-r|vectors]]).'

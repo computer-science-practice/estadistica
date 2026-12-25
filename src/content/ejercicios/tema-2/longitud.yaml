@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funciones-de-r
+enunciado:
+  es: ¿Qué contesta R a la última línea?
+  en: What does R answer to the last line?
+figura:
+  codigo:
+    es: '> x <- c(12, 7, 25, 18, 9)
+
+      > length(x)'
+    en: '> x <- c(12, 7, 25, 18, 9)
+
+      > length(x)'
+opciones:
+- texto:
+    es: '`25`'
+    en: '`25`'
+  porque:
+    es: Es el mayor, `max(x)`.
+    en: It is the largest, `max(x)`.
+- texto:
+    es: '`9`'
+    en: '`9`'
+  porque:
+    es: Es el último elemento.
+    en: It is the last element.
+- texto:
+    es: '`5`'
+    en: '`5`'
+  correcta: true
+  porque:
+    es: Es lo que contesta R.
+    en: That is what R answers.
+- texto:
+    es: '`71`'
+    en: '`71`'
+  porque:
+    es: Es la suma, `sum(x)`.
+    en: It is the sum, `sum(x)`.
+pistas:
+- es: Cuenta los elementos.
+  en: It counts the elements.
+explicacion:
+  es: '`length` dice cuántos elementos tiene el vector ([[funciones-de-r|funciones]]).'
+  en: '`length` says how many elements the vector has ([[funciones-de-r|functions]]).'

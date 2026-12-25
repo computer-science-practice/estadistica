@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- vector-de-r
+enunciado:
+  es: ¿Cuánto vale `sum(rep(c(2, 5), times = c(3, 2)))`?
+  en: What is `sum(rep(c(2, 5), times = c(3, 2)))`?
+respuesta:
+  valor: '16'
+pistas:
+- es: Con dos números en `times`, cada elemento se repite las veces que le tocan.
+  en: With two numbers in `times`, each element is repeated its own number of times.
+explicacion:
+  es: 'Es `2 2 2 5 5`: $3 \cdot 2 + 2 \cdot 5 = 16$ ([[vector-de-r|vectores]]).'
+  en: 'It is `2 2 2 5 5`: $3 \cdot 2 + 2 \cdot 5 = 16$ ([[vector-de-r|vectors]]).'

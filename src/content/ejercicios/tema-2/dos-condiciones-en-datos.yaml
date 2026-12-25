@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- data-frame
+enunciado:
+  es: ¿Con qué instrucción se cuentan los viajes de más de 5 km **en festivo**?
+  en: Which instruction counts the trips of more than 5 km **on holidays**?
+opciones:
+- texto:
+    es: '`sum(viajes$distancia > 5 | viajes$jornada == "festivo")`'
+    en: '`sum(trips$distance > 5 | trips$daytype == "holiday")`'
+  porque:
+    es: Cuenta los que cumplen al menos una.
+    en: It counts those that meet at least one.
+- texto:
+    es: '`sum(viajes$distancia > 5 & viajes$jornada == "festivo")`'
+    en: '`sum(trips$distance > 5 & trips$daytype == "holiday")`'
+  correcta: true
+  porque:
+    es: Hace justo lo que se pide.
+    en: It does exactly what is asked.
+- texto:
+    es: '`nrow(viajes[viajes$distancia > 5, ])`'
+    en: '`nrow(trips[trips$distance > 5, ])`'
+  porque:
+    es: Cuenta también los laborables.
+    en: It counts the weekday ones too.
+- texto:
+    es: '`sum(viajes$distancia > 5) + sum(viajes$jornada == "festivo")`'
+    en: '`sum(trips$distance > 5) + sum(trips$daytype == "holiday")`'
+  porque:
+    es: Cuenta dos veces los que cumplen las dos.
+    en: It counts twice those that meet both.
+pistas:
+- es: Tienen que cumplirse las dos cosas a la vez.
+  en: Both things must hold at once.
+explicacion:
+  es: '`&` exige las dos condiciones y `sum` cuenta los `TRUE` ([[data-frame|data frame]]).'
+  en: '`&` requires both conditions and `sum` counts the `TRUE` ones ([[data-frame|data frame]]).'

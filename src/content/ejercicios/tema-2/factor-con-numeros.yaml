@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- factor-de-r
+enunciado:
+  es: La valoración de 1 a 5 se convierte en factor. ¿Qué deja de poder hacerse?
+  en: The rating from 1 to 5 is turned into a factor. What can no longer be done?
+opciones:
+- texto:
+    es: Ordenar los grupos de menor a mayor
+    en: Order the groups from lowest to highest
+  porque:
+    es: Los niveles tienen orden.
+    en: The levels have an order.
+- texto:
+    es: Contar cuántos hay de cada valor
+    en: Count how many there are of each value
+  porque:
+    es: '`table` funciona igual.'
+    en: '`table` works just the same.'
+- texto:
+    es: Usarla para separar en grupos con `tapply`
+    en: Use it to split into groups with `tapply`
+  porque:
+    es: Es para lo que mejor va.
+    en: It is what it is best for.
+- texto:
+    es: Calcular su media con `mean`
+    en: Compute its mean with `mean`
+  correcta: true
+  porque:
+    es: Un factor guarda grupos, no cantidades.
+    en: A factor stores groups, not amounts.
+pistas:
+- es: ¿Un factor es una cantidad?
+  en: Is a factor an amount?
+explicacion:
+  es: '`mean` de un [[factor-de-r|factor]] avisa y da `NA`: sus valores son nombres de grupos.'
+  en: '`mean` of a [[factor-de-r|factor]] warns and gives `NA`: its values are names of groups.'

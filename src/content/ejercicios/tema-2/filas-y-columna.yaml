@@ -1,0 +1,49 @@
+tipo: test
+dificultad: media
+conceptos:
+- data-frame
+enunciado:
+  es: ¿Qué contesta R a la última línea?
+  en: What does R answer to the last line?
+figura:
+  codigo:
+    es: '> bicis <- data.frame(modelo = c("A", "B", "C", "D"), peso = c(18, 25, 17, 24), electrica = c("no",
+      "si", "no", "si"))
+
+      > bicis[bicis$peso > 20, "modelo"]'
+    en: '> bikes <- data.frame(model = c("A", "B", "C", "D"), weight = c(18, 25, 17, 24), electric = c("no",
+      "yes", "no", "yes"))
+
+      > bikes[bikes$weight > 20, "model"]'
+opciones:
+- texto:
+    es: '`FALSE TRUE FALSE TRUE`'
+    en: '`FALSE TRUE FALSE TRUE`'
+  porque:
+    es: Es solo la condición.
+    en: It is only the condition.
+- texto:
+    es: '`25 24`'
+    en: '`25 24`'
+  porque:
+    es: Es el peso de esas filas, no el modelo.
+    en: It is the weight of those rows, not the model.
+- texto:
+    es: '`A C`'
+    en: '`A C`'
+  porque:
+    es: Son los de menos de 20.
+    en: Those are the ones below 20.
+- texto:
+    es: '`"B" "D"`'
+    en: '`"B" "D"`'
+  correcta: true
+  porque:
+    es: Es lo que contesta R.
+    en: That is what R answers.
+pistas:
+- es: Primero las filas que cumplen y después la columna.
+  en: First the rows that meet it and then the column.
+explicacion:
+  es: Son los modelos de las filas 2 y 4 ([[data-frame|data frame]]).
+  en: They are the models of rows 2 and 4 ([[data-frame|data frame]]).

@@ -1,0 +1,47 @@
+tipo: test
+dificultad: media
+conceptos:
+- seleccion-en-r
+enunciado:
+  es: ¿Qué contesta R a la última línea?
+  en: What does R answer to the last line?
+figura:
+  codigo:
+    es: '> x <- c(12, 7, 25, 18, 9)
+
+      > x[-c(1, 5)]'
+    en: '> x <- c(12, 7, 25, 18, 9)
+
+      > x[-c(1, 5)]'
+opciones:
+- texto:
+    es: '`7 25 18 9`'
+    en: '`7 25 18 9`'
+  porque:
+    es: También se quita el quinto.
+    en: The fifth is removed too.
+- texto:
+    es: '`-12 -9`'
+    en: '`-12 -9`'
+  porque:
+    es: El menos no cambia los valores, quita posiciones.
+    en: The minus does not change the values, it removes positions.
+- texto:
+    es: '`7 25 18`'
+    en: '`7 25 18`'
+  correcta: true
+  porque:
+    es: Es lo que contesta R.
+    en: That is what R answers.
+- texto:
+    es: '`12 9`'
+    en: '`12 9`'
+  porque:
+    es: Eso sería sin el menos.
+    en: That would be without the minus.
+pistas:
+- es: El menos quita esas posiciones.
+  en: The minus removes those positions.
+explicacion:
+  es: Se quitan el primero y el quinto ([[seleccion-en-r|selección]]).
+  en: The first and the fifth are removed ([[seleccion-en-r|selection]]).

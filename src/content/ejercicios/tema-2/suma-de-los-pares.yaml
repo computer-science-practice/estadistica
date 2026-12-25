@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- seleccion-en-r
+enunciado:
+  es: Con `x <- c(5, 12, 3, 20, 8)`, ¿cuánto vale `sum(x[x > 5])`?
+  en: With `x <- c(5, 12, 3, 20, 8)`, what is `sum(x[x > 5])`?
+respuesta:
+  valor: '40'
+pistas:
+- es: Quédate con los mayores que 5 y súmalos.
+  en: Keep those greater than 5 and add them up.
+explicacion:
+  es: '$12 + 20 + 8 = 40$. El 5 no entra: no es mayor que 5 ([[seleccion-en-r|selección]]).'
+  en: '$12 + 20 + 8 = 40$. The 5 is left out: it is not greater than 5 ([[seleccion-en-r|selection]]).'

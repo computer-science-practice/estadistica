@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cargar-datos-en-r
+enunciado:
+  es: '`read.csv("viajes.csv")` contesta que no puede abrir el archivo, aunque está guardado en Descargas.
+    ¿Qué se hace?'
+  en: '`read.csv("trips.csv")` answers that it cannot open the file, although it is saved in Downloads.
+    What should be done?'
+opciones:
+- texto:
+    es: Cambiar la carpeta de trabajo a Descargas, o mover allí el archivo que toca
+    en: Change the working directory to Downloads, or move the file to the right place
+  correcta: true
+  porque:
+    es: R solo busca en su carpeta de trabajo.
+    en: R only looks in its working directory.
+- texto:
+    es: Escribir el nombre sin comillas, para que R lo reconozca como un archivo
+    en: Write the name without quotes, so that R recognises it as a file
+  porque:
+    es: Sin comillas buscaría una variable.
+    en: Without quotes it would look for a variable.
+- texto:
+    es: Usar `read.csv2`, que busca también en el resto de carpetas del ordenador
+    en: Use `read.csv2`, which also searches the other folders of the computer
+  porque:
+    es: Cambia el formato, no dónde busca.
+    en: It changes the format, not where it looks.
+- texto:
+    es: Instalar otra vez R, porque le falta la función que abre los archivos
+    en: Install R again, because the function that opens files is missing
+  porque:
+    es: 'La función existe: contesta.'
+    en: 'The function exists: it answers.'
+pistas:
+- es: '`getwd()` dice dónde está buscando.'
+  en: '`getwd()` says where it is looking.'
+explicacion:
+  es: Se consulta con `getwd()` y se cambia con `setwd()` ([[cargar-datos-en-r|carpeta de trabajo]]).
+  en: It is checked with `getwd()` and changed with `setwd()` ([[cargar-datos-en-r|working directory]]).

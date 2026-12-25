@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dato-ausente-na
+enunciado:
+  es: ¿Qué contesta R a la última línea?
+  en: What does R answer to the last line?
+figura:
+  codigo:
+    es: '> x <- c(8, NA, 2, 11, 3)
+
+      > sum(x > 3, na.rm = TRUE)'
+    en: '> x <- c(8, NA, 2, 11, 3)
+
+      > sum(x > 3, na.rm = TRUE)'
+opciones:
+- texto:
+    es: '`2`'
+    en: '`2`'
+  correcta: true
+  porque:
+    es: Es lo que contesta R.
+    en: That is what R answers.
+- texto:
+    es: '`3`'
+    en: '`3`'
+  porque:
+    es: 'El `NA` no cuenta: no se sabe si pasa de 3.'
+    en: 'The `NA` does not count: we do not know whether it is above 3.'
+- texto:
+    es: '`19`'
+    en: '`19`'
+  porque:
+    es: Es la suma de los valores, no cuántos son.
+    en: It is the sum of the values, not how many there are.
+- texto:
+    es: '`NA`'
+    en: '`NA`'
+  porque:
+    es: Los que faltan se han quitado.
+    en: The missing ones were removed.
+pistas:
+- es: '`NA > 3` también es `NA`.'
+  en: '`NA > 3` is `NA` too.'
+explicacion:
+  es: '`x > 3` da `TRUE NA FALSE TRUE FALSE`; sin el `NA`, suma 2 ([[dato-ausente-na|datos ausentes]]).'
+  en: '`x > 3` gives `TRUE NA FALSE TRUE FALSE`; without the `NA`, it adds up to 2 ([[dato-ausente-na|missing
+    values]]).'

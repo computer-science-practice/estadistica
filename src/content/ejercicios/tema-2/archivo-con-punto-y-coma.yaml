@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cargar-datos-en-r
+enunciado:
+  es: Un archivo separa las columnas con `;` y escribe `3,5`. ¿Con qué se carga?
+  en: A file separates the columns with `;` and writes `3,5`. How is it loaded?
+opciones:
+- texto:
+    es: Con `read.csv2`
+    en: With `read.csv2`
+  correcta: true
+  porque:
+    es: Está hecha para ese formato.
+    en: It is made for that format.
+- texto:
+    es: Con `read.csv`
+    en: With `read.csv`
+  porque:
+    es: Espera comas y puntos decimales.
+    en: It expects commas and decimal points.
+- texto:
+    es: Con `data.frame`
+    en: With `data.frame`
+  porque:
+    es: Crea una tabla escribiendo sus datos.
+    en: It creates a table by typing its data.
+- texto:
+    es: Con `setwd`
+    en: With `setwd`
+  porque:
+    es: Cambia la carpeta de trabajo.
+    en: It changes the working directory.
+pistas:
+- es: Hay una versión para el formato habitual en España.
+  en: There is a version for the format usual in Spain.
+explicacion:
+  es: '`read.csv2` lee columnas separadas por `;` y decimales con coma ([[cargar-datos-en-r|cargar datos]]).'
+  en: '`read.csv2` reads columns separated by `;` and decimals with a comma ([[cargar-datos-en-r|loading
+    data]]).'

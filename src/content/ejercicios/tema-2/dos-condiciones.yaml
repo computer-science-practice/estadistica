@@ -1,0 +1,47 @@
+tipo: test
+dificultad: media
+conceptos:
+- seleccion-en-r
+enunciado:
+  es: ¿Qué contesta R a la última línea?
+  en: What does R answer to the last line?
+figura:
+  codigo:
+    es: '> x <- c(12, 7, 25, 18, 9)
+
+      > x[x > 8 & x < 20]'
+    en: '> x <- c(12, 7, 25, 18, 9)
+
+      > x[x > 8 & x < 20]'
+opciones:
+- texto:
+    es: '`12 25 18 9`'
+    en: '`12 25 18 9`'
+  porque:
+    es: El 25 no es menor que 20.
+    en: 25 is not less than 20.
+- texto:
+    es: '`12 7 25 18 9`'
+    en: '`12 7 25 18 9`'
+  porque:
+    es: 'Eso saldría con `|`: todos cumplen una de las dos.'
+    en: 'That would come out with `|`: all of them meet one of the two.'
+- texto:
+    es: '`12 18 9`'
+    en: '`12 18 9`'
+  correcta: true
+  porque:
+    es: Es lo que contesta R.
+    en: That is what R answers.
+- texto:
+    es: '`12 18`'
+    en: '`12 18`'
+  porque:
+    es: El 9 también es mayor que 8.
+    en: 9 is also greater than 8.
+pistas:
+- es: '`&` pide que se cumplan las dos.'
+  en: '`&` requires both to be met.'
+explicacion:
+  es: Quedan los que están entre 8 y 20 ([[seleccion-en-r|condiciones]]).
+  en: Those between 8 and 20 remain ([[seleccion-en-r|conditions]]).

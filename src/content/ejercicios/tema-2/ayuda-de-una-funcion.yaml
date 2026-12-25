@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funciones-de-r
+enunciado:
+  es: ¿Cómo se abre la ayuda de la función `round`?
+  en: How do you open the help of the function `round`?
+opciones:
+- texto:
+    es: Con `help = round`
+    en: With `help = round`
+  porque:
+    es: Crea una variable llamada `help`.
+    en: It creates a variable called `help`.
+- texto:
+    es: Con `?round`
+    en: With `?round`
+  correcta: true
+  porque:
+    es: Abre la página de ayuda.
+    en: It opens the help page.
+- texto:
+    es: Con `#round`
+    en: With `#round`
+  porque:
+    es: Es un comentario.
+    en: It is a comment.
+- texto:
+    es: Con `round()`
+    en: With `round()`
+  porque:
+    es: Llama a la función sin datos y da un error.
+    en: It calls the function without data and gives an error.
+pistas:
+- es: Es un solo signo delante del nombre.
+  en: It is a single sign before the name.
+explicacion:
+  es: La interrogación abre la ayuda de cualquier [[funciones-de-r|función]].
+  en: The question mark opens the help of any [[funciones-de-r|function]].

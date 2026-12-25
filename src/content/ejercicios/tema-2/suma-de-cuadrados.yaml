@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- vector-de-r
+enunciado:
+  es: Con `x <- c(2, 5, 8)`, ¿cuánto vale `sum((x - mean(x))^2)`?
+  en: With `x <- c(2, 5, 8)`, what is `sum((x - mean(x))^2)`?
+respuesta:
+  valor: '18'
+pistas:
+- es: Resta la media a cada uno, eleva al cuadrado y suma.
+  en: Subtract the mean from each one, square and add up.
+explicacion:
+  es: 'La media es 5: $(-3)^2 + 0^2 + 3^2 = 18$ ([[vector-de-r|operaciones con vectores]]).'
+  en: 'The mean is 5: $(-3)^2 + 0^2 + 3^2 = 18$ ([[vector-de-r|operations with vectors]]).'

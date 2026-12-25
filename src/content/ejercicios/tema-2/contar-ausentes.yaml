@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- dato-ausente-na
+enunciado:
+  es: Con `x <- c(NA, 4, NA, 7, 1)`, ¿cuánto vale `sum(is.na(x))`?
+  en: With `x <- c(NA, 4, NA, 7, 1)`, what is `sum(is.na(x))`?
+respuesta:
+  valor: '2'
+pistas:
+- es: '`is.na` da `TRUE` en los que faltan.'
+  en: '`is.na` gives `TRUE` for the missing ones.'
+explicacion:
+  es: Cada `TRUE` cuenta como 1, así que se cuentan los que faltan ([[dato-ausente-na|datos ausentes]]).
+  en: Each `TRUE` counts as 1, so the missing ones are counted ([[dato-ausente-na|missing values]]).

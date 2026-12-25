@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- factor-de-r
+enunciado:
+  es: ¿Qué contesta R a la última línea?
+  en: What does R answer to the last line?
+figura:
+  codigo:
+    es: '> x <- factor(c("alto", "bajo", "alto"), levels = c("bajo", "medio", "alto"))
+
+      > levels(x)[2]'
+    en: '> x <- factor(c("high", "low", "high"), levels = c("low", "medium", "high"))
+
+      > levels(x)[2]'
+opciones:
+- texto:
+    es: '`"medio"`'
+    en: '`"medium"`'
+  correcta: true
+  porque:
+    es: Es lo que contesta R.
+    en: That is what R answers.
+- texto:
+    es: '`"bajo"`'
+    en: '`"low"`'
+  porque:
+    es: Es el primer nivel.
+    en: It is the first level.
+- texto:
+    es: '`2`'
+    en: '`2`'
+  porque:
+    es: Se pide el nivel, no su número.
+    en: The level is asked for, not its number.
+- texto:
+    es: '`"alto"`'
+    en: '`"high"`'
+  porque:
+    es: Sería el segundo por orden alfabético o por aparición, y aquí se han fijado los niveles.
+    en: That would be second in another order, and here the levels were set.
+pistas:
+- es: Los niveles van en el orden en que se han dado.
+  en: The levels go in the order they were given.
+explicacion:
+  es: Los niveles son bajo, medio y alto, en ese orden ([[factor-de-r|factor]]).
+  en: The levels are low, medium and high, in that order ([[factor-de-r|factor]]).

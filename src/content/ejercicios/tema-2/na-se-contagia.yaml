@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dato-ausente-na
+enunciado:
+  es: ¿Qué contesta R a la última línea?
+  en: What does R answer to the last line?
+figura:
+  codigo:
+    es: '> x <- c(4, NA, 6)
+
+      > sum(x)'
+    en: '> x <- c(4, NA, 6)
+
+      > sum(x)'
+opciones:
+- texto:
+    es: '`NA`'
+    en: '`NA`'
+  correcta: true
+  porque:
+    es: Es lo que contesta R.
+    en: That is what R answers.
+- texto:
+    es: '`0`'
+    en: '`0`'
+  porque:
+    es: '`NA` no cuenta como 0.'
+    en: '`NA` does not count as 0.'
+- texto:
+    es: '`10`'
+    en: '`10`'
+  porque:
+    es: Haría falta `na.rm = TRUE`.
+    en: It would need `na.rm = TRUE`.
+- texto:
+    es: '`3`'
+    en: '`3`'
+  porque:
+    es: Eso es cuántos hay, `length(x)`.
+    en: That is how many there are, `length(x)`.
+pistas:
+- es: Si falta un sumando, ¿se puede saber la suma?
+  en: If a term is missing, can the sum be known?
+explicacion:
+  es: Cualquier cálculo con un [[dato-ausente-na|NA]] da `NA`.
+  en: Any calculation with an [[dato-ausente-na|NA]] gives `NA`.

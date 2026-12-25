@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- data-frame
+enunciado:
+  es: ¿Con qué instrucción se obtiene una tabla solo con los viajes en festivo?
+  en: Which instruction gives a table with only the holiday trips?
+opciones:
+- texto:
+    es: '`viajes[viajes$jornada == "festivo", ]`'
+    en: '`trips[trips$daytype == "holiday", ]`'
+  correcta: true
+  porque:
+    es: Hace justo lo que se pide.
+    en: It does exactly what is asked.
+- texto:
+    es: '`viajes[viajes$jornada == "festivo"]`'
+    en: '`trips[trips$daytype == "holiday"]`'
+  porque:
+    es: Sin la coma, elige columnas y falla.
+    en: Without the comma, it chooses columns and fails.
+- texto:
+    es: '`viajes$jornada == "festivo"`'
+    en: '`trips$daytype == "holiday"`'
+  porque:
+    es: Da solo `TRUE` y `FALSE`.
+    en: It gives only `TRUE` and `FALSE`.
+- texto:
+    es: '`viajes[, viajes$jornada == "festivo"]`'
+    en: '`trips[, trips$daytype == "holiday"]`'
+  porque:
+    es: La condición es para las filas, delante de la coma.
+    en: The condition is for the rows, before the comma.
+pistas:
+- es: Las filas van delante de la coma.
+  en: Rows go before the comma.
+explicacion:
+  es: La condición elige filas y, al quedar vacío lo de detrás de la coma, salen todas las columnas ([[data-frame|data
+    frame]]).
+  en: The condition chooses rows and, as nothing follows the comma, all the columns come out ([[data-frame|data
+    frame]]).

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- vector-de-r
+enunciado:
+  es: ¿Qué contesta R a la última línea?
+  en: What does R answer to the last line?
+figura:
+  codigo:
+    es: '> seq(0, 10, by = 5)'
+    en: '> seq(0, 10, by = 5)'
+opciones:
+- texto:
+    es: '`0 10 5`'
+    en: '`0 10 5`'
+  porque:
+    es: Son los argumentos, no la sucesión.
+    en: Those are the arguments, not the sequence.
+- texto:
+    es: '`0 2 4 6 8 10`'
+    en: '`0 2 4 6 8 10`'
+  porque:
+    es: '`by` es el salto, no cuántos hay.'
+    en: '`by` is the step, not how many there are.'
+- texto:
+    es: '`0 5 10`'
+    en: '`0 5 10`'
+  correcta: true
+  porque:
+    es: Es lo que contesta R.
+    en: That is what R answers.
+- texto:
+    es: '`0 1 2 3 4 5 6 7 8 9 10`'
+    en: '`0 1 2 3 4 5 6 7 8 9 10`'
+  porque:
+    es: Eso sería `0:10`.
+    en: That would be `0:10`.
+pistas:
+- es: '`by` es la distancia entre uno y el siguiente.'
+  en: '`by` is the distance from one to the next.'
+explicacion:
+  es: Va de 0 a 10 de 5 en 5 ([[vector-de-r|formas de crear vectores]]).
+  en: It goes from 0 to 10 in steps of 5 ([[vector-de-r|ways to create vectors]]).

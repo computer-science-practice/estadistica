@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funciones-de-r
+enunciado:
+  es: ¿Verdadero o falso? R no lee lo que va detrás de `#`.
+  en: True or false? R does not read what comes after `#`.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Sirve para dejar notas.
+  en: It is used to leave notes.
+explicacion:
+  es: Es un comentario, para quien lee el código. Al revés que la ayuda de una [[funciones-de-r|función]],
+    que empieza por `?`.
+  en: It is a comment, for whoever reads the code. Unlike the help of a [[funciones-de-r|function]], which
+    starts with `?`.

@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- seleccion-en-r
+enunciado:
+  es: Con `x <- c(3, 8, 15, 8, 21, 6)`, ¿cuánto vale `sum(x == 8 | x > 20)`?
+  en: With `x <- c(3, 8, 15, 8, 21, 6)`, what is `sum(x == 8 | x > 20)`?
+respuesta:
+  valor: '3'
+pistas:
+- es: Marca con `TRUE` los que cumplen al menos una de las dos.
+  en: Mark with `TRUE` those that meet at least one of the two.
+explicacion:
+  es: 'Lo cumplen los dos 8 y el 21: son 3 ([[seleccion-en-r|condiciones]]).'
+  en: 'The two 8s and the 21 meet it: that makes 3 ([[seleccion-en-r|conditions]]).'

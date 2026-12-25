@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- funciones-de-r
+enunciado:
+  es: ¿Qué contesta R a la última línea?
+  en: What does R answer to the last line?
+figura:
+  codigo:
+    es: '> cumsum(c(3, 1, 4, 2))'
+    en: '> cumsum(c(3, 1, 4, 2))'
+opciones:
+- texto:
+    es: '`1 2 3 4`'
+    en: '`1 2 3 4`'
+  porque:
+    es: Es el vector ordenado, `sort`.
+    en: It is the sorted vector, `sort`.
+- texto:
+    es: '`10`'
+    en: '`10`'
+  porque:
+    es: Es la suma total, `sum`.
+    en: It is the total sum, `sum`.
+- texto:
+    es: '`3 1 4 2`'
+    en: '`3 1 4 2`'
+  porque:
+    es: Es el vector sin cambios.
+    en: It is the unchanged vector.
+- texto:
+    es: '`3 4 8 10`'
+    en: '`3 4 8 10`'
+  correcta: true
+  porque:
+    es: Es lo que contesta R.
+    en: That is what R answers.
+pistas:
+- es: Va sumando lo que lleva hasta cada posición.
+  en: It keeps adding what there is up to each position.
+explicacion:
+  es: $3$; $3 + 1 = 4$; $4 + 4 = 8$; $8 + 2 = 10$ ([[funciones-de-r|funciones]]).
+  en: $3$; $3 + 1 = 4$; $4 + 4 = 8$; $8 + 2 = 10$ ([[funciones-de-r|functions]]).

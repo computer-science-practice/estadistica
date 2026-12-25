@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- cargar-datos-en-r
+enunciado:
+  es: Tras cargar unos datos, `str` dice que la columna `peso` es `chr`. ¿Qué suele indicar?
+  en: After loading some data, `str` says that the column `weight` is `chr`. What does it usually indicate?
+opciones:
+- texto:
+    es: Que algún peso lleva letras o coma decimal
+    en: That some weight has letters or a decimal comma
+  correcta: true
+  porque:
+    es: Basta uno para que todo sea texto.
+    en: One is enough to turn everything into text.
+- texto:
+    es: Que todos los pesos son números enteros
+    en: That all the weights are integers
+  porque:
+    es: Entonces sería `int`.
+    en: Then it would be `int`.
+- texto:
+    es: Que la columna es demasiado larga
+    en: That the column is too long
+  porque:
+    es: El tipo no depende de la longitud.
+    en: The type does not depend on the length.
+- texto:
+    es: Que falta el peso de alguna bicicleta
+    en: That the weight of some bike is missing
+  porque:
+    es: Un hueco sale como `NA` y la columna sigue siendo numérica.
+    en: A gap comes out as `NA` and the column is still numeric.
+pistas:
+- es: '`chr` es texto.'
+  en: '`chr` is text.'
+explicacion:
+  es: En una columna, como en un vector, todo es del mismo tipo ([[cargar-datos-en-r|cargar datos]]).
+  en: In a column, as in a vector, everything has the same type ([[cargar-datos-en-r|loading data]]).

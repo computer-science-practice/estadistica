@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- seleccion-en-r
+enunciado:
+  es: ¿Con qué instrucción se obtienen las tres distancias mayores?
+  en: Which instruction gives the three largest distances?
+opciones:
+- texto:
+    es: '`sort(viajes$distancia, decreasing = TRUE)[1:3]`'
+    en: '`sort(trips$distance, decreasing = TRUE)[1:3]`'
+  correcta: true
+  porque:
+    es: Hace justo lo que se pide.
+    en: It does exactly what is asked.
+- texto:
+    es: '`sort(viajes$distancia, decreasing = FALSE)[1:3]`'
+    en: '`sort(trips$distance, decreasing = FALSE)[1:3]`'
+  porque:
+    es: Da las tres menores.
+    en: It gives the three smallest.
+- texto:
+    es: '`max(viajes$distancia, 3)`'
+    en: '`max(trips$distance, 3)`'
+  porque:
+    es: Da un solo número, el mayor.
+    en: It gives a single number, the largest.
+- texto:
+    es: '`viajes$distancia[1:3]`'
+    en: '`trips$distance[1:3]`'
+  porque:
+    es: Da las tres primeras de la tabla.
+    en: It gives the first three in the table.
+pistas:
+- es: Ordena de mayor a menor y quédate con las primeras.
+  en: Sort from largest to smallest and keep the first ones.
+explicacion:
+  es: Se ordena al revés y se eligen las posiciones 1 a 3 ([[seleccion-en-r|selección]]).
+  en: They are sorted in reverse and positions 1 to 3 are chosen ([[seleccion-en-r|selection]]).

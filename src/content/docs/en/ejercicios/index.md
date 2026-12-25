@@ -13,3 +13,4 @@ the page and the [tables](../tablas/).
 ## Describing data
 
 1. [Population, sample and types of sampling](tema-1/) · [exam](tema-1/examen/)
+2. [First steps with R](tema-2/) · [exam](tema-2/examen/)

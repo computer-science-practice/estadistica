@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- seleccion-en-r
+enunciado:
+  es: ¿Qué contesta R a la última línea?
+  en: What does R answer to the last line?
+figura:
+  codigo:
+    es: '> x <- c(12, 7, 25, 18, 9)
+
+      > x > 10'
+    en: '> x <- c(12, 7, 25, 18, 9)
+
+      > x > 10'
+opciones:
+- texto:
+    es: '`TRUE FALSE TRUE TRUE FALSE`'
+    en: '`TRUE FALSE TRUE TRUE FALSE`'
+  correcta: true
+  porque:
+    es: Es lo que contesta R.
+    en: That is what R answers.
+- texto:
+    es: '`3`'
+    en: '`3`'
+  porque:
+    es: Eso sería `sum(x > 10)`.
+    en: That would be `sum(x > 10)`.
+- texto:
+    es: '`12 25 18`'
+    en: '`12 25 18`'
+  porque:
+    es: Eso sería `x[x > 10]`.
+    en: That would be `x[x > 10]`.
+- texto:
+    es: '`TRUE`'
+    en: '`TRUE`'
+  porque:
+    es: Se compara cada elemento, no el vector entero.
+    en: Each element is compared, not the whole vector.
+pistas:
+- es: Aquí no hay corchetes.
+  en: There are no brackets here.
+explicacion:
+  es: Una condición devuelve un `TRUE` o un `FALSE` por elemento ([[seleccion-en-r|selección]]).
+  en: A condition returns a `TRUE` or a `FALSE` for each element ([[seleccion-en-r|selection]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cargar-datos-en-r
+enunciado:
+  es: ¿Qué instrucción dice cuántas filas y columnas tiene `viajes` y de qué tipo es cada una?
+  en: Which instruction says how many rows and columns `trips` has and the type of each one?
+opciones:
+- texto:
+    es: '`head(viajes)`'
+    en: '`head(trips)`'
+  porque:
+    es: Enseña las primeras filas.
+    en: It shows the first rows.
+- texto:
+    es: '`read.csv(viajes)`'
+    en: '`read.csv(trips)`'
+  porque:
+    es: Sirve para cargar un archivo.
+    en: It is used to load a file.
+- texto:
+    es: '`sum(viajes)`'
+    en: '`sum(trips)`'
+  porque:
+    es: Con columnas de texto da un error.
+    en: With text columns it gives an error.
+- texto:
+    es: '`str(viajes)`'
+    en: '`str(trips)`'
+  correcta: true
+  porque:
+    es: Enseña la estructura de la tabla.
+    en: It shows the structure of the table.
+pistas:
+- es: Viene de "estructura".
+  en: It comes from "structure".
+explicacion:
+  es: '`str` se usa nada más [[cargar-datos-en-r|cargar los datos]].'
+  en: '`str` is used right after [[cargar-datos-en-r|loading the data]].'

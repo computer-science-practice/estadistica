@@ -1,0 +1,47 @@
+tipo: test
+dificultad: media
+conceptos:
+- seleccion-en-r
+enunciado:
+  es: ¿Qué contesta R a la última línea?
+  en: What does R answer to the last line?
+figura:
+  codigo:
+    es: '> x <- c(12, 7, 25, 18, 9)
+
+      > mean(x >= 12)'
+    en: '> x <- c(12, 7, 25, 18, 9)
+
+      > mean(x >= 12)'
+opciones:
+- texto:
+    es: '`0.4`'
+    en: '`0.4`'
+  porque:
+    es: El 12 también cuenta, por el igual.
+    en: 12 counts too, because of the equal sign.
+- texto:
+    es: '`3`'
+    en: '`3`'
+  porque:
+    es: 'Eso es cuántos hay: `sum(x >= 12)`.'
+    en: 'That is how many there are: `sum(x >= 12)`.'
+- texto:
+    es: '`0.6`'
+    en: '`0.6`'
+  correcta: true
+  porque:
+    es: Es lo que contesta R.
+    en: That is what R answers.
+- texto:
+    es: '`18.33333`'
+    en: '`18.33333`'
+  porque:
+    es: 'Es la media de los que cumplen: `mean(x[x >= 12])`.'
+    en: 'It is the mean of those that meet it: `mean(x[x >= 12])`.'
+pistas:
+- es: '`TRUE` cuenta como 1 y `FALSE`, como 0.'
+  en: '`TRUE` counts as 1 and `FALSE` as 0.'
+explicacion:
+  es: 'Lo cumplen 3 de 5: $\dfrac{3}{5} = 0{,}6$ ([[seleccion-en-r|condiciones]]).'
+  en: '3 out of 5 meet it: $\dfrac{3}{5} = 0{,}6$ ([[seleccion-en-r|conditions]]).'

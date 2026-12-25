@@ -1,0 +1,51 @@
+tipo: test
+dificultad: alta
+conceptos:
+- seleccion-en-r
+enunciado:
+  es: ¿Qué contesta R a la última línea?
+  en: What does R answer to the last line?
+figura:
+  codigo:
+    es: '> x <- c(12, 7, 25, 18, 9)
+
+      > y <- c(1, 2, 3, 4, 5)
+
+      > y[x > 10]'
+    en: '> x <- c(12, 7, 25, 18, 9)
+
+      > y <- c(1, 2, 3, 4, 5)
+
+      > y[x > 10]'
+opciones:
+- texto:
+    es: '`2 5`'
+    en: '`2 5`'
+  porque:
+    es: Son los de `y` donde `x` no pasa de 10.
+    en: Those are the values of `y` where `x` is not above 10.
+- texto:
+    es: '`12 25 18`'
+    en: '`12 25 18`'
+  porque:
+    es: Son los valores de `x`, no los de `y`.
+    en: Those are the values of `x`, not of `y`.
+- texto:
+    es: '`1 3 4`'
+    en: '`1 3 4`'
+  correcta: true
+  porque:
+    es: Es lo que contesta R.
+    en: That is what R answers.
+- texto:
+    es: '`TRUE FALSE TRUE TRUE FALSE`'
+    en: '`TRUE FALSE TRUE TRUE FALSE`'
+  porque:
+    es: Es solo la condición.
+    en: It is only the condition.
+pistas:
+- es: La condición marca posiciones, y se aplican a `y`.
+  en: The condition marks positions, and they are applied to `y`.
+explicacion:
+  es: Las posiciones 1, 3 y 4 cumplen `x > 10`; se toman esas de `y` ([[seleccion-en-r|selección]]).
+  en: Positions 1, 3 and 4 meet `x > 10`; those of `y` are taken ([[seleccion-en-r|selection]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- factor-de-r
+enunciado:
+  es: Se quiere que las tablas de `talla` salgan en el orden S, M, L. ¿Qué se escribe?
+  en: We want the tables of `size` to come out in the order S, M, L. What do we write?
+opciones:
+- texto:
+    es: '`factor(talla)`'
+    en: '`factor(size)`'
+  porque:
+    es: 'Saldrían en orden alfabético: L, M, S.'
+    en: 'They would come out in alphabetical order: L, M, S.'
+- texto:
+    es: '`c("S", "M", "L")`'
+    en: '`c("S", "M", "L")`'
+  porque:
+    es: Crea un vector con tres textos.
+    en: It creates a vector with three texts.
+- texto:
+    es: '`sort(talla, decreasing = TRUE)`'
+    en: '`sort(size, decreasing = TRUE)`'
+  porque:
+    es: Ordena los datos, también por el alfabeto.
+    en: It sorts the data, alphabetically too.
+- texto:
+    es: '`factor(talla, levels = c("S", "M", "L"))`'
+    en: '`factor(size, levels = c("S", "M", "L"))`'
+  correcta: true
+  porque:
+    es: Fija el orden de los niveles.
+    en: It sets the order of the levels.
+pistas:
+- es: Hay que decir los niveles en su orden.
+  en: The levels must be given in their order.
+explicacion:
+  es: El argumento `levels` del [[factor-de-r|factor]] dice los grupos y su orden.
+  en: The `levels` argument of the [[factor-de-r|factor]] gives the groups and their order.

@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- seleccion-en-r
+enunciado:
+  es: ¿Qué contesta R a la última línea?
+  en: What does R answer to the last line?
+figura:
+  codigo:
+    es: '> x <- c(12, 7, 25, 18, 9)
+
+      > x[3]'
+    en: '> x <- c(12, 7, 25, 18, 9)
+
+      > x[3]'
+opciones:
+- texto:
+    es: '`12 7 18 9`'
+    en: '`12 7 18 9`'
+  porque:
+    es: Eso sería `x[-3]`.
+    en: That would be `x[-3]`.
+- texto:
+    es: '`12 7 25`'
+    en: '`12 7 25`'
+  porque:
+    es: Eso sería `x[1:3]`.
+    en: That would be `x[1:3]`.
+- texto:
+    es: '`18`'
+    en: '`18`'
+  porque:
+    es: 'Es el cuarto: R cuenta desde 1.'
+    en: 'It is the fourth: R counts from 1.'
+- texto:
+    es: '`25`'
+    en: '`25`'
+  correcta: true
+  porque:
+    es: Es lo que contesta R.
+    en: That is what R answers.
+pistas:
+- es: R numera los elementos desde 1.
+  en: R numbers the elements from 1.
+explicacion:
+  es: El número entre corchetes es la posición ([[seleccion-en-r|selección]]).
+  en: The number in brackets is the position ([[seleccion-en-r|selection]]).

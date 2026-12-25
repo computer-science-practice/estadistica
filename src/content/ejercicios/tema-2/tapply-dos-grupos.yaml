@@ -1,0 +1,49 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funciones-de-r
+enunciado:
+  es: ¿Qué contesta R a la última línea?
+  en: What does R answer to the last line?
+figura:
+  codigo:
+    es: '> bicis <- data.frame(modelo = c("A", "B", "C", "D"), peso = c(18, 25, 17, 24), electrica = c("no",
+      "si", "no", "si"))
+
+      > tapply(bicis$peso, bicis$electrica, max)'
+    en: '> bikes <- data.frame(model = c("A", "B", "C", "D"), weight = c(18, 25, 17, 24), electric = c("no",
+      "yes", "no", "yes"))
+
+      > tapply(bikes$weight, bikes$electric, max)'
+opciones:
+- texto:
+    es: '`no si 17 24`'
+    en: '`no yes 17 24`'
+  porque:
+    es: Eso saldría con `min`.
+    en: That would come out with `min`.
+- texto:
+    es: '`no si 18 25`'
+    en: '`no yes 18 25`'
+  correcta: true
+  porque:
+    es: Es lo que contesta R.
+    en: That is what R answers.
+- texto:
+    es: '`no si 17.5 24.5`'
+    en: '`no yes 17.5 24.5`'
+  porque:
+    es: Eso saldría con `mean`.
+    en: That would come out with `mean`.
+- texto:
+    es: '`25`'
+    en: '`25`'
+  porque:
+    es: 'Es el máximo de todos: `max(bicis$peso)`.'
+    en: 'It is the overall maximum: `max(bikes$weight)`.'
+pistas:
+- es: Hay un resultado por grupo.
+  en: There is one result per group.
+explicacion:
+  es: De las que no son eléctricas, 18 y 17, el mayor es 18; de las otras, 25 ([[funciones-de-r|tapply]]).
+  en: Of the non-electric ones, 18 and 17, the largest is 18; of the others, 25 ([[funciones-de-r|tapply]]).

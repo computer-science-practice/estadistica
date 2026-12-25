@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- data-frame
+enunciado:
+  es: ¿Por qué `bicis[bicis$peso < 20]` no da las bicicletas de menos de 20 kg?
+  en: Why does `bikes[bikes$weight < 20]` not give the bikes under 20 kg?
+opciones:
+- texto:
+    es: Porque la condición debería ir entre comillas
+    en: Because the condition should be in quotes
+  porque:
+    es: Entre comillas sería un texto.
+    en: In quotes it would be a text.
+- texto:
+    es: Porque sin la coma elige columnas y no filas
+    en: Because without the comma it chooses columns, not rows
+  correcta: true
+  porque:
+    es: Hay que escribir `bicis[bicis$peso < 20, ]`.
+    en: It must be `bikes[bikes$weight < 20, ]`.
+- texto:
+    es: Porque hay que comparar con `==` y no con `<`
+    en: Because we must compare with `==` and not `<`
+  porque:
+    es: '`<` también compara.'
+    en: '`<` also compares.'
+- texto:
+    es: Porque el peso no se puede comparar con 20
+    en: Because the weight cannot be compared with 20
+  porque:
+    es: 'Es un número: sí se puede.'
+    en: 'It is a number: it can.'
+pistas:
+- es: ¿Qué partes llevan los corchetes de una tabla?
+  en: Which parts do the brackets of a table have?
+explicacion:
+  es: La coma separa filas de columnas en un [[data-frame|data frame]].
+  en: The comma separates rows from columns in a [[data-frame|data frame]].

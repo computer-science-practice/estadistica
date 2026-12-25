@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- vector-de-r
+enunciado:
+  es: ¿Qué contesta R a la última línea?
+  en: What does R answer to the last line?
+figura:
+  codigo:
+    es: '> x <- c(4, 9, 2)
+
+      > x * 2'
+    en: '> x <- c(4, 9, 2)
+
+      > x * 2'
+opciones:
+- texto:
+    es: '`8 18 4`'
+    en: '`8 18 4`'
+  correcta: true
+  porque:
+    es: Es lo que contesta R.
+    en: That is what R answers.
+- texto:
+    es: '`30`'
+    en: '`30`'
+  porque:
+    es: Eso es el doble de la suma.
+    en: That is twice the sum.
+- texto:
+    es: '`8 9 2`'
+    en: '`8 9 2`'
+  porque:
+    es: Se multiplican todos, no solo el primero.
+    en: All of them are multiplied, not just the first.
+- texto:
+    es: '`4 9 2 4 9 2`'
+    en: '`4 9 2 4 9 2`'
+  porque:
+    es: Eso sería repetir el vector, con `rep`.
+    en: That would be repeating the vector, with `rep`.
+pistas:
+- es: La operación se hace con cada elemento.
+  en: The operation is done on each element.
+explicacion:
+  es: Las operaciones con un [[vector-de-r|vector]] se hacen elemento a elemento.
+  en: Operations with a [[vector-de-r|vector]] are done element by element.

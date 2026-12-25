@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- vector-de-r
+enunciado:
+  es: ¿Qué contesta R a la última línea?
+  en: What does R answer to the last line?
+figura:
+  codigo:
+    es: '> c(1, "dos", 3)'
+    en: '> c(1, "dos", 3)'
+opciones:
+- texto:
+    es: '`1 "dos" 3`'
+    en: '`1 "dos" 3`'
+  porque:
+    es: Un vector no puede tener dos tipos.
+    en: A vector cannot have two types.
+- texto:
+    es: '`1 NA 3`'
+    en: '`1 NA 3`'
+  porque:
+    es: 'No se pierde el texto: se convierten los números.'
+    en: 'The text is not lost: the numbers are converted.'
+- texto:
+    es: '`1 2 3`'
+    en: '`1 2 3`'
+  porque:
+    es: R no entiende que "dos" sea un 2.
+    en: R does not understand that "dos" is a 2.
+- texto:
+    es: '`"1" "dos" "3"`'
+    en: '`"1" "dos" "3"`'
+  correcta: true
+  porque:
+    es: Es lo que contesta R.
+    en: That is what R answers.
+pistas:
+- es: Todos tienen que ser del mismo tipo.
+  en: They must all be of the same type.
+explicacion:
+  es: Los números pasan a ser textos, con comillas ([[vector-de-r|vectores]]).
+  en: The numbers become texts, with quotes ([[vector-de-r|vectors]]).

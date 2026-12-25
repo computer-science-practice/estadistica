@@ -1,0 +1,49 @@
+tipo: test
+dificultad: baja
+conceptos:
+- data-frame
+enunciado:
+  es: ¿Qué contesta R a la última línea?
+  en: What does R answer to the last line?
+figura:
+  codigo:
+    es: '> bicis <- data.frame(modelo = c("A", "B", "C", "D"), peso = c(18, 25, 17, 24), electrica = c("no",
+      "si", "no", "si"))
+
+      > bicis$peso'
+    en: '> bikes <- data.frame(model = c("A", "B", "C", "D"), weight = c(18, 25, 17, 24), electric = c("no",
+      "yes", "no", "yes"))
+
+      > bikes$weight'
+opciones:
+- texto:
+    es: '`A B C D`'
+    en: '`A B C D`'
+  porque:
+    es: Es la columna `modelo`.
+    en: It is the column `model`.
+- texto:
+    es: '`84`'
+    en: '`84`'
+  porque:
+    es: Es la suma del peso.
+    en: It is the sum of the weights.
+- texto:
+    es: '`18 25 17 24`'
+    en: '`18 25 17 24`'
+  correcta: true
+  porque:
+    es: Es lo que contesta R.
+    en: That is what R answers.
+- texto:
+    es: '`no si no si`'
+    en: '`no yes no yes`'
+  porque:
+    es: Es la columna `electrica`.
+    en: It is the column `electric`.
+pistas:
+- es: '`$` saca una columna.'
+  en: '`$` extracts a column.'
+explicacion:
+  es: Con `$` se obtiene la columna como vector ([[data-frame|data frame]]).
+  en: With `$` you get the column as a vector ([[data-frame|data frame]]).

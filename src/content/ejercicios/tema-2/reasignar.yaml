@@ -1,0 +1,51 @@
+tipo: test
+dificultad: baja
+conceptos:
+- asignacion-en-r
+enunciado:
+  es: ¿Qué contesta R a la última línea?
+  en: What does R answer to the last line?
+figura:
+  codigo:
+    es: '> x <- 5
+
+      > x <- 8
+
+      > x'
+    en: '> x <- 5
+
+      > x <- 8
+
+      > x'
+opciones:
+- texto:
+    es: '`5 8`'
+    en: '`5 8`'
+  porque:
+    es: Para juntarlos haría falta `c(5, 8)`.
+    en: To put them together you would need `c(5, 8)`.
+- texto:
+    es: '`13`'
+    en: '`13`'
+  porque:
+    es: 'No se suman: el nuevo valor sustituye al anterior.'
+    en: 'They are not added: the new value replaces the old one.'
+- texto:
+    es: '`8`'
+    en: '`8`'
+  correcta: true
+  porque:
+    es: Es lo que contesta R.
+    en: That is what R answers.
+- texto:
+    es: '`5`'
+    en: '`5`'
+  porque:
+    es: Ese valor se perdió en la segunda línea.
+    en: That value was lost in the second line.
+pistas:
+- es: ¿Qué pasa con el valor anterior al asignar otra vez?
+  en: What happens to the previous value when assigning again?
+explicacion:
+  es: La segunda [[asignacion-en-r|asignación]] borra la primera.
+  en: The second [[asignacion-en-r|assignment]] erases the first.

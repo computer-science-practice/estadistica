@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funciones-de-r
+enunciado:
+  es: ¿Con qué instrucción se obtiene la **proporción de viajes en eléctrica** de cada barrio?
+  en: Which instruction gives the **proportion of electric trips** in each district?
+opciones:
+- texto:
+    es: '`tapply(viajes$barrio, viajes$electrica == "si", mean)`'
+    en: '`tapply(trips$district, trips$electric == "yes", mean)`'
+  porque:
+    es: Están cambiados los valores y los grupos.
+    en: The values and the groups are swapped.
+- texto:
+    es: '`mean(viajes$electrica == "si")`'
+    en: '`mean(trips$electric == "yes")`'
+  porque:
+    es: Da la proporción de toda la ciudad.
+    en: It gives the proportion for the whole city.
+- texto:
+    es: '`tapply(viajes$electrica == "si", viajes$barrio, sum)`'
+    en: '`tapply(trips$electric == "yes", trips$district, sum)`'
+  porque:
+    es: Da cuántos hay, no la proporción.
+    en: It gives how many there are, not the proportion.
+- texto:
+    es: '`tapply(viajes$electrica == "si", viajes$barrio, mean)`'
+    en: '`tapply(trips$electric == "yes", trips$district, mean)`'
+  correcta: true
+  porque:
+    es: Hace justo lo que se pide.
+    en: It does exactly what is asked.
+pistas:
+- es: La media de una condición es una proporción.
+  en: The mean of a condition is a proportion.
+explicacion:
+  es: La condición vale 1 o 0, y su media en cada grupo es la proporción ([[funciones-de-r|tapply]]).
+  en: The condition is 1 or 0, and its mean in each group is the proportion ([[funciones-de-r|tapply]]).

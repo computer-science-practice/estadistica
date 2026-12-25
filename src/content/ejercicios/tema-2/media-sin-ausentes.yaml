@@ -1,0 +1,47 @@
+tipo: test
+dificultad: media
+conceptos:
+- dato-ausente-na
+enunciado:
+  es: ¿Qué contesta R a la última línea?
+  en: What does R answer to the last line?
+figura:
+  codigo:
+    es: '> x <- c(10, NA, 5, 9)
+
+      > mean(x, na.rm = TRUE)'
+    en: '> x <- c(10, NA, 5, 9)
+
+      > mean(x, na.rm = TRUE)'
+opciones:
+- texto:
+    es: '`NA`'
+    en: '`NA`'
+  porque:
+    es: Es lo que saldría sin `na.rm`.
+    en: That is what would come out without `na.rm`.
+- texto:
+    es: '`8`'
+    en: '`8`'
+  correcta: true
+  porque:
+    es: Es lo que contesta R.
+    en: That is what R answers.
+- texto:
+    es: '`6`'
+    en: '`6`'
+  porque:
+    es: Se divide entre los 3 que hay, no entre 4.
+    en: We divide by the 3 there are, not by 4.
+- texto:
+    es: '`24`'
+    en: '`24`'
+  porque:
+    es: Es la suma, no la media.
+    en: It is the sum, not the mean.
+pistas:
+- es: ¿Entre cuántos se divide?
+  en: By how many do we divide?
+explicacion:
+  es: Quita el que falta y calcula $\dfrac{10 + 5 + 9}{3} = 8$ ([[dato-ausente-na|datos ausentes]]).
+  en: It removes the missing one and computes $\dfrac{10 + 5 + 9}{3} = 8$ ([[dato-ausente-na|missing values]]).

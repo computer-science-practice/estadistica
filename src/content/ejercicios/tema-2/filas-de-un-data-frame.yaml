@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- data-frame
+enunciado:
+  es: En `viajes[5, ]`, ¿qué se obtiene?
+  en: In `trips[5, ]`, what do you get?
+opciones:
+- texto:
+    es: Un error, porque falta un número
+    en: An error, because a number is missing
+  porque:
+    es: Vacío quiere decir "todas".
+    en: Empty means "all".
+- texto:
+    es: La columna 5 entera
+    en: The whole column 5
+  porque:
+    es: Sería `viajes[, 5]`.
+    en: It would be `trips[, 5]`.
+- texto:
+    es: Las 5 primeras filas
+    en: The first 5 rows
+  porque:
+    es: Sería `viajes[1:5, ]`.
+    en: It would be `trips[1:5, ]`.
+- texto:
+    es: La fila 5 entera
+    en: The whole row 5
+  correcta: true
+  porque:
+    es: Delante de la coma van las filas.
+    en: Rows go before the comma.
+pistas:
+- es: Primero filas y después columnas.
+  en: First rows and then columns.
+explicacion:
+  es: '`[filas, columnas]`: si una parte queda vacía, se toman todas ([[data-frame|data frame]]).'
+  en: '`[rows, columns]`: if one part is empty, all are taken ([[data-frame|data frame]]).'

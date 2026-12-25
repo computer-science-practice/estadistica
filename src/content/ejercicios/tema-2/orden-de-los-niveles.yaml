@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- factor-de-r
+enunciado:
+  es: Si no se indica nada, ¿en qué orden pone R los niveles de un factor con textos?
+  en: If nothing is specified, in which order does R put the levels of a factor with texts?
+opciones:
+- texto:
+    es: Al azar, distinto cada vez
+    en: At random, different each time
+  porque:
+    es: Siempre sale igual.
+    en: It is always the same.
+- texto:
+    es: En orden alfabético
+    en: In alphabetical order
+  correcta: true
+  porque:
+    es: Por eso conviene indicarlos en una variable ordinal.
+    en: That is why it is best to specify them for an ordinal variable.
+- texto:
+    es: En el orden en que aparecen
+    en: In the order they appear
+  porque:
+    es: R no lo hace así.
+    en: R does not do it that way.
+- texto:
+    es: Del más repetido al menos repetido
+    en: From the most to the least repeated
+  porque:
+    es: Eso hay que pedirlo.
+    en: You have to ask for that.
+pistas:
+- es: Piensa en "bien", "mal", "regular".
+  en: Think of "bad", "fair", "good".
+explicacion:
+  es: Se cambia con `levels` al crear el [[factor-de-r|factor]].
+  en: It is changed with `levels` when creating the [[factor-de-r|factor]].

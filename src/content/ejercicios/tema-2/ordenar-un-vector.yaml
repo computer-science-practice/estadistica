@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funciones-de-r
+enunciado:
+  es: ¿Qué contesta R a la última línea?
+  en: What does R answer to the last line?
+figura:
+  codigo:
+    es: '> x <- c(12, 7, 25, 18, 9)
+
+      > sort(x)'
+    en: '> x <- c(12, 7, 25, 18, 9)
+
+      > sort(x)'
+opciones:
+- texto:
+    es: '`7`'
+    en: '`7`'
+  porque:
+    es: Eso es solo el menor, `min(x)`.
+    en: That is only the smallest, `min(x)`.
+- texto:
+    es: '`7 9 12 18 25`'
+    en: '`7 9 12 18 25`'
+  correcta: true
+  porque:
+    es: Es lo que contesta R.
+    en: That is what R answers.
+- texto:
+    es: '`9 18 25 7 12`'
+    en: '`9 18 25 7 12`'
+  porque:
+    es: Eso es darle la vuelta, no ordenar.
+    en: That is reversing it, not sorting.
+- texto:
+    es: '`25 18 12 9 7`'
+    en: '`25 18 12 9 7`'
+  porque:
+    es: Para eso haría falta `decreasing = TRUE`.
+    en: That would need `decreasing = TRUE`.
+pistas:
+- es: Si no se dice nada más, ¿en qué orden los pone?
+  en: If nothing else is said, in which order does it put them?
+explicacion:
+  es: '`sort` ordena de menor a mayor ([[funciones-de-r|funciones]]).'
+  en: '`sort` sorts from smallest to largest ([[funciones-de-r|functions]]).'

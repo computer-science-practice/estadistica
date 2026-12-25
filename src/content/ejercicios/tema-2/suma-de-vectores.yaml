@@ -1,0 +1,51 @@
+tipo: test
+dificultad: media
+conceptos:
+- vector-de-r
+enunciado:
+  es: ¿Qué contesta R a la última línea?
+  en: What does R answer to the last line?
+figura:
+  codigo:
+    es: '> x <- c(1, 2, 3)
+
+      > y <- c(10, 20, 30)
+
+      > x + y'
+    en: '> x <- c(1, 2, 3)
+
+      > y <- c(10, 20, 30)
+
+      > x + y'
+opciones:
+- texto:
+    es: '`1 2 3 10 20 30`'
+    en: '`1 2 3 10 20 30`'
+  porque:
+    es: Eso sería juntarlos con `c(x, y)`.
+    en: That would be joining them with `c(x, y)`.
+- texto:
+    es: '`66`'
+    en: '`66`'
+  porque:
+    es: Sería `sum(x + y)`.
+    en: It would be `sum(x + y)`.
+- texto:
+    es: '`11 22 33`'
+    en: '`11 22 33`'
+  correcta: true
+  porque:
+    es: Es lo que contesta R.
+    en: That is what R answers.
+- texto:
+    es: '`10 40 90`'
+    en: '`10 40 90`'
+  porque:
+    es: Eso es `x * y`.
+    en: That is `x * y`.
+pistas:
+- es: Se opera posición a posición.
+  en: It works position by position.
+explicacion:
+  es: Se suman el primero con el primero, el segundo con el segundo… ([[vector-de-r|vectores]]).
+  en: The first is added to the first, the second to the second… ([[vector-de-r|vectors]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- data-frame
+enunciado:
+  es: ¿Con qué instrucción se obtiene la duración media de los viajes en eléctrica?
+  en: Which instruction gives the mean duration of the trips on electric bikes?
+opciones:
+- texto:
+    es: '`mean(viajes$duracion) == "si"`'
+    en: '`mean(trips$duration) == "yes"`'
+  porque:
+    es: Compara la media con un texto.
+    en: It compares the mean with a text.
+- texto:
+    es: '`mean(viajes$duracion[viajes$electrica = "si"])`'
+    en: '`mean(trips$duration[trips$electric = "yes"])`'
+  porque:
+    es: Para comparar hacen falta dos iguales.
+    en: Two equal signs are needed to compare.
+- texto:
+    es: '`mean(viajes$electrica == "si")`'
+    en: '`mean(trips$electric == "yes")`'
+  porque:
+    es: Da la proporción de eléctricas.
+    en: It gives the proportion of electric ones.
+- texto:
+    es: '`mean(viajes$duracion[viajes$electrica == "si"])`'
+    en: '`mean(trips$duration[trips$electric == "yes"])`'
+  correcta: true
+  porque:
+    es: Hace justo lo que se pide.
+    en: It does exactly what is asked.
+pistas:
+- es: Primero se eligen los viajes y después se hace la media.
+  en: First the trips are chosen and then the mean is computed.
+explicacion:
+  es: Los corchetes se quedan con las duraciones de los viajes en eléctrica ([[data-frame|data frame]]).
+  en: The brackets keep the durations of the electric trips ([[data-frame|data frame]]).

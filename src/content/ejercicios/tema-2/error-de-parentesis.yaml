@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- funciones-de-r
+enunciado:
+  es: Se escribe `mean(c(3, 5, 8)`, se pulsa Intro y sale un `+`. ¿Qué pasa?
+  en: You write `mean(c(3, 5, 8)`, press Enter and a `+` appears. What is going on?
+opciones:
+- texto:
+    es: Se ha escrito mal el nombre de la función
+    en: The function name is misspelt
+  porque:
+    es: Saldría un error.
+    en: An error would come out.
+- texto:
+    es: La media ha salido positiva
+    en: The mean turned out positive
+  porque:
+    es: Los resultados no se anuncian así.
+    en: Results are not announced like that.
+- texto:
+    es: Falta cerrar un paréntesis y R espera el resto
+    en: A parenthesis is not closed and R waits for the rest
+  correcta: true
+  porque:
+    es: Se han abierto dos y cerrado uno.
+    en: Two were opened and one was closed.
+- texto:
+    es: R pide más números para hacer la media
+    en: R asks for more numbers to compute the mean
+  porque:
+    es: 'No pide datos: la instrucción está a medias.'
+    en: 'It does not ask for data: the instruction is incomplete.'
+pistas:
+- es: Cuenta los paréntesis.
+  en: Count the parentheses.
+explicacion:
+  es: Se cierra el que falta, o se pulsa Esc para empezar de nuevo ([[funciones-de-r|funciones]]).
+  en: Close the missing one, or press Esc to start again ([[funciones-de-r|functions]]).

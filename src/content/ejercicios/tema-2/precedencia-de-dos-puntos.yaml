@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- vector-de-r
+enunciado:
+  es: ¿Qué contesta R a la última línea?
+  en: What does R answer to the last line?
+figura:
+  codigo:
+    es: '> n <- 4
+
+      > 1:n - 1'
+    en: '> n <- 4
+
+      > 1:n - 1'
+opciones:
+- texto:
+    es: '`1 2 3 4`'
+    en: '`1 2 3 4`'
+  porque:
+    es: Falta restar 1 a cada uno.
+    en: Subtracting 1 from each is missing.
+- texto:
+    es: '`0 1 2 3`'
+    en: '`0 1 2 3`'
+  correcta: true
+  porque:
+    es: Es lo que contesta R.
+    en: That is what R answers.
+- texto:
+    es: '`0`'
+    en: '`0`'
+  porque:
+    es: No se suman ni se restan entre sí.
+    en: They are not added or subtracted among themselves.
+- texto:
+    es: '`1 2 3`'
+    en: '`1 2 3`'
+  porque:
+    es: Eso sería `1:(n - 1)`.
+    en: That would be `1:(n - 1)`.
+pistas:
+- es: Los dos puntos se calculan antes que la resta.
+  en: The colon is computed before the subtraction.
+explicacion:
+  es: Primero `1:4` y después se resta 1 a cada elemento. Para 1, 2, 3 hay que escribir `1:(n - 1)` ([[vector-de-r|vectores]]).
+  en: First `1:4` and then 1 is subtracted from each element. For 1, 2, 3 you must write `1:(n - 1)` ([[vector-de-r|vectors]]).

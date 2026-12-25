@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- funciones-de-r
+enunciado:
+  es: ¿Con qué instrucción se obtiene la distancia media de cada barrio?
+  en: Which instruction gives the mean distance of each district?
+opciones:
+- texto:
+    es: '`tapply(viajes$distancia, viajes$barrio, mean)`'
+    en: '`tapply(trips$distance, trips$district, mean)`'
+  correcta: true
+  porque:
+    es: Hace justo lo que se pide.
+    en: It does exactly what is asked.
+- texto:
+    es: '`tapply(viajes$distancia, viajes$barrio, sum)`'
+    en: '`tapply(trips$distance, trips$district, sum)`'
+  porque:
+    es: Da la suma de cada barrio.
+    en: It gives the sum of each district.
+- texto:
+    es: '`mean(viajes$distancia, viajes$barrio)`'
+    en: '`mean(trips$distance, trips$district)`'
+  porque:
+    es: '`mean` no separa por grupos.'
+    en: '`mean` does not split by groups.'
+- texto:
+    es: '`tapply(viajes$barrio, viajes$distancia, mean)`'
+    en: '`tapply(trips$district, trips$distance, mean)`'
+  porque:
+    es: Están cambiados los valores y los grupos.
+    en: The values and the groups are swapped.
+pistas:
+- es: Primero los valores, después los grupos y al final la función.
+  en: First the values, then the groups and finally the function.
+explicacion:
+  es: '`tapply` aplica la función a cada grupo ([[funciones-de-r|funciones]]).'
+  en: '`tapply` applies the function to each group ([[funciones-de-r|functions]]).'

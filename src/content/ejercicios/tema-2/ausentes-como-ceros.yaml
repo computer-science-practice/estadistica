@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dato-ausente-na
+enunciado:
+  es: En una columna de tiempos faltan 40 de 200 datos, y alguien los cambia por ceros. ¿Qué le pasa a
+    la media?
+  en: In a column of times, 40 of the 200 values are missing, and someone replaces them with zeros. What
+    happens to the mean?
+opciones:
+- texto:
+    es: No cambia, porque sumar ceros no altera la suma
+    en: It does not change, because adding zeros does not alter the sum
+  porque:
+    es: La suma no cambia, pero sí el número de datos.
+    en: The sum does not change, but the number of values does.
+- texto:
+    es: Baja, porque se añaden 40 tiempos falsos de 0
+    en: It falls, because 40 false times of 0 are added
+  correcta: true
+  porque:
+    es: Se divide entre 200 en vez de entre 160.
+    en: We divide by 200 instead of 160.
+- texto:
+    es: Pasa a ser `NA`, porque faltaban datos de la columna
+    en: It becomes `NA`, because values were missing from the column
+  porque:
+    es: 'Ya no hay `NA`: hay ceros.'
+    en: 'There are no `NA` left: there are zeros.'
+- texto:
+    es: Sube, porque ahora hay más datos en la columna
+    en: It rises, because there are now more values in the column
+  porque:
+    es: Los que se añaden son muy bajos.
+    en: Those added are very low.
+pistas:
+- es: Escribe la media como suma entre número de datos.
+  en: Write the mean as sum over number of values.
+explicacion:
+  es: '"No se sabe" no es "cero". Con `na.rm = TRUE` se divide entre los 160 que hay ([[dato-ausente-na|datos
+    ausentes]]).'
+  en: '"Not known" is not "zero". With `na.rm = TRUE` we divide by the 160 there are ([[dato-ausente-na|missing
+    values]]).'

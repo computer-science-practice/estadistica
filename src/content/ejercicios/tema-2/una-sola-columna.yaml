@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- cargar-datos-en-r
+enunciado:
+  es: Al cargar un archivo con `read.csv`, `str` dice que tiene 300 filas y **una sola columna**, con
+    textos como `"12;4,5;Centro"`. ¿Qué ha pasado?
+  en: When loading a file with `read.csv`, `str` says it has 300 rows and **a single column**, with texts
+    such as `"12;4,5;Centre"`. What has happened?
+opciones:
+- texto:
+    es: El archivo está vacío
+    en: The file is empty
+  porque:
+    es: Tiene 300 filas.
+    en: It has 300 rows.
+- texto:
+    es: La carpeta de trabajo no es esa
+    en: The working directory is wrong
+  porque:
+    es: Entonces no habría encontrado el archivo.
+    en: Then it would not have found the file.
+- texto:
+    es: Falta un dato en cada fila
+    en: One value is missing in each row
+  porque:
+    es: Saldrían varias columnas con `NA`.
+    en: Several columns with `NA` would come out.
+- texto:
+    es: El archivo separa con punto y coma
+    en: The file separates with semicolons
+  correcta: true
+  porque:
+    es: Hay que usar `read.csv2`.
+    en: '`read.csv2` must be used.'
+pistas:
+- es: Mira qué hay entre un dato y otro.
+  en: Look at what is between one value and the next.
+explicacion:
+  es: '`read.csv` busca comas entre columnas ([[cargar-datos-en-r|cargar datos]]).'
+  en: '`read.csv` looks for commas between columns ([[cargar-datos-en-r|loading data]]).'

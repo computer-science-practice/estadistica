@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funciones-de-r
+enunciado:
+  es: ¿Cuánto da `round(7.4682, 2)`?
+  en: What does `round(7.4682, 2)` give?
+respuesta:
+  valor: 7,47
+pistas:
+- es: El segundo argumento es el número de decimales.
+  en: The second argument is the number of decimals.
+explicacion:
+  es: Se queda con dos decimales y redondea hacia arriba porque el siguiente es un 8 ([[funciones-de-r|funciones]]).
+  en: It keeps two decimals and rounds up because the next one is an 8 ([[funciones-de-r|functions]]).

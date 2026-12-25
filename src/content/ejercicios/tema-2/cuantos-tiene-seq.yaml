@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vector-de-r
+enunciado:
+  es: ¿Cuántos elementos tiene `seq(10, 50, by = 4)`?
+  en: How many elements does `seq(10, 50, by = 4)` have?
+respuesta:
+  valor: '11'
+pistas:
+- es: Cuenta los saltos y añade el primero.
+  en: Count the steps and add the first one.
+explicacion:
+  es: Hay $\dfrac{50 - 10}{4} = 10$ saltos y, con el primero, 11 elementos ([[vector-de-r|vectores]]).
+  en: There are $\dfrac{50 - 10}{4} = 10$ steps and, with the first one, 11 elements ([[vector-de-r|vectors]]).

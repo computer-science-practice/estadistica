@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- vector-de-r
+enunciado:
+  es: La distancia está en km y la duración, en minutos. ¿Con qué instrucción se obtiene la velocidad
+    de cada viaje en km/h?
+  en: The distance is in km and the duration in minutes. Which instruction gives the speed of each trip
+    in km/h?
+opciones:
+- texto:
+    es: '`viajes$distancia * viajes$duracion / 60`'
+    en: '`trips$distance * trips$duration / 60`'
+  porque:
+    es: La velocidad es una división.
+    en: Speed is a division.
+- texto:
+    es: '`sum(viajes$distancia) / (sum(viajes$duracion) / 60)`'
+    en: '`sum(trips$distance) / (sum(trips$duration) / 60)`'
+  porque:
+    es: Da un solo número para todos los viajes.
+    en: It gives a single number for all the trips.
+- texto:
+    es: '`viajes$distancia / (viajes$duracion / 60)`'
+    en: '`trips$distance / (trips$duration / 60)`'
+  correcta: true
+  porque:
+    es: Hace justo lo que se pide.
+    en: It does exactly what is asked.
+- texto:
+    es: '`viajes$distancia / viajes$duracion / 60`'
+    en: '`trips$distance / trips$duration / 60`'
+  porque:
+    es: Divide otra vez entre 60 en lugar de multiplicar.
+    en: It divides by 60 again instead of multiplying.
+pistas:
+- es: Pasa primero los minutos a horas.
+  en: First convert the minutes to hours.
+explicacion:
+  es: La duración en horas es `duracion / 60`; se divide la distancia entre ella, viaje a viaje ([[vector-de-r|operaciones
+    con vectores]]).
+  en: The duration in hours is `duration / 60`; the distance is divided by it, trip by trip ([[vector-de-r|operations
+    with vectors]]).
