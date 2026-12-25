@@ -12,3 +12,19 @@
 	--sl-color-accent: hsl(69, 60%, 23%);
 	--sl-color-accent-high: hsl(70, 60%, 15%);
 }
+
+/* Tablas de las distribuciones: muchas columnas estrechas; si no caben, se desplazan. */
+.tabla-ancha {
+	overflow-x: auto;
+}
+.tabla-ancha table {
+	display: table;
+	width: 100%;
+	font-size: var(--sl-text-sm);
+	font-variant-numeric: tabular-nums;
+}
+.tabla-ancha :is(th, td) {
+	padding: 0.25rem 0.5rem;
+	text-align: end;
+	white-space: nowrap;
+}
