@@ -1,0 +1,13 @@
+nombre: { es: "Mediana", en: "Median" }
+tipo: definicion
+definicion:
+  es: "El valor central de los datos ordenados, o la media de los dos centrales si hay un número par."
+  en: "The central value of the sorted data, or the mean of the two central ones if there is an even number."
+ejemplo:
+  es: "La mediana de 4, 7, 9 y 20 es 8."
+  en: "The median of 4, 7, 9 and 20 is 8."
+alias: { es: ["robusta", "median"], en: ["robust", "median"] }
+relacionados: [media-aritmetica, cuartiles-y-percentiles]
+errores:
+  - es: "Olvidarse de ordenar antes."
+    en: "Forgetting to sort first."

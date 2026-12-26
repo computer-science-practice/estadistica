@@ -1,0 +1,13 @@
+nombre: { es: "Coeficiente de variación", en: "Coefficient of variation" }
+tipo: definicion
+definicion:
+  es: "La desviación típica dividida entre la media; sin unidades, sirve para comparar dispersiones."
+  en: "The standard deviation divided by the mean; without units, it is used to compare spreads."
+formula: "CV = \\dfrac{\\sigma}{|\\overline{x}|}"
+ejemplo:
+  es: "Con media 20 y desviación típica 2, $CV = 0{,}1$."
+  en: "With mean 20 and standard deviation 2, $CV = 0{,}1$."
+relacionados: [varianza-y-desviacion-tipica]
+errores:
+  - es: "Comparar desviaciones típicas de variables con unidades distintas."
+    en: "Comparing standard deviations of variables with different units."

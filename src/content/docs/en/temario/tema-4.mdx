@@ -1,0 +1,258 @@
+---
+title: 'Topic 4. Measures of centre, spread and position'
+description: 'The numbers that summarise data: mean, median, variance, standard deviation, quartiles, outliers, box plot and standardised value.'
+sidebar:
+  label: '4. Measures of centre, spread and position'
+  order: 4
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Datos from '@computer-science-practice/toolkit/components/Datos.astro';
+
+A chart shows the shape of the data. Now we summarise them in a few numbers, which answer three questions: whereabouts are they?, are they close together or far apart? and is this value unusual?
+
+As an example, these seven trips, in minutes and already sorted:
+
+$$
+8,\ 10,\ 11,\ 13,\ 13,\ 15,\ 21
+$$
+
+## The centre
+
+<Explica concepto="media-aritmetica">
+
+The **mean** is the sum of the data divided by how many there are:
+
+$$
+\overline{x} = \dfrac{x_1 + x_2 + \dots + x_n}{n} = \dfrac{1}{n}\sum_{i=1}^{n} x_i
+$$
+
+It is the value they would all have if the total were shared out equally. With a frequency table, each value is multiplied by the times it appears:
+
+$$
+\overline{x} = \dfrac{\sum n_i x_i}{n}
+$$
+
+</Explica>
+
+In the example, $\overline{x} = \dfrac{8 + 10 + 11 + 13 + 13 + 15 + 21}{7} = \dfrac{91}{7} = 13$ minutes.
+
+When it is the mean of a **sample** we write $\overline{x}$; that of the **population**, $\mu$. With grouped data the class marks are used, and the result is approximate.
+
+<Explica concepto="mediana">
+
+The **median** is the value in the middle when the data are **sorted**: half of them lie on each side. If there is an odd number of data, it is the middle one; if even, the mean of the two middle ones.
+
+</Explica>
+
+In the example it is the fourth: 13. With $4,\ 7,\ 9,\ 20$ it would be $\dfrac{7 + 9}{2} = 8$.
+
+<Explica concepto="moda">
+
+The **mode** is the value that is repeated most. There may be several, or none that says anything. It is the only measure of centre that works for nominal variables.
+
+</Explica>
+
+In the example it is 13. In the Ribabici trips, the mode of the starting district is the Centre.
+
+**Mean or median?** A single very large value drags the mean, but hardly moves the median. If the 21-minute trip had lasted 91, the mean would go from 13 to 23 and the median would still be 13. We say that the median is **robust**. Therefore:
+
+- with symmetric data, the two are similar and the mean is used;
+- with strong skewness or unusual values (salaries, prices, waiting times), the median describes better what is normal;
+- if the data are skewed to the right, the mean usually lies above the median.
+
+## The spread
+
+Two stations may have a mean of 10 free bikes, one always between 9 and 11 and the other between 0 and 20. They do not give the same service.
+
+The simplest measure is the **range**, the largest minus the smallest: $21 - 8 = 13$. It only looks at two values, precisely the most unusual ones. It is better to see how far all of them are from the mean.
+
+<Explica concepto="varianza-y-desviacion-tipica">
+
+The **variance** is the mean of the squares of the distances to the mean:
+
+$$
+\sigma^2 = \dfrac{\sum (x_i - \overline{x})^2}{n} = \dfrac{\sum x_i^2}{n} - \overline{x}^2
+$$
+
+They are squared because, otherwise, the positive and negative distances always add up to 0. As it comes out in squared units, we take the root: the **standard deviation** $\sigma$, which is again in the units of the data and says how far from the mean they usually are.
+
+</Explica>
+
+The second form ("the mean of the squares minus the square of the mean") is shorter by hand. In the example:
+
+| $x_i$ | 8 | 10 | 11 | 13 | 13 | 15 | 21 | Sum |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| $x_i - \overline{x}$ | −5 | −3 | −2 | 0 | 0 | 2 | 8 | 0 |
+| $(x_i - \overline{x})^2$ | 25 | 9 | 4 | 0 | 0 | 4 | 64 | 106 |
+
+$$
+\sigma^2 = \dfrac{106}{7} \approx 15{,}1429 \qquad \sigma \approx 3{,}8914
+$$
+
+<Explica concepto="cuasivarianza">
+
+If the data are a **sample** and we want to estimate the variance of the population, we divide by $n - 1$ instead of $n$. This is the **sample variance** (in Spanish, *cuasivarianza*), and its root, the sample standard deviation $s$:
+
+$$
+s^2 = \dfrac{\sum (x_i - \overline{x})^2}{n - 1} = \dfrac{n}{n - 1}\,\sigma^2
+$$
+
+The data of a sample are always closer to their own mean than to the mean of the population. Dividing by $n$, the variance would be too small on average; $n - 1$ corrects this.
+
+</Explica>
+
+In the example, $s^2 = \dfrac{106}{6} \approx 17{,}6667$ and $s \approx 4{,}2032$. With many data, the two almost agree.
+
+On a calculator they are usually the keys $\sigma_n$ and $\sigma_{n-1}$ (or $\sigma x$ and $sx$). **In R, `var` and `sd` divide by `n - 1`.** The exercises say which one is asked for: "variance" is the one that divides by $n$ and "sample variance", the one with $n - 1$.
+
+```r
+x <- c(8, 10, 11, 13, 13, 15, 21)
+mean(x)
+median(x)
+var(x)                       # sample variance: divides by n - 1
+sd(x)
+sum((x - mean(x))^2) / 7     # variance: divides by n
+```
+
+```text
+[1] 13
+[1] 13
+[1] 17.66667
+[1] 4.203173
+[1] 15.14286
+```
+
+<Explica concepto="coeficiente-de-variacion">
+
+The **coefficient of variation** compares the spread with the size of the data:
+
+$$
+CV = \dfrac{\sigma}{|\overline{x}|}
+$$
+
+It has no units, so it can be used to compare different variables. It only makes sense if the 0 of the variable means "nothing" (a weight, a time; not a temperature in degrees Celsius).
+
+</Explica>
+
+The trips vary by $\dfrac{3{,}8914}{13} \approx 0{,}2993$, 30 % of their mean. If the bikes weigh 20 kg on average with standard deviation 2, their coefficient is $0{,}1$: the weights are much more alike than the durations.
+
+## What happens when units change
+
+<Explica concepto="cambio-de-escala">
+
+If $y = a + bx$ is applied to all the data:
+
+$$
+\overline{y} = a + b\,\overline{x} \qquad \sigma_y = |b|\,\sigma_x \qquad \sigma_y^2 = b^2 \sigma_x^2
+$$
+
+**Adding** an amount moves the mean, but does not change the spread. **Multiplying** changes both.
+
+</Explica>
+
+If each trip costs 0,50 € plus 0,10 € per minute, the mean price of the seven trips is $0{,}5 + 0{,}1 \cdot 13 = 1{,}80$ € and its standard deviation, $0{,}1 \cdot 3{,}8914 \approx 0{,}3891$ €.
+
+## The position
+
+<Explica concepto="cuartiles-y-percentiles">
+
+The **quartiles** split the sorted data into four equal parts: 25 % lie below $Q_1$; 50 % below $Q_2$, which is the median, and 75 % below $Q_3$. The $k$-th **percentile** leaves $k$ % below it.
+
+To compute them by hand: $Q_1$ is the median of the lower half and $Q_3$, that of the upper half. If $n$ is odd, the central value belongs to neither half.
+
+</Explica>
+
+In the example, the halves are $8, 10, 11$ and $13, 15, 21$: $Q_1 = 10$ and $Q_3 = 15$.
+
+There are several criteria for quartiles and with few data they do not give the same result. R, for example, interpolates between two neighbouring values. With many data the difference does not matter.
+
+```r
+quantile(x)
+summary(trips$duration)
+quantile(trips$duration, 0.9)     # 90th percentile
+```
+
+```text
+  0%  25%  50%  75% 100%
+ 8.0 10.5 13.0 14.0 21.0
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.
+   3.00   11.97   16.80   17.20   22.20   39.10
+  90%
+27.12
+```
+
+According to the 90th percentile, one in ten trips lasts more than 27,1 minutes.
+
+<Explica concepto="valores-atipicos">
+
+The **interquartile range** $RI = Q_3 - Q_1$ (IQR in English texts) is what the central half of the data takes up. The extremes do not affect it, so it is robust.
+
+A value is an **outlier** if it lies outside the interval
+
+$$
+[\,Q_1 - 1{,}5\,RI,\ Q_3 + 1{,}5\,RI\,]
+$$
+
+An outlier is not necessarily a mistake. It has to be looked at: if it is an error, it is corrected; if it is real, it stays.
+
+</Explica>
+
+In the example, $RI = 15 - 10 = 5$ and the limits are $10 - 7{,}5 = 2{,}5$ and $15 + 7{,}5 = 22{,}5$. The 21 is not an outlier.
+
+<Explica concepto="diagrama-de-caja">
+
+A **box plot** draws the quartiles: the box goes from $Q_1$ to $Q_3$ with a line at the median, and the **whiskers** reach the smallest and the largest of the data that are **not** outliers. The outliers are marked separately, one by one.
+
+</Explica>
+
+It is the best way of comparing groups at a glance:
+
+<Datos
+	tipo="caja"
+	cajas={[
+		{ nombre: 'Annual', min: 3, q1: 9.9, mediana: 13.9, q3: 19.3, max: 32.9 },
+		{ nombre: 'Casual', min: 6.6, q1: 16.7, mediana: 20.35, q3: 25.2, max: 36, atipicos: [39.1] },
+	]}
+	eje="duration (min)"
+	descripcion="Box plots of the duration. Annual: whiskers from 3 to 32,9, box from 9,9 to 19,3 and median 13,9. Casual: whiskers from 6,6 to 36, box from 16,7 to 25,2, median 20,35 and an outlier at 39,1."
+	pie="Duration of the trips by pass."
+/>
+
+Casual trips are longer: their median is above the third quartile of the annual ones. In R it is drawn like this; `~` is read "by":
+
+```r
+boxplot(duration ~ pass, data = trips)
+```
+
+Each part of the box has **the same number of data**, 25 %. A longer part does not have more data, it has them more spread out.
+
+## Is this value unusual?
+
+<Explica concepto="valor-tipificado">
+
+The **standardised value** of a datum says how many standard deviations away from the mean it is, and on which side:
+
+$$
+z = \dfrac{x - \overline{x}}{\sigma}
+$$
+
+It has no units, so it lets us compare data from different variables. The standardised values of some data have mean 0 and standard deviation 1.
+
+</Explica>
+
+The 21-minute trip has $z = \dfrac{21 - 13}{3{,}8914} \approx 2{,}0558$: it is a little more than two standard deviations above.
+
+<Explica concepto="desigualdad-de-chebyshev">
+
+Whatever the shape of the data, the part that lies **less than $k$ standard deviations** from the mean is **at least**
+
+$$
+1 - \dfrac{1}{k^2} \qquad (k > 1)
+$$
+
+That is, at least 75 % within 2 standard deviations and 88,9 % within 3.
+
+</Explica>
+
+It is a guarantee, not an estimate: the real part is usually much larger. If delivery times have mean 30 and standard deviation 4, between 20 and 40 minutes ($k = \dfrac{10}{4} = 2{,}5$) lies at least $1 - \dfrac{1}{2{,}5^2} = 0{,}84$: 84 %.

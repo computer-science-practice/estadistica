@@ -1,0 +1,14 @@
+nombre: { es: "Desigualdad de Chebyshev", en: "Chebyshev's inequality" }
+tipo: teorema
+definicion:
+  es: "Con cualquier forma, a menos de $k$ desviaciones típicas de la media está al menos $1 - \\dfrac{1}{k^2}$ de los datos."
+  en: "With any shape, at least $1 - \\dfrac{1}{k^2}$ of the data lie within $k$ standard deviations of the mean."
+formula: "1 - \\dfrac{1}{k^2}"
+ejemplo:
+  es: "A menos de 2 desviaciones típicas hay al menos un 75 %."
+  en: "Within 2 standard deviations there is at least 75 %."
+alias: { es: ["Chebyshev", "Tchebychev"], en: ["Chebyshev", "Tchebychev"] }
+relacionados: [valor-tipificado, varianza-y-desviacion-tipica]
+errores:
+  - es: "Tomarla como la parte exacta: es un mínimo."
+    en: "Taking it as the exact part: it is a minimum."

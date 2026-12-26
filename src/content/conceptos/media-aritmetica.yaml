@@ -1,0 +1,14 @@
+nombre: { es: "Media", en: "Mean" }
+tipo: definicion
+definicion:
+  es: "La suma de los datos entre cuántos son; un solo dato extremo puede moverla mucho."
+  en: "The sum of the data divided by how many there are; a single extreme value can move it a lot."
+formula: "\\overline{x} = \\dfrac{1}{n}\\sum_{i=1}^{n} x_i"
+ejemplo:
+  es: "La media de 8, 10 y 12 es 10."
+  en: "The mean of 8, 10 and 12 is 10."
+alias: { es: ["promedio", "media ponderada", "mean"], en: ["average", "weighted mean", "mean"] }
+relacionados: [mediana, varianza-y-desviacion-tipica]
+errores:
+  - es: "Hacer la media de dos medias de grupos de distinto tamaño."
+    en: "Averaging two means of groups of different sizes."

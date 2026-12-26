@@ -1,0 +1,13 @@
+nombre: { es: "Diagrama de caja", en: "Box plot" }
+tipo: definicion
+definicion:
+  es: "Dibujo de los cuartiles: caja de $Q_1$ a $Q_3$, línea en la mediana, bigotes hasta los últimos datos no atípicos y los atípicos aparte."
+  en: "Drawing of the quartiles: box from $Q_1$ to $Q_3$, line at the median, whiskers to the last non-outlying data and the outliers apart."
+ejemplo:
+  es: "`boxplot(duracion ~ abono, data = viajes)`"
+  en: "`boxplot(duration ~ pass, data = trips)`"
+alias: { es: ["boxplot", "bigotes", "caja y bigotes"], en: ["boxplot", "whiskers", "box-and-whisker"] }
+relacionados: [cuartiles-y-percentiles, valores-atipicos, histograma]
+errores:
+  - es: "Creer que la parte más larga de la caja tiene más datos."
+    en: "Believing that the longest part of the box has more data."

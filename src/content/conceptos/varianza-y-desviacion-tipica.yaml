@@ -1,0 +1,14 @@
+nombre: { es: "Varianza y desviación típica", en: "Variance and standard deviation" }
+tipo: definicion
+definicion:
+  es: "La varianza es la media de los cuadrados de las distancias a la media; la desviación típica, su raíz, está en las unidades de los datos."
+  en: "The variance is the mean of the squared distances to the mean; the standard deviation, its root, is in the units of the data."
+formula: "\\sigma^2 = \\dfrac{\\sum (x_i - \\overline{x})^2}{n} = \\dfrac{\\sum x_i^2}{n} - \\overline{x}^2"
+ejemplo:
+  es: "Los datos 8, 10 y 12 tienen varianza $\\dfrac{4 + 0 + 4}{3} = \\dfrac{8}{3}$."
+  en: "The data 8, 10 and 12 have variance $\\dfrac{4 + 0 + 4}{3} = \\dfrac{8}{3}$."
+alias: { es: ["dispersión", "desviación estándar", "rango"], en: ["spread", "range"] }
+relacionados: [cuasivarianza, media-aritmetica, coeficiente-de-variacion]
+errores:
+  - es: "Dar la varianza cuando se pide la desviación típica."
+    en: "Giving the variance when the standard deviation is asked for."

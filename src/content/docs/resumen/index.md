@@ -13,7 +13,7 @@ Versión condensada de cada tema, pensada para repasar.
 1. [Población, muestra y tipos de muestreo](tema-1/)
 2. [Primeros pasos con R](tema-2/)
 3. [Tablas y gráficos](tema-3/)
-4. Medidas de centro, dispersión y posición
+4. [Medidas de centro, dispersión y posición](tema-4/)
 
 ## Probabilidad
 

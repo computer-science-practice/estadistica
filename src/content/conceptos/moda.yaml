@@ -1,0 +1,9 @@
+nombre: { es: "Moda", en: "Mode" }
+tipo: definicion
+definicion:
+  es: "El valor que más se repite; vale también para variables nominales."
+  en: "The value that is repeated most; it also works for nominal variables."
+ejemplo:
+  es: "La moda de 2, 3, 3 y 5 es 3."
+  en: "The mode of 2, 3, 3 and 5 is 3."
+relacionados: [media-aritmetica, mediana, tipos-de-variables]

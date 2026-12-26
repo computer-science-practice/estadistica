@@ -1,0 +1,14 @@
+nombre: { es: "Cambio de escala", en: "Change of scale" }
+tipo: regla
+definicion:
+  es: "Al aplicar $y = a + bx$ a los datos, la media cambia igual, y la desviación típica solo se multiplica por $|b|$."
+  en: "When $y = a + bx$ is applied to the data, the mean changes in the same way, and the standard deviation is only multiplied by $|b|$."
+formula: "\\overline{y} = a + b\\,\\overline{x} \\qquad \\sigma_y = |b|\\,\\sigma_x"
+ejemplo:
+  es: "Sumar 5 minutos a todos los viajes no cambia su desviación típica."
+  en: "Adding 5 minutes to every trip does not change their standard deviation."
+alias: { es: ["transformación lineal", "cambio de unidades"], en: ["linear transformation", "change of units"] }
+relacionados: [media-aritmetica, varianza-y-desviacion-tipica, valor-tipificado]
+errores:
+  - es: "Sumar $a$ también a la desviación típica."
+    en: "Adding $a$ to the standard deviation too."

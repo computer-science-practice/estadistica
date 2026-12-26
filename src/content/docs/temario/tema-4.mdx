@@ -1,0 +1,258 @@
+---
+title: 'Tema 4. Medidas de centro, dispersión y posición'
+description: 'Los números que resumen unos datos: media, mediana, varianza, desviación típica, cuartiles, valores atípicos, diagrama de caja y valor tipificado.'
+sidebar:
+  label: '4. Medidas de centro, dispersión y posición'
+  order: 4
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Datos from '@computer-science-practice/toolkit/components/Datos.astro';
+
+Un gráfico enseña la forma de los datos. Ahora se resumen en unos pocos números, que contestan a tres preguntas: ¿por dónde andan?, ¿están juntos o separados? y ¿es raro este dato?
+
+Como ejemplo, estos siete viajes, en minutos y ya ordenados:
+
+$$
+8,\ 10,\ 11,\ 13,\ 13,\ 15,\ 21
+$$
+
+## El centro
+
+<Explica concepto="media-aritmetica">
+
+La **media** es la suma de los datos dividida entre cuántos son:
+
+$$
+\overline{x} = \dfrac{x_1 + x_2 + \dots + x_n}{n} = \dfrac{1}{n}\sum_{i=1}^{n} x_i
+$$
+
+Es el valor que tendrían todos si se repartiera el total a partes iguales. Con una tabla de frecuencias, cada valor se multiplica por las veces que sale:
+
+$$
+\overline{x} = \dfrac{\sum n_i x_i}{n}
+$$
+
+</Explica>
+
+En el ejemplo, $\overline{x} = \dfrac{8 + 10 + 11 + 13 + 13 + 15 + 21}{7} = \dfrac{91}{7} = 13$ minutos.
+
+Cuando es la media de una **muestra** se escribe $\overline{x}$; la de la **población**, $\mu$. Con datos agrupados se usan las marcas de clase, y el resultado es aproximado.
+
+<Explica concepto="mediana">
+
+La **mediana** es el valor que queda en el centro al **ordenar** los datos: la mitad queda a cada lado. Si hay un número impar de datos, es el del medio; si es par, la media de los dos del medio.
+
+</Explica>
+
+En el ejemplo es el cuarto: 13. Con $4,\ 7,\ 9,\ 20$ sería $\dfrac{7 + 9}{2} = 8$.
+
+<Explica concepto="moda">
+
+La **moda** es el valor que más se repite. Puede haber varias, o ninguna que diga algo. Es la única medida de centro que vale para variables nominales.
+
+</Explica>
+
+En el ejemplo es 13. En los viajes de Ribabici, la moda del barrio de salida es el Centro.
+
+**¿Media o mediana?** Un solo dato muy grande arrastra la media, pero apenas mueve la mediana. Si el viaje de 21 minutos hubiera durado 91, la media pasaría de 13 a 23 y la mediana seguiría en 13. Se dice que la mediana es **robusta**. Por eso:
+
+- con datos simétricos, las dos se parecen y se usa la media;
+- con mucha asimetría o valores raros (sueldos, precios, tiempos de espera), la mediana describe mejor lo normal;
+- si los datos son asimétricos a la derecha, lo habitual es que la media quede por encima de la mediana.
+
+## La dispersión
+
+Dos estaciones pueden tener de media 10 bicicletas libres, una siempre entre 9 y 11 y la otra entre 0 y 20. No dan el mismo servicio.
+
+La medida más simple es el **rango**, el mayor menos el menor: $21 - 8 = 13$. Solo mira dos datos, justo los más raros. Mejor es ver cuánto se alejan todos de la media.
+
+<Explica concepto="varianza-y-desviacion-tipica">
+
+La **varianza** es la media de los cuadrados de las distancias a la media:
+
+$$
+\sigma^2 = \dfrac{\sum (x_i - \overline{x})^2}{n} = \dfrac{\sum x_i^2}{n} - \overline{x}^2
+$$
+
+Se elevan al cuadrado porque, sin eso, las distancias positivas y negativas suman siempre 0. Como sale en unidades al cuadrado, se hace la raíz: la **desviación típica** $\sigma$, que vuelve a estar en las unidades de los datos y dice cuánto se suelen alejar de la media.
+
+</Explica>
+
+La segunda forma ("la media de los cuadrados menos el cuadrado de la media") es más corta a mano. En el ejemplo:
+
+| $x_i$ | 8 | 10 | 11 | 13 | 13 | 15 | 21 | Suma |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| $x_i - \overline{x}$ | −5 | −3 | −2 | 0 | 0 | 2 | 8 | 0 |
+| $(x_i - \overline{x})^2$ | 25 | 9 | 4 | 0 | 0 | 4 | 64 | 106 |
+
+$$
+\sigma^2 = \dfrac{106}{7} \approx 15{,}1429 \qquad \sigma \approx 3{,}8914
+$$
+
+<Explica concepto="cuasivarianza">
+
+Si los datos son una **muestra** y se quiere estimar la varianza de la población, se divide entre $n - 1$ en lugar de entre $n$. Es la **cuasivarianza** (o varianza muestral), y su raíz, la cuasidesviación típica $s$:
+
+$$
+s^2 = \dfrac{\sum (x_i - \overline{x})^2}{n - 1} = \dfrac{n}{n - 1}\,\sigma^2
+$$
+
+Los datos de una muestra están siempre más cerca de su propia media que de la media de la población. Al dividir entre $n$, la varianza saldría, de media, pequeña; con $n - 1$ se corrige.
+
+</Explica>
+
+En el ejemplo, $s^2 = \dfrac{106}{6} \approx 17{,}6667$ y $s \approx 4{,}2032$. Con muchos datos, las dos casi coinciden.
+
+En la calculadora suelen ser las teclas $\sigma_n$ y $\sigma_{n-1}$ (o $\sigma x$ y $sx$). **En R, `var` y `sd` dividen entre `n - 1`.** En los ejercicios se dice cuál se pide: "varianza" es la que divide entre $n$ y "cuasivarianza", la de $n - 1$.
+
+```r
+x <- c(8, 10, 11, 13, 13, 15, 21)
+mean(x)
+median(x)
+var(x)                       # cuasivarianza: entre n - 1
+sd(x)
+sum((x - mean(x))^2) / 7     # varianza: entre n
+```
+
+```text
+[1] 13
+[1] 13
+[1] 17.66667
+[1] 4.203173
+[1] 15.14286
+```
+
+<Explica concepto="coeficiente-de-variacion">
+
+El **coeficiente de variación** compara la dispersión con el tamaño de los datos:
+
+$$
+CV = \dfrac{\sigma}{|\overline{x}|}
+$$
+
+No tiene unidades, así que sirve para comparar variables distintas. Solo tiene sentido si el 0 de la variable significa "nada" (un peso, un tiempo; no una temperatura en grados centígrados).
+
+</Explica>
+
+Los viajes varían $\dfrac{3{,}8914}{13} \approx 0{,}2993$, un 30 % de su media. Si las bicicletas pesan de media 20 kg con desviación típica 2, su coeficiente es $0{,}1$: los pesos se parecen mucho más entre sí que las duraciones.
+
+## Qué pasa al cambiar de unidades
+
+<Explica concepto="cambio-de-escala">
+
+Si a todos los datos se les aplica $y = a + bx$:
+
+$$
+\overline{y} = a + b\,\overline{x} \qquad \sigma_y = |b|\,\sigma_x \qquad \sigma_y^2 = b^2 \sigma_x^2
+$$
+
+**Sumar** una cantidad mueve la media, pero no cambia la dispersión. **Multiplicar** cambia las dos.
+
+</Explica>
+
+Si cada viaje cuesta 0,50 € más 0,10 € por minuto, el precio medio de los siete viajes es $0{,}5 + 0{,}1 \cdot 13 = 1{,}80$ € y su desviación típica, $0{,}1 \cdot 3{,}8914 \approx 0{,}3891$ €.
+
+## La posición
+
+<Explica concepto="cuartiles-y-percentiles">
+
+Los **cuartiles** parten los datos ordenados en cuatro partes iguales: por debajo de $Q_1$ queda el 25 %; de $Q_2$, que es la mediana, el 50 %, y de $Q_3$, el 75 %. El **percentil** $k$ deja por debajo el $k$ %.
+
+Para calcularlos a mano: $Q_1$ es la mediana de la mitad inferior y $Q_3$, la de la superior. Si $n$ es impar, el dato central no entra en ninguna mitad.
+
+</Explica>
+
+En el ejemplo, las mitades son $8, 10, 11$ y $13, 15, 21$: $Q_1 = 10$ y $Q_3 = 15$.
+
+Hay varios criterios para los cuartiles y con pocos datos no dan lo mismo. R, por ejemplo, interpola entre dos datos vecinos. Con muchos datos la diferencia no importa.
+
+```r
+quantile(x)
+summary(viajes$duracion)
+quantile(viajes$duracion, 0.9)     # percentil 90
+```
+
+```text
+  0%  25%  50%  75% 100%
+ 8.0 10.5 13.0 14.0 21.0
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.
+   3.00   11.97   16.80   17.20   22.20   39.10
+  90%
+27.12
+```
+
+Según el percentil 90, uno de cada diez viajes dura más de 27,1 minutos.
+
+<Explica concepto="valores-atipicos">
+
+El **rango intercuartílico** $RI = Q_3 - Q_1$ es lo que ocupa la mitad central de los datos. No le afectan los extremos, así que es robusto.
+
+Un dato es **atípico** si queda fuera del intervalo
+
+$$
+[\,Q_1 - 1{,}5\,RI,\ Q_3 + 1{,}5\,RI\,]
+$$
+
+Atípico no quiere decir equivocado. Hay que mirarlo: si es un error, se corrige; si es real, se queda.
+
+</Explica>
+
+En el ejemplo, $RI = 15 - 10 = 5$ y los límites son $10 - 7{,}5 = 2{,}5$ y $15 + 7{,}5 = 22{,}5$. El 21 no es atípico.
+
+<Explica concepto="diagrama-de-caja">
+
+Un **diagrama de caja** dibuja los cuartiles: la caja va de $Q_1$ a $Q_3$ con una línea en la mediana, y los **bigotes** llegan hasta el menor y el mayor de los datos que **no** son atípicos. Los atípicos se marcan aparte, uno a uno.
+
+</Explica>
+
+Es la mejor forma de comparar grupos de un vistazo:
+
+<Datos
+	tipo="caja"
+	cajas={[
+		{ nombre: 'Anual', min: 3, q1: 9.9, mediana: 13.9, q3: 19.3, max: 32.9 },
+		{ nombre: 'Ocasional', min: 6.6, q1: 16.7, mediana: 20.35, q3: 25.2, max: 36, atipicos: [39.1] },
+	]}
+	eje="duración (min)"
+	descripcion="Diagramas de caja de la duración. Anual: bigotes de 3 a 32,9, caja de 9,9 a 19,3 y mediana 13,9. Ocasional: bigotes de 6,6 a 36, caja de 16,7 a 25,2, mediana 20,35 y un atípico en 39,1."
+	pie="Duración de los viajes según el abono."
+/>
+
+Los viajes ocasionales son más largos: su mediana supera al tercer cuartil de los anuales. En R se dibuja así; `~` se lee "según":
+
+```r
+boxplot(duracion ~ abono, data = viajes)
+```
+
+Cada parte de la caja tiene **los mismos datos**, un 25 %. Una parte más larga no tiene más datos, los tiene más separados.
+
+## ¿Es raro este dato?
+
+<Explica concepto="valor-tipificado">
+
+El **valor tipificado** de un dato dice a cuántas desviaciones típicas está de la media, y hacia qué lado:
+
+$$
+z = \dfrac{x - \overline{x}}{\sigma}
+$$
+
+No tiene unidades, así que permite comparar datos de variables distintas. Los valores tipificados de unos datos tienen media 0 y desviación típica 1.
+
+</Explica>
+
+El viaje de 21 minutos tiene $z = \dfrac{21 - 13}{3{,}8914} \approx 2{,}0558$: está algo más de dos desviaciones típicas por encima.
+
+<Explica concepto="desigualdad-de-chebyshev">
+
+Sea cual sea la forma de los datos, la parte que está a **menos de $k$ desviaciones típicas** de la media es **al menos**
+
+$$
+1 - \dfrac{1}{k^2} \qquad (k > 1)
+$$
+
+Es decir, como mínimo un 75 % a menos de 2 desviaciones típicas y un 88,9 % a menos de 3.
+
+</Explica>
+
+Es una garantía, no una estimación: la parte real suele ser mucho mayor. Si los tiempos de reparto tienen media 30 y desviación típica 4, entre 20 y 40 minutos ($k = \dfrac{10}{4} = 2{,}5$) está al menos el $1 - \dfrac{1}{2{,}5^2} = 0{,}84$: el 84 %.

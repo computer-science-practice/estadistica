@@ -1,0 +1,14 @@
+nombre: { es: "Valor atípico y rango intercuartílico", en: "Outlier and interquartile range" }
+tipo: definicion
+definicion:
+  es: "El rango intercuartílico es $Q_3 - Q_1$; un dato es atípico si se aleja de la caja más de 1,5 veces ese rango."
+  en: "The interquartile range is $Q_3 - Q_1$; a value is an outlier if it lies more than 1,5 times that range away from the box."
+formula: "[\\,Q_1 - 1{,}5\\,RI,\\ Q_3 + 1{,}5\\,RI\\,]"
+ejemplo:
+  es: "Con $Q_1 = 10$ y $Q_3 = 15$, es atípico lo que pase de 22,5."
+  en: "With $Q_1 = 10$ and $Q_3 = 15$, anything above 22,5 is an outlier."
+alias: { es: ["rango intercuartílico", "RI", "IQR"], en: ["interquartile range", "IQR"] }
+relacionados: [cuartiles-y-percentiles, diagrama-de-caja]
+errores:
+  - es: "Borrar un dato solo por ser atípico."
+    en: "Deleting a value just because it is an outlier."

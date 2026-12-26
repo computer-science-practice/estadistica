@@ -1,0 +1,14 @@
+nombre: { es: "Valor tipificado", en: "Standardised value" }
+tipo: definicion
+definicion:
+  es: "A cuántas desviaciones típicas de la media está un dato, con signo."
+  en: "How many standard deviations from the mean a value is, with sign."
+formula: "z = \\dfrac{x - \\overline{x}}{\\sigma}"
+ejemplo:
+  es: "Con media 50 y desviación típica 4, el dato 58 tiene $z = 2$."
+  en: "With mean 50 and standard deviation 4, the value 58 has $z = 2$."
+alias: { es: ["puntuación z", "tipificar", "estandarizar"], en: ["z-score", "standardise"] }
+relacionados: [varianza-y-desviacion-tipica, desigualdad-de-chebyshev]
+errores:
+  - es: "Dividir entre la varianza."
+    en: "Dividing by the variance."

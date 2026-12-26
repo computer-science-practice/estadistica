@@ -1,0 +1,13 @@
+nombre: { es: "Cuartiles y percentiles", en: "Quartiles and percentiles" }
+tipo: definicion
+definicion:
+  es: "Los cuartiles parten los datos ordenados en cuatro partes iguales; el percentil $k$ deja por debajo el $k$ %."
+  en: "Quartiles split the sorted data into four equal parts; the $k$-th percentile leaves $k$ % below it."
+ejemplo:
+  es: "En 8, 10, 11, 13, 13, 15 y 21, $Q_1 = 10$ y $Q_3 = 15$."
+  en: "In 8, 10, 11, 13, 13, 15 and 21, $Q_1 = 10$ and $Q_3 = 15$."
+alias: { es: ["quantile", "summary"], en: ["quantile", "summary"] }
+relacionados: [mediana, diagrama-de-caja, valores-atipicos]
+errores:
+  - es: "Sorprenderse de que R dé otro valor con pocos datos: interpola."
+    en: "Being surprised that R gives another value with few data: it interpolates."

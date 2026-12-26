@@ -1,0 +1,14 @@
+nombre: { es: "Cuasivarianza", en: "Sample variance" }
+tipo: definicion
+definicion:
+  es: "Varianza que divide entre $n - 1$; es la que se usa para estimar la varianza de la población desde una muestra."
+  en: "Variance that divides by $n - 1$; it is used to estimate the variance of the population from a sample."
+formula: "s^2 = \\dfrac{\\sum (x_i - \\overline{x})^2}{n - 1}"
+ejemplo:
+  es: "Los datos 8, 10 y 12 tienen $s^2 = \\dfrac{8}{2} = 4$ y $s = 2$."
+  en: "The data 8, 10 and 12 have $s^2 = \\dfrac{8}{2} = 4$ and $s = 2$."
+alias: { es: ["varianza muestral", "cuasidesviación típica", "var", "sd"], en: ["quasi-variance", "sample standard deviation", "var", "sd"] }
+relacionados: [varianza-y-desviacion-tipica]
+errores:
+  - es: "Creer que `var` y `sd` de R dividen entre $n$."
+    en: "Believing that `var` and `sd` in R divide by $n$."
