@@ -1,0 +1,10 @@
+nombre: { es: "Correlación y causa", en: "Correlation and causation" }
+tipo: definicion
+definicion:
+  es: "Una correlación no dice cuál es la causa: puede haber una tercera variable que mueva las dos."
+  en: "A correlation does not say what the cause is: there may be a third variable moving both."
+ejemplo:
+  es: "Los helados y los pinchazos suben juntos por el calor."
+  en: "Ice creams and punctures rise together because of the heat."
+alias: { es: ["causalidad", "variable de confusión"], en: ["causality", "confounding variable"] }
+relacionados: [coeficiente-de-correlacion, estudio-observacional-y-experimento]

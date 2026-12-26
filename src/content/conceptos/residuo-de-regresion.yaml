@@ -1,0 +1,14 @@
+nombre: { es: "Residuo", en: "Residual" }
+tipo: definicion
+definicion:
+  es: "Diferencia entre el dato y lo que predice la recta."
+  en: "Difference between the value and what the line predicts."
+formula: "e = y - \\hat{y}"
+ejemplo:
+  es: "Un viaje de 4 km duró 18 minutos y la recta predice 19,8: $18 - 19{,}8 = -1{,}8$."
+  en: "A 4 km trip lasted 18 minutes and the line predicts 19,8: $18 - 19{,}8 = -1{,}8$."
+alias: { es: ["valor ajustado", "error de predicción"], en: ["fitted value", "prediction error"] }
+relacionados: [recta-de-regresion, coeficiente-de-determinacion]
+errores:
+  - es: "Restar al revés: es dato menos predicción."
+    en: "Subtracting the wrong way round: it is value minus prediction."

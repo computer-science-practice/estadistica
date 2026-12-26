@@ -59,7 +59,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 ### Regression
 
-16. Correlation and simple linear regression
+16. [Correlation and simple linear regression](temario/tema-16/) · [summary](resumen/tema-16/) · [exercises](ejercicios/tema-16/) · [exam](ejercicios/tema-16/examen/)
 17. Inference and diagnostics in regression
 18. Multiple linear regression
 

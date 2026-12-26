@@ -59,7 +59,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 ### Regresión
 
-16. Correlación y regresión lineal simple
+16. [Correlación y regresión lineal simple](temario/tema-16/) · [resumen](resumen/tema-16/) · [ejercicios](ejercicios/tema-16/) · [examen](ejercicios/tema-16/examen/)
 17. Inferencia y diagnóstico en la regresión
 18. Regresión lineal múltiple
 

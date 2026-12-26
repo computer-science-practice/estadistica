@@ -1,0 +1,9 @@
+nombre: { es: "Extrapolación", en: "Extrapolation" }
+tipo: definicion
+definicion:
+  es: "Predecir fuera del intervalo de las $x$ de los datos. No es de fiar."
+  en: "Predicting outside the interval of the $x$ in the data. It is not reliable."
+ejemplo:
+  es: "Usar una recta hecha con viajes de hasta 6,5 km para uno de 40."
+  en: "Using a line made with trips of up to 6,5 km for one of 40."
+relacionados: [recta-de-regresion]

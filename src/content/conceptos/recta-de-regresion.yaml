@@ -1,0 +1,11 @@
+nombre: { es: "Recta de regresión", en: "Regression line" }
+tipo: definicion
+definicion:
+  es: "La recta que hace más pequeña la suma de los cuadrados de los residuos."
+  en: "The line that makes the sum of the squares of the residuals smallest."
+formula: "b = \\dfrac{S_{xy}}{S_{xx}} \\qquad a = \\bar{y} - b\\bar{x}"
+ejemplo:
+  es: "$\\hat{y} = 0{,}6 + 4{,}8x$: cada kilómetro más son 4,8 minutos más."
+  en: "$\\hat{y} = 0{,}6 + 4{,}8x$: each extra kilometre means 4,8 more minutes."
+alias: { es: ["mínimos cuadrados", "pendiente", "lm"], en: ["least squares", "slope", "lm"] }
+relacionados: [residuo-de-regresion, coeficiente-de-correlacion, extrapolacion]

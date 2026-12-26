@@ -1,0 +1,14 @@
+nombre: { es: "Coeficiente de determinación (R²)", en: "Coefficient of determination (R²)" }
+tipo: definicion
+definicion:
+  es: "Proporción de la variación de $y$ que explica la recta."
+  en: "Proportion of the variation of $y$ explained by the line."
+formula: "R^2 = 1 - \\dfrac{SC_R}{S_{yy}}"
+ejemplo:
+  es: "Con $r = 0{,}8$, $R^2 = 0{,}64$: la recta explica el 64 %."
+  en: "With $r = 0{,}8$, $R^2 = 0{,}64$: the line explains 64 %."
+alias: { es: ["R cuadrado", "R²"], en: ["R squared", "R²"] }
+relacionados: [coeficiente-de-correlacion, residuo-de-regresion, sumas-de-cuadrados]
+errores:
+  - es: "Leer $r = 0{,}5$ como \"explica la mitad\": explica el 25 %."
+    en: "Reading $r = 0{,}5$ as \"it explains half\": it explains 25 %."

@@ -1,0 +1,13 @@
+nombre: { es: "Covarianza", en: "Covariance" }
+tipo: definicion
+definicion:
+  es: "Dice si dos variables suben juntas o en sentidos contrarios. Depende de las unidades."
+  en: "It says whether two variables rise together or in opposite directions. It depends on the units."
+formula: "\\dfrac{S_{xy}}{n - 1}"
+ejemplo:
+  es: "Con $S_{xy} = 48$ y 5 datos, vale 12."
+  en: "With $S_{xy} = 48$ and 5 values, it is 12."
+relacionados: [coeficiente-de-correlacion, cuasivarianza]
+errores:
+  - es: "Decir que la relación es fuerte porque la covarianza es grande."
+    en: "Saying that the relation is strong because the covariance is large."

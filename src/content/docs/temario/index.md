@@ -34,6 +34,6 @@ Explicación completa de cada tema de la asignatura.
 
 ## Regresión
 
-16. Correlación y regresión lineal simple
+16. [Correlación y regresión lineal simple](tema-16/)
 17. Inferencia y diagnóstico en la regresión
 18. Regresión lineal múltiple

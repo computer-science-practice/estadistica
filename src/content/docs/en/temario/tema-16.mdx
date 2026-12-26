@@ -1,0 +1,228 @@
+---
+title: 'Topic 16. Correlation and simple linear regression'
+description: 'The relation between two numerical variables: scatter plot, correlation, the least squares line, its residuals and R², by hand and with R.'
+sidebar:
+  label: '16. Correlation and simple linear regression'
+  order: 16
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+How long does a 4 km trip take? The previous topics compare groups; now both variables are **numerical**, distance and duration, and we look for a formula leading from one to the other.
+
+## Drawing the data
+
+<Explica concepto="diagrama-de-dispersion">
+
+In a **scatter plot** each case is a point $(x, y)$. We look at whether the points go up or down (**direction**), whether they follow a line or a curve (**form**), whether they are very close to it (**strength**) and whether there is any odd one.
+
+The $x$ is the **explanatory** variable and the $y$, the **response**: what we want to predict.
+
+</Explica>
+
+Five trips, with their distance (km) and their duration (min), are enough for the whole topic:
+
+| $x$ | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|
+| $y$ | 6 | 10 | 15 | 18 | 26 |
+
+In R, `plot(duration ~ distance, data = trips)` draws the 240 trips.
+
+## Correlation
+
+The means are $\bar{x} = 3$ and $\bar{y} = 15$. If when $x$ is above its mean $y$ usually is too, the products $(x - \bar{x})(y - \bar{y})$ are almost all positive. That is the idea of covariance.
+
+<Explica concepto="covarianza">
+
+With these three sums everything is done by hand:
+
+$$
+S_{xy} = \sum xy - n\bar{x}\bar{y} \qquad S_{xx} = \sum x^2 - n\bar{x}^2 \qquad S_{yy} = \sum y^2 - n\bar{y}^2
+$$
+
+The **covariance** is $\dfrac{S_{xy}}{n - 1}$ (`cov` in R). It is positive if both variables go up together and negative if one goes up when the other goes down. Its size depends on the units: that is why it does not say whether the relation is strong.
+
+</Explica>
+
+$S_{xx}$ is the same as $\sum (x - \bar{x})^2$, and $\dfrac{S_{xx}}{n - 1}$ is the sample variance of $x$. In the example, $\sum xy = 273$, $\sum x^2 = 55$ and $\sum y^2 = 1361$:
+
+$$
+S_{xy} = 273 - 5 \cdot 3 \cdot 15 = 48 \qquad S_{xx} = 55 - 5 \cdot 3^2 = 10 \qquad S_{yy} = 1361 - 5 \cdot 15^2 = 236
+$$
+
+<Explica concepto="coeficiente-de-correlacion">
+
+The **correlation coefficient** removes the units from the covariance:
+
+$$
+r = \dfrac{S_{xy}}{\sqrt{S_{xx} \cdot S_{yy}}}
+$$
+
+- It is always between −1 and 1, and does not change if the units are changed or if $x$ and $y$ are swapped.
+- 1 and −1: the points are on a line. Close to 0: there is no **linear** relation.
+- It only measures **linear** relations and is strongly affected by outliers.
+
+</Explica>
+
+Here, $r = \dfrac{48}{\sqrt{10 \cdot 236}} \approx 0{,}9881$: almost a line.
+
+An $r$ close to 0 does not mean that there is no relation. In this figure $r = 0$, and the relation is perfect, but it is not a line:
+
+<Grafica
+	x={[-3.5, 3.5]}
+	y={[-1, 10]}
+	curvas={[{ f: 'x^2', discontinua: true }]}
+	puntos={[{ x: -3, y: 9 }, { x: -2, y: 4 }, { x: -1, y: 1 }, { x: 0, y: 0 }, { x: 1, y: 1 }, { x: 2, y: 4 }, { x: 3, y: 9 }]}
+	paso={[1, 2]}
+	descripcion="Seven points of the parabola y = x², symmetric about the vertical axis: they go down to the origin and up again."
+	pie="Correlation 0 and a perfect relation: r only sees lines."
+/>
+
+<Explica concepto="correlacion-y-causa">
+
+Two variables being correlated does **not** mean that one causes the other. It may be the other way round, a coincidence or, very often, a **third variable** that moves both.
+
+</Explica>
+
+On days when more ice creams are sold there are more punctures. Ice creams do not puncture tyres: on hot days more ice creams are sold **and** the bikes are used more.
+
+## The regression line
+
+Which line fits the points best? The one that is least wrong when predicting $y$.
+
+<Explica concepto="residuo-de-regresion">
+
+The **fitted value** is what the line predicts: $\hat{y} = a + bx$. The **residual** is what is missing to reach the value:
+
+$$
+e = y - \hat{y}
+$$
+
+It is positive if the point is above the line and negative if it is below.
+
+</Explica>
+
+<Explica concepto="recta-de-regresion">
+
+The **regression line** or **least squares** line is $\hat{y} = a + bx$, the one that makes the sum of the squares of the residuals smallest:
+
+$$
+b = \dfrac{S_{xy}}{S_{xx}} \qquad a = \bar{y} - b\bar{x}
+$$
+
+- $b$, the **slope**: how much $y$ changes, on average, for each extra unit of $x$.
+- $a$, the **intercept**: what it predicts for $x = 0$, which sometimes makes no sense.
+
+It always goes through $(\bar{x}, \bar{y})$, and the residuals add up to 0.
+
+</Explica>
+
+In the example:
+
+$$
+b = \dfrac{48}{10} = 4{,}8 \qquad a = 15 - 4{,}8 \cdot 3 = 0{,}6
+$$
+
+The line is $\hat{y} = 0{,}6 + 4{,}8x$: each extra kilometre means, on average, 4,8 more minutes.
+
+<Grafica
+	x={[0, 6]}
+	y={[0, 30]}
+	curvas={[{ f: '0.6+4.8x' }]}
+	puntos={[{ x: 1, y: 6 }, { x: 2, y: 10 }, { x: 3, y: 15 }, { x: 4, y: 18 }, { x: 5, y: 26 }]}
+	segmentos={[{ desde: [1, 5.4], hasta: [1, 6] }, { desde: [2, 10], hasta: [2, 10.2] }, { desde: [4, 18], hasta: [4, 19.8] }, { desde: [5, 24.6], hasta: [5, 26] }]}
+	paso={[1, 5]}
+	ejes={['km', 'min']}
+	descripcion="The five trips and their regression line, y = 0,6 + 4,8x. Vertical segments join each point to the line: the 4 km one is below and the 5 km one, above."
+	pie="The vertical segments are the residuals."
+/>
+
+The residuals come from subtracting the fitted values:
+
+| $x$ | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|
+| $y$ | 6 | 10 | 15 | 18 | 26 |
+| $\hat{y}$ | 5,4 | 10,2 | 15 | 19,8 | 24,6 |
+| $e$ | 0,6 | −0,2 | 0 | −1,8 | 1,4 |
+
+Note: the line that predicts $x$ from $y$ is **not** the same one solved for $x$, because it minimises other errors. What is to be predicted must be decided beforehand.
+
+## How much does the line explain?
+
+As in ANOVA (topic 15), the total variation of $y$ is split: part of it is explained by the line and the rest stays in the residuals, $SC_R = \sum e^2$.
+
+<Explica concepto="coeficiente-de-determinacion">
+
+$R^2$ is the proportion of the variation of $y$ explained by the line:
+
+$$
+R^2 = 1 - \dfrac{SC_R}{S_{yy}}
+$$
+
+It goes from 0 to 1. In simple regression it is the square of the correlation: $R^2 = r^2$.
+
+</Explica>
+
+$$
+SC_R = 0{,}6^2 + (-0{,}2)^2 + 0^2 + (-1{,}8)^2 + 1{,}4^2 = 5{,}6 \qquad R^2 = 1 - \dfrac{5{,}6}{236} \approx 0{,}9763
+$$
+
+The line explains 97,6 % of the variation of the duration.
+
+## With R
+
+```r
+x <- c(1, 2, 3, 4, 5)
+y <- c(6, 10, 15, 18, 26)
+cor(x, y)
+lm(y ~ x)
+```
+
+```text
+[1] 0.9880644
+
+Call:
+lm(formula = y ~ x)
+
+Coefficients:
+(Intercept)            x
+        0.6          4.8
+```
+
+`lm` (*linear model*) gives the intercept, `(Intercept)`, and the slope. With the 240 trips:
+
+```r
+model <- lm(duration ~ distance, data = trips)
+coef(model)
+summary(model)$r.squared
+```
+
+```text
+(Intercept)    distance
+   2.083331    4.922274
+[1] 0.7305798
+```
+
+Each extra kilometre means 4,92 more minutes, and the distance explains 73 % of the variation of the duration. The missing 27 % comes from other things: the type of bike, the traffic lights, the hills.
+
+To predict, the new $x$ are given in a data frame with the **same column name**:
+
+```r
+predict(model, data.frame(distance = 4))
+```
+
+```text
+       1
+21.77243
+```
+
+A 4 km trip lasts, on average, about 21,8 minutes.
+
+<Explica concepto="extrapolacion">
+
+To **extrapolate** is to predict outside the interval of the $x$ in the data. There is no guarantee that the relation remains the same.
+
+</Explica>
+
+The trips in the sample go up to 6,5 km. Predicting one of 40 km with this line would mean assuming that someone pedals for three hours at the same pace.

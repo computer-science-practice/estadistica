@@ -1,0 +1,10 @@
+nombre: { es: "Diagrama de dispersión", en: "Scatter plot" }
+tipo: definicion
+definicion:
+  es: "Dibuja cada caso como un punto con sus dos valores."
+  en: "It draws each case as a point with its two values."
+ejemplo:
+  es: "`plot(duracion ~ distancia, data = viajes)`"
+  en: "`plot(duration ~ distance, data = trips)`"
+alias: { es: ["nube de puntos", "variable explicativa", "variable respuesta"], en: ["scatterplot", "explanatory variable", "response variable"] }
+relacionados: [coeficiente-de-correlacion, recta-de-regresion]

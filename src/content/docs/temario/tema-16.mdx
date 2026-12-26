@@ -1,0 +1,228 @@
+---
+title: 'Tema 16. Correlación y regresión lineal simple'
+description: 'La relación entre dos variables numéricas: diagrama de dispersión, correlación, la recta de mínimos cuadrados, sus residuos y R², a mano y con R.'
+sidebar:
+  label: '16. Correlación y regresión lineal simple'
+  order: 16
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+¿Cuánto tarda un viaje de 4 km? Los temas anteriores comparan grupos; ahora las dos variables son **numéricas**, la distancia y la duración, y se busca una fórmula que lleve de una a otra.
+
+## Dibujar los datos
+
+<Explica concepto="diagrama-de-dispersion">
+
+En un **diagrama de dispersión** cada caso es un punto $(x, y)$. Se mira si los puntos suben o bajan (**sentido**), si siguen una recta o una curva (**forma**), si están muy juntos a ella (**fuerza**) y si hay alguno raro.
+
+La $x$ es la variable **explicativa** y la $y$, la **respuesta**: lo que se quiere predecir.
+
+</Explica>
+
+Cinco viajes, con su distancia (km) y su duración (min), sirven para todo el tema:
+
+| $x$ | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|
+| $y$ | 6 | 10 | 15 | 18 | 26 |
+
+En R, `plot(duracion ~ distancia, data = viajes)` dibuja los 240 viajes.
+
+## La correlación
+
+Las medias son $\bar{x} = 3$ y $\bar{y} = 15$. Si al estar $x$ por encima de su media también suele estarlo $y$, los productos $(x - \bar{x})(y - \bar{y})$ son casi todos positivos. Esa es la idea de la covarianza.
+
+<Explica concepto="covarianza">
+
+Con estas tres sumas se hace todo a mano:
+
+$$
+S_{xy} = \sum xy - n\bar{x}\bar{y} \qquad S_{xx} = \sum x^2 - n\bar{x}^2 \qquad S_{yy} = \sum y^2 - n\bar{y}^2
+$$
+
+La **covarianza** es $\dfrac{S_{xy}}{n - 1}$ (`cov` en R). Es positiva si las dos variables suben juntas y negativa si una sube cuando la otra baja. Su tamaño depende de las unidades: por eso no dice si la relación es fuerte.
+
+</Explica>
+
+$S_{xx}$ es lo mismo que $\sum (x - \bar{x})^2$, y $\dfrac{S_{xx}}{n - 1}$ es la cuasivarianza de $x$. En el ejemplo, $\sum xy = 273$, $\sum x^2 = 55$ y $\sum y^2 = 1361$:
+
+$$
+S_{xy} = 273 - 5 \cdot 3 \cdot 15 = 48 \qquad S_{xx} = 55 - 5 \cdot 3^2 = 10 \qquad S_{yy} = 1361 - 5 \cdot 15^2 = 236
+$$
+
+<Explica concepto="coeficiente-de-correlacion">
+
+El **coeficiente de correlación** quita las unidades a la covarianza:
+
+$$
+r = \dfrac{S_{xy}}{\sqrt{S_{xx} \cdot S_{yy}}}
+$$
+
+- Está siempre entre −1 y 1, y no cambia si se cambian las unidades ni si se intercambian $x$ e $y$.
+- 1 y −1: los puntos están en una recta. Cerca de 0: no hay relación **lineal**.
+- Solo mide relaciones **lineales** y le afectan mucho los valores atípicos.
+
+</Explica>
+
+Aquí, $r = \dfrac{48}{\sqrt{10 \cdot 236}} \approx 0{,}9881$: casi una recta.
+
+Un $r$ cercano a 0 no quiere decir que no haya relación. En esta figura $r = 0$, y la relación es perfecta, pero no es una recta:
+
+<Grafica
+	x={[-3.5, 3.5]}
+	y={[-1, 10]}
+	curvas={[{ f: 'x^2', discontinua: true }]}
+	puntos={[{ x: -3, y: 9 }, { x: -2, y: 4 }, { x: -1, y: 1 }, { x: 0, y: 0 }, { x: 1, y: 1 }, { x: 2, y: 4 }, { x: 3, y: 9 }]}
+	paso={[1, 2]}
+	descripcion="Siete puntos de la parábola y = x², simétricos respecto del eje vertical: bajan hasta el origen y vuelven a subir."
+	pie="Correlación 0 y relación perfecta: r solo ve rectas."
+/>
+
+<Explica concepto="correlacion-y-causa">
+
+Que dos variables tengan correlación **no** quiere decir que una cause la otra. Puede ser al revés, casualidad o, muy a menudo, una **tercera variable** que mueve las dos.
+
+</Explica>
+
+Los días que se venden más helados hay más pinchazos. Los helados no pinchan ruedas: los días de calor se venden más helados **y** se usan más las bicis.
+
+## La recta de regresión
+
+¿Qué recta se ajusta mejor a los puntos? La que menos se equivoca al predecir $y$.
+
+<Explica concepto="residuo-de-regresion">
+
+El **valor ajustado** es lo que predice la recta: $\hat{y} = a + bx$. El **residuo** es lo que falta para llegar al dato:
+
+$$
+e = y - \hat{y}
+$$
+
+Es positivo si el punto está por encima de la recta y negativo si está por debajo.
+
+</Explica>
+
+<Explica concepto="recta-de-regresion">
+
+La **recta de regresión** o de **mínimos cuadrados** es $\hat{y} = a + bx$, la que hace más pequeña la suma de los cuadrados de los residuos:
+
+$$
+b = \dfrac{S_{xy}}{S_{xx}} \qquad a = \bar{y} - b\bar{x}
+$$
+
+- $b$, la **pendiente**: lo que cambia $y$, de media, por cada unidad más de $x$.
+- $a$, la **ordenada en el origen**: lo que predice para $x = 0$, que a veces no tiene sentido.
+
+Pasa siempre por $(\bar{x}, \bar{y})$, y los residuos suman 0.
+
+</Explica>
+
+En el ejemplo:
+
+$$
+b = \dfrac{48}{10} = 4{,}8 \qquad a = 15 - 4{,}8 \cdot 3 = 0{,}6
+$$
+
+La recta es $\hat{y} = 0{,}6 + 4{,}8x$: cada kilómetro más son, de media, 4,8 minutos más.
+
+<Grafica
+	x={[0, 6]}
+	y={[0, 30]}
+	curvas={[{ f: '0.6+4.8x' }]}
+	puntos={[{ x: 1, y: 6 }, { x: 2, y: 10 }, { x: 3, y: 15 }, { x: 4, y: 18 }, { x: 5, y: 26 }]}
+	segmentos={[{ desde: [1, 5.4], hasta: [1, 6] }, { desde: [2, 10], hasta: [2, 10.2] }, { desde: [4, 18], hasta: [4, 19.8] }, { desde: [5, 24.6], hasta: [5, 26] }]}
+	paso={[1, 5]}
+	ejes={['km', 'min']}
+	descripcion="Los cinco viajes y su recta de regresión, y = 0,6 + 4,8x. Unos segmentos verticales unen cada punto con la recta: el de 4 km queda por debajo y el de 5 km, por encima."
+	pie="Los segmentos verticales son los residuos."
+/>
+
+Los residuos salen de restar lo ajustado:
+
+| $x$ | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|
+| $y$ | 6 | 10 | 15 | 18 | 26 |
+| $\hat{y}$ | 5,4 | 10,2 | 15 | 19,8 | 24,6 |
+| $e$ | 0,6 | −0,2 | 0 | −1,8 | 1,4 |
+
+Ojo: la recta que predice $x$ a partir de $y$ **no** es la misma despejada, porque minimiza otros errores. Hay que decidir antes qué se quiere predecir.
+
+## ¿Cuánto explica la recta?
+
+Como en el ANOVA (tema 15), la variación total de $y$ se reparte: una parte la explica la recta y otra se queda en los residuos, $SC_R = \sum e^2$.
+
+<Explica concepto="coeficiente-de-determinacion">
+
+$R^2$ es la proporción de la variación de $y$ que explica la recta:
+
+$$
+R^2 = 1 - \dfrac{SC_R}{S_{yy}}
+$$
+
+Va de 0 a 1. En la regresión simple es el cuadrado de la correlación: $R^2 = r^2$.
+
+</Explica>
+
+$$
+SC_R = 0{,}6^2 + (-0{,}2)^2 + 0^2 + (-1{,}8)^2 + 1{,}4^2 = 5{,}6 \qquad R^2 = 1 - \dfrac{5{,}6}{236} \approx 0{,}9763
+$$
+
+La recta explica el 97,6 % de la variación de la duración.
+
+## Con R
+
+```r
+x <- c(1, 2, 3, 4, 5)
+y <- c(6, 10, 15, 18, 26)
+cor(x, y)
+lm(y ~ x)
+```
+
+```text
+[1] 0.9880644
+
+Call:
+lm(formula = y ~ x)
+
+Coefficients:
+(Intercept)            x
+        0.6          4.8
+```
+
+`lm` (*linear model*) da la ordenada en el origen, `(Intercept)`, y la pendiente. Con los 240 viajes:
+
+```r
+modelo <- lm(duracion ~ distancia, data = viajes)
+coef(modelo)
+summary(modelo)$r.squared
+```
+
+```text
+(Intercept)   distancia
+   2.083331    4.922274
+[1] 0.7305798
+```
+
+Cada kilómetro más son 4,92 minutos más, y la distancia explica el 73 % de la variación de la duración. El 27 % que falta es de otras cosas: el tipo de bici, los semáforos, las cuestas.
+
+Para predecir, se le dan las $x$ nuevas en un data frame con el **mismo nombre** de columna:
+
+```r
+predict(modelo, data.frame(distancia = 4))
+```
+
+```text
+       1
+21.77243
+```
+
+Un viaje de 4 km dura, de media, unos 21,8 minutos.
+
+<Explica concepto="extrapolacion">
+
+**Extrapolar** es predecir fuera del intervalo de las $x$ de los datos. No hay ninguna garantía de que la relación siga siendo la misma.
+
+</Explica>
+
+Los viajes de la muestra llegan hasta 6,5 km. Predecir uno de 40 km con esta recta sería suponer que alguien pedalea tres horas al mismo ritmo.

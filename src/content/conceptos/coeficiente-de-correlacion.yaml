@@ -1,0 +1,14 @@
+nombre: { es: "Coeficiente de correlación", en: "Correlation coefficient" }
+tipo: definicion
+definicion:
+  es: "Mide, de −1 a 1, el sentido y la fuerza de la relación lineal entre dos variables."
+  en: "It measures, from −1 to 1, the direction and strength of the linear relation between two variables."
+formula: "r = \\dfrac{S_{xy}}{\\sqrt{S_{xx} \\cdot S_{yy}}}"
+ejemplo:
+  es: "La duración y la distancia de los viajes tienen $r \\approx 0{,}85$."
+  en: "The duration and the distance of the trips have $r \\approx 0{,}85$."
+alias: { es: ["correlación de Pearson", "cor"], en: ["Pearson correlation", "cor"] }
+relacionados: [covarianza, coeficiente-de-determinacion, correlacion-y-causa]
+errores:
+  - es: "Creer que $r = 0$ quiere decir que no hay ninguna relación."
+    en: "Believing that $r = 0$ means that there is no relation at all."
