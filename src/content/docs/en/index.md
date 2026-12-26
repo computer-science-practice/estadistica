@@ -28,6 +28,16 @@ The content may also vary: compare it with the syllabus of your own course.
   with the definition, without leaving the page.
 - **Summary**: each topic on one page, for revision.
 - **[Tables and data](tablas/)**: the normal, t, chi-squared and F tables, and the data of the example.
+- **[Exercises](ejercicios/)**: 100 per topic (60 in the first two), easy, intermediate and hard, with hints and instant
+  checking. In some you work out the result, and in others you choose the method, the R instruction or what its output says. Each
+  topic also has an exam.
+- **[Quick practice](practica-rapida/)**: random exercises one at a time, for when you have a
+  moment. You choose the topics and the level, and stop whenever you want.
+- **[Final exam](examen-final/)**: ten intermediate and hard questions from the topics you
+  choose, without knowing which topic each one comes from.
+- **[Resources](recursos/)**: videos, open books and free tools.
+- **[References](referencias/)**: where the material comes from, with the subject's bibliography.
+
 
 Each topic builds on the previous ones, so it is best to follow the order.
 

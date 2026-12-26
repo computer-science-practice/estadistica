@@ -28,6 +28,16 @@ también puede variar: compáralo con la guía docente de tu asignatura.
   una ventanita con la definición, sin salir de la página.
 - **Resumen**: cada tema en una página, para repasar.
 - **[Tablas y datos](tablas/)**: las tablas normal, t, chi-cuadrado y F, y los datos del ejemplo.
+- **[Ejercicios](ejercicios/)**: 100 por tema (60 en los dos primeros), de nivel fácil, medio y difícil, con pistas y corrección al
+  momento. En unos calculas tú el resultado y en otros eliges el método, la instrucción de R o lo que dice su salida. Cada tema tiene
+  además un examen.
+- **[Práctica rápida](practica-rapida/)**: ejercicios al azar de uno en uno, para un rato suelto.
+  Eliges los temas y el nivel, y lo dejas cuando quieras.
+- **[Examen final](examen-final/)**: diez preguntas de nivel medio y difícil de los temas que
+  elijas, sin saber de cuál es cada una.
+- **[Recursos](recursos/)**: vídeos, libros abiertos y herramientas gratuitas.
+- **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.
+
 
 Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
