@@ -1,0 +1,14 @@
+nombre: { es: "Operaciones con sucesos", en: "Operations with events" }
+tipo: definicion
+definicion:
+  es: "Unión (al menos uno), intersección (los dos), complementario (no ocurre) y diferencia (uno sí y el otro no)."
+  en: "Union (at least one), intersection (both), complement (it does not happen) and difference (one does and the other does not)."
+formula: "\\overline{A \\cup B} = \\overline{A} \\cap \\overline{B} \\qquad \\overline{A \\cap B} = \\overline{A} \\cup \\overline{B}"
+ejemplo:
+  es: "\"Ninguno de los dos\" es $\\overline{A} \\cap \\overline{B}$."
+  en: "\"Neither of them\" is $\\overline{A} \\cap \\overline{B}$."
+alias: { es: ["unión", "intersección", "complementario", "contrario", "De Morgan", "diagrama de Venn"], en: ["union", "intersection", "complement", "De Morgan", "Venn diagram"] }
+relacionados: [sucesos-incompatibles, probabilidad-de-la-union]
+errores:
+  - es: "Creer que \"no los dos\" es lo mismo que \"ninguno\"."
+    en: "Believing that \"not both\" is the same as \"neither\"."

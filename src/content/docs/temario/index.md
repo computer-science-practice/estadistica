@@ -17,7 +17,7 @@ Explicación completa de cada tema de la asignatura.
 
 ## Probabilidad
 
-5. Sucesos, recuento y probabilidad
+5. [Sucesos, recuento y probabilidad](tema-5/)
 6. Probabilidad condicionada y teorema de Bayes
 7. Variables aleatorias: esperanza y varianza
 8. Modelos discretos: binomial, geométrica y Poisson

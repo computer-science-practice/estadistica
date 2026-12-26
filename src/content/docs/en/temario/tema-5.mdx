@@ -1,0 +1,215 @@
+---
+title: 'Topic 5. Events, counting and probability'
+description: 'What probability is and how to compute it by counting: events, unions and intersections, variations, permutations, combinations and Laplace''s rule.'
+sidebar:
+  label: '5. Events, counting and probability'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Datos from '@computer-science-practice/toolkit/components/Datos.astro';
+
+So far we have described data we already had. To say something about a population from a sample we need to measure chance: what is normal and what would be very unusual. **Probability** deals with that.
+
+## Experiments and events
+
+A **random experiment** is something that can be repeated under the same conditions and whose result is not known beforehand: rolling a die, taking a bike at random, counting tomorrow's faults.
+
+<Explica concepto="espacio-muestral-y-sucesos">
+
+The **sample space** $\Omega$ is the set of all possible results. An **event** is a set of results, that is, a part of $\Omega$. The event happens if any of its results comes out.
+
+- $\Omega$ is the **certain event**, which always happens.
+- $\varnothing$ is the **impossible event**, which never happens.
+
+</Explica>
+
+When rolling a die, $\Omega = \lbrace 1, 2, 3, 4, 5, 6\rbrace $. "An even number" is the event $A = \lbrace 2, 4, 6\rbrace $ and "more than 4", $B = \lbrace 5, 6\rbrace $.
+
+<Explica concepto="operaciones-con-sucesos">
+
+We operate with events as with sets:
+
+- **Union** $A \cup B$: $A$ happens, or $B$, or both ("at least one").
+- **Intersection** $A \cap B$: both happen at once.
+- **Complement** $\overline{A}$: $A$ does not happen.
+- **Difference** $A \setminus B = A \cap \overline{B}$: $A$ happens, but $B$ does not.
+
+**De Morgan's laws** say how to negate a union and an intersection:
+
+$$
+\overline{A \cup B} = \overline{A} \cap \overline{B} \qquad \overline{A \cap B} = \overline{A} \cup \overline{B}
+$$
+
+</Explica>
+
+With the die, $A \cup B = \lbrace 2, 4, 5, 6\rbrace $, $A \cap B = \lbrace 6\rbrace $ and $\overline{A} = \lbrace 1, 3, 5\rbrace $. The first law, in words: "neither of them" is "not $A$ and not $B$".
+
+<Explica concepto="sucesos-incompatibles">
+
+Two events are **mutually exclusive** (or disjoint) if they cannot happen at once: $A \cap B = \varnothing$.
+
+</Explica>
+
+"An even number" and "a 3" are mutually exclusive. An event and its complement always are.
+
+## What probability is
+
+The probability of an event is a number between 0 and 1 that measures how easily it happens. It must satisfy three rules: $P(A) \ge 0$; $P(\Omega) = 1$; and, if two events are **mutually exclusive**, the probability that one of them happens is the sum. Everything else follows from them.
+
+<Explica concepto="propiedades-de-la-probabilidad">
+
+$$
+P(\overline{A}) = 1 - P(A) \qquad P(\varnothing) = 0 \qquad 0 \le P(A) \le 1
+$$
+
+If $A$ is contained in $B$, $P(A) \le P(B)$. And the difference is $P(A \setminus B) = P(A) - P(A \cap B)$.
+
+</Explica>
+
+The first one is used all the time: to compute the probability of "at least one" it is usually shorter to compute that of "none" and subtract.
+
+<Explica concepto="probabilidad-de-la-union">
+
+For any two events:
+
+$$
+P(A \cup B) = P(A) + P(B) - P(A \cap B)
+$$
+
+The intersection is subtracted because, when adding, it was counted twice. If they are mutually exclusive it is 0 and adding is enough.
+
+</Explica>
+
+**Example.** 45 % of users take the bike in the morning, 30 % in the afternoon and 12 % both times. The part that uses the bike at one of the two times is $0{,}45 + 0{,}30 - 0{,}12 = 0{,}63$, and at neither, $1 - 0{,}63 = 0{,}37$. A **Venn diagram** is filled in from the centre:
+
+<Datos
+	tipo="venn"
+	nombres={['Morning', 'Afternoon']}
+	valores={{ a: '0,33', ab: '0,12', b: '0,18', fuera: '0,37' }}
+	descripcion="Venn diagram: morning only 0,33; both 0,12; afternoon only 0,18; neither 0,37."
+	pie="The four parts add up to 1."
+/>
+
+Where do the numbers come from? From two places:
+
+- **From counting**, when all the results are equally likely.
+- **From experience**: if the experiment is repeated many times, the relative frequency of the event gets closer and closer to its probability. This is the **law of large numbers**.
+
+## Laplace's rule
+
+<Explica concepto="regla-de-laplace">
+
+If all the results are **equally likely**:
+
+$$
+P(A) = \dfrac{\text{favourable cases}}{\text{possible cases}}
+$$
+
+</Explica>
+
+With the die, $P(A \cup B) = \dfrac{4}{6} = \dfrac{2}{3}$.
+
+We must check that the cases are equally likely. When tossing two coins, "zero, one or two heads" are three cases, but the probability of one head is not $\dfrac{1}{3}$: the equal cases are HH, HT, TH and TT, and it is $\dfrac{2}{4}$.
+
+The hard part is almost always **counting**.
+
+## Counting without listing
+
+<Explica concepto="principio-del-producto">
+
+If a choice is made in several steps, with $m_1$ options in the first, $m_2$ in the second and so on to the last, in total there are
+
+$$
+m_1 \cdot m_2 \cdots m_k
+$$
+
+ways of making it. If the cases are **separate** (either one or the other), they are added.
+
+</Explica>
+
+With 3 bike models, 4 colours and 2 types of basket there are $3 \cdot 4 \cdot 2 = 24$ combinations.
+
+To choose $k$ elements out of $n$ we ask two questions: **does the order matter?** and **can they be repeated?**
+
+<Explica concepto="variaciones-y-permutaciones">
+
+**The order matters:**
+
+- **With repetition:** $n$ options at each step, $n^k$.
+- **Without repetition:** one option fewer at each step, $V_{n,k} = n(n - 1)\cdots(n - k + 1) = \dfrac{n!}{(n - k)!}$.
+- **Ordering all $n$** is the case $k = n$, the **permutations**: $P_n = n! = n(n - 1)\cdots 2 \cdot 1$, with $0! = 1$.
+
+If some of the elements being ordered are equal, we divide by the ways of ordering each group of equal ones: $\dfrac{n!}{a!\,b!\cdots}$.
+
+</Explica>
+
+A four-digit PIN can be chosen in $10^4 = 10\,000$ ways, and in $10 \cdot 9 \cdot 8 \cdot 7 = 5040$ if no digit is repeated. The letters of CASA are ordered in $\dfrac{4!}{2!} = 12$ ways, because A appears twice.
+
+<Explica concepto="combinaciones">
+
+**The order does not matter, without repetition:** choosing a group of $k$ out of $n$. They are the variations divided by the $k!$ ways of ordering each group:
+
+$$
+\dbinom{n}{k} = \dfrac{n!}{k!\,(n - k)!}
+$$
+
+It is read "$n$ choose $k$". It satisfies $\dbinom{n}{k} = \dbinom{n}{n - k}$, because choosing those who are in is choosing those who are left out.
+
+</Explica>
+
+To check 3 out of 10 bikes there are $\dbinom{10}{3} = \dfrac{10 \cdot 9 \cdot 8}{3 \cdot 2 \cdot 1} = 120$ groups.
+
+In R, `factorial` and `choose`:
+
+```r
+factorial(5)
+choose(10, 3)
+prod(10:7)        # variations of 10 elements taken 4 at a time
+```
+
+```text
+[1] 120
+[1] 120
+[1] 5040
+```
+
+## Choosing several at once
+
+<Explica concepto="extraccion-sin-devolucion">
+
+Out of $N$ elements, $K$ are of one type. If $n$ are taken **at once** (or one by one without putting them back), the probability that exactly $k$ are of that type is
+
+$$
+\dfrac{\dbinom{K}{k}\dbinom{N - K}{n - k}}{\dbinom{N}{n}}
+$$
+
+On top, the ways of choosing the $k$ of that type times those of choosing the rest; below, all the possible groups.
+
+</Explica>
+
+**Example.** At a station there are 10 bikes and 3 have bad brakes. A mechanic checks 4 at random. The probability of finding exactly one bad one is
+
+$$
+\dfrac{\dbinom{3}{1}\dbinom{7}{3}}{\dbinom{10}{4}} = \dfrac{3 \cdot 35}{210} = 0{,}5
+$$
+
+That of finding **at least one** is computed with the complement, "none": $1 - \dfrac{\binom{7}{4}}{\binom{10}{4}} = 1 - \dfrac{35}{210} \approx 0{,}8333$.
+
+## Probability by simulation
+
+When counting is hard, we can repeat the experiment thousands of times with the computer and look at the relative frequency. `sample` chooses at random and `replicate` repeats. `set.seed` fixes the starting point, so that the result can be reproduced.
+
+```r
+set.seed(1)
+faulty <- replicate(10000, sum(sample(1:10, 4) <= 3))    # bikes 1, 2 and 3 are the bad ones
+mean(faulty == 1)
+mean(faulty >= 1)
+```
+
+```text
+[1] 0.498
+[1] 0.8294
+```
+
+They are very close to $0{,}5$ and $0{,}8333$. With more repetitions they would get closer, although slowly.

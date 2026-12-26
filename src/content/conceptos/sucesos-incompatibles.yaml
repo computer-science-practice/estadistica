@@ -1,0 +1,11 @@
+nombre: { es: "Sucesos incompatibles", en: "Mutually exclusive events" }
+tipo: definicion
+definicion:
+  es: "Los que no pueden ocurrir a la vez: su intersección es vacía."
+  en: "Those that cannot happen at once: their intersection is empty."
+formula: "A \\cap B = \\varnothing"
+ejemplo:
+  es: "Con un dado, \"sale par\" y \"sale un 3\"."
+  en: "With a die, \"an even number\" and \"a 3\"."
+alias: { es: ["disjuntos"], en: ["disjoint"] }
+relacionados: [operaciones-con-sucesos, probabilidad-de-la-union]

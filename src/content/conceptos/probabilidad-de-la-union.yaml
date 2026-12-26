@@ -1,0 +1,14 @@
+nombre: { es: "Probabilidad de la unión", en: "Probability of the union" }
+tipo: ley
+definicion:
+  es: "La suma de las dos probabilidades menos la de que ocurran a la vez, que se había contado dos veces."
+  en: "The sum of the two probabilities minus that of both happening, which had been counted twice."
+formula: "P(A \\cup B) = P(A) + P(B) - P(A \\cap B)"
+ejemplo:
+  es: "$0{,}45 + 0{,}30 - 0{,}12 = 0{,}63$."
+  en: "$0{,}45 + 0{,}30 - 0{,}12 = 0{,}63$."
+alias: { es: ["al menos uno"], en: ["at least one"] }
+relacionados: [operaciones-con-sucesos, sucesos-incompatibles]
+errores:
+  - es: "Sumar sin restar la intersección cuando no son incompatibles."
+    en: "Adding without subtracting the intersection when they are not mutually exclusive."

@@ -1,0 +1,215 @@
+---
+title: 'Tema 5. Sucesos, recuento y probabilidad'
+description: 'Qué es la probabilidad y cómo se calcula contando: sucesos, uniones e intersecciones, variaciones, permutaciones, combinaciones y la regla de Laplace.'
+sidebar:
+  label: '5. Sucesos, recuento y probabilidad'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Datos from '@computer-science-practice/toolkit/components/Datos.astro';
+
+Hasta aquí se han descrito datos que ya se tienen. Para decir algo de una población a partir de una muestra hace falta medir el azar: qué es normal que pase y qué sería muy raro. De eso se ocupa la **probabilidad**.
+
+## Experimentos y sucesos
+
+Un **experimento aleatorio** es algo que se puede repetir en las mismas condiciones y cuyo resultado no se conoce de antemano: lanzar un dado, sacar una bici al azar, contar las averías de mañana.
+
+<Explica concepto="espacio-muestral-y-sucesos">
+
+El **espacio muestral** $\Omega$ es el conjunto de todos los resultados posibles. Un **suceso** es un conjunto de resultados, es decir, una parte de $\Omega$. El suceso ocurre si sale cualquiera de sus resultados.
+
+- $\Omega$ es el **suceso seguro**, que ocurre siempre.
+- $\varnothing$ es el **suceso imposible**, que no ocurre nunca.
+
+</Explica>
+
+Al lanzar un dado, $\Omega = \lbrace 1, 2, 3, 4, 5, 6\rbrace $. "Sale par" es el suceso $A = \lbrace 2, 4, 6\rbrace $ y "sale más de 4", $B = \lbrace 5, 6\rbrace $.
+
+<Explica concepto="operaciones-con-sucesos">
+
+Con los sucesos se opera como con los conjuntos:
+
+- **Unión** $A \cup B$: ocurre $A$, o $B$, o los dos ("al menos uno").
+- **Intersección** $A \cap B$: ocurren los dos a la vez.
+- **Complementario** (o contrario) $\overline{A}$: no ocurre $A$.
+- **Diferencia** $A \setminus B = A \cap \overline{B}$: ocurre $A$, pero no $B$.
+
+Las **leyes de De Morgan** dicen cómo se niega una unión y una intersección:
+
+$$
+\overline{A \cup B} = \overline{A} \cap \overline{B} \qquad \overline{A \cap B} = \overline{A} \cup \overline{B}
+$$
+
+</Explica>
+
+Con el dado, $A \cup B = \lbrace 2, 4, 5, 6\rbrace $, $A \cap B = \lbrace 6\rbrace $ y $\overline{A} = \lbrace 1, 3, 5\rbrace $. La primera ley, en palabras: "ninguno de los dos" es "no $A$ y no $B$".
+
+<Explica concepto="sucesos-incompatibles">
+
+Dos sucesos son **incompatibles** (o disjuntos) si no pueden ocurrir a la vez: $A \cap B = \varnothing$.
+
+</Explica>
+
+"Sale par" y "sale un 3" son incompatibles. Un suceso y su contrario lo son siempre.
+
+## Qué es la probabilidad
+
+La probabilidad de un suceso es un número entre 0 y 1 que mide lo fácil que es que ocurra. Tiene que cumplir tres reglas: $P(A) \ge 0$; $P(\Omega) = 1$; y, si dos sucesos son **incompatibles**, la probabilidad de que ocurra alguno es la suma. De ellas sale todo lo demás.
+
+<Explica concepto="propiedades-de-la-probabilidad">
+
+$$
+P(\overline{A}) = 1 - P(A) \qquad P(\varnothing) = 0 \qquad 0 \le P(A) \le 1
+$$
+
+Si $A$ está contenido en $B$, $P(A) \le P(B)$. Y la diferencia es $P(A \setminus B) = P(A) - P(A \cap B)$.
+
+</Explica>
+
+La primera se usa sin parar: para calcular la probabilidad de "al menos uno" suele ser más corto calcular la de "ninguno" y restar.
+
+<Explica concepto="probabilidad-de-la-union">
+
+Para dos sucesos cualesquiera:
+
+$$
+P(A \cup B) = P(A) + P(B) - P(A \cap B)
+$$
+
+Se resta la intersección porque, al sumar, se ha contado dos veces. Si son incompatibles vale 0 y basta con sumar.
+
+</Explica>
+
+**Ejemplo.** El 45 % de los usuarios coge la bici por la mañana, el 30 % por la tarde y el 12 %, las dos veces. Usa la bici alguna de las dos veces el $0{,}45 + 0{,}30 - 0{,}12 = 0{,}63$, y ninguna, el $1 - 0{,}63 = 0{,}37$. En un **diagrama de Venn** se empieza a rellenar por el centro:
+
+<Datos
+	tipo="venn"
+	nombres={['Mañana', 'Tarde']}
+	valores={{ a: '0,33', ab: '0,12', b: '0,18', fuera: '0,37' }}
+	descripcion="Diagrama de Venn: solo mañana 0,33; las dos 0,12; solo tarde 0,18; ninguna 0,37."
+	pie="Las cuatro partes suman 1."
+/>
+
+¿De dónde salen los números? De dos sitios:
+
+- **De contar**, cuando todos los resultados son igual de probables.
+- **De la experiencia**: si se repite el experimento muchas veces, la frecuencia relativa del suceso se va acercando a su probabilidad. Es la **ley de los grandes números**.
+
+## La regla de Laplace
+
+<Explica concepto="regla-de-laplace">
+
+Si todos los resultados son **igual de probables**:
+
+$$
+P(A) = \dfrac{\text{casos favorables}}{\text{casos posibles}}
+$$
+
+</Explica>
+
+Con el dado, $P(A \cup B) = \dfrac{4}{6} = \dfrac{2}{3}$.
+
+Hay que comprobar que los casos sean igual de probables. Al lanzar dos monedas, "cero, una o dos caras" son tres casos, pero la probabilidad de una cara no es $\dfrac{1}{3}$: los casos iguales son CC, CX, XC y XX, y es $\dfrac{2}{4}$.
+
+Lo difícil casi siempre es **contar**.
+
+## Contar sin enumerar
+
+<Explica concepto="principio-del-producto">
+
+Si una elección se hace en varios pasos, y hay $m_1$ opciones en el primero, $m_2$ en el segundo y así hasta el último, en total hay
+
+$$
+m_1 \cdot m_2 \cdots m_k
+$$
+
+formas de hacerla. Si son casos **separados** (o uno u otro), se suman.
+
+</Explica>
+
+Con 3 modelos de bici, 4 colores y 2 tipos de cesta hay $3 \cdot 4 \cdot 2 = 24$ combinaciones.
+
+Para elegir $k$ elementos entre $n$ se hacen dos preguntas: **¿importa el orden?** y **¿se pueden repetir?**
+
+<Explica concepto="variaciones-y-permutaciones">
+
+**Importa el orden:**
+
+- **Con repetición:** $n$ opciones en cada paso, $n^k$.
+- **Sin repetición:** una opción menos en cada paso, $V_{n,k} = n(n - 1)\cdots(n - k + 1) = \dfrac{n!}{(n - k)!}$.
+- **Ordenar los $n$** es el caso $k = n$, las **permutaciones**: $P_n = n! = n(n - 1)\cdots 2 \cdot 1$, con $0! = 1$.
+
+Si al ordenar hay elementos iguales, se divide entre las formas de ordenar cada grupo de iguales: $\dfrac{n!}{a!\,b!\cdots}$.
+
+</Explica>
+
+Un PIN de cuatro cifras se puede elegir de $10^4 = 10\,000$ formas, y de $10 \cdot 9 \cdot 8 \cdot 7 = 5040$ si no se repiten cifras. Las letras de CASA se ordenan de $\dfrac{4!}{2!} = 12$ formas, porque la A sale dos veces.
+
+<Explica concepto="combinaciones">
+
+**No importa el orden, sin repetición:** elegir un grupo de $k$ entre $n$. Son las variaciones divididas entre las $k!$ formas de ordenar cada grupo:
+
+$$
+\dbinom{n}{k} = \dfrac{n!}{k!\,(n - k)!}
+$$
+
+Se lee "$n$ sobre $k$". Cumple $\dbinom{n}{k} = \dbinom{n}{n - k}$, porque elegir los que entran es elegir los que se quedan fuera.
+
+</Explica>
+
+Para revisar 3 de 10 bicis hay $\dbinom{10}{3} = \dfrac{10 \cdot 9 \cdot 8}{3 \cdot 2 \cdot 1} = 120$ grupos.
+
+En R, `factorial` y `choose`:
+
+```r
+factorial(5)
+choose(10, 3)
+prod(10:7)        # variaciones de 10 elementos de 4 en 4
+```
+
+```text
+[1] 120
+[1] 120
+[1] 5040
+```
+
+## Elegir varios a la vez
+
+<Explica concepto="extraccion-sin-devolucion">
+
+De $N$ elementos, $K$ son de un tipo. Si se cogen $n$ **a la vez** (o de uno en uno sin devolverlos), la probabilidad de que justo $k$ sean de ese tipo es
+
+$$
+\dfrac{\dbinom{K}{k}\dbinom{N - K}{n - k}}{\dbinom{N}{n}}
+$$
+
+Arriba, las formas de elegir los $k$ de ese tipo por las de elegir los demás; abajo, todos los grupos posibles.
+
+</Explica>
+
+**Ejemplo.** En una estación hay 10 bicis y 3 tienen los frenos mal. Un mecánico revisa 4 al azar. La probabilidad de que encuentre justo una mala es
+
+$$
+\dfrac{\dbinom{3}{1}\dbinom{7}{3}}{\dbinom{10}{4}} = \dfrac{3 \cdot 35}{210} = 0{,}5
+$$
+
+La de encontrar **al menos una** se calcula con el contrario, "ninguna": $1 - \dfrac{\binom{7}{4}}{\binom{10}{4}} = 1 - \dfrac{35}{210} \approx 0{,}8333$.
+
+## Probabilidad por simulación
+
+Cuando contar es difícil, se puede repetir el experimento miles de veces con el ordenador y mirar la frecuencia relativa. `sample` elige al azar y `replicate` repite. `set.seed` fija el punto de partida, para que el resultado se pueda repetir.
+
+```r
+set.seed(1)
+malas <- replicate(10000, sum(sample(1:10, 4) <= 3))    # las bicis 1, 2 y 3 son las malas
+mean(malas == 1)
+mean(malas >= 1)
+```
+
+```text
+[1] 0.498
+[1] 0.8294
+```
+
+Se parecen mucho a $0{,}5$ y a $0{,}8333$. Con más repeticiones se acercarían más, aunque despacio.

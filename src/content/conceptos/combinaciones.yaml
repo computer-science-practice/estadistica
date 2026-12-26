@@ -1,0 +1,11 @@
+nombre: { es: "Combinaciones", en: "Combinations" }
+tipo: regla
+definicion:
+  es: "Formas de elegir un grupo de $k$ entre $n$ sin que importe el orden."
+  en: "Ways of choosing a group of $k$ out of $n$ when the order does not matter."
+formula: "\\dbinom{n}{k} = \\dfrac{n!}{k!\\,(n - k)!}"
+ejemplo:
+  es: "Grupos de 3 entre 10: $\\dbinom{10}{3} = 120$."
+  en: "Groups of 3 out of 10: $\\dbinom{10}{3} = 120$."
+alias: { es: ["número combinatorio", "coeficiente binomial", "choose"], en: ["binomial coefficient", "choose"] }
+relacionados: [variaciones-y-permutaciones, extraccion-sin-devolucion]

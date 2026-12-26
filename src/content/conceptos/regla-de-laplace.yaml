@@ -1,0 +1,14 @@
+nombre: { es: "Regla de Laplace", en: "Laplace's rule" }
+tipo: regla
+definicion:
+  es: "Si todos los resultados son igual de probables, la probabilidad es el número de casos favorables entre el de posibles."
+  en: "If all the results are equally likely, the probability is the number of favourable cases over that of possible ones."
+formula: "P(A) = \\dfrac{\\text{favorables}}{\\text{posibles}} || P(A) = \\dfrac{\\text{favourable}}{\\text{possible}}"
+ejemplo:
+  es: "Sacar más de 4 con un dado: $\\dfrac{2}{6}$."
+  en: "Rolling more than 4 with a die: $\\dfrac{2}{6}$."
+alias: { es: ["casos favorables", "equiprobable"], en: ["favourable cases", "equally likely"] }
+relacionados: [espacio-muestral-y-sucesos, combinaciones]
+errores:
+  - es: "Usarla con casos que no son igual de probables."
+    en: "Using it with cases that are not equally likely."

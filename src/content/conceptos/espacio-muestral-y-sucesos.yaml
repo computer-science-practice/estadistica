@@ -1,0 +1,10 @@
+nombre: { es: "Espacio muestral y sucesos", en: "Sample space and events" }
+tipo: definicion
+definicion:
+  es: "El espacio muestral $\\Omega$ reúne todos los resultados posibles; un suceso es una parte de él."
+  en: "The sample space $\\Omega$ gathers all the possible results; an event is a part of it."
+ejemplo:
+  es: "Con un dado, \"sale par\" es $\\{2, 4, 6\\}$."
+  en: "With a die, \"an even number\" is $\\{2, 4, 6\\}$."
+alias: { es: ["experimento aleatorio", "suceso seguro", "suceso imposible"], en: ["random experiment", "certain event", "impossible event"] }
+relacionados: [operaciones-con-sucesos, regla-de-laplace]

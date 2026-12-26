@@ -42,7 +42,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 ### Probabilidad
 
-5. Sucesos, recuento y probabilidad
+5. [Sucesos, recuento y probabilidad](temario/tema-5/) · [resumen](resumen/tema-5/) · [ejercicios](ejercicios/tema-5/) · [examen](ejercicios/tema-5/examen/)
 6. Probabilidad condicionada y teorema de Bayes
 7. Variables aleatorias: esperanza y varianza
 8. Modelos discretos: binomial, geométrica y Poisson

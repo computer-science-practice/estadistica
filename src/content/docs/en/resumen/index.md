@@ -17,7 +17,7 @@ A condensed version of each topic, for revision.
 
 ## Probability
 
-5. Events, counting and probability
+5. [Events, counting and probability](tema-5/)
 6. Conditional probability and Bayes' theorem
 7. Random variables: expectation and variance
 8. Discrete models: binomial, geometric and Poisson

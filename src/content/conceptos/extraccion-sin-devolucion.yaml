@@ -1,0 +1,11 @@
+nombre: { es: "Extracción sin devolución", en: "Drawing without replacement" }
+tipo: regla
+definicion:
+  es: "Probabilidad de que, al coger $n$ de $N$ elementos sin devolverlos, justo $k$ sean de un tipo del que hay $K$."
+  en: "Probability that, when taking $n$ out of $N$ elements without replacement, exactly $k$ are of a type of which there are $K$."
+formula: "\\dfrac{\\binom{K}{k}\\binom{N - K}{n - k}}{\\binom{N}{n}}"
+ejemplo:
+  es: "Una mala al revisar 4 de 10 bicis con 3 malas: $\\dfrac{3 \\cdot 35}{210} = 0{,}5$."
+  en: "One bad one when checking 4 of 10 bikes with 3 bad: $\\dfrac{3 \\cdot 35}{210} = 0{,}5$."
+alias: { es: ["hipergeométrica", "sin reemplazamiento"], en: ["hypergeometric", "without replacement"] }
+relacionados: [combinaciones, regla-de-laplace]

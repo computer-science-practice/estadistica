@@ -42,7 +42,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 ### Probability
 
-5. Events, counting and probability
+5. [Events, counting and probability](temario/tema-5/) · [summary](resumen/tema-5/) · [exercises](ejercicios/tema-5/) · [exam](ejercicios/tema-5/examen/)
 6. Conditional probability and Bayes' theorem
 7. Random variables: expectation and variance
 8. Discrete models: binomial, geometric and Poisson

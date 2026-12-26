@@ -1,0 +1,14 @@
+nombre: { es: "Principio del producto", en: "Multiplication principle" }
+tipo: regla
+definicion:
+  es: "Si se elige en varios pasos, el número de formas es el producto de las opciones de cada paso."
+  en: "If a choice is made in several steps, the number of ways is the product of the options of each step."
+formula: "m_1 \\cdot m_2 \\cdots m_k"
+ejemplo:
+  es: "3 modelos y 4 colores: $3 \\cdot 4 = 12$ bicis distintas."
+  en: "3 models and 4 colours: $3 \\cdot 4 = 12$ different bikes."
+alias: { es: ["combinatoria", "recuento"], en: ["combinatorics", "counting"] }
+relacionados: [variaciones-y-permutaciones, combinaciones]
+errores:
+  - es: "Multiplicar casos separados, que se suman."
+    en: "Multiplying separate cases, which are added."

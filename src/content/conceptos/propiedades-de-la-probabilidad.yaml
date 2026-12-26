@@ -1,0 +1,11 @@
+nombre: { es: "Propiedades de la probabilidad", en: "Properties of probability" }
+tipo: ley
+definicion:
+  es: "La probabilidad está entre 0 y 1, la del seguro es 1 y la del contrario es lo que falta hasta 1."
+  en: "Probability lies between 0 and 1, that of the certain event is 1 and that of the complement is what is missing to reach 1."
+formula: "P(\\overline{A}) = 1 - P(A)"
+ejemplo:
+  es: "Si la probabilidad de avería es 0,03, la de que no haya es 0,97."
+  en: "If the probability of a fault is 0,03, that of no fault is 0,97."
+alias: { es: ["probabilidad", "suceso contrario", "axiomas", "ley de los grandes números"], en: ["probability", "complement", "axioms", "law of large numbers"] }
+relacionados: [probabilidad-de-la-union, regla-de-laplace]

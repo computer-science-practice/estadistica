@@ -1,0 +1,14 @@
+nombre: { es: "Variaciones y permutaciones", en: "Variations and permutations" }
+tipo: regla
+definicion:
+  es: "Formas de elegir $k$ entre $n$ cuando importa el orden, con o sin repetición; ordenar los $n$ son las permutaciones."
+  en: "Ways of choosing $k$ out of $n$ when the order matters, with or without repetition; ordering all $n$ gives the permutations."
+formula: "n^k \\qquad \\dfrac{n!}{(n - k)!} \\qquad n!"
+ejemplo:
+  es: "Podio de 3 entre 8 corredores: $8 \\cdot 7 \\cdot 6 = 336$."
+  en: "Podium of 3 among 8 riders: $8 \\cdot 7 \\cdot 6 = 336$."
+alias: { es: ["factorial", "permutaciones con repetición"], en: ["factorial", "permutations with repetition"] }
+relacionados: [combinaciones, principio-del-producto]
+errores:
+  - es: "Usarlas cuando no importa el orden."
+    en: "Using them when the order does not matter."
