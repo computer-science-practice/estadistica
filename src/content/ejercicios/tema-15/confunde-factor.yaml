@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- analisis-de-la-varianza
+enunciado:
+  es: Un ANOVA rechaza que tres talleres tarden lo mismo. El taller B atiende casi siempre bicis eléctricas,
+    más lentas de reparar. ¿Qué se puede concluir?
+  en: An ANOVA rejects that three workshops take the same time. Workshop B mostly handles electric bikes,
+    which are slower to repair. What can be concluded?
+opciones:
+- texto:
+    es: Hay diferencias, pero puede que no sean por el taller
+    en: There are differences, but perhaps not because of the workshop
+  correcta: true
+  porque:
+    es: El tipo de bici está mezclado con el taller.
+    en: The type of bike is mixed up with the workshop.
+- texto:
+    es: El taller B trabaja peor que los demás, porque tarda más
+    en: Workshop B works worse than the others, because it takes longer
+  porque:
+    es: Las reparaciones no son comparables.
+    en: The repairs are not comparable.
+- texto:
+    es: El ANOVA no vale, porque hay bicis eléctricas
+    en: The ANOVA is not valid, because there are electric bikes
+  porque:
+    es: La diferencia de medias es real; falla la explicación.
+    en: The difference of means is real; the explanation fails.
+- texto:
+    es: No hay diferencias, porque el motivo es otro
+    en: There are no differences, because the reason is another
+  porque:
+    es: 'Sí las hay: solo se discute la causa.'
+    en: 'There are: only the cause is in dispute.'
+pistas:
+- es: ¿Se repartieron las bicis al azar entre los talleres?
+  en: Were the bikes assigned at random to the workshops?
+explicacion:
+  es: Para hablar de causas hace falta repartir al azar (tema 1) ([[analisis-de-la-varianza]]).
+  en: To talk about causes, random assignment is needed (topic 1) ([[analisis-de-la-varianza|analysis
+    of variance]]).

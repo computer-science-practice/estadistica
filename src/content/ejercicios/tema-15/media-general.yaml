@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sumas-de-cuadrados
+enunciado:
+  es: Tres grupos de 6 datos tienen medias 10, 13 y 16. ¿Cuál es la media de los 18 datos?
+  en: Three groups of 6 values have means 10, 13 and 16. What is the mean of the 18 values?
+respuesta:
+  valor: '13'
+pistas:
+- es: Los grupos tienen el mismo tamaño.
+  en: The groups have the same size.
+explicacion:
+  es: $\dfrac{10 + 13 + 16}{3} = 13$, porque todos pesan lo mismo ([[sumas-de-cuadrados]]).
+  en: $\dfrac{10 + 13 + 16}{3} = 13$, because they all weigh the same ([[sumas-de-cuadrados|sums of squares]]).

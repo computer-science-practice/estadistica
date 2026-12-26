@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- analisis-de-la-varianza
+enunciado:
+  es: Se comparan los minutos de carga de tres modelos de batería. ¿Cuál es el **factor**?
+  en: The charging minutes of three battery models are compared. What is the **factor**?
+opciones:
+- texto:
+    es: Los minutos de carga
+    en: The charging minutes
+  porque:
+    es: Es lo que se mide.
+    en: It is what is measured.
+- texto:
+    es: El modelo de batería
+    en: The battery model
+  correcta: true
+  porque:
+    es: Es la variable que forma los grupos.
+    en: It is the variable that forms the groups.
+- texto:
+    es: El número de baterías
+    en: The number of batteries
+  porque:
+    es: Es el tamaño de la muestra.
+    en: It is the sample size.
+- texto:
+    es: La media de cada modelo
+    en: The mean of each model
+  porque:
+    es: Es lo que se compara.
+    en: It is what is compared.
+pistas:
+- es: ¿Qué separa los datos en grupos?
+  en: What splits the data into groups?
+explicacion:
+  es: Se escribe a la derecha de `~` ([[analisis-de-la-varianza]]).
+  en: It is written to the right of `~` ([[analisis-de-la-varianza|analysis of variance]]).

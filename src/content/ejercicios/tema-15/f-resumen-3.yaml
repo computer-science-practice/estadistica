@@ -1,0 +1,40 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- tabla-anova
+enunciado:
+  es: De cada grupo se conocen el tamaño, la media y la desviación típica. ¿Cuánto vale $F$?
+  en: The size, the mean and the standard deviation of each group are known. What is $F$?
+figura:
+  codigo:
+    es: '   n  media  s
+
+      A  8      5  2
+
+      B  8      7  2
+
+      C  8      6  3
+
+      D  8      8  1'
+    en: '   n  mean  s
+
+      A  8     5  2
+
+      B  8     7  2
+
+      C  8     6  3
+
+      D  8     8  1'
+respuesta:
+  valor: 2,962963
+etiqueta:
+  es: $F =$
+  en: $F =$
+decimales: 3
+pistas:
+- es: $SC_E$ sale de las medias y $SC_D$, de las $s$.
+  en: $SC_E$ comes from the means and $SC_D$, from the $s$.
+explicacion:
+  es: $SC_E \approx 40$, $SC_D = 126$ y $F = \dfrac{SC_E/3}{SC_D/28} \approx 2{,}963$ ([[tabla-anova]]).
+  en: $SC_E \approx 40$, $SC_D = 126$ and $F = \dfrac{SC_E/3}{SC_D/28} \approx 2{,}963$ ([[tabla-anova|ANOVA
+    table]]).

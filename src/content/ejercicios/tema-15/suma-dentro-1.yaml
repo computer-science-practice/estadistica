@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sumas-de-cuadrados
+enunciado:
+  es: 'Unos grupos de tamaños $6;\ 6;\ 6$ tienen desviaciones típicas $s$: $2;\ 3;\ 4$. ¿Cuánto vale la
+    suma de cuadrados **dentro** de los grupos?'
+  en: 'Some groups of sizes $6;\ 6;\ 6$ have standard deviations $s$: $2;\ 3;\ 4$. What is the sum of
+    squares **within** the groups?'
+respuesta:
+  valor: '145'
+etiqueta:
+  es: $SC_D =$
+  en: $SC_D =$
+pistas:
+- es: $\sum (n_i - 1)s_i^2$.
+  en: $\sum (n_i - 1)s_i^2$.
+explicacion:
+  es: $5 \cdot 2^2 + 5 \cdot 3^2 + 5 \cdot 4^2 = 145$ ([[sumas-de-cuadrados]]).
+  en: $5 \cdot 2^2 + 5 \cdot 3^2 + 5 \cdot 4^2 = 145$ ([[sumas-de-cuadrados|sums of squares]]).

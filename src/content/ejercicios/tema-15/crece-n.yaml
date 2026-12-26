@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- tabla-anova
+enunciado:
+  es: Un ANOVA con 3 grupos de 10 datos da $F = 2$. Si se repite con 40 datos por grupo y salen las **mismas
+    medias y las mismas** $s$, ¿cuánto vale $F$?
+  en: An ANOVA with 3 groups of 10 data gives $F = 2$. If it is repeated with 40 data per group and **the
+    same means and the same** $s$ come out, what is $F$?
+respuesta:
+  valor: '8'
+etiqueta:
+  es: $F =$
+  en: $F =$
+pistas:
+- es: $MC_E$ es proporcional a $n$ y $MC_D$ no cambia.
+  en: $MC_E$ is proportional to $n$ and $MC_D$ does not change.
+explicacion:
+  es: Con 4 veces más datos, $MC_E$ se multiplica por 4 y $MC_D$ es la misma ([[tabla-anova]]).
+  en: With 4 times as many data, $MC_E$ is multiplied by 4 and $MC_D$ is the same ([[tabla-anova|ANOVA
+    table]]).

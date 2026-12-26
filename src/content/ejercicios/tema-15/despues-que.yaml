@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- comparaciones-multiples
+enunciado:
+  es: Un ANOVA rechaza $H_0$. ¿Qué se hace para saber qué grupos son distintos?
+  en: An ANOVA rejects $H_0$. What is done to find out which groups are different?
+opciones:
+- texto:
+    es: Hacer una t con $\alpha = 0{,}05$ para cada pareja
+    en: Do a t with $\alpha = 0{,}05$ for each pair
+  porque:
+    es: El error de tipo I se dispara.
+    en: The type I error soars.
+- texto:
+    es: Comparar las parejas con el método de Tukey
+    en: Compare the pairs with Tukey's method
+  correcta: true
+  porque:
+    es: Corrige el error de hacer muchos contrastes.
+    en: It corrects the error from doing many tests.
+- texto:
+    es: Repetir el ANOVA con otros datos
+    en: Repeat the ANOVA with other data
+  porque:
+    es: Seguiría sin decir cuáles.
+    en: It would still not say which ones.
+- texto:
+    es: Quedarse con las dos medias más separadas
+    en: Keep the two means furthest apart
+  porque:
+    es: Puede haber más parejas distintas.
+    en: There may be more different pairs.
+pistas:
+- es: Hace falta corregir por el número de parejas.
+  en: A correction for the number of pairs is needed.
+explicacion:
+  es: En R, `TukeyHSD(aov(...))` ([[comparaciones-multiples]]).
+  en: In R, `TukeyHSD(aov(...))` ([[comparaciones-multiples|multiple comparisons]]).

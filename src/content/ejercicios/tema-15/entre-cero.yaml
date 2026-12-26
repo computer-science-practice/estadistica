@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sumas-de-cuadrados
+enunciado:
+  es: Si las medias de todos los grupos de la muestra coinciden, ¿cuánto vale $SC_E$?
+  en: If the means of all the groups in the sample coincide, what is $SC_E$?
+respuesta:
+  valor: '0'
+etiqueta:
+  es: $SC_E =$
+  en: $SC_E =$
+pistas:
+- es: Cada media se resta de la general.
+  en: Each mean is subtracted from the overall one.
+explicacion:
+  es: Todas las medias coinciden con la general y cada resta da 0 ([[sumas-de-cuadrados]]).
+  en: All the means match the overall one and each subtraction gives 0 ([[sumas-de-cuadrados|sums of squares]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- comparaciones-multiples
+enunciado:
+  es: Tres comparaciones por parejas dan, sin corregir, los p-valores $0{,}004;\ 0{,}018;\ 0{,}2$. Con
+    Bonferroni y $\alpha = 0{,}05$ en total, ¿cuántas son significativas?
+  en: Three pairwise comparisons give, without correction, the p-values $0{,}004;\ 0{,}018;\ 0{,}2$. With
+    Bonferroni and an overall $\alpha = 0{,}05$, how many are significant?
+respuesta:
+  valor: '1'
+pistas:
+- es: Compara cada uno con $\dfrac{0{,}05}{3}$.
+  en: Compare each one with $\dfrac{0{,}05}{3}$.
+explicacion:
+  es: Corregidos son $0{,}012;\ 0{,}054;\ 0{,}6$ ([[comparaciones-multiples]]).
+  en: Corrected, they are $0{,}012;\ 0{,}054;\ 0{,}6$ ([[comparaciones-multiples|multiple comparisons]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tabla-anova
+enunciado:
+  es: Con $3$ grupos y $48$ datos, $SC_E = 35$ y $SC_D = 270$. ¿Cuánto vale $F$?
+  en: With $3$ groups and $48$ data, $SC_E = 35$ and $SC_D = 270$. What is $F$?
+respuesta:
+  valor: 2,916667
+etiqueta:
+  es: $F =$
+  en: $F =$
+decimales: 3
+pistas:
+- es: Cada suma, entre sus grados de libertad.
+  en: Each sum, over its degrees of freedom.
+explicacion:
+  es: $F = \dfrac{35/2}{270/45} \approx 2{,}9167$, con $2$ y $45$ grados de libertad ([[tabla-anova]]).
+  en: $F = \dfrac{35/2}{270/45} \approx 2{,}9167$, with $2$ and $45$ degrees of freedom ([[tabla-anova|ANOVA
+    table]]).

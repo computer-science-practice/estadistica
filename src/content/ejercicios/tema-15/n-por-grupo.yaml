@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- tabla-anova
+enunciado:
+  es: Tres medias de grupo son 10, 11 y 12 y $MC_D = 9$, con el mismo número $n$ de datos en cada grupo.
+    ¿Cuánto vale $n$ si $F = 5$?
+  en: Three group means are 10, 11 and 12 and $MC_D = 9$, with the same number $n$ of data in each group.
+    What is $n$ if $F = 5$?
+respuesta:
+  valor: '45'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: $SC_E = n(1 + 0 + 1) = 2n$.
+  en: $SC_E = n(1 + 0 + 1) = 2n$.
+explicacion:
+  es: $MC_E = \dfrac{2n}{2} = n$ y $\dfrac{n}{9} = 5$ da $n = 45$ ([[tabla-anova]]).
+  en: $MC_E = \dfrac{2n}{2} = n$ and $\dfrac{n}{9} = 5$ gives $n = 45$ ([[tabla-anova|ANOVA table]]).

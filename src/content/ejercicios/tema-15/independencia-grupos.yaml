@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- condiciones-del-anova
+enunciado:
+  es: Los mismos 20 ciclistas prueban tres sillines. ¿Vale el ANOVA de este tema?
+  en: The same 20 cyclists try three saddles. Is the ANOVA of this topic valid?
+opciones:
+- texto:
+    es: 'No: hacen falta 30 ciclistas'
+    en: 'No: 30 cyclists are needed'
+  porque:
+    es: Con poblaciones normales valen 20.
+    en: With normal populations 20 are enough.
+- texto:
+    es: Sí, si se usa `oneway.test`
+    en: Yes, if `oneway.test` is used
+  porque:
+    es: Eso arregla varianzas distintas, no la dependencia.
+    en: That fixes different variances, not dependence.
+- texto:
+    es: 'Sí: hay tres grupos y una cantidad'
+    en: 'Yes: there are three groups and one quantity'
+  porque:
+    es: Falta que sean independientes.
+    en: They also need to be independent.
+- texto:
+    es: 'No: los grupos no son independientes'
+    en: 'No: the groups are not independent'
+  correcta: true
+  porque:
+    es: Cada persona está en los tres.
+    en: Each person is in all three.
+pistas:
+- es: ¿Quién está en cada grupo?
+  en: Who is in each group?
+explicacion:
+  es: Es el equivalente a los datos apareados, con tres medidas ([[condiciones-del-anova]]).
+  en: It is the equivalent of paired data, with three measurements ([[condiciones-del-anova|ANOVA conditions]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- tabla-anova
+enunciado:
+  es: De una tabla ANOVA de 5 grupos y 45 datos solo se lee $SC_T = 360$ y $F = 2{,}5$. ¿Cuánto vale $SC_E$?
+  en: From an ANOVA table with 5 groups and 45 data we can only read $SC_T = 360$ and $F = 2{,}5$. What
+    is $SC_E$?
+respuesta:
+  valor: '72'
+etiqueta:
+  es: $SC_E =$
+  en: $SC_E =$
+pistas:
+- es: $\dfrac{SC_E/4}{(360 - SC_E)/40} = 2{,}5$.
+  en: $\dfrac{SC_E/4}{(360 - SC_E)/40} = 2{,}5$.
+explicacion:
+  es: $10 \cdot SC_E = 2{,}5 \cdot (360 - SC_E)$, así que $12{,}5 \cdot SC_E = 900$ y $SC_E = 72$ ([[tabla-anova]]).
+  en: $10 \cdot SC_E = 2{,}5 \cdot (360 - SC_E)$, so $12{,}5 \cdot SC_E = 900$ and $SC_E = 72$ ([[tabla-anova|ANOVA
+    table]]).

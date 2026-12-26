@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tabla-anova
+enunciado:
+  es: Con $4$ grupos y $40$ datos, $SC_E = 60$ y $SC_D = 180$. ¿Cuánto vale $F$?
+  en: With $4$ groups and $40$ data, $SC_E = 60$ and $SC_D = 180$. What is $F$?
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $F =$
+  en: $F =$
+decimales: 3
+pistas:
+- es: Cada suma, entre sus grados de libertad.
+  en: Each sum, over its degrees of freedom.
+explicacion:
+  es: $F = \dfrac{60/3}{180/36} \approx 4$, con $3$ y $36$ grados de libertad ([[tabla-anova]]).
+  en: $F = \dfrac{60/3}{180/36} \approx 4$, with $3$ and $36$ degrees of freedom ([[tabla-anova|ANOVA
+    table]]).

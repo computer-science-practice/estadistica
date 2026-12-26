@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-anova
+enunciado:
+  es: En una tabla ANOVA, la media cuadrática entre grupos es $12$ y la de dentro, $8$. ¿Cuánto vale $F$?
+  en: In an ANOVA table, the mean square between groups is $12$ and the one within, $8$. What is $F$?
+respuesta:
+  valor: 1,5
+etiqueta:
+  es: $F =$
+  en: $F =$
+pistas:
+- es: Entre dividido por dentro.
+  en: Between divided by within.
+explicacion:
+  es: $F = \dfrac{MC_E}{MC_D} = \dfrac{12}{8} = 1{,}5$ ([[tabla-anova]]).
+  en: $F = \dfrac{MC_E}{MC_D} = \dfrac{12}{8} = 1{,}5$ ([[tabla-anova|ANOVA table]]).

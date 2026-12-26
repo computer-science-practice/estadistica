@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tabla-anova
+enunciado:
+  es: Se hace un ANOVA con tiempos en minutos y sale $F = 5{,}2$. Si se repite con los tiempos en **segundos**,
+    ¿cuánto vale $F$?
+  en: An ANOVA is done with times in minutes and we get $F = 5{,}2$. If it is repeated with the times
+    in **seconds**, what is $F$?
+respuesta:
+  valor: 5,2
+etiqueta:
+  es: $F =$
+  en: $F =$
+pistas:
+- es: Las dos sumas de cuadrados se multiplican por $60^2$.
+  en: Both sums of squares are multiplied by $60^2$.
+explicacion:
+  es: El factor $60^2$ está arriba y abajo y se cancela ([[tabla-anova]]).
+  en: The factor $60^2$ is on top and at the bottom and cancels out ([[tabla-anova|ANOVA table]]).

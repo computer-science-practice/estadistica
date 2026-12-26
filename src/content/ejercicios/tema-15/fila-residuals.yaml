@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tabla-anova
+enunciado:
+  es: En la tabla que da R, ¿qué es la fila `Residuals`?
+  en: In the table given by R, what is the `Residuals` row?
+opciones:
+- texto:
+    es: Los datos que sobran
+    en: The leftover data
+  porque:
+    es: No sobra ninguno.
+    en: None is left over.
+- texto:
+    es: La variación dentro de los grupos
+    en: The variation within the groups
+  correcta: true
+  porque:
+    es: Lo que el factor no explica.
+    en: What the factor does not explain.
+- texto:
+    es: El error de redondeo
+    en: The rounding error
+  porque:
+    es: No tiene que ver con el redondeo.
+    en: It has nothing to do with rounding.
+- texto:
+    es: La variación entre los grupos
+    en: The variation between the groups
+  porque:
+    es: Es la fila con el nombre del factor.
+    en: That is the row with the name of the factor.
+pistas:
+- es: La otra fila lleva el nombre del factor.
+  en: The other row has the name of the factor.
+explicacion:
+  es: Tiene $n - k$ grados de libertad ([[tabla-anova]]).
+  en: It has $n - k$ degrees of freedom ([[tabla-anova|ANOVA table]]).

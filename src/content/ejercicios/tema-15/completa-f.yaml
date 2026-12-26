@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tabla-anova
+enunciado:
+  es: Falta el valor de $F$ en esta salida. ¿Cuánto vale?
+  en: The value of $F$ is missing in this output. What is it?
+figura:
+  codigo:
+    es: "> summary(aov(valoracion ~ barrio, data = viajes))\n             Df Sum Sq Mean Sq F value Pr(>F)\n\
+      barrio        3   3.39  1.1283   ????  0.231\nResiduals   236 184.60  0.7822"
+    en: "> summary(aov(rating ~ district, data = trips))\n             Df Sum Sq Mean Sq F value Pr(>F)\n\
+      district      3   3.39  1.1283   ????  0.231\nResiduals   236 184.60  0.7822"
+respuesta:
+  valor: 1,4425
+etiqueta:
+  es: $F =$
+  en: $F =$
+decimales: 2
+pistas:
+- es: Divide las dos medias cuadráticas.
+  en: Divide the two mean squares.
+explicacion:
+  es: $F = \dfrac{1{,}1283}{0{,}7822} \approx 1{,}4425$ ([[tabla-anova]]).
+  en: $F = \dfrac{1{,}1283}{0{,}7822} \approx 1{,}4425$ ([[tabla-anova|ANOVA table]]).

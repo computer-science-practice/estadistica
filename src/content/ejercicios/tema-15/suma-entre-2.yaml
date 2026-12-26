@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sumas-de-cuadrados
+enunciado:
+  es: Unos grupos de tamaños $10;\ 10;\ 10;\ 10$ tienen medias $20;\ 24;\ 22;\ 26$. ¿Cuánto vale la suma
+    de cuadrados **entre** grupos?
+  en: Some groups of sizes $10;\ 10;\ 10;\ 10$ have means $20;\ 24;\ 22;\ 26$. What is the sum of squares
+    **between** groups?
+respuesta:
+  valor: '200'
+etiqueta:
+  es: $SC_E =$
+  en: $SC_E =$
+decimales: 3
+pistas:
+- es: Primero la media general, con el peso de cada grupo.
+  en: First the overall mean, with the weight of each group.
+explicacion:
+  es: $\bar{x} = 23$ y $SC_E = 10 \cdot (20 - 23)^2 + 10 \cdot (24 - 23)^2 + 10 \cdot (22 - 23)^2 + 10
+    \cdot (26 - 23)^2 = 200$ ([[sumas-de-cuadrados]]).
+  en: $\bar{x} = 23$ and $SC_E = 10 \cdot (20 - 23)^2 + 10 \cdot (24 - 23)^2 + 10 \cdot (22 - 23)^2 +
+    10 \cdot (26 - 23)^2 = 200$ ([[sumas-de-cuadrados|sums of squares]]).

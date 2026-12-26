@@ -1,0 +1,45 @@
+tipo: test
+dificultad: baja
+conceptos:
+- analisis-de-la-varianza
+enunciado:
+  es: Con $\alpha = 0{,}05$, ¿qué dice esta salida sobre la **duración**?
+  en: With $\alpha = 0{,}05$, what does this output say about the **duration**?
+figura:
+  codigo:
+    es: "> summary(aov(duracion ~ barrio, data = viajes))\n             Df Sum Sq Mean Sq F value Pr(>F)\n\
+      barrio        3    290   96.83   1.862  0.137\nResiduals   236  12270   51.99"
+    en: "> summary(aov(duration ~ district, data = trips))\n             Df Sum Sq Mean Sq F value Pr(>F)\n\
+      district      3    290   96.83   1.862  0.137\nResiduals   236  12270   51.99"
+opciones:
+- texto:
+    es: Cambia con el barrio
+    en: It changes with the district
+  porque:
+    es: El p-valor no es menor que 0,05.
+    en: The p-value is not below 0,05.
+- texto:
+    es: Solo cambia en tres barrios
+    en: It only changes in three districts
+  porque:
+    es: El 3 son los grados de libertad.
+    en: The 3 is the degrees of freedom.
+- texto:
+    es: Es la misma en todos los barrios, seguro
+    en: It is certainly the same in all the districts
+  porque:
+    es: No rechazar no es demostrar.
+    en: Not rejecting is not proving.
+- texto:
+    es: No hay pruebas de que cambie con el barrio
+    en: There is no evidence that it changes with the district
+  correcta: true
+  porque:
+    es: El p-valor, 0,137, pasa de 0,05.
+    en: The p-value, 0,137, is over 0,05.
+pistas:
+- es: Mira `Pr(>F)`.
+  en: Look at `Pr(>F)`.
+explicacion:
+  es: Y no se siguen buscando parejas ([[analisis-de-la-varianza]]).
+  en: And we do not go on looking for pairs ([[analisis-de-la-varianza|analysis of variance]]).

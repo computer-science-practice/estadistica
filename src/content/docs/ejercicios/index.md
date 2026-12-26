@@ -32,3 +32,4 @@ página y las [tablas](../tablas/).
 12. [Contraste de hipótesis](tema-12/) · [examen](tema-12/examen/)
 13. [Contrastes con dos muestras](tema-13/) · [examen](tema-13/examen/)
 14. [Tablas de contingencia y prueba chi-cuadrado](tema-14/) · [examen](tema-14/examen/)
+15. [Análisis de la varianza (ANOVA)](tema-15/) · [examen](tema-15/examen/)

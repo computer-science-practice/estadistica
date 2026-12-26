@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- analisis-de-la-varianza
+enunciado:
+  es: ¿En qué caso se usa un ANOVA?
+  en: In which case is an ANOVA used?
+opciones:
+- texto:
+    es: Comparar la duración media de los viajes en cinco barrios
+    en: Comparing the mean duration of the trips in five districts
+  correcta: true
+  porque:
+    es: Una cantidad y cinco grupos.
+    en: A quantity and five groups.
+- texto:
+    es: Comparar los tiempos de las mismas personas en dos rutas
+    en: Comparing the times of the same people on two routes
+  porque:
+    es: Son datos apareados.
+    en: They are paired data.
+- texto:
+    es: Ver si la distancia y la duración tienen relación
+    en: Seeing whether distance and duration are related
+  porque:
+    es: Son dos cantidades, sin grupos.
+    en: They are two quantities, with no groups.
+- texto:
+    es: Comparar la proporción de abonados en cinco barrios
+    en: Comparing the proportion of pass holders in five districts
+  porque:
+    es: 'Son recuentos: chi-cuadrado.'
+    en: 'They are counts: chi-squared.'
+pistas:
+- es: Busca una variable numérica y un factor con varios grupos.
+  en: Look for a numerical variable and a factor with several groups.
+explicacion:
+  es: El factor es el barrio ([[analisis-de-la-varianza]]).
+  en: The factor is the district ([[analisis-de-la-varianza|analysis of variance]]).

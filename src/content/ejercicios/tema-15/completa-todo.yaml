@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- tabla-anova
+enunciado:
+  es: Un ANOVA con 4 grupos de 6 datos tiene $MC_E = 50$ y $SC_T = 390$. ¿Cuánto vale $F$?
+  en: An ANOVA with 4 groups of 6 data has $MC_E = 50$ and $SC_T = 390$. What is $F$?
+respuesta:
+  valor: 4,1667
+etiqueta:
+  es: $F =$
+  en: $F =$
+decimales: 3
+pistas:
+- es: $SC_E = 3 \cdot 50$.
+  en: $SC_E = 3 \cdot 50$.
+explicacion:
+  es: $SC_E = 150$, $SC_D = 390 - 150 = 240$, $MC_D = \dfrac{240}{20} = 12$ y $F = \dfrac{50}{12} \approx
+    4{,}1667$ ([[tabla-anova]]).
+  en: $SC_E = 150$, $SC_D = 390 - 150 = 240$, $MC_D = \dfrac{240}{20} = 12$ and $F = \dfrac{50}{12} \approx
+    4{,}1667$ ([[tabla-anova|ANOVA table]]).

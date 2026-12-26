@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sumas-de-cuadrados
+enunciado:
+  es: La suma de cuadrados total es $120$ y la de entre grupos, $45$. ¿Cuánto vale la de dentro?
+  en: The total sum of squares is $120$ and the one between groups, $45$. What is the one within?
+respuesta:
+  valor: '75'
+etiqueta:
+  es: $SC_D =$
+  en: $SC_D =$
+pistas:
+- es: $SC_T = SC_E + SC_D$.
+  en: $SC_T = SC_E + SC_D$.
+explicacion:
+  es: $SC_D = 120 - 45 = 75$ ([[sumas-de-cuadrados]]).
+  en: $SC_D = 120 - 45 = 75$ ([[sumas-de-cuadrados|sums of squares]]).

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- analisis-de-la-varianza
+enunciado:
+  es: Con `tiempos <- c(8, 9, 12, 13, 7, 6)`, dos datos seguidos por taller (A, B y C), ¿cómo se crea
+    la columna del taller?
+  en: With `times <- c(8, 9, 12, 13, 7, 6)`, two consecutive values per workshop (A, B and C), how is
+    the workshop column created?
+opciones:
+- texto:
+    es: '`rep(c("A", "B", "C"), each = 2)`'
+    en: '`rep(c("A", "B", "C"), each = 2)`'
+  correcta: true
+  porque:
+    es: Da A, A, B, B, C, C.
+    en: It gives A, A, B, B, C, C.
+- texto:
+    es: '`rep(c("A", "B", "C"), 2)`'
+    en: '`rep(c("A", "B", "C"), 2)`'
+  porque:
+    es: Da A, B, C, A, B, C.
+    en: It gives A, B, C, A, B, C.
+- texto:
+    es: '`c("A", "B", "C")`'
+    en: '`c("A", "B", "C")`'
+  porque:
+    es: Son 3 letras para 6 datos.
+    en: They are 3 letters for 6 values.
+- texto:
+    es: '`rep(c("A", "B", "C"), each = 3)`'
+    en: '`rep(c("A", "B", "C"), each = 3)`'
+  porque:
+    es: Da 9 letras y hay 6 datos.
+    en: It gives 9 letters and there are 6 values.
+pistas:
+- es: Cada letra, dos veces seguidas.
+  en: Each letter, twice in a row.
+explicacion:
+  es: Cada dato tiene que ir con la letra de su taller ([[analisis-de-la-varianza]]).
+  en: Each value must go with the letter of its workshop ([[analisis-de-la-varianza|analysis of variance]]).

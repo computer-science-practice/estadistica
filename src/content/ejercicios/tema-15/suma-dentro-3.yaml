@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sumas-de-cuadrados
+enunciado:
+  es: 'Unos grupos de tamaños $5;\ 5;\ 5;\ 5$ tienen desviaciones típicas $s$: $1{,}5;\ 2{,}5;\ 2;\ 2$.
+    ¿Cuánto vale la suma de cuadrados **dentro** de los grupos?'
+  en: 'Some groups of sizes $5;\ 5;\ 5;\ 5$ have standard deviations $s$: $1{,}5;\ 2{,}5;\ 2;\ 2$. What
+    is the sum of squares **within** the groups?'
+respuesta:
+  valor: '66'
+etiqueta:
+  es: $SC_D =$
+  en: $SC_D =$
+pistas:
+- es: $\sum (n_i - 1)s_i^2$.
+  en: $\sum (n_i - 1)s_i^2$.
+explicacion:
+  es: $4 \cdot 1{,}5^2 + 4 \cdot 2{,}5^2 + 4 \cdot 2^2 + 4 \cdot 2^2 = 66$ ([[sumas-de-cuadrados]]).
+  en: $4 \cdot 1{,}5^2 + 4 \cdot 2{,}5^2 + 4 \cdot 2^2 + 4 \cdot 2^2 = 66$ ([[sumas-de-cuadrados|sums
+    of squares]]).

@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tabla-anova
+enunciado:
+  es: Estos son los datos de cada grupo. ¿Cuánto vale $F$?
+  en: These are the data of each group. What is $F$?
+figura:
+  codigo:
+    es: 'A   10   12
+
+      B   15   17
+
+      C   11   13'
+    en: 'A   10   12
+
+      B   15   17
+
+      C   11   13'
+respuesta:
+  valor: '7'
+etiqueta:
+  es: $F =$
+  en: $F =$
+decimales: 3
+pistas:
+- es: Las medias son $11;\ 16;\ 12$.
+  en: The means are $11;\ 16;\ 12$.
+explicacion:
+  es: $SC_E = 28$ con $2$ g. l., $SC_D = 6$ con $3$ g. l. y $F \approx 7$ ([[tabla-anova]]).
+  en: $SC_E = 28$ with $2$ d. f., $SC_D = 6$ with $3$ d. f. and $F \approx 7$ ([[tabla-anova|ANOVA table]]).

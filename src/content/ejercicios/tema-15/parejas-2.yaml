@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- comparaciones-multiples
+enunciado:
+  es: Tras un ANOVA con $3$ grupos se comparan todas las parejas. ¿Cuántas hay?
+  en: After an ANOVA with $3$ groups, all the pairs are compared. How many are there?
+respuesta:
+  valor: '3'
+pistas:
+- es: La pareja (A, B) es la misma que la (B, A).
+  en: The pair (A, B) is the same as (B, A).
+explicacion:
+  es: $\binom{3}{2} = \dfrac{3 \cdot 2}{2} = 3$ ([[comparaciones-multiples]]).
+  en: $\binom{3}{2} = \dfrac{3 \cdot 2}{2} = 3$ ([[comparaciones-multiples|multiple comparisons]]).

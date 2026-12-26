@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- analisis-de-la-varianza
+enunciado:
+  es: Con solo **dos** grupos, ¿qué relación hay entre el ANOVA y la t con varianza común?
+  en: With only **two** groups, how are ANOVA and the t with common variance related?
+opciones:
+- texto:
+    es: 'Ninguna: comparan cosas distintas'
+    en: 'None: they compare different things'
+  porque:
+    es: Los dos comparan dos medias.
+    en: Both compare two means.
+- texto:
+    es: $F = t^2$ y el mismo p-valor
+    en: $F = t^2$ and the same p-value
+  correcta: true
+  porque:
+    es: Son el mismo contraste bilateral.
+    en: They are the same two-sided test.
+- texto:
+    es: $F = t$ y el mismo p-valor
+    en: $F = t$ and the same p-value
+  porque:
+    es: $t$ puede ser negativa y $F$ no.
+    en: $t$ can be negative and $F$ cannot.
+- texto:
+    es: $F = t^2$ y la mitad de p-valor
+    en: $F = t^2$ and half the p-value
+  porque:
+    es: La cola de la F junta las dos de la t.
+    en: The tail of the F joins both of the t.
+pistas:
+- es: Pasa como con $\chi^2$ y $z$.
+  en: It is like $\chi^2$ and $z$.
+explicacion:
+  es: El ANOVA es la t para más de dos grupos ([[analisis-de-la-varianza]]).
+  en: ANOVA is the t for more than two groups ([[analisis-de-la-varianza|analysis of variance]]).

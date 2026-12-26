@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-anova
+enunciado:
+  es: Se comparan las medias de $3$ grupos con $45$ datos en total. ¿Cuáles son los grados de libertad
+    de la F (entre grupos; dentro)?
+  en: The means of $3$ groups are compared with $45$ data in total. What are the degrees of freedom of
+    the F (between groups; within)?
+respuesta:
+  punto:
+  - '2'
+  - '42'
+pistas:
+- es: Entre grupos cuentan los grupos; dentro, cada grupo pierde uno.
+  en: Between groups, the groups count; within, each group loses one.
+explicacion:
+  es: $3 - 1 = 2$ y $45 - 3 = 42$ ([[tabla-anova]]).
+  en: $3 - 1 = 2$ and $45 - 3 = 42$ ([[tabla-anova|ANOVA table]]).

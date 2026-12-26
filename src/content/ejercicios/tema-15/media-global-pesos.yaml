@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sumas-de-cuadrados
+enunciado:
+  es: Los grupos A (30 datos, media 10) y B (10 datos, media 18) se juntan. Alguien usa 14 como media
+    general. ¿Cuánto vale $SC_E$ con la media general **correcta**?
+  en: Groups A (30 data, mean 10) and B (10 data, mean 18) are pooled. Someone uses 14 as the overall
+    mean. What is $SC_E$ with the **correct** overall mean?
+respuesta:
+  valor: '480'
+etiqueta:
+  es: $SC_E =$
+  en: $SC_E =$
+pistas:
+- es: $\bar{x} = \dfrac{30 \cdot 10 + 10 \cdot 18}{40}$.
+  en: $\bar{x} = \dfrac{30 \cdot 10 + 10 \cdot 18}{40}$.
+explicacion:
+  es: $\bar{x} = 12$ y $SC_E = 30 \cdot (10 - 12)^2 + 10 \cdot (18 - 12)^2 = 480$ ([[sumas-de-cuadrados]]).
+  en: $\bar{x} = 12$ and $SC_E = 30 \cdot (10 - 12)^2 + 10 \cdot (18 - 12)^2 = 480$ ([[sumas-de-cuadrados|sums
+    of squares]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- analisis-de-la-varianza
+enunciado:
+  es: Con dos grupos, la t con varianza común da $t = -2{,}4$ con 18 grados de libertad. ¿Cuánto vale
+    la $F$ del ANOVA?
+  en: With two groups, the t with common variance gives $t = -2{,}4$ with 18 degrees of freedom. What
+    is the $F$ of the ANOVA?
+respuesta:
+  valor: 5,76
+etiqueta:
+  es: $F =$
+  en: $F =$
+pistas:
+- es: $F = t^2$.
+  en: $F = t^2$.
+explicacion:
+  es: $(-2{,}4)^2 = 5{,}76$, con 1 y 18 grados de libertad ([[analisis-de-la-varianza]]).
+  en: $(-2{,}4)^2 = 5{,}76$, with 1 and 18 degrees of freedom ([[analisis-de-la-varianza|analysis of variance]]).

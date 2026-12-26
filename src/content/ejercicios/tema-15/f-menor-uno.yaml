@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- tabla-anova
+enunciado:
+  es: Sale $F = 0{,}4$. ¿Qué quiere decir?
+  en: We get $F = 0{,}4$. What does it mean?
+opciones:
+- texto:
+    es: Hay un error, porque $F$ no puede ser menor que 1
+    en: There is a mistake, because $F$ cannot be less than 1
+  porque:
+    es: Puede tomar cualquier valor positivo.
+    en: It can take any positive value.
+- texto:
+    es: Las medias de los grupos son negativas
+    en: The group means are negative
+  porque:
+    es: $F$ no dice nada del signo.
+    en: $F$ says nothing about the sign.
+- texto:
+    es: Se rechaza $H_0$ por el lado izquierdo
+    en: $H_0$ is rejected on the left side
+  porque:
+    es: Solo cuenta la cola derecha.
+    en: Only the right tail counts.
+- texto:
+    es: Las medias se separan menos de lo que cabe esperar por azar
+    en: The means are less far apart than expected by chance
+  correcta: true
+  porque:
+    es: No hay ninguna prueba contra $H_0$.
+    en: There is no evidence at all against $H_0$.
+pistas:
+- es: ¿Cuál es el valor normal de $F$ si $H_0$ es cierta?
+  en: What is the usual value of $F$ if $H_0$ is true?
+explicacion:
+  es: $MC_E$ es menor que $MC_D$ ([[tabla-anova]]).
+  en: $MC_E$ is less than $MC_D$ ([[tabla-anova|ANOVA table]]).

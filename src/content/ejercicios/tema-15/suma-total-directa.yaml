@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sumas-de-cuadrados
+enunciado:
+  es: Los datos de A son 2 y 4, y los de B, 7 y 11. ¿Cuánto valen $SC_E$ y $SC_D$?
+  en: The data of A are 2 and 4, and those of B, 7 and 11. What are $SC_E$ and $SC_D$?
+respuesta:
+  punto:
+  - '36'
+  - '10'
+pistas:
+- es: Medias 3 y 9, media general 6.
+  en: Means 3 and 9, overall mean 6.
+explicacion:
+  es: $SC_E = 2 \cdot 3^2 + 2 \cdot 3^2 = 36$ y $SC_D = (1 + 1) + (4 + 4) = 10$. En total, 46 ([[sumas-de-cuadrados]]).
+  en: $SC_E = 2 \cdot 3^2 + 2 \cdot 3^2 = 36$ and $SC_D = (1 + 1) + (4 + 4) = 10$. In total, 46 ([[sumas-de-cuadrados|sums
+    of squares]]).

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- analisis-de-la-varianza
+enunciado:
+  es: ¿Qué dice $H_0$ en un ANOVA con cuatro barrios?
+  en: What does $H_0$ say in an ANOVA with four districts?
+opciones:
+- texto:
+    es: Las cuatro medias son iguales
+    en: The four means are equal
+  correcta: true
+  porque:
+    es: $\mu_1 = \mu_2 = \mu_3 = \mu_4$.
+    en: $\mu_1 = \mu_2 = \mu_3 = \mu_4$, all of them.
+- texto:
+    es: Las cuatro varianzas son iguales
+    en: The four variances are equal
+  porque:
+    es: Eso es una condición, no $H_0$.
+    en: That is a condition, not $H_0$.
+- texto:
+    es: Las cuatro medias son distintas
+    en: The four means are different
+  porque:
+    es: $H_0$ dice que no hay diferencias.
+    en: $H_0$ says that there are no differences.
+- texto:
+    es: Al menos dos medias son iguales
+    en: At least two means are equal
+  porque:
+    es: $H_0$ las iguala todas.
+    en: $H_0$ makes them all equal.
+pistas:
+- es: El nombre habla de varianzas, pero compara...
+  en: The name mentions variances, but it compares...
+explicacion:
+  es: Se llama análisis de la varianza por cómo lo hace, no por lo que compara ([[analisis-de-la-varianza]]).
+  en: It is called analysis of variance because of how it works, not of what it compares ([[analisis-de-la-varianza|analysis
+    of variance]]).

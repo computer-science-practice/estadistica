@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- sumas-de-cuadrados
+enunciado:
+  es: Dos estudios tienen las mismas medias de grupo y los mismos tamaños, pero en el segundo los datos
+    de cada grupo están **más dispersos**. ¿Qué pasa con $F$ en el segundo?
+  en: Two studies have the same group means and the same sizes, but in the second one the data of each
+    group are **more spread out**. What happens to $F$ in the second?
+opciones:
+- texto:
+    es: No se puede saber
+    en: It cannot be known
+  porque:
+    es: Basta con mirar la fórmula.
+    en: The formula is enough.
+- texto:
+    es: Es menor
+    en: It is smaller
+  correcta: true
+  porque:
+    es: Crece $SC_D$, que está en el denominador.
+    en: $SC_D$, which is in the denominator, grows.
+- texto:
+    es: Es mayor
+    en: It is larger
+  porque:
+    es: El numerador no cambia y el denominador crece.
+    en: The numerator does not change and the denominator grows.
+- texto:
+    es: Es igual, porque las medias son las mismas
+    en: It is the same, because the means are the same
+  porque:
+    es: $F$ compara las medias con la dispersión interna.
+    en: $F$ compares the means with the internal spread.
+pistas:
+- es: ¿Qué suma cambia?
+  en: Which sum changes?
+explicacion:
+  es: Con más ruido dentro, las diferencias entre medias convencen menos ([[sumas-de-cuadrados]]).
+  en: With more noise within, the differences between means are less convincing ([[sumas-de-cuadrados|sums
+    of squares]]).

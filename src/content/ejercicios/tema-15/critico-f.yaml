@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tabla-anova
+enunciado:
+  es: Con 4 grupos y 24 datos sale $F = 3{,}5$. Con la [tabla de la F al 5 %](/estadistica/tablas/#f-de-fisher-005-a-la-derecha),
+    ¿cuál es el valor crítico?
+  en: With 4 groups and 24 data we get $F = 3{,}5$. With the [F table at 5 %](/estadistica/en/tablas/#fishers-f-005-on-the-right),
+    what is the critical value?
+respuesta:
+  valor: 3,0984
+decimales: 2
+pistas:
+- es: 3 en el numerador y 20 en el denominador.
+  en: 3 in the numerator and 20 in the denominator.
+explicacion:
+  es: '$F_{0,05} = 3{,}0984$ con 3 y 20 grados de libertad; $3{,}5$ lo pasa: se rechaza ([[tabla-anova]]).'
+  en: '$F_{0,05} = 3{,}0984$ with 3 and 20 degrees of freedom; $3{,}5$ exceeds it: it is rejected ([[tabla-anova|ANOVA
+    table]]).'

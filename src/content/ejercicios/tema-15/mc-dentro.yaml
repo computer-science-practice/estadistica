@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-anova
+enunciado:
+  es: La suma de cuadrados dentro de los grupos es 96, con 24 grados de libertad. ¿Cuánto vale la media
+    cuadrática?
+  en: The sum of squares within the groups is 96, with 24 degrees of freedom. What is the mean square?
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $MC_D =$
+  en: $MC_D =$
+pistas:
+- es: Suma entre grados de libertad.
+  en: Sum over degrees of freedom.
+explicacion:
+  es: $MC_D = \dfrac{96}{24} = 4$ ([[tabla-anova]]).
+  en: $MC_D = \dfrac{96}{24} = 4$ ([[tabla-anova|ANOVA table]]).

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sumas-de-cuadrados
+enunciado:
+  es: Unos grupos de tamaños $12;\ 24$ tienen medias $30;\ 36$. ¿Cuánto vale la suma de cuadrados **entre**
+    grupos?
+  en: Some groups of sizes $12;\ 24$ have means $30;\ 36$. What is the sum of squares **between** groups?
+respuesta:
+  valor: '288'
+etiqueta:
+  es: $SC_E =$
+  en: $SC_E =$
+decimales: 3
+pistas:
+- es: Primero la media general, con el peso de cada grupo.
+  en: First the overall mean, with the weight of each group.
+explicacion:
+  es: $\bar{x} = 34$ y $SC_E = 12 \cdot (30 - 34)^2 + 24 \cdot (36 - 34)^2 = 288$ ([[sumas-de-cuadrados]]).
+  en: $\bar{x} = 34$ and $SC_E = 12 \cdot (30 - 34)^2 + 24 \cdot (36 - 34)^2 = 288$ ([[sumas-de-cuadrados|sums
+    of squares]]).

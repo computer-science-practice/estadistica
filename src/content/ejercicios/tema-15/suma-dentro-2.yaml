@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sumas-de-cuadrados
+enunciado:
+  es: 'Unos grupos de tamaños $10;\ 12;\ 9$ tienen desviaciones típicas $s$: $5;\ 4;\ 3$. ¿Cuánto vale
+    la suma de cuadrados **dentro** de los grupos?'
+  en: 'Some groups of sizes $10;\ 12;\ 9$ have standard deviations $s$: $5;\ 4;\ 3$. What is the sum of
+    squares **within** the groups?'
+respuesta:
+  valor: '473'
+etiqueta:
+  es: $SC_D =$
+  en: $SC_D =$
+pistas:
+- es: $\sum (n_i - 1)s_i^2$.
+  en: $\sum (n_i - 1)s_i^2$.
+explicacion:
+  es: $9 \cdot 5^2 + 11 \cdot 4^2 + 8 \cdot 3^2 = 473$ ([[sumas-de-cuadrados]]).
+  en: $9 \cdot 5^2 + 11 \cdot 4^2 + 8 \cdot 3^2 = 473$ ([[sumas-de-cuadrados|sums of squares]]).

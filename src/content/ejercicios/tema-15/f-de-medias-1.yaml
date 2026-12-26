@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-anova
+enunciado:
+  es: En una tabla ANOVA, la media cuadrática entre grupos es $45$ y la de dentro, $15$. ¿Cuánto vale
+    $F$?
+  en: In an ANOVA table, the mean square between groups is $45$ and the one within, $15$. What is $F$?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $F =$
+  en: $F =$
+pistas:
+- es: Entre dividido por dentro.
+  en: Between divided by within.
+explicacion:
+  es: $F = \dfrac{MC_E}{MC_D} = \dfrac{45}{15} = 3$ ([[tabla-anova]]).
+  en: $F = \dfrac{MC_E}{MC_D} = \dfrac{45}{15} = 3$ ([[tabla-anova|ANOVA table]]).

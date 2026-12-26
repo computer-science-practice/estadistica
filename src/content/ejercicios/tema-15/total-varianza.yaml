@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sumas-de-cuadrados
+enunciado:
+  es: Los 21 datos de un estudio, todos juntos, tienen cuasivarianza $s^2 = 7$. ¿Cuánto vale $SC_T$?
+  en: The 21 data of a study, all together, have sample variance $s^2 = 7$. What is $SC_T$?
+respuesta:
+  valor: '140'
+etiqueta:
+  es: $SC_T =$
+  en: $SC_T =$
+pistas:
+- es: $s^2 = \dfrac{SC_T}{n - 1}$.
+  en: $s^2 = \dfrac{SC_T}{n - 1}$.
+explicacion:
+  es: $SC_T = 20 \cdot 7 = 140$ ([[sumas-de-cuadrados]]).
+  en: $SC_T = 20 \cdot 7 = 140$ ([[sumas-de-cuadrados|sums of squares]]).

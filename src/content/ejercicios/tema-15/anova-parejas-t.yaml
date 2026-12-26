@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- comparaciones-multiples
+enunciado:
+  es: Un estudio compara 8 grupos con $\binom{8}{2}$ contrastes t al 5 %, sin corregir. Si no hay **ninguna**
+    diferencia real, ¿cuántos falsos positivos se esperan?
+  en: A study compares 8 groups with $\binom{8}{2}$ t tests at 5 %, without correction. If there is **no**
+    real difference, how many false positives are expected?
+respuesta:
+  valor: 1,4
+pistas:
+- es: Son 28 parejas.
+  en: There are 28 pairs.
+explicacion:
+  es: '$28 \cdot 0{,}05 = 1{,}4$: lo más probable es anunciar alguna diferencia que no existe ([[comparaciones-multiples]]).'
+  en: '$28 \cdot 0{,}05 = 1{,}4$: most likely some non-existent difference will be announced ([[comparaciones-multiples|multiple
+    comparisons]]).'

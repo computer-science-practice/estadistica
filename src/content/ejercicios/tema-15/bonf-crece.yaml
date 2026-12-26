@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- comparaciones-multiples
+enunciado:
+  es: Con 5 grupos y Bonferroni, ¿qué nivel se usa en cada pareja para un $\alpha$ total de 0,05? Y si
+    la prueba solo compara un grupo de control con los otros cuatro, ¿cuál sería? Da los dos.
+  en: With 5 groups and Bonferroni, what level is used in each pair for an overall $\alpha$ of 0,05? And
+    if the study only compares a control group with the other four, what would it be? Give both.
+respuesta:
+  punto:
+  - 0,005
+  - 0,0125
+decimales: 4
+pistas:
+- es: Hay 10 parejas; con el control, solo 4.
+  en: There are 10 pairs; with the control, only 4.
+explicacion:
+  es: '$\dfrac{0{,}05}{10} = 0{,}005$ y $\dfrac{0{,}05}{4} = 0{,}0125$: hacer menos contrastes da más
+    potencia ([[comparaciones-multiples]]).'
+  en: '$\dfrac{0{,}05}{10} = 0{,}005$ and $\dfrac{0{,}05}{4} = 0{,}0125$: doing fewer tests gives more
+    power ([[comparaciones-multiples|multiple comparisons]]).'

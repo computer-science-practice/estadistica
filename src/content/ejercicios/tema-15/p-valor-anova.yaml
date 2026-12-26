@@ -1,0 +1,32 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tabla-anova
+enunciado:
+  es: Con 3 grupos de 9 datos sale $F = 4$. Con la salida, ¿cuál es el p-valor?
+  en: With 3 groups of 9 data we get $F = 4$. With the output, what is the p-value?
+figura:
+  codigo:
+    es: '> round(pf(4, 2, 24), 4)
+
+      > round(pf(4, 3, 27), 4)
+
+      [1] 0.9683
+
+      [1] 0.9823'
+    en: '> round(pf(4, 2, 24), 4)
+
+      > round(pf(4, 3, 27), 4)
+
+      [1] 0.9683
+
+      [1] 0.9823'
+respuesta:
+  valor: 0,0317
+decimales: 4
+pistas:
+- es: 2 y 24 grados de libertad, y la cola derecha.
+  en: 2 and 24 degrees of freedom, and the right tail.
+explicacion:
+  es: $1 - 0{,}9683 = 0{,}0317$ ([[tabla-anova]]).
+  en: $1 - 0{,}9683 = 0{,}0317$ ([[tabla-anova|ANOVA table]]).

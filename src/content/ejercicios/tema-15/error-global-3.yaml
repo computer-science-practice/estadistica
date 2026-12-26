@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- comparaciones-multiples
+enunciado:
+  es: Se hacen $15$ contrastes independientes con $\alpha = 0{,}05$ y todas las $H_0$ son ciertas. ¿Cuál
+    es la probabilidad de rechazar **alguna**?
+  en: $15$ independent tests with $\alpha = 0{,}05$ are done and every $H_0$ is true. What is the probability
+    of rejecting **some** of them?
+respuesta:
+  valor: 0,536709
+decimales: 4
+pistas:
+- es: Calcula antes la de no rechazar ninguna.
+  en: First compute the one of rejecting none.
+explicacion:
+  es: $1 - 0{,}95^{15} \approx 0{,}5367$ ([[comparaciones-multiples]]).
+  en: $1 - 0{,}95^{15} \approx 0{,}5367$ ([[comparaciones-multiples|multiple comparisons]]).

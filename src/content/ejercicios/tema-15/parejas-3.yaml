@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- comparaciones-multiples
+enunciado:
+  es: Tras un ANOVA con $6$ grupos se comparan todas las parejas. ¿Cuántas hay?
+  en: After an ANOVA with $6$ groups, all the pairs are compared. How many are there?
+respuesta:
+  valor: '15'
+pistas:
+- es: La pareja (A, B) es la misma que la (B, A).
+  en: The pair (A, B) is the same as (B, A).
+explicacion:
+  es: $\binom{6}{2} = \dfrac{6 \cdot 5}{2} = 15$ ([[comparaciones-multiples]]).
+  en: $\binom{6}{2} = \dfrac{6 \cdot 5}{2} = 15$ ([[comparaciones-multiples|multiple comparisons]]).

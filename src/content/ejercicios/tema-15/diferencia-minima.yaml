@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- comparaciones-multiples
+enunciado:
+  es: En un ANOVA con 3 grupos de 10 datos, $MC_D = 20$. Con Bonferroni para las 3 parejas y $t = 2{,}5525$
+    como valor crítico, ¿a partir de qué **diferencia** de medias es significativa una pareja?
+  en: In an ANOVA with 3 groups of 10 data, $MC_D = 20$. With Bonferroni for the 3 pairs and $t = 2{,}5525$
+    as critical value, from which **difference** of means is a pair significant?
+respuesta:
+  valor: 5,105
+decimales: 2
+pistas:
+- es: El error estándar de la diferencia usa $MC_D$ como varianza común.
+  en: The standard error of the difference uses $MC_D$ as the common variance.
+explicacion:
+  es: $2{,}5525 \cdot \sqrt{20\left(\dfrac{1}{10} + \dfrac{1}{10}\right)} = 2{,}5525 \cdot 2 = 5{,}105$
+    ([[comparaciones-multiples]]).
+  en: $2{,}5525 \cdot \sqrt{20\left(\dfrac{1}{10} + \dfrac{1}{10}\right)} = 2{,}5525 \cdot 2 = 5{,}105$
+    ([[comparaciones-multiples|multiple comparisons]]).

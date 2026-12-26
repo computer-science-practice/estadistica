@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-anova
+enunciado:
+  es: Se comparan las medias de $5$ grupos con $100$ datos en total. ¿Cuáles son los grados de libertad
+    de la F (entre grupos; dentro)?
+  en: The means of $5$ groups are compared with $100$ data in total. What are the degrees of freedom of
+    the F (between groups; within)?
+respuesta:
+  punto:
+  - '4'
+  - '95'
+pistas:
+- es: Entre grupos cuentan los grupos; dentro, cada grupo pierde uno.
+  en: Between groups, the groups count; within, each group loses one.
+explicacion:
+  es: $5 - 1 = 4$ y $100 - 5 = 95$ ([[tabla-anova]]).
+  en: $5 - 1 = 4$ and $100 - 5 = 95$ ([[tabla-anova|ANOVA table]]).

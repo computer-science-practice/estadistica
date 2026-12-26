@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- analisis-de-la-varianza
+enunciado:
+  es: Un ANOVA con 5 grupos da un p-valor de 0,002. ¿Qué se concluye?
+  en: An ANOVA with 5 groups gives a p-value of 0,002. What is the conclusion?
+opciones:
+- texto:
+    es: Alguna media es distinta de otra
+    en: Some mean is different from another
+  correcta: true
+  porque:
+    es: Es justo $H_1$.
+    en: That is exactly $H_1$.
+- texto:
+    es: Las cinco medias son distintas entre sí
+    en: The five means all differ from each other
+  porque:
+    es: Basta con que una se aparte.
+    en: It is enough for one to stand apart.
+- texto:
+    es: La media más alta es la única distinta
+    en: The highest mean is the only different one
+  porque:
+    es: El ANOVA no dice cuál.
+    en: ANOVA does not say which one.
+- texto:
+    es: Las cinco medias son iguales
+    en: The five means are equal
+  porque:
+    es: Eso es lo que se rechaza.
+    en: That is what is rejected.
+pistas:
+- es: Repasa $H_1$.
+  en: Go over $H_1$.
+explicacion:
+  es: Para saber cuál, se comparan después las parejas ([[analisis-de-la-varianza]]).
+  en: To find out which one, the pairs are compared afterwards ([[analisis-de-la-varianza|analysis of
+    variance]]).

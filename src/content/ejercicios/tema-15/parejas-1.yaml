@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- comparaciones-multiples
+enunciado:
+  es: Tras un ANOVA con $5$ grupos se comparan todas las parejas. ¿Cuántas hay?
+  en: After an ANOVA with $5$ groups, all the pairs are compared. How many are there?
+respuesta:
+  valor: '10'
+pistas:
+- es: La pareja (A, B) es la misma que la (B, A).
+  en: The pair (A, B) is the same as (B, A).
+explicacion:
+  es: $\binom{5}{2} = \dfrac{5 \cdot 4}{2} = 10$ ([[comparaciones-multiples]]).
+  en: $\binom{5}{2} = \dfrac{5 \cdot 4}{2} = 10$ ([[comparaciones-multiples|multiple comparisons]]).

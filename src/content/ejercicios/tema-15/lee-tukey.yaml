@@ -1,0 +1,52 @@
+tipo: test
+dificultad: media
+conceptos:
+- comparaciones-multiples
+enunciado:
+  es: ¿Qué parejas de barrios tienen una distancia media distinta, con $\alpha = 0{,}05$?
+  en: Which pairs of districts have a different mean distance, with $\alpha = 0{,}05$?
+figura:
+  codigo:
+    es: "> round(TukeyHSD(aov(distancia ~ barrio, data = viajes))$barrio, 4)\n                       \
+      \ diff     lwr    upr  p adj\nEstacion-Centro      -0.0307 -0.5322 0.4708 0.9986\nPuerto-Centro\
+      \         0.7034  0.0490 1.3579 0.0297\nUniversidad-Centro    0.2783 -0.3228 0.8795 0.6287\nPuerto-Estacion\
+      \       0.7341  0.0647 1.4036 0.0253\nUniversidad-Estacion  0.3090 -0.3084 0.9264 0.5670\nUniversidad-Puerto\
+      \   -0.4251 -1.1721 0.3219 0.4558"
+    en: "> round(TukeyHSD(aov(distance ~ district, data = trips))$district, 4)\n                     \
+      \ diff     lwr     upr  p adj\nHarbour-Centre      0.7034  0.0490  1.3579 0.0297\nStation-Centre\
+      \     -0.0307 -0.5322  0.4708 0.9986\nUniversity-Centre   0.2783 -0.3228  0.8795 0.6287\nStation-Harbour\
+      \    -0.7341 -1.4036 -0.0647 0.0253\nUniversity-Harbour -0.4251 -1.1721  0.3219 0.4558\nUniversity-Station\
+      \  0.3090 -0.3084  0.9264 0.5670"
+opciones:
+- texto:
+    es: Todas las parejas en las que está Puerto
+    en: All the pairs with Harbour
+  porque:
+    es: Con Universidad, el p-valor es 0,4558.
+    en: With University, the p-value is 0,4558.
+- texto:
+    es: Las cuatro parejas con p-valor mayor que 0,05
+    en: The four pairs with a p-value over 0,05
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: Puerto con Centro y Puerto con Estacion
+    en: Harbour with Centre and Harbour with Station
+  correcta: true
+  porque:
+    es: Son las dos con `p adj` por debajo de 0,05.
+    en: They are the two with `p adj` below 0,05.
+- texto:
+    es: Solo Puerto con Estacion, la de p-valor más bajo
+    en: Only Harbour with Station, the lowest p-value
+  porque:
+    es: Hay otra por debajo de 0,05.
+    en: There is another one below 0,05.
+pistas:
+- es: Mira la columna `p adj`.
+  en: Look at the `p adj` column.
+explicacion:
+  es: Son también las dos con un intervalo que no contiene el 0 ([[comparaciones-multiples]]).
+  en: They are also the two with an interval that does not contain 0 ([[comparaciones-multiples|multiple
+    comparisons]]).

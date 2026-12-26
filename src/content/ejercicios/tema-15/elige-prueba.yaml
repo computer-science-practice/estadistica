@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- analisis-de-la-varianza
+enunciado:
+  es: Se quiere saber si el **tipo de pago** (tarjeta, móvil o efectivo) depende del barrio. ¿Vale un
+    ANOVA?
+  en: We want to know whether the **type of payment** (card, phone or cash) depends on the district. Is
+    an ANOVA valid?
+opciones:
+- texto:
+    es: 'Sí: hay más de dos barrios y más de dos tipos'
+    en: 'Yes: there are over two districts and over two types'
+  porque:
+    es: Hace falta una variable numérica.
+    en: A numerical variable is needed.
+- texto:
+    es: 'No: hay que hacer una t para cada pareja de barrios'
+    en: 'No: a t must be done for each pair of districts'
+  porque:
+    es: Tampoco hay medias.
+    en: There are no means either.
+- texto:
+    es: Sí, si se numeran los tipos de pago 1, 2 y 3
+    en: Yes, if the types of payment are numbered 1, 2 and 3
+  porque:
+    es: La media de unos códigos no significa nada.
+    en: The mean of some codes means nothing.
+- texto:
+    es: 'No: el tipo de pago es cualitativo, y toca la chi-cuadrado'
+    en: 'No: the type of payment is categorical, so it is the chi-squared'
+  correcta: true
+  porque:
+    es: No hay ninguna media que comparar.
+    en: There is no mean to compare.
+pistas:
+- es: ¿Se mide o se cuenta?
+  en: Is it measured or counted?
+explicacion:
+  es: 'Factor y respuesta cualitativos: tabla de contingencia ([[analisis-de-la-varianza]]).'
+  en: 'Categorical factor and response: contingency table ([[analisis-de-la-varianza|analysis of variance]]).'

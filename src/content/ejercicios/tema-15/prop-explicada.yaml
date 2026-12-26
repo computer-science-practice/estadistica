@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sumas-de-cuadrados
+enunciado:
+  es: ¿Qué porcentaje de la variación de la distancia está **entre** barrios?
+  en: What percentage of the variation of the distance is **between** districts?
+figura:
+  codigo:
+    es: "> summary(aov(distancia ~ barrio, data = viajes))\n             Df Sum Sq Mean Sq F value Pr(>F)\n\
+      barrio        3   15.2   5.078   3.297 0.0212 *\nResiduals   236  363.5   1.540\n---\nSignif. codes:\
+      \  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1"
+    en: "> summary(aov(distance ~ district, data = trips))\n             Df Sum Sq Mean Sq F value Pr(>F)\n\
+      district      3   15.2   5.078   3.297 0.0212 *\nResiduals   236  363.5   1.540\n---\nSignif. codes:\
+      \  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1"
+respuesta:
+  valor: 4,02
+etiqueta:
+  es: '%'
+  en: '%'
+decimales: 1
+pistas:
+- es: $\dfrac{SC_E}{SC_T}$.
+  en: $\dfrac{SC_E}{SC_T}$.
+explicacion:
+  es: $\dfrac{15{,}2}{15{,}2 + 363{,}5} \approx 0{,}0401$. Es significativo, pero el barrio explica muy
+    poco ([[sumas-de-cuadrados]]).
+  en: $\dfrac{15{,}2}{15{,}2 + 363{,}5} \approx 0{,}0401$. It is significant, but the district explains
+    very little ([[sumas-de-cuadrados|sums of squares]]).

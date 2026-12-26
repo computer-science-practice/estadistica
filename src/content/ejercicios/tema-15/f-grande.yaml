@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sumas-de-cuadrados
+enunciado:
+  es: ¿Cuándo sale una $F$ grande?
+  en: When is $F$ large?
+opciones:
+- texto:
+    es: Medias parecidas y grupos muy dispersos
+    en: Similar means and very spread out groups
+  porque:
+    es: Es cuando sale más pequeña.
+    en: That is when it is smallest.
+- texto:
+    es: Medias muy separadas y grupos muy dispersos
+    en: Means far apart and very spread out groups
+  porque:
+    es: La dispersión interna la baja.
+    en: The internal spread lowers it.
+- texto:
+    es: Medias muy separadas y grupos poco dispersos
+    en: Means far apart and groups with little spread
+  correcta: true
+  porque:
+    es: Mucho arriba y poco abajo.
+    en: A lot on top and little at the bottom.
+- texto:
+    es: Medias parecidas y grupos poco dispersos
+    en: Similar means and groups with little spread
+  porque:
+    es: Sin separación, el numerador es pequeño.
+    en: With no separation, the numerator is small.
+pistas:
+- es: Es entre grupos dividido por dentro.
+  en: It is between groups divided by within.
+explicacion:
+  es: $F = \dfrac{MC_E}{MC_D}$ ([[sumas-de-cuadrados]]).
+  en: $F = \dfrac{MC_E}{MC_D}$ ([[sumas-de-cuadrados|sums of squares]]).

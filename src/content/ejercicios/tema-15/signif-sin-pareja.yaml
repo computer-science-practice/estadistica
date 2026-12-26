@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- comparaciones-multiples
+enunciado:
+  es: Un ANOVA rechaza $H_0$ (p-valor de 0,04), pero con Tukey ninguna pareja es significativa. ¿Es una
+    contradicción?
+  en: An ANOVA rejects $H_0$ (p-value of 0,04), but with Tukey no pair is significant. Is it a contradiction?
+opciones:
+- texto:
+    es: 'Sí: si se rechaza $H_0$, alguna pareja tiene que ser significativa'
+    en: 'Yes: if $H_0$ is rejected, some pair must be significant'
+  porque:
+    es: Los dos métodos no usan el mismo criterio.
+    en: The two methods do not use the same criterion.
+- texto:
+    es: 'Sí: Tukey solo se usa si el ANOVA **no** rechaza'
+    en: 'Yes: Tukey is only used if ANOVA does **not** reject'
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: 'No: hay alguna diferencia, pero no hay datos para decir cuál'
+    en: 'No: there is some difference, but not enough data to say which'
+  correcta: true
+  porque:
+    es: Son dos preguntas distintas, y el p-valor es justo.
+    en: They are two different questions, and the p-value is borderline.
+- texto:
+    es: 'No: Tukey no sirve con más de tres grupos'
+    en: 'No: Tukey does not work with more than three groups'
+  porque:
+    es: Sirve con cualquier número.
+    en: It works with any number.
+pistas:
+- es: Una pregunta es "¿hay alguna?" y otra, "¿cuál?".
+  en: One question is "is there any?" and the other, "which one?".
+explicacion:
+  es: Puede pasar cuando el p-valor queda cerca de $\alpha$ ([[comparaciones-multiples]]).
+  en: It can happen when the p-value is close to $\alpha$ ([[comparaciones-multiples|multiple comparisons]]).

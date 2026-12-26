@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- comparaciones-multiples
+enunciado:
+  es: Se comparan $6$ parejas y en una sale un p-valor de $0{,}004$. ¿Cuál es el p-valor **corregido**
+    con Bonferroni?
+  en: $6$ pairs are compared and one gives a p-value of $0{,}004$. What is the p-value **corrected** with
+    Bonferroni?
+respuesta:
+  valor: 0,024
+pistas:
+- es: Dividir $\alpha$ entre $m$ equivale a multiplicar el p-valor por $m$.
+  en: Dividing $\alpha$ by $m$ is equivalent to multiplying the p-value by $m$.
+explicacion:
+  es: $6 \cdot 0{,}004 = 0{,}024$, que se compara con el $\alpha$ de siempre ([[comparaciones-multiples]]).
+  en: $6 \cdot 0{,}004 = 0{,}024$, which is compared with the usual $\alpha$ ([[comparaciones-multiples|multiple
+    comparisons]]).

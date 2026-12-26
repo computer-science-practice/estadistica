@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- tabla-anova
+enunciado:
+  es: En la tabla de R, una fila acaba en `**`. ¿Qué quiere decir?
+  en: In R's table, a row ends in `**`. What does it mean?
+opciones:
+- texto:
+    es: Hay dos grupos distintos de los demás
+    en: There are two groups different from the rest
+  porque:
+    es: El ANOVA no dice cuántos.
+    en: ANOVA does not say how many.
+- texto:
+    es: El efecto es el doble de grande que con `*`
+    en: The effect is twice as large as with `*`
+  porque:
+    es: Las estrellas hablan del p-valor, no del tamaño.
+    en: The stars are about the p-value, not the size.
+- texto:
+    es: El p-valor está entre 0,001 y 0,01
+    en: The p-value is between 0,001 and 0,01
+  correcta: true
+  porque:
+    es: Lo explica la línea `Signif. codes`.
+    en: The `Signif. codes` line explains it.
+- texto:
+    es: El p-valor es menor que 0,05 y mayor que 0,01
+    en: The p-value is below 0,05 and above 0,01
+  porque:
+    es: Eso es una sola estrella.
+    en: That is a single star.
+pistas:
+- es: Lee la línea de códigos.
+  en: Read the line of codes.
+explicacion:
+  es: Es una ayuda para leer deprisa ([[tabla-anova]]).
+  en: It is an aid for reading quickly ([[tabla-anova|ANOVA table]]).

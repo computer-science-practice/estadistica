@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- analisis-de-la-varianza
+enunciado:
+  es: Con 3 y 40 grados de libertad, el valor crítico al 5 % es 2,8387. Sale $F = 2{,}1$. ¿Qué se hace?
+  en: With 3 and 40 degrees of freedom, the critical value at 5 % is 2,8387. We get $F = 2{,}1$. What
+    is done?
+opciones:
+- texto:
+    es: Se rechaza $H_0$, porque $F$ es mayor que 1
+    en: $H_0$ is rejected, because $F$ is over 1
+  porque:
+    es: Hay que comparar con el valor crítico.
+    en: It must be compared with the critical value.
+- texto:
+    es: Se rechaza $H_0$, y se comparan las parejas
+    en: $H_0$ is rejected, and the pairs are compared
+  porque:
+    es: No llega al valor crítico.
+    en: It does not reach the critical value.
+- texto:
+    es: No se rechaza $H_0$, y se acaba ahí
+    en: $H_0$ is not rejected, and that is the end
+  correcta: true
+  porque:
+    es: $2{,}1 < 2{,}8387$.
+    en: $2{,}1 < 2{,}8387$, below it.
+- texto:
+    es: No se rechaza $H_0$, y se comparan las parejas
+    en: $H_0$ is not rejected, and the pairs are compared
+  porque:
+    es: Las parejas se miran solo si se rechaza.
+    en: The pairs are looked at only if it is rejected.
+pistas:
+- es: Compara $F$ con el valor crítico.
+  en: Compare $F$ with the critical value.
+explicacion:
+  es: Con $F = 2{,}1$, las diferencias pueden ser del azar ([[analisis-de-la-varianza]]).
+  en: With $F = 2{,}1$, the differences may be due to chance ([[analisis-de-la-varianza|analysis of variance]]).

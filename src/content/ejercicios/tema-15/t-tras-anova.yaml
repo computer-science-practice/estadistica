@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- comparaciones-multiples
+enunciado:
+  es: Tras un ANOVA con 4 grupos de 9 datos y $MC_D = 18$, se comparan dos grupos de medias 27 y 21 usando
+    $MC_D$ como varianza. ¿Cuánto vale $t$?
+  en: After an ANOVA with 4 groups of 9 data and $MC_D = 18$, two groups with means 27 and 21 are compared
+    using $MC_D$ as the variance. What is $t$?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $t =$
+  en: $t =$
+pistas:
+- es: Es la fórmula de la varianza común.
+  en: It is the common variance formula.
+explicacion:
+  es: $t = \dfrac{27 - 21}{\sqrt{18\left(\dfrac{1}{9} + \dfrac{1}{9}\right)}} = \dfrac{6}{2} = 3$, con
+    los 32 grados de libertad de $MC_D$ ([[comparaciones-multiples]]).
+  en: $t = \dfrac{27 - 21}{\sqrt{18\left(\dfrac{1}{9} + \dfrac{1}{9}\right)}} = \dfrac{6}{2} = 3$, with
+    the 32 degrees of freedom of $MC_D$ ([[comparaciones-multiples|multiple comparisons]]).

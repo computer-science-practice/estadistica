@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tabla-anova
+enunciado:
+  es: Con $6$ grupos y $60$ datos, $SC_E = 150$ y $SC_D = 324$. ¿Cuánto vale $F$?
+  en: With $6$ groups and $60$ data, $SC_E = 150$ and $SC_D = 324$. What is $F$?
+respuesta:
+  valor: '5'
+etiqueta:
+  es: $F =$
+  en: $F =$
+decimales: 3
+pistas:
+- es: Cada suma, entre sus grados de libertad.
+  en: Each sum, over its degrees of freedom.
+explicacion:
+  es: $F = \dfrac{150/5}{324/54} \approx 5$, con $5$ y $54$ grados de libertad ([[tabla-anova]]).
+  en: $F = \dfrac{150/5}{324/54} \approx 5$, with $5$ and $54$ degrees of freedom ([[tabla-anova|ANOVA
+    table]]).

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sumas-de-cuadrados
+enunciado:
+  es: Se suman 5 minutos a todos los datos **del grupo A**, y solo a los suyos. ¿Qué pasa con las sumas
+    de cuadrados?
+  en: 5 minutes are added to all the data **of group A**, and only to them. What happens to the sums of
+    squares?
+opciones:
+- texto:
+    es: No cambia ninguna de las dos
+    en: Neither of them changes
+  porque:
+    es: La media de A se mueve respecto de las otras.
+    en: The mean of A moves relative to the others.
+- texto:
+    es: $SC_D$ no cambia; $SC_E$ puede cambiar
+    en: $SC_D$ does not change; $SC_E$ may change
+  correcta: true
+  porque:
+    es: Dentro de cada grupo las distancias a su media son las mismas.
+    en: Within each group the distances to its mean are the same.
+- texto:
+    es: $SC_E$ no cambia; $SC_D$ puede cambiar
+    en: $SC_E$ does not change; $SC_D$ may change
+  porque:
+    es: Cambia la media de A, no su dispersión.
+    en: The mean of A changes, not its spread.
+- texto:
+    es: Cambian las dos
+    en: Both of them change
+  porque:
+    es: La dispersión interna es la misma.
+    en: The internal spread is the same.
+pistas:
+- es: ¿Qué le pasa a la dispersión dentro de A?
+  en: What happens to the spread within A?
+explicacion:
+  es: Sumar una constante no cambia la varianza de un grupo ([[sumas-de-cuadrados]]).
+  en: Adding a constant does not change the variance of a group ([[sumas-de-cuadrados|sums of squares]]).

@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- analisis-de-la-varianza
+enunciado:
+  es: ¿Verdadero o falso? En la población, tres barrios tienen media 15 y el cuarto, 18. ¿Es cierta la
+    $H_0$ del ANOVA?
+  en: True or false? In the population, three districts have mean 15 and the fourth, 18. Is the $H_0$
+    of ANOVA true?
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: $H_0$ dice que las cuatro coinciden.
+  en: $H_0$ says that all four coincide.
+explicacion:
+  es: Basta con que una sea distinta para que sea falsa ([[analisis-de-la-varianza]]).
+  en: It is enough for one to be different for it to be false ([[analisis-de-la-varianza|analysis of variance]]).

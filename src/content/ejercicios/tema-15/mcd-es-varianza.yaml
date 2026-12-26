@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tabla-anova
+enunciado:
+  es: Tres grupos del mismo tamaño tienen cuasivarianzas 4, 9 y 11. ¿Cuánto vale $MC_D$?
+  en: Three groups of the same size have sample variances 4, 9 and 11. What is $MC_D$?
+respuesta:
+  valor: '8'
+etiqueta:
+  es: $MC_D =$
+  en: $MC_D =$
+pistas:
+- es: Todas pesan lo mismo.
+  en: They all weigh the same.
+explicacion:
+  es: '$\dfrac{4 + 9 + 11}{3} = 8$: es la varianza común a los tres grupos ([[tabla-anova]]).'
+  en: '$\dfrac{4 + 9 + 11}{3} = 8$: it is the common variance of the three groups ([[tabla-anova|ANOVA
+    table]]).'

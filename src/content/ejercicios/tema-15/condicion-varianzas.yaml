@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- condiciones-del-anova
+enunciado:
+  es: Las desviaciones típicas de tres grupos son 2, 2,6 y 5,5. Según la regla rápida, ¿se puede suponer
+    que las varianzas son iguales?
+  en: The standard deviations of three groups are 2, 2,6 and 5,5. According to the quick rule, can the
+    variances be assumed equal?
+opciones:
+- texto:
+    es: 'No: tendrían que ser iguales'
+    en: 'No: they should be equal'
+  porque:
+    es: Las de las muestras nunca lo son del todo.
+    en: Those of the samples are never exactly equal.
+- texto:
+    es: 'No: 5,5 es más del doble de 2'
+    en: 'No: 5,5 is more than twice 2'
+  correcta: true
+  porque:
+    es: $\dfrac{5{,}5}{2} = 2{,}75$.
+    en: $\dfrac{5{,}5}{2} = 2{,}75$, over 2.
+- texto:
+    es: 'Sí: 2,6 es menos del doble de 2'
+    en: 'Yes: 2,6 is less than twice 2'
+  porque:
+    es: Hay que mirar la mayor y la menor.
+    en: The largest and the smallest must be looked at.
+- texto:
+    es: 'Sí: las tres son menores que 30'
+    en: 'Yes: all three are below 30'
+  porque:
+    es: El 30 es para el tamaño de los grupos.
+    en: 30 is for the size of the groups.
+pistas:
+- es: La mayor entre la menor.
+  en: The largest over the smallest.
+explicacion:
+  es: Se puede usar `oneway.test` ([[condiciones-del-anova]]).
+  en: '`oneway.test` can be used ([[condiciones-del-anova|ANOVA conditions]]).'

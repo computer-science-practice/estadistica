@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- comparaciones-multiples
+enunciado:
+  es: Para comparar **todas** las parejas tras un ANOVA, ¿por qué se prefiere Tukey a Bonferroni?
+  en: To compare **all** the pairs after an ANOVA, why is Tukey preferred to Bonferroni?
+opciones:
+- texto:
+    es: Porque Bonferroni solo sirve para dos grupos
+    en: Because Bonferroni only works for two groups
+  porque:
+    es: Sirve para cualquier número de contrastes.
+    en: It works for any number of tests.
+- texto:
+    es: Porque detecta más diferencias con el mismo $\alpha$
+    en: Because it detects more differences with the same $\alpha$
+  correcta: true
+  porque:
+    es: Bonferroni es más prudente de lo necesario.
+    en: Bonferroni is more cautious than necessary.
+- texto:
+    es: Porque no corrige el p-valor
+    en: Because it does not correct the p-value
+  porque:
+    es: Sí lo corrige.
+    en: It does correct it.
+- texto:
+    es: Porque no necesita el ANOVA
+    en: Because it does not need ANOVA
+  porque:
+    es: Usa su $MC_D$.
+    en: It uses its $MC_D$.
+pistas:
+- es: Los dos controlan el error de tipo I.
+  en: Both control the type I error.
+explicacion:
+  es: Tukey está hecho a medida para todas las parejas de medias ([[comparaciones-multiples]]).
+  en: Tukey is tailor-made for all the pairs of means ([[comparaciones-multiples|multiple comparisons]]).

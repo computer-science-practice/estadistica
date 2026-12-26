@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- comparaciones-multiples
+enunciado:
+  es: Se hacen $4$ contrastes y se quiere mantener en $0{,}1$ la probabilidad de algún error de tipo I.
+    Con Bonferroni, ¿qué nivel se usa en cada uno?
+  en: $4$ tests are done and we want to keep the probability of some type I error at $0{,}1$. With Bonferroni,
+    what level is used in each one?
+respuesta:
+  valor: 0,025
+pistas:
+- es: Reparte $\alpha$ entre los contrastes.
+  en: Share $\alpha$ among the tests.
+explicacion:
+  es: $\dfrac{\alpha}{m} = \dfrac{0{,}1}{4} = 0{,}025$ ([[comparaciones-multiples]]).
+  en: $\dfrac{\alpha}{m} = \dfrac{0{,}1}{4} = 0{,}025$ ([[comparaciones-multiples|multiple comparisons]]).

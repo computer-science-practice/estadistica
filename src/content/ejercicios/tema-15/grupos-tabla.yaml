@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tabla-anova
+enunciado:
+  es: ¿Cuántos grupos y cuántos datos hay en este ANOVA (grupos; datos)?
+  en: How many groups and how many data are there in this ANOVA (groups; data)?
+figura:
+  codigo:
+    es: "> summary(aov(duracion ~ barrio, data = viajes))\n             Df Sum Sq Mean Sq F value Pr(>F)\n\
+      barrio        3    290   96.83   1.862  0.137\nResiduals   236  12270   51.99"
+    en: "> summary(aov(duration ~ district, data = trips))\n             Df Sum Sq Mean Sq F value Pr(>F)\n\
+      district      3    290   96.83   1.862  0.137\nResiduals   236  12270   51.99"
+respuesta:
+  punto:
+  - '4'
+  - '240'
+pistas:
+- es: Mira la columna `Df`.
+  en: Look at the `Df` column.
+explicacion:
+  es: $k - 1 = 3$ y $n - k = 236$ ([[tabla-anova]]).
+  en: $k - 1 = 3$ and $n - k = 236$ ([[tabla-anova|ANOVA table]]).

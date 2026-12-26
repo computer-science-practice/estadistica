@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tabla-anova
+enunciado:
+  es: Una tabla ANOVA tiene 4 grados de libertad entre grupos y 70 dentro. ¿Cuántos datos hay?
+  en: An ANOVA table has 4 degrees of freedom between groups and 70 within. How many data are there?
+respuesta:
+  valor: '75'
+pistas:
+- es: Los grados del total son $n - 1$.
+  en: The total degrees are $n - 1$.
+explicacion:
+  es: $4 + 70 = 74 = n - 1$, así que $n = 75$, en 5 grupos ([[tabla-anova]]).
+  en: $4 + 70 = 74 = n - 1$, so $n = 75$, in 5 groups ([[tabla-anova|ANOVA table]]).

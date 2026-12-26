@@ -1,0 +1,49 @@
+tipo: test
+dificultad: alta
+conceptos:
+- comparaciones-multiples
+enunciado:
+  es: Hay 6 parejas y se usa Bonferroni con $\alpha = 0{,}05$. Con 30 grados de libertad, una pareja da
+    $t = 2{,}5$. ¿Es significativa?
+  en: There are 6 pairs and Bonferroni is used with $\alpha = 0{,}05$. With 30 degrees of freedom, one
+    pair gives $t = 2{,}5$. Is it significant?
+figura:
+  codigo:
+    es: '> round(2 * (1 - pt(2.5, 30)), 4)
+
+      [1] 0.0181'
+    en: '> round(2 * (1 - pt(2.5, 30)), 4)
+
+      [1] 0.0181'
+opciones:
+- texto:
+    es: 'No: $t$ no llega a 6, el número de parejas'
+    en: 'No: $t$ does not reach 6, the number of pairs'
+  porque:
+    es: El 6 divide a $\alpha$, no se compara con $t$.
+    en: The 6 divides $\alpha$, it is not compared with $t$.
+- texto:
+    es: 'Sí: $t$ pasa de 1,96'
+    en: 'Yes: $t$ exceeds 1,96'
+  porque:
+    es: Ese valor es para un solo contraste.
+    en: That value is for a single test.
+- texto:
+    es: 'Sí: ese p-valor es menor que 0,05'
+    en: 'Yes: that p-value is below 0,05'
+  porque:
+    es: Falta corregir por las 6 parejas.
+    en: The correction for the 6 pairs is missing.
+- texto:
+    es: 'No: ese p-valor es mayor que 0,0083'
+    en: 'No: that p-value is over 0,0083'
+  correcta: true
+  porque:
+    es: $\dfrac{0{,}05}{6} \approx 0{,}0083$.
+    en: $\dfrac{0{,}05}{6} \approx 0{,}0083$ is the level.
+pistas:
+- es: Compara con $\dfrac{0{,}05}{6}$.
+  en: Compare with $\dfrac{0{,}05}{6}$.
+explicacion:
+  es: Corregido, el p-valor sería casi 0,11 ([[comparaciones-multiples]]).
+  en: Corrected, the p-value would be almost 0,11 ([[comparaciones-multiples|multiple comparisons]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- analisis-de-la-varianza
+enunciado:
+  es: ¿Qué instrucción compara la valoración media de los barrios?
+  en: Which instruction compares the mean rating of the districts?
+opciones:
+- texto:
+    es: '`chisq.test(viajes$valoracion, viajes$barrio)`'
+    en: '`chisq.test(trips$rating, trips$district)`'
+  porque:
+    es: Es para variables cualitativas.
+    en: It is for categorical variables.
+- texto:
+    es: '`summary(aov(barrio ~ valoracion, data = viajes))`'
+    en: '`summary(aov(district ~ rating, data = trips))`'
+  porque:
+    es: 'Está al revés: primero lo que se mide.'
+    en: 'It is the wrong way round: first what is measured.'
+- texto:
+    es: '`t.test(valoracion ~ barrio, data = viajes)`'
+    en: '`t.test(rating ~ district, data = trips)`'
+  porque:
+    es: '`t.test` admite solo dos grupos.'
+    en: '`t.test` only allows two groups.'
+- texto:
+    es: '`summary(aov(valoracion ~ barrio, data = viajes))`'
+    en: '`summary(aov(rating ~ district, data = trips))`'
+  correcta: true
+  porque:
+    es: '"La valoración según el barrio".'
+    en: '"The rating by district".'
+pistas:
+- es: Lo que se mide, `~`, el factor.
+  en: What is measured, `~`, the factor.
+explicacion:
+  es: 'Hay cuatro barrios: hace falta un ANOVA ([[analisis-de-la-varianza]]).'
+  en: 'There are four districts: an ANOVA is needed ([[analisis-de-la-varianza|analysis of variance]]).'

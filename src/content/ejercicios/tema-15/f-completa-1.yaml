@@ -1,0 +1,36 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- tabla-anova
+enunciado:
+  es: Estos son los minutos de varias reparaciones en cada taller. ¿Cuánto vale el estadístico $F$ del
+    ANOVA?
+  en: These are the minutes of several repairs at each workshop. What is the $F$ statistic of the ANOVA?
+figura:
+  codigo:
+    es: 'A   12   15   14   11
+
+      B   18   16   20   18
+
+      C   13   12   17   14'
+    en: 'A   12   15   14   11
+
+      B   18   16   20   18
+
+      C   13   12   17   14'
+respuesta:
+  valor: 7,875
+etiqueta:
+  es: $F =$
+  en: $F =$
+decimales: 2
+pistas:
+- es: Medias, media general, $SC_E$ y $SC_D$.
+  en: Means, overall mean, $SC_E$ and $SC_D$.
+explicacion:
+  es: 'Las medias son $13;\ 18;\ 14$; $SC_E \approx 56$, $SC_D \approx 32$, con $2$ y $9$ grados de libertad,
+    y $F \approx 7{,}875$. El valor crítico al 5 % es $4{,}2565$: se rechaza que las medias sean iguales
+    ([[tabla-anova]]).'
+  en: 'The means are $13;\ 18;\ 14$; $SC_E \approx 56$, $SC_D \approx 32$, with $2$ and $9$ degrees of
+    freedom, and $F \approx 7{,}875$. The critical value at 5 % is $4{,}2565$: equality of the means is
+    rejected ([[tabla-anova|ANOVA table]]).'

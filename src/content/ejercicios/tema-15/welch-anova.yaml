@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- condiciones-del-anova
+enunciado:
+  es: Cuatro grupos de 50 datos tienen $s$ de 3, 4, 9 y 12. ¿Qué conviene?
+  en: Four groups of 50 data have $s$ of 3, 4, 9 and 12. What is advisable?
+opciones:
+- texto:
+    es: Quitar el grupo más disperso
+    en: Remove the most spread out group
+  porque:
+    es: No se quitan datos para que cumplan.
+    en: Data are not removed so that they comply.
+- texto:
+    es: '`aov`, porque hay más de 30 datos en cada grupo'
+    en: '`aov`, because there are over 30 data in each group'
+  porque:
+    es: Eso arregla la normalidad, no las varianzas.
+    en: That fixes normality, not the variances.
+- texto:
+    es: '`oneway.test`, que no supone varianzas iguales'
+    en: '`oneway.test`, which does not assume equal variances'
+  correcta: true
+  porque:
+    es: 12 es cuatro veces 3.
+    en: 12 is four times 3.
+- texto:
+    es: Seis contrastes con la t
+    en: Six tests with the t
+  porque:
+    es: Dispara el error de tipo I.
+    en: It makes the type I error soar.
+pistas:
+- es: Mira la mayor entre la menor.
+  en: Look at the largest over the smallest.
+explicacion:
+  es: Es la versión de Welch del ANOVA ([[condiciones-del-anova]]).
+  en: It is Welch's version of ANOVA ([[condiciones-del-anova|ANOVA conditions]]).

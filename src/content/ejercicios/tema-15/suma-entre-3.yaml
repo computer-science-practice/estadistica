@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sumas-de-cuadrados
+enunciado:
+  es: Unos grupos de tamaños $4;\ 10;\ 6$ tienen medias $8;\ 11;\ 14$. ¿Cuánto vale la suma de cuadrados
+    **entre** grupos?
+  en: Some groups of sizes $4;\ 10;\ 6$ have means $8;\ 11;\ 14$. What is the sum of squares **between**
+    groups?
+respuesta:
+  valor: 88,2
+etiqueta:
+  es: $SC_E =$
+  en: $SC_E =$
+decimales: 3
+pistas:
+- es: Primero la media general, con el peso de cada grupo.
+  en: First the overall mean, with the weight of each group.
+explicacion:
+  es: $\bar{x} = 11{,}3$ y $SC_E = 4 \cdot (8 - 11{,}3)^2 + 10 \cdot (11 - 11{,}3)^2 + 6 \cdot (14 - 11{,}3)^2
+    = 88{,}2$ ([[sumas-de-cuadrados]]).
+  en: $\bar{x} = 11{,}3$ and $SC_E = 4 \cdot (8 - 11{,}3)^2 + 10 \cdot (11 - 11{,}3)^2 + 6 \cdot (14 -
+    11{,}3)^2 = 88{,}2$ ([[sumas-de-cuadrados|sums of squares]]).

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- comparaciones-multiples
+enunciado:
+  es: El ANOVA da un p-valor de 0,3, pero alguien ve que las medias más alta y más baja están lejos, hace
+    una t solo con ellas y sale 0,04. ¿Qué falla?
+  en: ANOVA gives a p-value of 0,3, but someone sees that the highest and the lowest means are far apart,
+    does a t only with them and gets 0,04. What is wrong?
+opciones:
+- texto:
+    es: Tendría que haber usado las dos medias centrales
+    en: They should have used the two middle means
+  porque:
+    es: 'Tampoco: el fallo es elegir mirando.'
+    en: 'Not that either: the mistake is choosing by looking.'
+- texto:
+    es: Ha elegido la pareja después de ver los datos
+    en: They chose the pair after seeing the data
+  correcta: true
+  porque:
+    es: Es como hacer todas las parejas sin corregir.
+    en: It is like doing all the pairs without correcting.
+- texto:
+    es: 'Nada: la t es más potente que el ANOVA'
+    en: 'Nothing: the t is more powerful than ANOVA'
+  porque:
+    es: Hay que contar todas las parejas posibles.
+    en: All the possible pairs must be counted.
+- texto:
+    es: La t no se puede usar si hay más de dos grupos
+    en: The t cannot be used if there are over two groups
+  porque:
+    es: Se puede, si se decide antes y se corrige.
+    en: It can, if decided beforehand and corrected.
+pistas:
+- es: ¿Entre cuántas parejas ha elegido?
+  en: Among how many pairs did they choose?
+explicacion:
+  es: Entre los extremos siempre hay más diferencia, también por azar ([[comparaciones-multiples]]).
+  en: There is always more difference between the extremes, also by chance ([[comparaciones-multiples|multiple
+    comparisons]]).

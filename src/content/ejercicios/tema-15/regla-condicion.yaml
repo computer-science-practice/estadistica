@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- condiciones-del-anova
+enunciado:
+  es: Tres grupos de tamaño 10 tienen $s$ de 4, 5 y $x$, y $x$ es la **mayor**. Si $MC_D = 35$, ¿cumplen
+    la regla rápida de las varianzas?
+  en: Three groups of size 10 have $s$ of 4, 5 and $x$, and $x$ is the **largest**. If $MC_D = 35$, do
+    they meet the quick rule for variances?
+opciones:
+- texto:
+    es: 'No: la tercera es 64, más del doble de 4'
+    en: 'No: the third is 64, more than twice 4'
+  porque:
+    es: 64 es su varianza.
+    en: 64 is its variance.
+- texto:
+    es: 'No: la tercera es 26, más del doble de 4'
+    en: 'No: the third is 26, more than twice 4'
+  porque:
+    es: Se promedian los cuadrados, no las $s$.
+    en: The squares are averaged, not the $s$.
+- texto:
+    es: 'Sí: la tercera es 6, menos del doble de 4'
+    en: 'Yes: the third is 6, less than twice 4'
+  porque:
+    es: No daría 35 de media.
+    en: It would not give a mean of 35.
+- texto:
+    es: 'Sí: la tercera es 8, justo el doble de 4'
+    en: 'Yes: the third is 8, exactly twice 4'
+  correcta: true
+  porque:
+    es: $\dfrac{16 + 25 + 64}{3} = 35$.
+    en: $\dfrac{16 + 25 + 64}{3} = 35$, and 8 does not exceed 8.
+pistas:
+- es: $MC_D$ es la media de las tres varianzas.
+  en: $MC_D$ is the mean of the three variances.
+explicacion:
+  es: $x^2 = 3 \cdot 35 - 16 - 25 = 64$ y $x = 8$ ([[condiciones-del-anova]]).
+  en: $x^2 = 3 \cdot 35 - 16 - 25 = 64$ and $x = 8$ ([[condiciones-del-anova|ANOVA conditions]]).
