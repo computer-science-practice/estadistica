@@ -1,0 +1,10 @@
+nombre: { es: "Esperanza de una variable continua", en: "Expectation of a continuous variable" }
+tipo: regla
+definicion:
+  es: "Como en las discretas, con una integral en lugar de la suma."
+  en: "As with discrete ones, with an integral instead of the sum."
+formula: "E(X) = \\int_{-\\infty}^{+\\infty} x f(x)\\,dx"
+ejemplo:
+  es: "Con $f(x) = \\dfrac{x}{8}$ en $[0, 4]$, $E(X) = \\dfrac{8}{3}$."
+  en: "With $f(x) = \\dfrac{x}{8}$ on $[0, 4]$, $E(X) = \\dfrac{8}{3}$."
+relacionados: [funcion-de-densidad, esperanza]

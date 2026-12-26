@@ -1,0 +1,11 @@
+nombre: { es: "Función de probabilidad", en: "Probability function" }
+tipo: definicion
+definicion:
+  es: "Dice la probabilidad de cada valor de una variable discreta; todas suman 1."
+  en: "It gives the probability of each value of a discrete variable; they all add up to 1."
+formula: "\\sum_{x} P(X = x) = 1"
+ejemplo:
+  es: "Un dado: $P(X = x) = \\dfrac{1}{6}$ para $x$ de 1 a 6."
+  en: "A die: $P(X = x) = \\dfrac{1}{6}$ for $x$ from 1 to 6."
+alias: { es: ["distribución de probabilidad", "ley de probabilidad"], en: ["probability distribution", "probability mass function"] }
+relacionados: [funcion-de-distribucion, esperanza, variable-aleatoria]

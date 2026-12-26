@@ -1,0 +1,10 @@
+nombre: { es: "Variable aleatoria", en: "Random variable" }
+tipo: definicion
+definicion:
+  es: "Número que depende del resultado de un experimento aleatorio; discreta si sus valores se cuentan, continua si llena un intervalo."
+  en: "Number that depends on the result of a random experiment; discrete if its values can be counted, continuous if it fills an interval."
+ejemplo:
+  es: "El número de averías de mañana (discreta); la duración de un viaje (continua)."
+  en: "The number of faults tomorrow (discrete); the duration of a trip (continuous)."
+alias: { es: ["variable discreta", "variable continua"], en: ["discrete variable", "continuous variable"] }
+relacionados: [distribucion-de-probabilidad, funcion-de-densidad, tipos-de-variables]

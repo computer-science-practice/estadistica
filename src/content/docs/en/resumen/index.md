@@ -19,7 +19,7 @@ A condensed version of each topic, for revision.
 
 5. [Events, counting and probability](tema-5/)
 6. [Conditional probability and Bayes' theorem](tema-6/)
-7. Random variables: expectation and variance
+7. [Random variables: expectation and variance](tema-7/)
 8. Discrete models: binomial, geometric and Poisson
 9. Continuous models: uniform, exponential and normal
 

@@ -1,0 +1,215 @@
+---
+title: 'Tema 7. Variables aleatorias: esperanza y varianza'
+description: 'Un número que depende del azar: distribución, función de distribución, esperanza y varianza, variables continuas y qué pasa al sumar variables.'
+sidebar:
+  label: '7. Variables aleatorias: esperanza y varianza'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Casi siempre interesa un **número** que sale de un experimento: cuántas bicis fallan hoy, cuánto dura un viaje, cuánto se gana en un sorteo. Este tema enseña a describir esos números como se describieron los datos, con una media y una desviación típica, pero **antes** de que ocurran.
+
+## Variable aleatoria
+
+<Explica concepto="variable-aleatoria">
+
+Una **variable aleatoria** $X$ asigna un número a cada resultado de un experimento aleatorio. Es **discreta** si sus valores se pueden contar ($0, 1, 2, \dots$) y **continua** si puede tomar cualquier valor de un intervalo.
+
+</Explica>
+
+Se usa la mayúscula, $X$, para la variable, y la minúscula, $x$, para uno de sus valores: $P(X = 3)$ es la probabilidad de que la variable valga 3.
+
+<Explica concepto="distribucion-de-probabilidad">
+
+La **función de probabilidad** de una variable discreta dice qué probabilidad tiene cada valor: $p(x) = P(X = x)$. Cumple dos cosas:
+
+$$
+p(x) \ge 0 \qquad \sum_{x} p(x) = 1
+$$
+
+Es el equivalente a la tabla de frecuencias relativas, pero de lo que se **espera** que pase.
+
+</Explica>
+
+**Ejemplo.** Las averías diarias de una estación, $X$, tienen esta distribución:
+
+| $x$ | 0 | 1 | 2 | 3 |
+|---|---:|---:|---:|---:|
+| $P(X = x)$ | 0,4 | 0,3 | 0,2 | 0,1 |
+
+La probabilidad de que haya al menos dos es $P(X \ge 2) = 0{,}2 + 0{,}1 = 0{,}3$.
+
+<Explica concepto="funcion-de-distribucion">
+
+La **función de distribución** acumula: $F(x) = P(X \le x)$. Nunca baja, empieza en 0 y termina en 1. Con ella se calcula cualquier probabilidad:
+
+$$
+P(X > x) = 1 - F(x) \qquad P(a < X \le b) = F(b) - F(a)
+$$
+
+</Explica>
+
+En el ejemplo, $F(0) = 0{,}4$, $F(1) = 0{,}7$, $F(2) = 0{,}9$ y $F(3) = 1$.
+
+Con variables discretas hay que mirar bien los signos: $P(X < 2) = F(1) = 0{,}7$, pero $P(X \le 2) = F(2) = 0{,}9$.
+
+## Esperanza
+
+<Explica concepto="esperanza">
+
+La **esperanza** (o media) de una variable discreta es la media de sus valores, cada uno con el peso de su probabilidad:
+
+$$
+E(X) = \mu = \sum_{x} x \cdot P(X = x)
+$$
+
+Es la media a la que se acercan los resultados al repetir el experimento muchas veces. No tiene por qué ser un valor posible.
+
+</Explica>
+
+En el ejemplo, $E(X) = 0 \cdot 0{,}4 + 1 \cdot 0{,}3 + 2 \cdot 0{,}2 + 3 \cdot 0{,}1 = 1$ avería al día.
+
+En un juego, la esperanza de la **ganancia** dice si compensa. Es **justo** si vale 0. Si un boleto cuesta 2 € y da 50 € con probabilidad $0{,}03$, la ganancia esperada es $50 \cdot 0{,}03 - 2 = -0{,}5$ €: se pierden 50 céntimos de media por boleto.
+
+## Varianza
+
+<Explica concepto="varianza-de-una-variable">
+
+La **varianza** mide cuánto se alejan los valores de la esperanza:
+
+$$
+V(X) = \sigma^2 = \sum_{x} (x - \mu)^2 \cdot P(X = x) = E(X^2) - \mu^2
+$$
+
+Su raíz es la **desviación típica** $\sigma$. Aquí no hay cuasivarianza: no se estima nada, porque se conoce la distribución entera.
+
+</Explica>
+
+En el ejemplo, $E(X^2) = 0^2 \cdot 0{,}4 + 1^2 \cdot 0{,}3 + 2^2 \cdot 0{,}2 + 3^2 \cdot 0{,}1 = 2$, así que $V(X) = 2 - 1^2 = 1$ y $\sigma = 1$.
+
+En R, con un vector de valores y otro de probabilidades:
+
+```r
+x <- 0:3
+p <- c(0.4, 0.3, 0.2, 0.1)
+mu <- sum(x * p)
+mu
+sum(x^2 * p) - mu^2      # varianza
+cumsum(p)                # función de distribución
+```
+
+```text
+[1] 1
+[1] 1
+[1] 0.4 0.7 0.9 1.0
+```
+
+## Variables continuas
+
+Una variable continua tiene infinitos valores, y la probabilidad de uno **exacto** es 0: ningún viaje dura justo 12,000000… minutos. Lo que tiene probabilidad son los intervalos.
+
+<Explica concepto="funcion-de-densidad">
+
+La **función de densidad** $f$ de una variable continua es una curva por encima del eje cuya **área** da la probabilidad:
+
+$$
+P(a \le X \le b) = \int_{a}^{b} f(x)\,dx \qquad f(x) \ge 0 \qquad \int_{-\infty}^{+\infty} f(x)\,dx = 1
+$$
+
+La altura $f(x)$ no es una probabilidad y puede pasar de 1. Como $P(X = a) = 0$, da igual poner $<$ que $\le$.
+
+</Explica>
+
+Es el límite de un histograma de densidades (tema 3) con muchísimos datos e intervalos muy finos.
+
+<Grafica
+	x={[-0.5, 4.5]}
+	y={[-0.05, 0.6]}
+	curvas={['x/8']}
+	areas={[{ f: 'x/8', desde: 1, hasta: 3 }]}
+	paso={[1, 0.1]}
+	puntos={[[4, 0.5]]}
+	descripcion="Recta f(x) = x/8 entre 0 y 4, con el área entre 1 y 3 sombreada."
+	pie="Densidad x/8 en el intervalo de 0 a 4. El área sombreada es P(1 ≤ X ≤ 3) = 0,5."
+/>
+
+**Ejemplo.** La distancia de los viajes de una ruta, en km, tiene densidad $f(x) = \dfrac{x}{8}$ entre 0 y 4, y 0 fuera. El área total es $\dfrac{4^2}{16} = 1$, como tiene que ser. Entre 1 y 3 km:
+
+$$
+P(1 \le X \le 3) = \int_{1}^{3} \dfrac{x}{8}\,dx = \left[\dfrac{x^2}{16}\right]_{1}^{3} = \dfrac{9 - 1}{16} = 0{,}5
+$$
+
+<Explica concepto="esperanza-de-una-continua">
+
+En una variable continua, las sumas se cambian por integrales:
+
+$$
+E(X) = \int_{-\infty}^{+\infty} x f(x)\,dx \qquad V(X) = \int_{-\infty}^{+\infty} x^2 f(x)\,dx - E(X)^2
+$$
+
+La función de distribución es el área acumulada, $F(x) = \displaystyle\int_{-\infty}^{x} f(t)\,dt$, y su derivada es la densidad.
+
+</Explica>
+
+En el ejemplo, $E(X) = \displaystyle\int_{0}^{4} \dfrac{x^2}{8}\,dx = \dfrac{64}{24} = \dfrac{8}{3} \approx 2{,}6667$ km. Si hace falta repasar las integrales, están en [Cálculo](../../../calculo/temario/).
+
+R calcula áreas con `integrate`:
+
+```r
+f <- function(x) x / 8
+integrate(f, 1, 3)$value
+integrate(function(x) x * f(x), 0, 4)$value      # esperanza
+```
+
+```text
+[1] 0.5
+[1] 2.666667
+```
+
+## Cambiar y sumar variables
+
+<Explica concepto="transformaciones-lineales">
+
+Con una constante $a$ y un número $b$:
+
+$$
+E(a + bX) = a + b\,E(X) \qquad V(a + bX) = b^2\,V(X)
+$$
+
+</Explica>
+
+Son las reglas del [[cambio-de-escala]] de los datos. Si arreglar cada avería cuesta 15 € y hay 40 € fijos al día, el gasto $G = 40 + 15X$ tiene esperanza $40 + 15 \cdot 1 = 55$ € y desviación típica $15 \cdot 1 = 15$ €.
+
+<Explica concepto="suma-de-variables">
+
+La esperanza de una suma es **siempre** la suma de las esperanzas:
+
+$$
+E(X + Y) = E(X) + E(Y)
+$$
+
+Si además $X$ e $Y$ son **independientes** (el valor de una no cambia las probabilidades de la otra), las **varianzas** también se suman, y también al **restar**:
+
+$$
+V(X + Y) = V(X) + V(Y) \qquad V(X - Y) = V(X) + V(Y)
+$$
+
+Las desviaciones típicas **no** se suman: $\sigma_{X + Y} = \sqrt{\sigma_X^2 + \sigma_Y^2}$.
+
+</Explica>
+
+Con más variables pasa lo mismo. En 30 días independientes hay de media $30 \cdot 1 = 30$ averías, con varianza $30 \cdot 1 = 30$ y desviación típica $\sqrt{30} \approx 5{,}4772$. No es $30 \cdot 1 = 30$: los días malos se compensan en parte con los buenos.
+
+**Cuidado:** $X_1 + X_2$ (dos días distintos) no es $2X$ (el doble de un día). Las dos tienen esperanza 2, pero $V(X_1 + X_2) = 2$ y $V(2X) = 4$.
+
+## Chebyshev, para variables
+
+La [[desigualdad-de-chebyshev]] vale igual para una variable aleatoria. Sea cual sea su distribución:
+
+$$
+P(|X - \mu| < k\sigma) \ge 1 - \dfrac{1}{k^2}
+$$
+
+Con 30 averías esperadas en un mes y desviación típica $5{,}4772$, la probabilidad de que haya entre 19 y 41 es al menos $1 - \dfrac{30}{12^2} \approx 0{,}7917$: para que se salga, $X$ tiene que alejarse 12 o más, y $k = \dfrac{12}{\sqrt{30}}$.

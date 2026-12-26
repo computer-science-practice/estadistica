@@ -1,0 +1,14 @@
+nombre: { es: "Función de distribución", en: "Distribution function" }
+tipo: definicion
+definicion:
+  es: "Probabilidad acumulada hasta un valor, incluido."
+  en: "Probability accumulated up to a value, included."
+formula: "F(x) = P(X \\le x)"
+ejemplo:
+  es: "Con probabilidades 0,4, 0,3, 0,2 y 0,1, $F(1) = 0{,}7$."
+  en: "With probabilities 0,4, 0,3, 0,2 and 0,1, $F(1) = 0{,}7$."
+alias: { es: ["probabilidad acumulada"], en: ["cumulative distribution function", "CDF"] }
+relacionados: [distribucion-de-probabilidad, funcion-de-densidad]
+errores:
+  - es: "Usar $F(2)$ para $P(X < 2)$ en una discreta: es $F(1)$."
+    en: "Using $F(2)$ for $P(X < 2)$ in a discrete variable: it is $F(1)$."

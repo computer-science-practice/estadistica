@@ -1,0 +1,14 @@
+nombre: { es: "Suma de variables aleatorias", en: "Sum of random variables" }
+tipo: regla
+definicion:
+  es: "Las esperanzas se suman siempre; las varianzas, solo si las variables son independientes, y también al restar."
+  en: "Expectations always add up; variances, only if the variables are independent, and also when subtracting."
+formula: "V(X \\pm Y) = V(X) + V(Y)"
+ejemplo:
+  es: "Con desviaciones típicas 3 y 4, la de la suma es $\\sqrt{9 + 16} = 5$."
+  en: "With standard deviations 3 and 4, that of the sum is $\\sqrt{9 + 16} = 5$."
+alias: { es: ["variables independientes"], en: ["independent variables"] }
+relacionados: [esperanza, varianza-de-una-variable, sucesos-independientes]
+errores:
+  - es: "Sumar desviaciones típicas, o restar varianzas al restar variables."
+    en: "Adding standard deviations, or subtracting variances when subtracting variables."

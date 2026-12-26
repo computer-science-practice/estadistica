@@ -1,0 +1,14 @@
+nombre: { es: "Función de densidad", en: "Density function" }
+tipo: definicion
+definicion:
+  es: "Curva cuya área entre dos valores es la probabilidad de que una variable continua caiga entre ellos."
+  en: "Curve whose area between two values is the probability that a continuous variable falls between them."
+formula: "P(a \\le X \\le b) = \\int_{a}^{b} f(x)\\,dx"
+ejemplo:
+  es: "Con $f(x) = \\dfrac{x}{8}$ en $[0, 4]$, $P(1 \\le X \\le 3) = 0{,}5$."
+  en: "With $f(x) = \\dfrac{x}{8}$ on $[0, 4]$, $P(1 \\le X \\le 3) = 0{,}5$."
+alias: { es: ["densidad"], en: ["density", "probability density function"] }
+relacionados: [esperanza-de-una-continua, histograma, variable-aleatoria]
+errores:
+  - es: "Leer la altura como una probabilidad."
+    en: "Reading the height as a probability."

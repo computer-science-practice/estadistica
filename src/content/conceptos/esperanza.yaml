@@ -1,0 +1,14 @@
+nombre: { es: "Esperanza", en: "Expectation" }
+tipo: definicion
+definicion:
+  es: "Media de los valores de una variable con el peso de sus probabilidades."
+  en: "Mean of the values of a variable weighted by their probabilities."
+formula: "E(X) = \\sum_{x} x \\cdot P(X = x)"
+ejemplo:
+  es: "La de un dado es $3{,}5$."
+  en: "That of a die is $3{,}5$."
+alias: { es: ["media", "valor esperado", "juego justo"], en: ["mean", "expected value", "fair game"] }
+relacionados: [varianza-de-una-variable, esperanza-de-una-continua, suma-de-variables]
+errores:
+  - es: "Creer que es el valor más probable."
+    en: "Believing that it is the most likely value."

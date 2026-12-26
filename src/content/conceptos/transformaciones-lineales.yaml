@@ -1,0 +1,10 @@
+nombre: { es: "Esperanza y varianza de a + bX", en: "Expectation and variance of a + bX" }
+tipo: regla
+definicion:
+  es: "La esperanza cambia como la variable; la varianza se multiplica por $b^2$ y no le afecta lo que se suma."
+  en: "The expectation changes like the variable; the variance is multiplied by $b^2$ and is not affected by what is added."
+formula: "E(a + bX) = a + b\\,E(X) \\qquad V(a + bX) = b^2\\,V(X)"
+ejemplo:
+  es: "Si $\\sigma = 2$, la desviación típica de $10 - 3X$ es 6."
+  en: "If $\\sigma = 2$, the standard deviation of $10 - 3X$ is 6."
+relacionados: [cambio-de-escala, suma-de-variables]

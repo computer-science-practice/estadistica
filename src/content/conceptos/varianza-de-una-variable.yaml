@@ -1,0 +1,14 @@
+nombre: { es: "Varianza de una variable aleatoria", en: "Variance of a random variable" }
+tipo: definicion
+definicion:
+  es: "Media de los cuadrados de las distancias a la esperanza; su raíz es la desviación típica."
+  en: "Mean of the squared distances to the expectation; its root is the standard deviation."
+formula: "V(X) = E(X^2) - \\mu^2"
+ejemplo:
+  es: "Si $E(X) = 1$ y $E(X^2) = 2$, $V(X) = 1$."
+  en: "If $E(X) = 1$ and $E(X^2) = 2$, $V(X) = 1$."
+alias: { es: ["desviación típica"], en: ["standard deviation"] }
+relacionados: [esperanza, varianza-y-desviacion-tipica, suma-de-variables]
+errores:
+  - es: "Olvidar que se resta $\\mu$ al cuadrado."
+    en: "Forgetting that $\\mu$ is squared before subtracting."

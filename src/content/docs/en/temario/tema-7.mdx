@@ -1,0 +1,215 @@
+---
+title: 'Topic 7. Random variables: expectation and variance'
+description: 'A number that depends on chance: distribution, distribution function, expectation and variance, continuous variables and what happens when variables are added.'
+sidebar:
+  label: '7. Random variables: expectation and variance'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+We are almost always interested in a **number** that comes out of an experiment: how many bikes fail today, how long a trip lasts, how much is won in a draw. This topic teaches how to describe those numbers as we described data, with a mean and a standard deviation, but **before** they happen.
+
+## Random variable
+
+<Explica concepto="variable-aleatoria">
+
+A **random variable** $X$ assigns a number to each result of a random experiment. It is **discrete** if its values can be counted ($0, 1, 2, \dots$) and **continuous** if it can take any value in an interval.
+
+</Explica>
+
+The capital letter, $X$, is used for the variable, and the small one, $x$, for one of its values: $P(X = 3)$ is the probability that the variable equals 3.
+
+<Explica concepto="distribucion-de-probabilidad">
+
+The **probability function** of a discrete variable says what probability each value has: $p(x) = P(X = x)$. It satisfies two things:
+
+$$
+p(x) \ge 0 \qquad \sum_{x} p(x) = 1
+$$
+
+It is the counterpart of the table of relative frequencies, but for what is **expected** to happen.
+
+</Explica>
+
+**Example.** The daily faults of a station, $X$, have this distribution:
+
+| $x$ | 0 | 1 | 2 | 3 |
+|---|---:|---:|---:|---:|
+| $P(X = x)$ | 0,4 | 0,3 | 0,2 | 0,1 |
+
+The probability of at least two is $P(X \ge 2) = 0{,}2 + 0{,}1 = 0{,}3$.
+
+<Explica concepto="funcion-de-distribucion">
+
+The **distribution function** accumulates: $F(x) = P(X \le x)$. It never goes down, starts at 0 and ends at 1. Any probability can be computed with it:
+
+$$
+P(X > x) = 1 - F(x) \qquad P(a < X \le b) = F(b) - F(a)
+$$
+
+</Explica>
+
+In the example, $F(0) = 0{,}4$, $F(1) = 0{,}7$, $F(2) = 0{,}9$ and $F(3) = 1$.
+
+With discrete variables the signs matter: $P(X < 2) = F(1) = 0{,}7$, but $P(X \le 2) = F(2) = 0{,}9$.
+
+## Expectation
+
+<Explica concepto="esperanza">
+
+The **expectation** (or mean) of a discrete variable is the mean of its values, each one weighted by its probability:
+
+$$
+E(X) = \mu = \sum_{x} x \cdot P(X = x)
+$$
+
+It is the mean that the results approach when the experiment is repeated many times. It need not be a possible value.
+
+</Explica>
+
+In the example, $E(X) = 0 \cdot 0{,}4 + 1 \cdot 0{,}3 + 2 \cdot 0{,}2 + 3 \cdot 0{,}1 = 1$ fault per day.
+
+In a game, the expectation of the **gain** says whether it is worth playing. It is **fair** if it is 0. If a ticket costs 2 € and pays 50 € with probability $0{,}03$, the expected gain is $50 \cdot 0{,}03 - 2 = -0{,}5$ €: 50 cents are lost on average per ticket.
+
+## Variance
+
+<Explica concepto="varianza-de-una-variable">
+
+The **variance** measures how far the values are from the expectation:
+
+$$
+V(X) = \sigma^2 = \sum_{x} (x - \mu)^2 \cdot P(X = x) = E(X^2) - \mu^2
+$$
+
+Its root is the **standard deviation** $\sigma$. There is no sample variance here: nothing is estimated, because the whole distribution is known.
+
+</Explica>
+
+In the example, $E(X^2) = 0^2 \cdot 0{,}4 + 1^2 \cdot 0{,}3 + 2^2 \cdot 0{,}2 + 3^2 \cdot 0{,}1 = 2$, so $V(X) = 2 - 1^2 = 1$ and $\sigma = 1$.
+
+In R, with a vector of values and another of probabilities:
+
+```r
+x <- 0:3
+p <- c(0.4, 0.3, 0.2, 0.1)
+mu <- sum(x * p)
+mu
+sum(x^2 * p) - mu^2      # variance
+cumsum(p)                # distribution function
+```
+
+```text
+[1] 1
+[1] 1
+[1] 0.4 0.7 0.9 1.0
+```
+
+## Continuous variables
+
+A continuous variable has infinitely many values, and the probability of an **exact** one is 0: no trip lasts exactly 12,000000… minutes. What has a probability is an interval.
+
+<Explica concepto="funcion-de-densidad">
+
+The **density function** $f$ of a continuous variable is a curve above the axis whose **area** gives the probability:
+
+$$
+P(a \le X \le b) = \int_{a}^{b} f(x)\,dx \qquad f(x) \ge 0 \qquad \int_{-\infty}^{+\infty} f(x)\,dx = 1
+$$
+
+The height $f(x)$ is not a probability and may exceed 1. As $P(X = a) = 0$, it makes no difference to write $<$ or $\le$.
+
+</Explica>
+
+It is the limit of a density histogram (topic 3) with a huge number of data and very thin intervals.
+
+<Grafica
+	x={[-0.5, 4.5]}
+	y={[-0.05, 0.6]}
+	curvas={['x/8']}
+	areas={[{ f: 'x/8', desde: 1, hasta: 3 }]}
+	paso={[1, 0.1]}
+	puntos={[[4, 0.5]]}
+	descripcion="Line f(x) = x/8 between 0 and 4, with the area between 1 and 3 shaded."
+	pie="Density x/8 on the interval from 0 to 4. The shaded area is P(1 ≤ X ≤ 3) = 0,5."
+/>
+
+**Example.** The distance of the trips on a route, in km, has density $f(x) = \dfrac{x}{8}$ between 0 and 4, and 0 outside. The total area is $\dfrac{4^2}{16} = 1$, as it must be. Between 1 and 3 km:
+
+$$
+P(1 \le X \le 3) = \int_{1}^{3} \dfrac{x}{8}\,dx = \left[\dfrac{x^2}{16}\right]_{1}^{3} = \dfrac{9 - 1}{16} = 0{,}5
+$$
+
+<Explica concepto="esperanza-de-una-continua">
+
+For a continuous variable, sums become integrals:
+
+$$
+E(X) = \int_{-\infty}^{+\infty} x f(x)\,dx \qquad V(X) = \int_{-\infty}^{+\infty} x^2 f(x)\,dx - E(X)^2
+$$
+
+The distribution function is the accumulated area, $F(x) = \displaystyle\int_{-\infty}^{x} f(t)\,dt$, and its derivative is the density.
+
+</Explica>
+
+In the example, $E(X) = \displaystyle\int_{0}^{4} \dfrac{x^2}{8}\,dx = \dfrac{64}{24} = \dfrac{8}{3} \approx 2{,}6667$ km. If you need to review integrals, they are in [Calculus](../../../../calculo/en/temario/).
+
+R computes areas with `integrate`:
+
+```r
+f <- function(x) x / 8
+integrate(f, 1, 3)$value
+integrate(function(x) x * f(x), 0, 4)$value      # expectation
+```
+
+```text
+[1] 0.5
+[1] 2.666667
+```
+
+## Changing and adding variables
+
+<Explica concepto="transformaciones-lineales">
+
+With a constant $a$ and a number $b$:
+
+$$
+E(a + bX) = a + b\,E(X) \qquad V(a + bX) = b^2\,V(X)
+$$
+
+</Explica>
+
+These are the rules of the [[cambio-de-escala|change of scale]] of data. If fixing each fault costs 15 € and there are 40 € fixed per day, the expense $G = 40 + 15X$ has expectation $40 + 15 \cdot 1 = 55$ € and standard deviation $15 \cdot 1 = 15$ €.
+
+<Explica concepto="suma-de-variables">
+
+The expectation of a sum is **always** the sum of the expectations:
+
+$$
+E(X + Y) = E(X) + E(Y)
+$$
+
+If, in addition, $X$ and $Y$ are **independent** (the value of one does not change the probabilities of the other), the **variances** also add up, and also when **subtracting**:
+
+$$
+V(X + Y) = V(X) + V(Y) \qquad V(X - Y) = V(X) + V(Y)
+$$
+
+Standard deviations do **not** add up: $\sigma_{X + Y} = \sqrt{\sigma_X^2 + \sigma_Y^2}$.
+
+</Explica>
+
+With more variables it is the same. In 30 independent days there are on average $30 \cdot 1 = 30$ faults, with variance $30 \cdot 1 = 30$ and standard deviation $\sqrt{30} \approx 5{,}4772$. It is not $30 \cdot 1 = 30$: bad days are partly offset by good ones.
+
+**Careful:** $X_1 + X_2$ (two different days) is not $2X$ (twice one day). Both have expectation 2, but $V(X_1 + X_2) = 2$ and $V(2X) = 4$.
+
+## Chebyshev, for variables
+
+[[desigualdad-de-chebyshev|Chebyshev's inequality]] works the same for a random variable. Whatever its distribution:
+
+$$
+P(|X - \mu| < k\sigma) \ge 1 - \dfrac{1}{k^2}
+$$
+
+With 30 expected faults in a month and standard deviation $5{,}4772$, the probability of having between 19 and 41 is at least $1 - \dfrac{30}{12^2} \approx 0{,}7917$: to fall outside, $X$ must be 12 or more away, and $k = \dfrac{12}{\sqrt{30}}$.
