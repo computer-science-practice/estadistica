@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: $\sigma = 10$ y $P(\bar{X} > \mu + 2) = 0{,}0228$. ¿Cuál es el tamaño de la muestra?
+  en: $\sigma = 10$ and $P(\bar{X} > \mu + 2) = 0{,}0228$. What is the sample size?
+respuesta:
+  valor: '100'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: $0{,}0228$ corresponde a $z = 2$.
+  en: $0{,}0228$ corresponds to $z = 2$.
+explicacion:
+  es: $2 = 2 \cdot \dfrac{10}{\sqrt{n}}$, así que $\sqrt{n} = 10$ y $n = 100$ ([[teorema-del-limite-central|distribución
+    de la media]]).
+  en: $2 = 2 \cdot \dfrac{10}{\sqrt{n}}$, so $\sqrt{n} = 10$ and $n = 100$ ([[teorema-del-limite-central|distribution
+    of the mean]]).

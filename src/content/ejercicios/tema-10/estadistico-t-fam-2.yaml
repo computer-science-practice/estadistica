@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-t-de-student
+enunciado:
+  es: En $25$ datos se obtiene $\bar{x} = 18{,}4$ y $s = 5$. Si la media de la población fuera $20$, ¿cuánto
+    valdría el estadístico $t$?
+  en: In $25$ data we get $\bar{x} = 18{,}4$ and $s = 5$. If the population mean were $20$, what would
+    the statistic $t$ be?
+respuesta:
+  valor: -1,6
+etiqueta:
+  es: $t =$
+  en: $t =$
+decimales: 4
+pistas:
+- es: El error estándar estimado es $\dfrac{s}{\sqrt{n}}$.
+  en: The estimated standard error is $\dfrac{s}{\sqrt{n}}$.
+explicacion:
+  es: $t = \dfrac{18{,}4 - 20}{5/5} = \dfrac{-1{,}6}{1} = -1{,}6$, con $24$ grados de libertad ([[distribucion-t-de-student|t
+    de Student]]).
+  en: $t = \dfrac{18{,}4 - 20}{5/5} = \dfrac{-1{,}6}{1} = -1{,}6$, with $24$ degrees of freedom ([[distribucion-t-de-student|Student's
+    t]]).

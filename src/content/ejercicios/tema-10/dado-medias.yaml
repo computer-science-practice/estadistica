@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: Se lanza un dado 105 veces. ¿Cuál es la probabilidad de que la media **pase de 3,7**? La varianza
+    de un lanzamiento es $\dfrac{35}{12}$.
+  en: A die is rolled 105 times. What is the probability that the mean is **over 3,7**? The variance of
+    one roll is $\dfrac{35}{12}$.
+respuesta:
+  valor: 0,1151
+decimales: 3
+pistas:
+- es: La media de un lanzamiento es 3,5.
+  en: The mean of one roll is 3,5.
+explicacion:
+  es: '$\dfrac{\sigma}{\sqrt{n}} = \sqrt{\dfrac{35/12}{105}} = \sqrt{\dfrac{1}{36}} = \dfrac{1}{6}$ y
+    $z = 0{,}2 \cdot 6 = 1{,}2$: $1 - 0{,}8849 = 0{,}1151$ ([[teorema-del-limite-central|teorema del límite
+    central]]).'
+  en: '$\dfrac{\sigma}{\sqrt{n}} = \sqrt{\dfrac{35/12}{105}} = \sqrt{\dfrac{1}{36}} = \dfrac{1}{6}$ and
+    $z = 0{,}2 \cdot 6 = 1{,}2$: $1 - 0{,}8849 = 0{,}1151$ ([[teorema-del-limite-central|central limit
+    theorem]]).'

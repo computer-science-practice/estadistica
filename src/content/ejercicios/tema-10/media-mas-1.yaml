@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: Los viajes duran de media $17$ minutos, con desviación típica $7$. ¿Cuál es la probabilidad de que
+    la media de $49$ viajes **pase de** $19$?
+  en: Trips last $17$ minutes on average, with standard deviation $7$. What is the probability that the
+    mean of $49$ trips is **over** $19$?
+respuesta:
+  valor: 0,0228
+decimales: 4
+pistas:
+- es: Usa $\dfrac{\sigma}{\sqrt{n}}$ como desviación típica.
+  en: Use $\dfrac{\sigma}{\sqrt{n}}$ as the standard deviation.
+explicacion:
+  es: 'El error estándar es $\dfrac{7}{7} \approx 1$ y $z = \dfrac{(19 - 17) \cdot 7}{7} = 2$: $P(Z >
+    2) = 0{,}0228$ ([[teorema-del-limite-central|teorema del límite central]]).'
+  en: 'The standard error is $\dfrac{7}{7} \approx 1$ and $z = \dfrac{(19 - 17) \cdot 7}{7} = 2$: $P(Z
+    > 2) = 0{,}0228$ ([[teorema-del-limite-central|central limit theorem]]).'

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: Dos poblaciones normales tienen medias $30$ y $33$ y desviaciones típicas $15$ y $20$. Se toman
+    muestras independientes de $25$ y $25$. ¿Cuál es la desviación típica de $\bar{X}_1 - \bar{X}_2$?
+  en: Two normal populations have means $30$ and $33$ and standard deviations $15$ and $20$. Independent
+    samples of $25$ and $25$ are taken. What is the standard deviation of $\bar{X}_1 - \bar{X}_2$?
+respuesta:
+  valor: '5'
+decimales: 4
+pistas:
+- es: Se suman las varianzas de las dos medias.
+  en: The variances of the two means are added.
+explicacion:
+  es: $\sqrt{\dfrac{15^2}{25} + \dfrac{20^2}{25}} = \sqrt{9 + 16} \approx 5$ ([[error-estandar|error estándar]]).
+  en: $\sqrt{\dfrac{15^2}{25} + \dfrac{20^2}{25}} = \sqrt{9 + 16} \approx 5$ ([[error-estandar|standard
+    error]]).

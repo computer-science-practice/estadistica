@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: Los viajes duran $N(20, 6)$ minutos. ¿Qué es más probable?
+  en: Trips last $N(20, 6)$ minutes. What is more likely?
+opciones:
+- texto:
+    es: Las tres cosas son igual de probables
+    en: The three are equally likely
+  porque:
+    es: La media cambia menos que un valor suelto.
+    en: The mean changes less than a single value.
+- texto:
+    es: Que la media de 36 viajes pase de 23
+    en: The mean of 36 trips being over 23
+  porque:
+    es: '$z = 3$: casi imposible.'
+    en: '$z = 3$: almost impossible.'
+- texto:
+    es: Que la media de 9 viajes pase de 23
+    en: The mean of 9 trips being over 23
+  porque:
+    es: '$z = \dfrac{3}{2} = 1{,}5$: es más difícil.'
+    en: '$z = \dfrac{3}{2} = 1{,}5$: it is harder.'
+- texto:
+    es: Que un viaje pase de 23 minutos
+    en: One trip being over 23 minutes
+  correcta: true
+  porque:
+    es: $z = 0{,}5$.
+    en: $z = 0{,}5$.
+pistas:
+- es: Compara los $z$.
+  en: Compare the $z$.
+explicacion:
+  es: Una media se aleja menos de 20 que un viaje suelto ([[teorema-del-limite-central|distribución de
+    la media]]).
+  en: A mean moves less away from 20 than a single trip ([[teorema-del-limite-central|distribution of
+    the mean]]).

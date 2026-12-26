@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: Dos poblaciones normales tienen medias $20$ y $18$ y desviaciones típicas $6$ y $8$. Se toman muestras
+    independientes de $36$ y $64$. ¿Cuál es la desviación típica de $\bar{X}_1 - \bar{X}_2$?
+  en: Two normal populations have means $20$ and $18$ and standard deviations $6$ and $8$. Independent
+    samples of $36$ and $64$ are taken. What is the standard deviation of $\bar{X}_1 - \bar{X}_2$?
+respuesta:
+  valor: 1,4142
+decimales: 4
+pistas:
+- es: Se suman las varianzas de las dos medias.
+  en: The variances of the two means are added.
+explicacion:
+  es: $\sqrt{\dfrac{6^2}{36} + \dfrac{8^2}{64}} = \sqrt{1 + 1} \approx 1{,}4142$ ([[error-estandar|error
+    estándar]]).
+  en: $\sqrt{\dfrac{6^2}{36} + \dfrac{8^2}{64}} = \sqrt{1 + 1} \approx 1{,}4142$ ([[error-estandar|standard
+    error]]).

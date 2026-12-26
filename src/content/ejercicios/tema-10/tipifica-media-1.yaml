@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- error-estandar
+enunciado:
+  es: Una población tiene media $50$ y desviación típica $12$. La media de una muestra de $36$ es $53$.
+    ¿Qué $z$ le corresponde?
+  en: A population has mean $50$ and standard deviation $12$. The mean of a sample of $36$ is $53$. Which
+    $z$ corresponds to it?
+respuesta:
+  valor: 1,5
+etiqueta:
+  es: $z =$
+  en: $z =$
+pistas:
+- es: Divide entre el error estándar, no entre $\sigma$.
+  en: Divide by the standard error, not by $\sigma$.
+explicacion:
+  es: $z = \dfrac{53 - 50}{12/6} = \dfrac{3}{2} = 1{,}5$ ([[error-estandar|error estándar]]).
+  en: $z = \dfrac{53 - 50}{12/6} = \dfrac{3}{2} = 1{,}5$ ([[error-estandar|standard error]]).

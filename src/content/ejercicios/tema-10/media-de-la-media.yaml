@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-muestral
+enunciado:
+  es: La población tiene media 24 y desviación típica 8. ¿Cuál es la media de la distribución muestral
+    de $\bar{X}$ con $n = 16$?
+  en: The population has mean 24 and standard deviation 8. What is the mean of the sampling distribution
+    of $\bar{X}$ with $n = 16$?
+respuesta:
+  valor: '24'
+etiqueta:
+  es: $E(\bar{X}) =$
+  en: $E(\bar{X}) =$
+pistas:
+- es: Unas muestras dan de más y otras de menos.
+  en: Some samples give more and others less.
+explicacion:
+  es: $E(\bar{X}) = \mu$, con cualquier $n$ ([[distribucion-muestral]]).
+  en: $E(\bar{X}) = \mu$, for any $n$ ([[distribucion-muestral|sampling distribution]]).

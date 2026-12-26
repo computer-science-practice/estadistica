@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- distribucion-t-de-student
+enunciado:
+  es: Una población normal tiene media $50$ y $\sigma$ desconocida. En $25$ datos, $s = 10$ y $\bar{x}
+    = 47$. ¿Cuál es la probabilidad de un estadístico $t$ **menor** que el de esta muestra?
+  en: A normal population has mean $50$ and unknown $\sigma$. In $25$ data, $s = 10$ and $\bar{x} = 47$.
+    What is the probability of a statistic $t$ **smaller** than that of this sample?
+figura:
+  codigo:
+    es: '> round(pt(-1.5, df = c(23, 24, 25)), 4)
+
+      [1] 0.0736 0.0733 0.0731'
+    en: '> round(pt(-1.5, df = c(23, 24, 25)), 4)
+
+      [1] 0.0736 0.0733 0.0731'
+respuesta:
+  valor: 0,0733
+decimales: 4
+pistas:
+- es: Comprueba el valor de $t$ y elige los grados de libertad.
+  en: Check the value of $t$ and choose the degrees of freedom.
+explicacion:
+  es: '$t = \dfrac{47 - 50}{10/5} = -1{,}5$, con $24$ grados de libertad (el segundo valor): $0{,}0733$
+    ([[distribucion-t-de-student|t de Student]]).'
+  en: '$t = \dfrac{47 - 50}{10/5} = -1{,}5$, with $24$ degrees of freedom (the second value): $0{,}0733$
+    ([[distribucion-t-de-student|Student''s t]]).'

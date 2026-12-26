@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: $\mu = 50$, $\sigma = 12$ y $n = 36$. ¿Qué instrucción da $P(\bar{X} \le 47)$?
+  en: $\mu = 50$, $\sigma = 12$ and $n = 36$. Which instruction gives $P(\bar{X} \le 47)$?
+opciones:
+- texto:
+    es: '`pnorm(47, 50, 12)`'
+    en: '`pnorm(47, 50, 12)`'
+  porque:
+    es: Es la probabilidad para un solo valor.
+    en: It is the probability for a single value.
+- texto:
+    es: '`pnorm(47, 50, 12 / sqrt(36))`'
+    en: '`pnorm(47, 50, 12 / sqrt(36))`'
+  correcta: true
+  porque:
+    es: La desviación típica de la media es el error estándar.
+    en: The standard deviation of the mean is the standard error.
+- texto:
+    es: '`1 - pnorm(47, 50, 12 / sqrt(36))`'
+    en: '`1 - pnorm(47, 50, 12 / sqrt(36))`'
+  porque:
+    es: Es la probabilidad de más de 47.
+    en: It is the probability of more than 47.
+- texto:
+    es: '`pnorm(47, 50, 12 / 36)`'
+    en: '`pnorm(47, 50, 12 / 36)`'
+  porque:
+    es: Falta la raíz.
+    en: The root is missing.
+pistas:
+- es: $\dfrac{\sigma}{\sqrt{n}}$.
+  en: $\dfrac{\sigma}{\sqrt{n}}$.
+explicacion:
+  es: $z = \dfrac{47 - 50}{2} = -1{,}5$ y sale $0{,}0668$ ([[teorema-del-limite-central|distribución de
+    la media]]).
+  en: $z = \dfrac{47 - 50}{2} = -1{,}5$ and it gives $0{,}0668$ ([[teorema-del-limite-central|distribution
+    of the mean]]).

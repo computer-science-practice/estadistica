@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: Una población normal tiene media $24$ y desviación típica $8$. ¿Cuál es la probabilidad de que la
+    media de $16$ datos sea **menor que** $21$?
+  en: A normal population has mean $24$ and standard deviation $8$. What is the probability that the mean
+    of $16$ data is **less than** $21$?
+respuesta:
+  valor: 0,0668
+decimales: 4
+pistas:
+- es: Tipifica con el error estándar.
+  en: Standardise with the standard error.
+explicacion:
+  es: $z = \dfrac{21 - 24}{2} = -1{,}5$ y $P(Z < -1{,}5) = 0{,}0668$ ([[teorema-del-limite-central|distribución
+    de la media]]).
+  en: $z = \dfrac{21 - 24}{2} = -1{,}5$ and $P(Z < -1{,}5) = 0{,}0668$ ([[teorema-del-limite-central|distribution
+    of the mean]]).

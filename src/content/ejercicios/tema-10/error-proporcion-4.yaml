@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- proporcion-muestral
+enunciado:
+  es: El $36$ % de una población usa casco. ¿Cuál es el error estándar de la proporción en una muestra
+    de $144$?
+  en: $36$ % of a population wears a helmet. What is the standard error of the proportion in a sample
+    of $144$?
+respuesta:
+  valor: 0,04
+decimales: 4
+pistas:
+- es: $\sqrt{\dfrac{p(1 - p)}{n}}$.
+  en: $\sqrt{\dfrac{p(1 - p)}{n}}$.
+explicacion:
+  es: $\sqrt{\dfrac{0{,}36 \cdot 0{,}64}{144}} \approx 0{,}04$ ([[proporcion-muestral|proporción muestral]]).
+  en: $\sqrt{\dfrac{0{,}36 \cdot 0{,}64}{144}} \approx 0{,}04$ ([[proporcion-muestral|sample proportion]]).

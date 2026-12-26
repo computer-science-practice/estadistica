@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- error-estandar
+enunciado:
+  es: Una población tiene media $180$ y desviación típica $30$. La media de una muestra de $225$ es $185$.
+    ¿Qué $z$ le corresponde?
+  en: A population has mean $180$ and standard deviation $30$. The mean of a sample of $225$ is $185$.
+    Which $z$ corresponds to it?
+respuesta:
+  valor: 2,5
+etiqueta:
+  es: $z =$
+  en: $z =$
+pistas:
+- es: Divide entre el error estándar, no entre $\sigma$.
+  en: Divide by the standard error, not by $\sigma$.
+explicacion:
+  es: $z = \dfrac{185 - 180}{30/15} = \dfrac{5}{2} = 2{,}5$ ([[error-estandar|error estándar]]).
+  en: $z = \dfrac{185 - 180}{30/15} = \dfrac{5}{2} = 2{,}5$ ([[error-estandar|standard error]]).

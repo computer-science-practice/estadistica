@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- error-estandar
+enunciado:
+  es: La desviación típica de la población es $9$. ¿Qué tamaño de muestra hace falta para un error estándar
+    de $1{,}5$?
+  en: The standard deviation of the population is $9$. What sample size is needed for a standard error
+    of $1{,}5$?
+respuesta:
+  valor: '36'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: Despeja $n$ de $\dfrac{\sigma}{\sqrt{n}}$.
+  en: Solve $\dfrac{\sigma}{\sqrt{n}}$ for $n$.
+explicacion:
+  es: $\sqrt{n} = \dfrac{9}{1{,}5} = 6$, así que $n = 36$ ([[error-estandar|error estándar]]).
+  en: $\sqrt{n} = \dfrac{9}{1{,}5} = 6$, so $n = 36$ ([[error-estandar|standard error]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- proporcion-muestral
+enunciado:
+  es: Con $n$ fijo, ¿para qué valor de $p$ es **mayor** el error estándar de $\hat{p}$?
+  en: With a fixed $n$, for which value of $p$ is the standard error of $\hat{p}$ **largest**?
+respuesta:
+  valor: 0,5
+etiqueta:
+  es: $p =$
+  en: $p =$
+pistas:
+- es: Busca el máximo de $p(1 - p)$.
+  en: Look for the maximum of $p(1 - p)$.
+explicacion:
+  es: $p(1 - p)$ es una parábola con el máximo en $0{,}5$, donde vale $0{,}25$ ([[proporcion-muestral|proporción
+    muestral]]).
+  en: $p(1 - p)$ is a parabola with its maximum at $0{,}5$, where it is $0{,}25$ ([[proporcion-muestral|sample
+    proportion]]).

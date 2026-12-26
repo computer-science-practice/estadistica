@@ -24,3 +24,7 @@ página y las [tablas](../tablas/).
 7. [Variables aleatorias: esperanza y varianza](tema-7/) · [examen](tema-7/examen/)
 8. [Modelos discretos: binomial, geométrica y Poisson](tema-8/) · [examen](tema-8/examen/)
 9. [Modelos continuos: uniforme, exponencial y normal](tema-9/) · [examen](tema-9/examen/)
+
+## Inferencia
+
+10. [Distribución de la media y teorema del límite central](tema-10/) · [examen](tema-10/examen/)

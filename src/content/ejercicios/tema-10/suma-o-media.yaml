@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: De una población con $\mu = 10$ y $\sigma = 3$ se toman 81 datos. ¿Cuál es la desviación típica
+    de su **suma**?
+  en: 81 data are taken from a population with $\mu = 10$ and $\sigma = 3$. What is the standard deviation
+    of their **sum**?
+respuesta:
+  valor: '27'
+pistas:
+- es: Las varianzas se suman.
+  en: The variances are added.
+explicacion:
+  es: $\sigma\sqrt{n} = 3 \cdot 9 = 27$. Para la media sería $\dfrac{3}{9}$ ([[teorema-del-limite-central|suma
+    y media]]).
+  en: $\sigma\sqrt{n} = 3 \cdot 9 = 27$. For the mean it would be $\dfrac{3}{9}$ ([[teorema-del-limite-central|sum
+    and mean]]).

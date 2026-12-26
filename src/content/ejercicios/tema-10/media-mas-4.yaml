@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: Los viajes duran de media $8$ minutos, con desviación típica $3$. ¿Cuál es la probabilidad de que
+    la media de $225$ viajes **pase de** $8{,}3$?
+  en: Trips last $8$ minutes on average, with standard deviation $3$. What is the probability that the
+    mean of $225$ trips is **over** $8{,}3$?
+respuesta:
+  valor: 0,0668
+decimales: 4
+pistas:
+- es: Usa $\dfrac{\sigma}{\sqrt{n}}$ como desviación típica.
+  en: Use $\dfrac{\sigma}{\sqrt{n}}$ as the standard deviation.
+explicacion:
+  es: 'El error estándar es $\dfrac{3}{15} \approx 0{,}2$ y $z = \dfrac{(8{,}3 - 8) \cdot 15}{3} = 1{,}5$:
+    $P(Z > 1{,}5) = 0{,}0668$ ([[teorema-del-limite-central|teorema del límite central]]).'
+  en: 'The standard error is $\dfrac{3}{15} \approx 0{,}2$ and $z = \dfrac{(8{,}3 - 8) \cdot 15}{3} =
+    1{,}5$: $P(Z > 1{,}5) = 0{,}0668$ ([[teorema-del-limite-central|central limit theorem]]).'

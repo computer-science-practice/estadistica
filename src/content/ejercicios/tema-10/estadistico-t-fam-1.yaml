@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-t-de-student
+enunciado:
+  es: En $9$ datos se obtiene $\bar{x} = 42$ y $s = 3$. Si la media de la población fuera $40$, ¿cuánto
+    valdría el estadístico $t$?
+  en: In $9$ data we get $\bar{x} = 42$ and $s = 3$. If the population mean were $40$, what would the
+    statistic $t$ be?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $t =$
+  en: $t =$
+decimales: 4
+pistas:
+- es: El error estándar estimado es $\dfrac{s}{\sqrt{n}}$.
+  en: The estimated standard error is $\dfrac{s}{\sqrt{n}}$.
+explicacion:
+  es: $t = \dfrac{42 - 40}{3/3} = \dfrac{2}{1} = 2$, con $8$ grados de libertad ([[distribucion-t-de-student|t
+    de Student]]).
+  en: $t = \dfrac{42 - 40}{3/3} = \dfrac{2}{1} = 2$, with $8$ degrees of freedom ([[distribucion-t-de-student|Student's
+    t]]).

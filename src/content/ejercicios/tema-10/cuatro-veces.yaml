@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- error-estandar
+enunciado:
+  es: ¿Por cuánto hay que **multiplicar** el tamaño de la muestra para reducir el error estándar a la
+    mitad?
+  en: By how much must the sample size be **multiplied** to halve the standard error?
+respuesta:
+  valor: '4'
+pistas:
+- es: $n$ está dentro de una raíz.
+  en: $n$ is inside a root.
+explicacion:
+  es: $\dfrac{\sigma}{\sqrt{4n}} = \dfrac{1}{2} \cdot \dfrac{\sigma}{\sqrt{n}}$ ([[error-estandar|error
+    estándar]]).
+  en: $\dfrac{\sigma}{\sqrt{4n}} = \dfrac{1}{2} \cdot \dfrac{\sigma}{\sqrt{n}}$ ([[error-estandar|standard
+    error]]).

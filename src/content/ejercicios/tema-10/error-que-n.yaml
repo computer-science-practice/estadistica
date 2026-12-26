@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- error-estandar
+enunciado:
+  es: Con 100 datos, el error estándar es 3. ¿Cuál será, más o menos, con 900 datos de la misma población?
+  en: With 100 data, the standard error is 3. What will it be, roughly, with 900 data from the same population?
+respuesta:
+  valor: '1'
+pistas:
+- es: La muestra es 9 veces mayor.
+  en: The sample is 9 times larger.
+explicacion:
+  es: $\dfrac{3}{\sqrt{9}} = 1$ ([[error-estandar|error estándar]]).
+  en: $\dfrac{3}{\sqrt{9}} = 1$ ([[error-estandar|standard error]]).

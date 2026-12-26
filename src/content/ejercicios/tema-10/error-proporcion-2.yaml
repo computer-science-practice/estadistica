@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- proporcion-muestral
+enunciado:
+  es: El $20$ % de una población usa casco. ¿Cuál es el error estándar de la proporción en una muestra
+    de $400$?
+  en: $20$ % of a population wears a helmet. What is the standard error of the proportion in a sample
+    of $400$?
+respuesta:
+  valor: 0,02
+decimales: 4
+pistas:
+- es: $\sqrt{\dfrac{p(1 - p)}{n}}$.
+  en: $\sqrt{\dfrac{p(1 - p)}{n}}$.
+explicacion:
+  es: $\sqrt{\dfrac{0{,}2 \cdot 0{,}8}{400}} \approx 0{,}02$ ([[proporcion-muestral|proporción muestral]]).
+  en: $\sqrt{\dfrac{0{,}2 \cdot 0{,}8}{400}} \approx 0{,}02$ ([[proporcion-muestral|sample proportion]]).

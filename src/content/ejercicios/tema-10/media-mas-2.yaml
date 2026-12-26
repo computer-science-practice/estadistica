@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: Los viajes duran de media $35$ minutos, con desviación típica $6$. ¿Cuál es la probabilidad de que
+    la media de $36$ viajes **pase de** $36{,}5$?
+  en: Trips last $35$ minutes on average, with standard deviation $6$. What is the probability that the
+    mean of $36$ trips is **over** $36{,}5$?
+respuesta:
+  valor: 0,0668
+decimales: 4
+pistas:
+- es: Usa $\dfrac{\sigma}{\sqrt{n}}$ como desviación típica.
+  en: Use $\dfrac{\sigma}{\sqrt{n}}$ as the standard deviation.
+explicacion:
+  es: 'El error estándar es $\dfrac{6}{6} \approx 1$ y $z = \dfrac{(36{,}5 - 35) \cdot 6}{6} = 1{,}5$:
+    $P(Z > 1{,}5) = 0{,}0668$ ([[teorema-del-limite-central|teorema del límite central]]).'
+  en: 'The standard error is $\dfrac{6}{6} \approx 1$ and $z = \dfrac{(36{,}5 - 35) \cdot 6}{6} = 1{,}5$:
+    $P(Z > 1{,}5) = 0{,}0668$ ([[teorema-del-limite-central|central limit theorem]]).'

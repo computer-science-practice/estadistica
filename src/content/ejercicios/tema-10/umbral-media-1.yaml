@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: Una población tiene $\mu = 20$ y $\sigma = 6$. ¿Qué valor supera la media de una muestra de $36$
+    solo con probabilidad $0{,}05$? Usa que `qnorm(0.95)` da $1{,}6449$.
+  en: A population has $\mu = 20$ and $\sigma = 6$. Which value does the mean of a sample of $36$ exceed
+    only with probability $0{,}05$? Use that `qnorm(0.95)` gives $1{,}6449$.
+respuesta:
+  valor: 21,6449
+decimales: 2
+pistas:
+- es: Deshaz la tipificación con el error estándar.
+  en: Undo the standardisation with the standard error.
+explicacion:
+  es: $20 + 1{,}6449 \cdot \dfrac{6}{6} \approx 21{,}64$ ([[teorema-del-limite-central|distribución de
+    la media]]).
+  en: $20 + 1{,}6449 \cdot \dfrac{6}{6} \approx 21{,}64$ ([[teorema-del-limite-central|distribution of
+    the mean]]).

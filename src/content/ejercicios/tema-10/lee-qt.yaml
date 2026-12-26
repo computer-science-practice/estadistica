@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-t-de-student
+enunciado:
+  es: Para dejar un 2,5 % en cada cola con 12 datos y $\sigma$ desconocida, ¿qué valor se usa?
+  en: To leave 2,5 % in each tail with 12 data and unknown $\sigma$, which value is used?
+figura:
+  codigo:
+    es: '> round(qt(0.975, df = 10:13), 4)
+
+      [1] 2.2281 2.2010 2.1788 2.1604'
+    en: '> round(qt(0.975, df = 10:13), 4)
+
+      [1] 2.2281 2.2010 2.1788 2.1604'
+respuesta:
+  valor: 2,201
+decimales: 4
+pistas:
+- es: Con $n$ datos hay $n - 1$ grados de libertad.
+  en: With $n$ data there are $n - 1$ degrees of freedom.
+explicacion:
+  es: 'Son 11 grados de libertad: el segundo valor, $2{,}2010$ ([[distribucion-t-de-student|t de Student]]).'
+  en: 'They are 11 degrees of freedom: the second value, $2{,}2010$ ([[distribucion-t-de-student|Student''s
+    t]]).'

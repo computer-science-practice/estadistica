@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- distribucion-t-de-student
+enunciado:
+  es: Una población normal tiene media $10$ y $\sigma$ desconocida. En $9$ datos, $s = 2{,}1$ y $\bar{x}
+    = 11{,}4$. ¿Cuál es la probabilidad de un estadístico $t$ **mayor** que el de esta muestra?
+  en: A normal population has mean $10$ and unknown $\sigma$. In $9$ data, $s = 2{,}1$ and $\bar{x} =
+    11{,}4$. What is the probability of a statistic $t$ **larger** than that of this sample?
+figura:
+  codigo:
+    es: '> round(pt(2, df = c(7, 8, 9)), 4)
+
+      [1] 0.9572 0.9597 0.9617'
+    en: '> round(pt(2, df = c(7, 8, 9)), 4)
+
+      [1] 0.9572 0.9597 0.9617'
+respuesta:
+  valor: 0,0403
+decimales: 4
+pistas:
+- es: Comprueba el valor de $t$ y elige los grados de libertad.
+  en: Check the value of $t$ and choose the degrees of freedom.
+explicacion:
+  es: '$t = \dfrac{11{,}4 - 10}{2{,}1/3} = 2$, con $8$ grados de libertad (el segundo valor): $1 - 0{,}9597
+    = 0{,}0403$ ([[distribucion-t-de-student|t de Student]]).'
+  en: '$t = \dfrac{11{,}4 - 10}{2{,}1/3} = 2$, with $8$ degrees of freedom (the second value): $1 - 0{,}9597
+    = 0{,}0403$ ([[distribucion-t-de-student|Student''s t]]).'

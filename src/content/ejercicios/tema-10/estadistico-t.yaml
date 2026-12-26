@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-t-de-student
+enunciado:
+  es: Con 16 datos sale $\bar{x} = 52$ y $s = 6$. Si $\mu = 49$, ¿cuánto vale el estadístico $t$?
+  en: With 16 data we get $\bar{x} = 52$ and $s = 6$. If $\mu = 49$, what is the statistic $t$?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $t =$
+  en: $t =$
+pistas:
+- es: Divide entre $\dfrac{s}{\sqrt{n}}$.
+  en: Divide by $\dfrac{s}{\sqrt{n}}$.
+explicacion:
+  es: $t = \dfrac{52 - 49}{6/4} = 2$ ([[distribucion-t-de-student|t de Student]]).
+  en: $t = \dfrac{52 - 49}{6/4} = 2$ ([[distribucion-t-de-student|Student's t]]).

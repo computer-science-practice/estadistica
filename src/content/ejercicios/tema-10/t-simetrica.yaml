@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-t-de-student
+enunciado:
+  es: Con 8 datos, `qt(0.95, 7)` da 1,8946. ¿Cuánto da `qt(0.05, 7)`?
+  en: With 8 data, `qt(0.95, 7)` gives 1,8946. What does `qt(0.05, 7)` give?
+respuesta:
+  valor: -1,89458
+decimales: 4
+pistas:
+- es: La t es simétrica alrededor de 0.
+  en: The t is symmetric around 0.
+explicacion:
+  es: 'Deja un 5 % a la izquierda: $-1{,}8946$ ([[distribucion-t-de-student|t de Student]]).'
+  en: 'It leaves 5 % on the left: $-1{,}8946$ ([[distribucion-t-de-student|Student''s t]]).'

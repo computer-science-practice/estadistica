@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- proporcion-muestral
+enunciado:
+  es: En una muestra de 250 viajes, 80 son en eléctrica. ¿Cuánto vale $\hat{p}$?
+  en: In a sample of 250 trips, 80 are on electric bikes. What is $\hat{p}$?
+respuesta:
+  valor: 0,32
+etiqueta:
+  es: $\hat{p} =$
+  en: $\hat{p} =$
+pistas:
+- es: La parte de la muestra.
+  en: The part of the sample.
+explicacion:
+  es: $\hat{p} = \dfrac{80}{250} = 0{,}32$ ([[proporcion-muestral|proporción muestral]]).
+  en: $\hat{p} = \dfrac{80}{250} = 0{,}32$ ([[proporcion-muestral|sample proportion]]).

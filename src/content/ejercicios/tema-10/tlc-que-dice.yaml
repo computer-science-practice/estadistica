@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: ¿Qué dice el teorema del límite central si $n$ es grande?
+  en: What does the central limit theorem say if $n$ is large?
+opciones:
+- texto:
+    es: La media de la muestra es igual a la de la población
+    en: The mean of the sample equals that of the population
+  porque:
+    es: Se acerca, pero casi nunca coincide.
+    en: It gets close, but it hardly ever coincides.
+- texto:
+    es: La población es casi normal
+    en: The population is almost normal
+  porque:
+    es: La población no cambia porque se tome una muestra.
+    en: The population does not change because a sample is taken.
+- texto:
+    es: Los datos de la muestra son casi normales
+    en: The data of the sample are almost normal
+  porque:
+    es: Los datos conservan la forma de la población.
+    en: The data keep the shape of the population.
+- texto:
+    es: La media de la muestra es casi normal
+    en: The mean of the sample is almost normal
+  correcta: true
+  porque:
+    es: Sea cual sea la forma de la población.
+    en: Whatever the shape of the population.
+pistas:
+- es: Habla de un estadístico, no de los datos.
+  en: It is about a statistic, not about the data.
+explicacion:
+  es: $\bar{X} \approx N\left(\mu, \dfrac{\sigma}{\sqrt{n}}\right)$ ([[teorema-del-limite-central|teorema
+    del límite central]]).
+  en: $\bar{X} \approx N\left(\mu, \dfrac{\sigma}{\sqrt{n}}\right)$ ([[teorema-del-limite-central|central
+    limit theorem]]).

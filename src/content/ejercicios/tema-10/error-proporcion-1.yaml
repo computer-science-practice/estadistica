@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- proporcion-muestral
+enunciado:
+  es: El $50$ % de una población usa casco. ¿Cuál es el error estándar de la proporción en una muestra
+    de $100$?
+  en: $50$ % of a population wears a helmet. What is the standard error of the proportion in a sample
+    of $100$?
+respuesta:
+  valor: 0,05
+decimales: 4
+pistas:
+- es: $\sqrt{\dfrac{p(1 - p)}{n}}$.
+  en: $\sqrt{\dfrac{p(1 - p)}{n}}$.
+explicacion:
+  es: $\sqrt{\dfrac{0{,}5 \cdot 0{,}5}{100}} \approx 0{,}05$ ([[proporcion-muestral|proporción muestral]]).
+  en: $\sqrt{\dfrac{0{,}5 \cdot 0{,}5}{100}} \approx 0{,}05$ ([[proporcion-muestral|sample proportion]]).

@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- error-estandar
+enunciado:
+  es: La población tiene varianza 200. ¿Cuál es la **varianza** de la media de una muestra de 50?
+  en: The population has variance 200. What is the **variance** of the mean of a sample of 50?
+respuesta:
+  valor: '4'
+pistas:
+- es: La varianza se divide entre $n$.
+  en: The variance is divided by $n$.
+explicacion:
+  es: $\dfrac{\sigma^2}{n} = \dfrac{200}{50} = 4$, y el error estándar es 2 ([[error-estandar|error estándar]]).
+  en: $\dfrac{\sigma^2}{n} = \dfrac{200}{50} = 4$, and the standard error is 2 ([[error-estandar|standard
+    error]]).

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-los-grandes-numeros
+enunciado:
+  es: La media de una población es 20. ¿Con qué muestra es más fácil que la media **pase de 25**?
+  en: The mean of a population is 20. With which sample is it easiest for the mean to be **over 25**?
+opciones:
+- texto:
+    es: Con la de 5 datos
+    en: With the one of 5 data
+  correcta: true
+  porque:
+    es: Las muestras pequeñas dan medias más extremas.
+    en: Small samples give more extreme means.
+- texto:
+    es: Con la de 50 datos
+    en: With the one of 50 data
+  porque:
+    es: Su media se aleja menos de 20.
+    en: Its mean moves less away from 20.
+- texto:
+    es: Con las tres es igual de fácil
+    en: It is equally easy with the three
+  porque:
+    es: Depende del tamaño.
+    en: It depends on the size.
+- texto:
+    es: Con la de 500 datos
+    en: With the one of 500 data
+  porque:
+    es: Es la que menos se aleja.
+    en: It is the one that moves away the least.
+pistas:
+- es: ¿Qué medias cambian más?
+  en: Which means change the most?
+explicacion:
+  es: Por eso los sitios con pocos datos salen siempre los mejores y los peores ([[ley-de-los-grandes-numeros|grandes
+    números]]).
+  en: That is why places with few data always come out as the best and the worst ([[ley-de-los-grandes-numeros|large
+    numbers]]).

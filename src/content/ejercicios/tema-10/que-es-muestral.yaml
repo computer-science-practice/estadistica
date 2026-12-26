@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- distribucion-muestral
+enunciado:
+  es: ¿Qué es la distribución muestral de la media?
+  en: What is the sampling distribution of the mean?
+opciones:
+- texto:
+    es: La de los datos que hay en la muestra elegida
+    en: That of the data in the chosen sample
+  porque:
+    es: Esa se parece a la población.
+    en: That one is similar to the population.
+- texto:
+    es: La de las medias de todas las muestras de un tamaño
+    en: That of the means of all the samples of one size
+  correcta: true
+  porque:
+    es: Dice cuánto cambia la media de una muestra a otra.
+    en: It tells how much the mean changes from one sample to another.
+- texto:
+    es: La de los errores al anotar los datos
+    en: That of the errors when writing down the data
+  porque:
+    es: No tiene que ver con equivocaciones.
+    en: It has nothing to do with mistakes.
+- texto:
+    es: La de los valores de toda la población
+    en: That of the values of the whole population
+  porque:
+    es: Es la distribución de la población.
+    en: It is the distribution of the population.
+pistas:
+- es: ¿Qué cambia de una muestra a otra?
+  en: What changes from one sample to another?
+explicacion:
+  es: Es mucho más estrecha que la población ([[distribucion-muestral]]).
+  en: It is much narrower than the population ([[distribucion-muestral|sampling distribution]]).

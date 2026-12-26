@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- error-estandar
+enunciado:
+  es: Una población tiene desviación típica $50$. ¿Cuál es el error estándar de la media de una muestra
+    de $400$?
+  en: A population has standard deviation $50$. What is the standard error of the mean of a sample of
+    $400$?
+respuesta:
+  valor: 2,5
+pistas:
+- es: Divide entre la **raíz** del tamaño.
+  en: Divide by the **root** of the size.
+explicacion:
+  es: $\dfrac{\sigma}{\sqrt{n}} = \dfrac{50}{\sqrt{400}} = \dfrac{50}{20} = 2{,}5$ ([[error-estandar|error
+    estándar]]).
+  en: $\dfrac{\sigma}{\sqrt{n}} = \dfrac{50}{\sqrt{400}} = \dfrac{50}{20} = 2{,}5$ ([[error-estandar|standard
+    error]]).

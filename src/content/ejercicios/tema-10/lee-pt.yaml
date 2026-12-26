@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-t-de-student
+enunciado:
+  es: Con 10 datos sale $t = 2{,}5$. Con la salida de R, ¿cuál es la probabilidad de un valor **mayor**?
+  en: With 10 data we get $t = 2{,}5$. With the R output, what is the probability of a **larger** value?
+figura:
+  codigo:
+    es: '> round(pt(2.5, df = c(9, 10)), 4)
+
+      [1] 0.9831 0.9843'
+    en: '> round(pt(2.5, df = c(9, 10)), 4)
+
+      [1] 0.9831 0.9843'
+respuesta:
+  valor: 0,0169
+decimales: 4
+pistas:
+- es: Elige los grados de libertad y resta de 1.
+  en: Choose the degrees of freedom and subtract from 1.
+explicacion:
+  es: $1 - 0{,}9831 = 0{,}0169$, con 9 grados de libertad ([[distribucion-t-de-student|t de Student]]).
+  en: $1 - 0{,}9831 = 0{,}0169$, with 9 degrees of freedom ([[distribucion-t-de-student|Student's t]]).

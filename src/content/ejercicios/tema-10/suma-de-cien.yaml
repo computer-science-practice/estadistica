@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: Cada descarga pesa de media 30 MB, con desviación típica 8. ¿Cuál es la probabilidad de que 100
+    descargas independientes sumen **más de 3100 MB**?
+  en: Each download weighs 30 MB on average, with standard deviation 8. What is the probability that 100
+    independent downloads add up to **more than 3100 MB**?
+respuesta:
+  valor: 0,1056
+decimales: 4
+pistas:
+- es: La suma tiene desviación típica $\sigma\sqrt{n}$.
+  en: The sum has standard deviation $\sigma\sqrt{n}$.
+explicacion:
+  es: 'La suma es $N(3000, 80)$: $z = \dfrac{100}{80} = 1{,}25$ y $1 - 0{,}8944 = 0{,}1056$ ([[teorema-del-limite-central|teorema
+    del límite central]]).'
+  en: 'The sum is $N(3000, 80)$: $z = \dfrac{100}{80} = 1{,}25$ and $1 - 0{,}8944 = 0{,}1056$ ([[teorema-del-limite-central|central
+    limit theorem]]).'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- distribucion-muestral
+enunciado:
+  es: 'De una población muy asimétrica se dibujan tres histogramas: los datos, las medias de muestras
+    de 5 y las medias de muestras de 50. ¿Cuál es el **más estrecho y simétrico**?'
+  en: 'From a very skewed population three histograms are drawn: the data, the means of samples of 5 and
+    the means of samples of 50. Which one is the **narrowest and most symmetric**?'
+opciones:
+- texto:
+    es: El de las medias de 5
+    en: That of the means of 5
+  porque:
+    es: Aún conserva parte de la asimetría.
+    en: It still keeps some of the skewness.
+- texto:
+    es: Los tres son iguales
+    en: The three are equal
+  porque:
+    es: Solo comparten el centro.
+    en: They only share the centre.
+- texto:
+    es: El de las medias de 50
+    en: That of the means of 50
+  correcta: true
+  porque:
+    es: Menor error estándar y más parecido a una normal.
+    en: Smaller standard error and closer to a normal.
+- texto:
+    es: El de los datos
+    en: That of the data
+  porque:
+    es: Tiene la forma y la dispersión de la población.
+    en: It has the shape and the spread of the population.
+pistas:
+- es: Piensa en $\dfrac{\sigma}{\sqrt{n}}$ y en el teorema del límite central.
+  en: Think of $\dfrac{\sigma}{\sqrt{n}}$ and of the central limit theorem.
+explicacion:
+  es: Los tres tienen la misma media ([[distribucion-muestral]]).
+  en: The three have the same mean ([[distribucion-muestral|sampling distribution]]).

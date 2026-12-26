@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: Una furgoneta admite $2100$ kg. Se cargan $100$ paquetes de media $20$ kg y desviación típica $8$,
+    independientes y de una población normal. ¿Cuál es la probabilidad de **pasarse** del límite?
+  en: A van admits $2100$ kg. $100$ parcels are loaded, with mean $20$ kg and standard deviation $8$,
+    independent and from a normal population. What is the probability of **exceeding** the limit?
+respuesta:
+  valor: 0,10565
+decimales: 3
+pistas:
+- es: La suma tiene media $n\mu$ y desviación típica $\sigma\sqrt{n}$.
+  en: The sum has mean $n\mu$ and standard deviation $\sigma\sqrt{n}$.
+explicacion:
+  es: 'La suma es $N(2000, 80)$: $z = \dfrac{2100 - 2000}{80} \approx 1{,}25$ y sale $0{,}106$ ([[teorema-del-limite-central|suma]]).'
+  en: 'The sum is $N(2000, 80)$: $z = \dfrac{2100 - 2000}{80} \approx 1{,}25$ and it gives $0{,}106$ ([[teorema-del-limite-central|sum]]).'

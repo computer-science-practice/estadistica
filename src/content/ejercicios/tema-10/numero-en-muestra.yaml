@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- proporcion-muestral
+enunciado:
+  es: En una ciudad, el 40 % va en bici. En una muestra de 150 personas, ¿cuál es la probabilidad de que
+    vayan en bici **menos del 35 %**, sin corrección por continuidad?
+  en: In a city, 40 % ride a bike. In a sample of 150 people, what is the probability that **less than
+    35 %** ride a bike, without continuity correction?
+respuesta:
+  valor: 0,1056
+decimales: 4
+pistas:
+- es: 'Error estándar: $\sqrt{\dfrac{0{,}4 \cdot 0{,}6}{150}}$.'
+  en: 'Standard error: $\sqrt{\dfrac{0{,}4 \cdot 0{,}6}{150}}$.'
+explicacion:
+  es: El error estándar es $0{,}04$, $z = \dfrac{-0{,}05}{0{,}04} = -1{,}25$ y $1 - 0{,}8944 = 0{,}1056$
+    ([[proporcion-muestral|proporción muestral]]).
+  en: The standard error is $0{,}04$, $z = \dfrac{-0{,}05}{0{,}04} = -1{,}25$ and $1 - 0{,}8944 = 0{,}1056$
+    ([[proporcion-muestral|sample proportion]]).

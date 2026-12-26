@@ -24,3 +24,7 @@ the page and the [tables](../tablas/).
 7. [Random variables: expectation and variance](tema-7/) · [exam](tema-7/examen/)
 8. [Discrete models: binomial, geometric and Poisson](tema-8/) · [exam](tema-8/examen/)
 9. [Continuous models: uniform, exponential and normal](tema-9/) · [exam](tema-9/examen/)
+
+## Inference
+
+10. [Distribution of the mean and the central limit theorem](tema-10/) · [exam](tema-10/examen/)

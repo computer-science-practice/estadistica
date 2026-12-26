@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- error-estandar
+enunciado:
+  es: Los tiempos de 4 viajes son 10, 12, 16 y 18 minutos. ¿Cuál es el error estándar **estimado** de
+    la media?
+  en: The times of 4 trips are 10, 12, 16 and 18 minutes. What is the **estimated** standard error of
+    the mean?
+respuesta:
+  valor: 1,8257
+decimales: 4
+pistas:
+- es: Calcula $s$ (entre $n - 1$) y divide entre $\sqrt{n}$.
+  en: Compute $s$ (over $n - 1$) and divide by $\sqrt{n}$.
+explicacion:
+  es: $\bar{x} = 14$, $s = \sqrt{\dfrac{16 + 4 + 4 + 16}{3}} \approx 3{,}6515$ y $\dfrac{3{,}6515}{2}
+    \approx 1{,}8257$ ([[error-estandar|error estándar]]).
+  en: $\bar{x} = 14$, $s = \sqrt{\dfrac{16 + 4 + 4 + 16}{3}} \approx 3{,}6515$ and $\dfrac{3{,}6515}{2}
+    \approx 1{,}8257$ ([[error-estandar|standard error]]).

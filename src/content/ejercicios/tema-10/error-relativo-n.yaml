@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- error-estandar
+enunciado:
+  es: Una encuesta a 400 personas tiene un error estándar de 0,025. ¿Cuántas personas hay que encuestar
+    para bajarlo a **0,01**?
+  en: A survey of 400 people has a standard error of 0,025. How many people must be surveyed to lower
+    it to **0,01**?
+respuesta:
+  valor: '2500'
+pistas:
+- es: El error se divide entre 2,5.
+  en: The error is divided by 2,5.
+explicacion:
+  es: '$n$ se multiplica por $2{,}5^2 = 6{,}25$: $400 \cdot 6{,}25 = 2500$ ([[error-estandar|error estándar]]).'
+  en: '$n$ is multiplied by $2{,}5^2 = 6{,}25$: $400 \cdot 6{,}25 = 2500$ ([[error-estandar|standard error]]).'

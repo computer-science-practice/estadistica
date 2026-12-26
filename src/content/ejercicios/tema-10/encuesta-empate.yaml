@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- proporcion-muestral
+enunciado:
+  es: En una votación, el 52 % apoya una propuesta. ¿Cuál es la probabilidad de que en una encuesta a
+    624 personas la propuesta salga **perdiendo** (menos del 50 %)? Sin corrección.
+  en: In a vote, 52 % support a proposal. What is the probability that in a survey of 624 people the proposal
+    comes out **losing** (less than 50 %)? Without correction.
+respuesta:
+  valor: 0,1587
+decimales: 3
+pistas:
+- es: 'Calcula primero el error estándar: sale redondo.'
+  en: 'Compute the standard error first: it is a round number.'
+explicacion:
+  es: '$\sqrt{\dfrac{0{,}52 \cdot 0{,}48}{624}} = 0{,}02$ y $z = \dfrac{0{,}5 - 0{,}52}{0{,}02} = -1$:
+    $0{,}1587$ ([[proporcion-muestral|proporción muestral]]).'
+  en: '$\sqrt{\dfrac{0{,}52 \cdot 0{,}48}{624}} = 0{,}02$ and $z = \dfrac{0{,}5 - 0{,}52}{0{,}02} = -1$:
+    $0{,}1587$ ([[proporcion-muestral|sample proportion]]).'

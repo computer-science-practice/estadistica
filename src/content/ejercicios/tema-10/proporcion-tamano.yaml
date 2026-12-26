@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- proporcion-muestral
+enunciado:
+  es: Se cree que $p = 0{,}5$. ¿Cuántas personas hay que encuestar, como mínimo, para que $\hat{p}$ esté
+    a menos de 0,05 de $p$ con probabilidad de al menos 0,95? Usa $z = 1{,}96$.
+  en: We believe that $p = 0{,}5$. How many people must be surveyed, at least, so that $\hat{p}$ is within
+    0,05 of $p$ with probability of at least 0,95? Use $z = 1{,}96$.
+respuesta:
+  valor: '385'
+pistas:
+- es: $1{,}96 \cdot \sqrt{\dfrac{0{,}25}{n}} \le 0{,}05$.
+  en: $1{,}96 \cdot \sqrt{\dfrac{0{,}25}{n}} \le 0{,}05$.
+explicacion:
+  es: '$n \ge \left(\dfrac{1{,}96}{0{,}05}\right)^2 \cdot 0{,}25 = 384{,}16$: hacen falta 385 ([[proporcion-muestral|proporción
+    muestral]]).'
+  en: '$n \ge \left(\dfrac{1{,}96}{0{,}05}\right)^2 \cdot 0{,}25 = 384{,}16$: 385 are needed ([[proporcion-muestral|sample
+    proportion]]).'

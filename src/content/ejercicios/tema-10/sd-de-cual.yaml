@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- error-estandar
+enunciado:
+  es: ¿Qué mide el error estándar de la media?
+  en: What does the standard error of the mean measure?
+opciones:
+- texto:
+    es: El fallo al medir cada dato de la muestra
+    en: The mistake when measuring each piece of data
+  porque:
+    es: No tiene que ver con los aparatos.
+    en: It has nothing to do with the instruments.
+- texto:
+    es: Cuánto cambian los datos de la población
+    en: How much the data of the population vary
+  porque:
+    es: Eso es $\sigma$.
+    en: That is $\sigma$.
+- texto:
+    es: La diferencia entre $\bar{x}$ y $\mu$ en la muestra
+    en: The difference between $\bar{x}$ and $\mu$ in the sample
+  porque:
+    es: Eso es el error de una muestra concreta, que no se conoce.
+    en: That is the error of one given sample, which is unknown.
+- texto:
+    es: Cuánto cambia la media de una muestra a otra
+    en: How much the mean changes from one sample to another
+  correcta: true
+  porque:
+    es: Es la desviación típica de $\bar{X}$.
+    en: It is the standard deviation of $\bar{X}$.
+pistas:
+- es: Es una desviación típica. ¿De qué?
+  en: It is a standard deviation. Of what?
+explicacion:
+  es: $\dfrac{\sigma}{\sqrt{n}}$ ([[error-estandar|error estándar]]).
+  en: $\dfrac{\sigma}{\sqrt{n}}$ ([[error-estandar|standard error]]).

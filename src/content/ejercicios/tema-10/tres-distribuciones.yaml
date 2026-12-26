@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- distribucion-muestral
+enunciado:
+  es: En una muestra de 1000 viajes, el histograma de los **datos** sale muy asimétrico. ¿Qué se puede
+    decir?
+  en: In a sample of 1000 trips, the histogram of the **data** is very skewed. What can we say?
+opciones:
+- texto:
+    es: No se puede usar la normal para la media
+    en: The normal cannot be used for the mean
+  porque:
+    es: Con 1000 datos se puede perfectamente.
+    en: With 1000 data it can perfectly be used.
+- texto:
+    es: Hay un error, porque con 1000 datos sale una campana
+    en: There is a mistake, because with 1000 data we get a bell
+  porque:
+    es: Lo que tiende a una campana es la media.
+    en: What tends to a bell is the mean.
+- texto:
+    es: La población también lo es, y la media sigue siendo casi normal
+    en: The population is skewed too, and the mean is still almost normal
+  correcta: true
+  porque:
+    es: Los datos imitan a la población; el teorema habla de la media.
+    en: Data imitate the population; the theorem is about the mean.
+- texto:
+    es: La muestra es mala y hay que repetirla
+    en: The sample is bad and must be repeated
+  porque:
+    es: Una muestra buena se parece a la población.
+    en: A good sample is similar to the population.
+pistas:
+- es: Separa los datos de la media.
+  en: Tell the data from the mean.
+explicacion:
+  es: Son dos distribuciones distintas ([[distribucion-muestral]]).
+  en: They are two different distributions ([[distribucion-muestral|sampling distribution]]).

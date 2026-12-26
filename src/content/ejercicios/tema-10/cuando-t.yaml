@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- distribucion-t-de-student
+enunciado:
+  es: ¿Cuándo se usa la t de Student en lugar de la normal para la media?
+  en: When is Student's t used instead of the normal for the mean?
+opciones:
+- texto:
+    es: Cuando no se conoce $\sigma$ y se usa la $s$ de la muestra
+    en: When $\sigma$ is unknown and the $s$ of the sample is used
+  correcta: true
+  porque:
+    es: $s$ añade incertidumbre.
+    en: $s$ adds uncertainty.
+- texto:
+    es: Cuando se conoce la $\sigma$ de la población
+    en: When the $\sigma$ of the population is known
+  porque:
+    es: Entonces se usa la normal.
+    en: Then the normal is used.
+- texto:
+    es: Cuando se estudia una proporción
+    en: When a proportion is studied
+  porque:
+    es: Para las proporciones se usa la normal.
+    en: For proportions the normal is used.
+- texto:
+    es: Cuando la muestra tiene más de 30 datos
+    en: When the sample has more than 30 data
+  porque:
+    es: Con muchos datos las dos casi coinciden.
+    en: With many data both are almost the same.
+pistas:
+- es: ¿Qué se pone en el denominador?
+  en: What goes in the denominator?
+explicacion:
+  es: Se usa $\dfrac{s}{\sqrt{n}}$ ([[distribucion-t-de-student|t de Student]]).
+  en: $\dfrac{s}{\sqrt{n}}$ is used ([[distribucion-t-de-student|Student's t]]).

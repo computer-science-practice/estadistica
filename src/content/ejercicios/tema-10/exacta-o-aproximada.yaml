@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: ¿En qué caso la media de la muestra es normal de forma **exacta**?
+  en: In which case is the sample mean **exactly** normal?
+opciones:
+- texto:
+    es: Una muestra de 30 datos de cualquier población
+    en: A sample of 30 data from any population
+  porque:
+    es: 30 es solo una guía.
+    en: 30 is only a guide.
+- texto:
+    es: Una muestra de 4 datos de una población normal
+    en: A sample of 4 data from a normal population
+  correcta: true
+  porque:
+    es: La suma de normales es normal.
+    en: The sum of normals is normal.
+- texto:
+    es: Una muestra de 100 esperas exponenciales
+    en: A sample of 100 exponential waits
+  porque:
+    es: Es una aproximación muy buena.
+    en: It is a very good approximation.
+- texto:
+    es: Una muestra de 1000 lanzamientos de un dado
+    en: A sample of 1000 rolls of a die
+  porque:
+    es: 'También es aproximada: la media solo toma algunos valores.'
+    en: 'It is approximate too: the mean only takes some values.'
+pistas:
+- es: No importa tanto $n$ como la población.
+  en: What matters is not so much $n$ as the population.
+explicacion:
+  es: Con población normal vale para cualquier $n$ ([[teorema-del-limite-central|teorema del límite central]]).
+  en: With a normal population it works for any $n$ ([[teorema-del-limite-central|central limit theorem]]).

@@ -1,0 +1,32 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- error-estandar
+enunciado:
+  es: ¿Cuál es el error estándar **estimado** de la duración media en la muestra de 240 viajes?
+  en: What is the **estimated** standard error of the mean duration in the sample of 240 trips?
+figura:
+  codigo:
+    es: '> length(viajes$duracion)
+
+      > round(sd(viajes$duracion), 4)
+
+      [1] 240
+
+      [1] 7.2493'
+    en: '> length(trips$duration)
+
+      > round(sd(trips$duration), 4)
+
+      [1] 240
+
+      [1] 7.2493'
+respuesta:
+  valor: 0,467941
+decimales: 4
+pistas:
+- es: Divide entre $\sqrt{240}$.
+  en: Divide by $\sqrt{240}$.
+explicacion:
+  es: $\dfrac{7{,}2493}{\sqrt{240}} \approx 0{,}4679$ minutos ([[error-estandar|error estándar]]).
+  en: $\dfrac{7{,}2493}{\sqrt{240}} \approx 0{,}4679$ minutes ([[error-estandar|standard error]]).

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- distribucion-t-de-student
+enunciado:
+  es: Hay 6 datos de una población **muy asimétrica** y $\sigma$ no se conoce. ¿Qué distribución tiene
+    $\dfrac{\bar{X} - \mu}{s/\sqrt{6}}$?
+  en: There are 6 data from a **very skewed** population and $\sigma$ is unknown. What distribution does
+    $\dfrac{\bar{X} - \mu}{s/\sqrt{6}}$ have?
+opciones:
+- texto:
+    es: 'Ninguna de las conocidas: ni la normal ni la t valen'
+    en: 'None of the known ones: neither the normal nor the t works'
+  correcta: true
+  porque:
+    es: Pocos datos y población no normal.
+    en: Few data and a population that is not normal.
+- texto:
+    es: Una t de Student con 5 grados de libertad
+    en: A Student's t with 5 degrees of freedom
+  porque:
+    es: Pide una población normal si hay pocos datos.
+    en: It requires a normal population if there are few data.
+- texto:
+    es: Una normal estándar, por el teorema
+    en: A standard normal, by the theorem
+  porque:
+    es: 6 datos son muy pocos.
+    en: 6 data are very few.
+- texto:
+    es: Una t de Student con 6 grados de libertad
+    en: A Student's t with 6 degrees of freedom
+  porque:
+    es: Serían 5, y además la población no es normal.
+    en: It would be 5, and besides the population is not normal.
+pistas:
+- es: Repasa la condición de la t.
+  en: Go over the condition for the t.
+explicacion:
+  es: Habría que tomar más datos ([[distribucion-t-de-student|t de Student]]).
+  en: More data would be needed ([[distribucion-t-de-student|Student's t]]).

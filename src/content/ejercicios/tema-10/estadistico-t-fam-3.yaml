@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-t-de-student
+enunciado:
+  es: En $36$ datos se obtiene $\bar{x} = 103$ y $s = 7{,}5$. Si la media de la población fuera $100$,
+    ¿cuánto valdría el estadístico $t$?
+  en: In $36$ data we get $\bar{x} = 103$ and $s = 7{,}5$. If the population mean were $100$, what would
+    the statistic $t$ be?
+respuesta:
+  valor: 2,4
+etiqueta:
+  es: $t =$
+  en: $t =$
+decimales: 4
+pistas:
+- es: El error estándar estimado es $\dfrac{s}{\sqrt{n}}$.
+  en: The estimated standard error is $\dfrac{s}{\sqrt{n}}$.
+explicacion:
+  es: $t = \dfrac{103 - 100}{7{,}5/6} = \dfrac{3}{1{,}25} = 2{,}4$, con $35$ grados de libertad ([[distribucion-t-de-student|t
+    de Student]]).
+  en: $t = \dfrac{103 - 100}{7{,}5/6} = \dfrac{3}{1{,}25} = 2{,}4$, with $35$ degrees of freedom ([[distribucion-t-de-student|Student's
+    t]]).

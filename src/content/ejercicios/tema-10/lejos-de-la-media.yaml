@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: $\mu = 40$, $\sigma = 10$ y $n = 25$. ¿Cuál es la probabilidad de que la media de la muestra esté
+    **a más de 3** de 40, por arriba o por abajo? (Población normal).
+  en: $\mu = 40$, $\sigma = 10$ and $n = 25$. What is the probability that the sample mean is **more than
+    3** away from 40, above or below? (Normal population).
+respuesta:
+  valor: 0,1336
+decimales: 4
+pistas:
+- es: Son dos colas iguales.
+  en: They are two equal tails.
+explicacion:
+  es: $z = \dfrac{3}{2} = 1{,}5$ y $2 \cdot 0{,}0668 = 0{,}1336$ ([[teorema-del-limite-central|distribución
+    de la media]]).
+  en: $z = \dfrac{3}{2} = 1{,}5$ and $2 \cdot 0{,}0668 = 0{,}1336$ ([[teorema-del-limite-central|distribution
+    of the mean]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- error-estandar
+enunciado:
+  es: Una población tiene media $20$ y desviación típica $5$. La media de una muestra de $100$ es $19{,}2$.
+    ¿Qué $z$ le corresponde?
+  en: A population has mean $20$ and standard deviation $5$. The mean of a sample of $100$ is $19{,}2$.
+    Which $z$ corresponds to it?
+respuesta:
+  valor: -1,6
+etiqueta:
+  es: $z =$
+  en: $z =$
+pistas:
+- es: Divide entre el error estándar, no entre $\sigma$.
+  en: Divide by the standard error, not by $\sigma$.
+explicacion:
+  es: $z = \dfrac{19{,}2 - 20}{5/10} = \dfrac{-0{,}8}{0{,}5} = -1{,}6$ ([[error-estandar|error estándar]]).
+  en: $z = \dfrac{19{,}2 - 20}{5/10} = \dfrac{-0{,}8}{0{,}5} = -1{,}6$ ([[error-estandar|standard error]]).

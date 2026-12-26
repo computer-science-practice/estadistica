@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: Se simulan 10 000 medias. Según el teorema del límite central, ¿qué parte de ellas **pasará de 32**?
+  en: 10 000 means are simulated. According to the central limit theorem, what part of them will be **over
+    32**?
+figura:
+  codigo:
+    es: '> medias <- replicate(10000, mean(rexp(36, rate = 1/30)))'
+    en: '> means <- replicate(10000, mean(rexp(36, rate = 1/30)))'
+respuesta:
+  valor: 0,3446
+decimales: 3
+pistas:
+- es: La población es exponencial de media 30.
+  en: The population is exponential with mean 30.
+explicacion:
+  es: $\sigma = 30$, el error estándar es $\dfrac{30}{6} = 5$ y $P(Z > 0{,}4) = 0{,}3446$ ([[teorema-del-limite-central|teorema
+    del límite central]]).
+  en: $\sigma = 30$, the standard error is $\dfrac{30}{6} = 5$ and $P(Z > 0{,}4) = 0{,}3446$ ([[teorema-del-limite-central|central
+    limit theorem]]).

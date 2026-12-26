@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- proporcion-muestral
+enunciado:
+  es: El 40 % de los usuarios usa la app. En muestras de 500 usuarios, ¿cuál es la media de la proporción
+    muestral $\hat{p}$?
+  en: 40 % of the users use the app. In samples of 500 users, what is the mean of the sample proportion
+    $\hat{p}$?
+respuesta:
+  valor: 0,4
+etiqueta:
+  es: $E(\hat{p}) =$
+  en: $E(\hat{p}) =$
+pistas:
+- es: Unas muestras dan más y otras menos.
+  en: Some samples give more and others less.
+explicacion:
+  es: $E(\hat{p}) = p$ ([[proporcion-muestral|proporción muestral]]).
+  en: $E(\hat{p}) = p$ ([[proporcion-muestral|sample proportion]]).

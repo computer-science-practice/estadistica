@@ -1,0 +1,47 @@
+tipo: test
+dificultad: media
+conceptos:
+- error-estandar
+enunciado:
+  es: ¿A qué valor se parecerá el resultado?
+  en: What value will the result be close to?
+figura:
+  codigo:
+    es: '> medias <- replicate(10000, mean(rnorm(25, mean = 80, sd = 10)))
+
+      > sd(medias)'
+    en: '> means <- replicate(10000, mean(rnorm(25, mean = 80, sd = 10)))
+
+      > sd(means)'
+opciones:
+- texto:
+    es: A 80, que es la $\mu$
+    en: To 80, which is $\mu$
+  porque:
+    es: A eso se parece `mean(medias)`.
+    en: That is what `mean(means)` is close to.
+- texto:
+    es: A 0,1, que es $\dfrac{10}{\sqrt{10\,000}}$
+    en: To 0,1, which is $\dfrac{10}{\sqrt{10\,000}}$
+  porque:
+    es: 10 000 es el número de muestras, no su tamaño.
+    en: 10 000 is the number of samples, not their size.
+- texto:
+    es: A 10, que es la $\sigma$
+    en: To 10, which is $\sigma$
+  porque:
+    es: Eso es la dispersión de los datos, no de las medias.
+    en: That is the spread of the data, not of the means.
+- texto:
+    es: A 2, que es $\dfrac{10}{\sqrt{25}}$
+    en: To 2, which is $\dfrac{10}{\sqrt{25}}$
+  correcta: true
+  porque:
+    es: Es el error estándar.
+    en: It is the standard error.
+pistas:
+- es: Es la desviación típica de 10 000 medias.
+  en: It is the standard deviation of 10 000 means.
+explicacion:
+  es: Cada media es de 25 datos ([[error-estandar|error estándar]]).
+  en: Each mean is of 25 data ([[error-estandar|standard error]]).

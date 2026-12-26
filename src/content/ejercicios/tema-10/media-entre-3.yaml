@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: Una población tiene $\mu = 12$ y $\sigma = 6$. ¿Cuál es la probabilidad de que la media de una muestra
+    de $144$ esté **entre** $11$ y $13$?
+  en: A population has $\mu = 12$ and $\sigma = 6$. What is the probability that the mean of a sample
+    of $144$ is **between** $11$ and $13$?
+respuesta:
+  valor: 0,9545
+decimales: 3
+pistas:
+- es: Tipifica los dos extremos.
+  en: Standardise both ends.
+explicacion:
+  es: 'Error estándar: $\dfrac{6}{12} = 0{,}5$. Los extremos dan $z_1 = -2$ y $z_2 = 2$: $0{,}9772 - 0{,}0228
+    = 0{,}9544$ ([[teorema-del-limite-central|teorema del límite central]]).'
+  en: 'Standard error: $\dfrac{6}{12} = 0{,}5$. The ends give $z_1 = -2$ and $z_2 = 2$: $0{,}9772 - 0{,}0228
+    = 0{,}9544$ ([[teorema-del-limite-central|central limit theorem]]).'

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- proporcion-muestral
+enunciado:
+  es: El $10$ % de una población usa casco. ¿Cuál es el error estándar de la proporción en una muestra
+    de $90$?
+  en: $10$ % of a population wears a helmet. What is the standard error of the proportion in a sample
+    of $90$?
+respuesta:
+  valor: 0,031623
+decimales: 4
+pistas:
+- es: $\sqrt{\dfrac{p(1 - p)}{n}}$.
+  en: $\sqrt{\dfrac{p(1 - p)}{n}}$.
+explicacion:
+  es: $\sqrt{\dfrac{0{,}1 \cdot 0{,}9}{90}} \approx 0{,}0316$ ([[proporcion-muestral|proporción muestral]]).
+  en: $\sqrt{\dfrac{0{,}1 \cdot 0{,}9}{90}} \approx 0{,}0316$ ([[proporcion-muestral|sample proportion]]).

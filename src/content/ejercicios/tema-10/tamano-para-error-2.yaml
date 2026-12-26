@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- error-estandar
+enunciado:
+  es: La desviación típica de la población es $20$. ¿Qué tamaño de muestra hace falta para un error estándar
+    de $0{,}5$?
+  en: The standard deviation of the population is $20$. What sample size is needed for a standard error
+    of $0{,}5$?
+respuesta:
+  valor: '1600'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: Despeja $n$ de $\dfrac{\sigma}{\sqrt{n}}$.
+  en: Solve $\dfrac{\sigma}{\sqrt{n}}$ for $n$.
+explicacion:
+  es: $\sqrt{n} = \dfrac{20}{0{,}5} = 40$, así que $n = 1600$ ([[error-estandar|error estándar]]).
+  en: $\sqrt{n} = \dfrac{20}{0{,}5} = 40$, so $n = 1600$ ([[error-estandar|standard error]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: Una población tiene $\mu = 200$ y $\sigma = 24$. ¿Cuál es la probabilidad de que la media de una
+    muestra de $36$ esté **entre** $192$ y $206$?
+  en: A population has $\mu = 200$ and $\sigma = 24$. What is the probability that the mean of a sample
+    of $36$ is **between** $192$ and $206$?
+respuesta:
+  valor: 0,910443
+decimales: 3
+pistas:
+- es: Tipifica los dos extremos.
+  en: Standardise both ends.
+explicacion:
+  es: 'Error estándar: $\dfrac{24}{6} = 4$. Los extremos dan $z_1 = -2$ y $z_2 = 1{,}5$: $0{,}9332 - 0{,}0228
+    = 0{,}9104$ ([[teorema-del-limite-central|teorema del límite central]]).'
+  en: 'Standard error: $\dfrac{24}{6} = 4$. The ends give $z_1 = -2$ and $z_2 = 1{,}5$: $0{,}9332 - 0{,}0228
+    = 0{,}9104$ ([[teorema-del-limite-central|central limit theorem]]).'

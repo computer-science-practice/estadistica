@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- proporcion-muestral
+enunciado:
+  es: ¿En qué muestra **no** se debe tratar $\hat{p}$ como una normal?
+  en: In which sample should $\hat{p}$ **not** be treated as a normal?
+opciones:
+- texto:
+    es: La de $n = 300$ y $p = 0{,}04$
+    en: The one with $n = 300$ and $p = 0{,}04$
+  porque:
+    es: Se esperan 12 y 288.
+    en: 12 and 288 are expected.
+- texto:
+    es: La de $n = 50$ y $p = 0{,}4$
+    en: The one with $n = 50$ and $p = 0{,}4$
+  porque:
+    es: Se esperan 20 y 30.
+    en: 20 and 30 are expected.
+- texto:
+    es: La de $n = 20$ y $p = 0{,}5$
+    en: The one with $n = 20$ and $p = 0{,}5$
+  porque:
+    es: Se esperan 10 y 10.
+    en: 10 and 10 are expected.
+- texto:
+    es: La de $n = 50$ y $p = 0{,}04$
+    en: The one with $n = 50$ and $p = 0{,}04$
+  correcta: true
+  porque:
+    es: Se esperan solo 2 éxitos.
+    en: Only 2 successes are expected.
+pistas:
+- es: $np \ge 5$ y $n(1 - p) \ge 5$.
+  en: $np \ge 5$ and $n(1 - p) \ge 5$.
+explicacion:
+  es: $np = 50 \cdot 0{,}04 = 2$ ([[proporcion-muestral|proporción muestral]]).
+  en: $np = 50 \cdot 0{,}04 = 2$ ([[proporcion-muestral|sample proportion]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- distribucion-t-de-student
+enunciado:
+  es: Comparada con la normal estándar, la t de Student con pocos grados de libertad…
+  en: Compared with the standard normal, Student's t with few degrees of freedom…
+opciones:
+- texto:
+    es: tiene las colas más finas
+    en: has thinner tails
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: no es simétrica
+    en: is not symmetric
+  porque:
+    es: También es simétrica.
+    en: It is symmetric too.
+- texto:
+    es: está centrada en otro valor
+    en: is centred at another value
+  porque:
+    es: Las dos están centradas en 0.
+    en: Both are centred at 0.
+- texto:
+    es: tiene las colas más gruesas
+    en: has thicker tails
+  correcta: true
+  porque:
+    es: Los valores alejados son más probables.
+    en: Far values are more likely.
+pistas:
+- es: Usar $s$ añade incertidumbre.
+  en: Using $s$ adds uncertainty.
+explicacion:
+  es: Por eso hay que ir más lejos para dejar la misma cola ([[distribucion-t-de-student|t de Student]]).
+  en: That is why we must go further to leave the same tail ([[distribucion-t-de-student|Student's t]]).

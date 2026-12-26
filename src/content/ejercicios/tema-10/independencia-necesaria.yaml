@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- error-estandar
+enunciado:
+  es: Se quiere la duración media de los viajes de la ciudad y se miden 200, **todos de la misma persona**.
+    ¿Vale $\dfrac{s}{\sqrt{200}}$ como error estándar?
+  en: We want the mean duration of the trips in the city and measure 200, **all by the same person**.
+    Is $\dfrac{s}{\sqrt{200}}$ valid as the standard error?
+opciones:
+- texto:
+    es: 'No: no son 200 valores independientes de la población'
+    en: 'No: they are not 200 independent values of the population'
+  correcta: true
+  porque:
+    es: Dicen mucho de una persona y casi nada de la ciudad.
+    en: They say a lot about one person and almost nothing about the city.
+- texto:
+    es: Sí, si los tiempos siguen una normal
+    en: Yes, if the times follow a normal
+  porque:
+    es: La forma no arregla una mala selección.
+    en: The shape does not fix a bad selection.
+- texto:
+    es: 'No: con 200 datos hay que dividir entre 200'
+    en: 'No: with 200 data we must divide by 200'
+  porque:
+    es: Se divide entre la raíz.
+    en: We divide by the root.
+- texto:
+    es: 'Sí: 200 datos son de sobra para el teorema'
+    en: 'Yes: 200 data are more than enough for the theorem'
+  porque:
+    es: El teorema pide una muestra aleatoria.
+    en: The theorem requires a random sample.
+pistas:
+- es: ¿De dónde sale $\sqrt{n}$?
+  en: Where does $\sqrt{n}$ come from?
+explicacion:
+  es: Sale de sumar varianzas de valores **independientes** elegidos al azar ([[error-estandar|error estándar]]).
+  en: It comes from adding variances of **independent** values chosen at random ([[error-estandar|standard
+    error]]).

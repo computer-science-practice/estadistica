@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- proporcion-muestral
+enunciado:
+  es: El $36$ % de los usuarios tiene abono anual. ¿Cuál es la probabilidad de que en una muestra de $144$
+    la proporción sea **mayor que** $0{,}4$? (Sin corrección por continuidad).
+  en: $36$ % of the users have an annual pass. What is the probability that in a sample of $144$ the proportion
+    is **greater than** $0{,}4$? (Without continuity correction).
+respuesta:
+  valor: 0,1587
+decimales: 4
+pistas:
+- es: 'Error estándar: $\sqrt{\dfrac{p(1 - p)}{n}}$.'
+  en: 'Standard error: $\sqrt{\dfrac{p(1 - p)}{n}}$.'
+explicacion:
+  es: 'El error estándar es $0{,}04$ y $z = \dfrac{0{,}4 - 0{,}36}{0{,}04} = 1$: $P(Z > 1) = 0{,}1587$
+    ([[proporcion-muestral|proporción muestral]]).'
+  en: 'The standard error is $0{,}04$ and $z = \dfrac{0{,}4 - 0{,}36}{0{,}04} = 1$: $P(Z > 1) = 0{,}1587$
+    ([[proporcion-muestral|sample proportion]]).'

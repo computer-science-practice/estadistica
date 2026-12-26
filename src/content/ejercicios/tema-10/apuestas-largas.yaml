@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: En un juego se gana 1 € con probabilidad 0,48 y se pierde 1 € con probabilidad 0,52. ¿Cuál es la
+    probabilidad de **ir ganando** tras 624 partidas, según el teorema y sin corrección?
+  en: In a game you win 1 € with probability 0,48 and lose 1 € with probability 0,52. What is the probability
+    of **being ahead** after 624 games, according to the theorem and without correction?
+respuesta:
+  valor: 0,1587
+decimales: 3
+pistas:
+- es: Se va ganando si se gana más de la mitad de las partidas.
+  en: You are ahead if you win more than half of the games.
+explicacion:
+  es: $\hat{p} \approx N(0{,}48;\ 0{,}02)$ y $P(\hat{p} > 0{,}5) = P(Z > 1) = 0{,}1587$. Cuanto más se
+    juega, peor ([[proporcion-muestral|proporción muestral]]).
+  en: $\hat{p} \approx N(0{,}48;\ 0{,}02)$ and $P(\hat{p} > 0{,}5) = P(Z > 1) = 0{,}1587$. The more you
+    play, the worse ([[proporcion-muestral|sample proportion]]).

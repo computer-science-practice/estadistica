@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ley-de-los-grandes-numeros
+enunciado:
+  es: En dos estaciones, la mitad de los viajes acaba en el centro. En una hay 15 viajes al día y en la
+    otra, 150. ¿En cuál hay más días con **más del 60 %** de viajes al centro?
+  en: At two stations, half of the trips end in the centre. One has 15 trips per day and the other, 150.
+    Which one has more days with **over 60 %** of trips to the centre?
+opciones:
+- texto:
+    es: En la de 15 viajes
+    en: In the one with 15 trips
+  correcta: true
+  porque:
+    es: Su proporción cambia más de un día a otro.
+    en: Its proportion changes more from day to day.
+- texto:
+    es: En la de 150 viajes
+    en: In the one with 150 trips
+  porque:
+    es: Con más viajes, la proporción se queda cerca de la mitad.
+    en: With more trips, the proportion stays close to a half.
+- texto:
+    es: No se sabe sin los datos de cada día
+    en: We cannot know without the data of each day
+  porque:
+    es: Basta con comparar los errores estándar.
+    en: It is enough to compare the standard errors.
+- texto:
+    es: En las dos por igual
+    en: In both equally
+  porque:
+    es: Solo sería así si tuvieran los mismos viajes.
+    en: That would only be so if they had the same trips.
+pistas:
+- es: Compara $\sqrt{\dfrac{0{,}25}{15}}$ con $\sqrt{\dfrac{0{,}25}{150}}$.
+  en: Compare $\sqrt{\dfrac{0{,}25}{15}}$ with $\sqrt{\dfrac{0{,}25}{150}}$.
+explicacion:
+  es: Los errores estándar son $0{,}129$ y $0{,}041$ ([[ley-de-los-grandes-numeros|grandes números]]).
+  en: The standard errors are $0{,}129$ and $0{,}041$ ([[ley-de-los-grandes-numeros|large numbers]]).

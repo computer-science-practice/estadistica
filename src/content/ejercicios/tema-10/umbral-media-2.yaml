@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: Una población tiene $\mu = 500$ y $\sigma = 40$. ¿Qué valor supera la media de una muestra de $64$
+    solo con probabilidad $0{,}01$? Usa que `qnorm(0.99)` da $2{,}3263$.
+  en: A population has $\mu = 500$ and $\sigma = 40$. Which value does the mean of a sample of $64$ exceed
+    only with probability $0{,}01$? Use that `qnorm(0.99)` gives $2{,}3263$.
+respuesta:
+  valor: 511,6317
+decimales: 2
+pistas:
+- es: Deshaz la tipificación con el error estándar.
+  en: Undo the standardisation with the standard error.
+explicacion:
+  es: $500 + 2{,}3263 \cdot \dfrac{40}{8} \approx 511{,}63$ ([[teorema-del-limite-central|distribución
+    de la media]]).
+  en: $500 + 2{,}3263 \cdot \dfrac{40}{8} \approx 511{,}63$ ([[teorema-del-limite-central|distribution
+    of the mean]]).

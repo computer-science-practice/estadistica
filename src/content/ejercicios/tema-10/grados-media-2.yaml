@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- grados-de-libertad
+enunciado:
+  es: Se calcula la desviación típica $s$ de $50$ datos y se usa la t de Student para la media. ¿Cuántos
+    grados de libertad tiene?
+  en: The standard deviation $s$ of $50$ data is computed and Student's t is used for the mean. How many
+    degrees of freedom does it have?
+respuesta:
+  valor: '49'
+pistas:
+- es: Las desviaciones a la media suman 0.
+  en: The deviations from the mean add up to 0.
+explicacion:
+  es: $n - 1 = 49$ ([[grados-de-libertad|grados de libertad]]).
+  en: $n - 1 = 49$ ([[grados-de-libertad|degrees of freedom]]).

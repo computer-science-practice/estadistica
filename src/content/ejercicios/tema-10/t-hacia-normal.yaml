@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- distribucion-t-de-student
+enunciado:
+  es: Con 200 grados de libertad, `qt(0.975, 200)` da 1,9719. ¿Por qué se parece tanto a 1,96?
+  en: With 200 degrees of freedom, `qt(0.975, 200)` gives 1,9719. Why is it so close to 1,96?
+opciones:
+- texto:
+    es: Porque los datos de la muestra se han hecho normales
+    en: Because the data of the sample have become normal
+  porque:
+    es: Los datos no cambian de forma.
+    en: The data do not change shape.
+- texto:
+    es: Porque con más de 30 datos ya no hay error estándar
+    en: Because with more than 30 data there is no standard error
+  porque:
+    es: Es menor, pero no es 0.
+    en: It is smaller, but not 0.
+- texto:
+    es: Con muchos datos $s$ casi no se equivoca y la t es casi normal
+    en: With many data $s$ is almost right and the t is almost normal
+  correcta: true
+  porque:
+    es: La incertidumbre de $s$ desaparece.
+    en: The uncertainty of $s$ disappears.
+- texto:
+    es: Es una casualidad de ese percentil
+    en: It is a coincidence of that percentile
+  porque:
+    es: Ocurre en todos.
+    en: It happens in all of them.
+pistas:
+- es: ¿Qué le pasa a $s$ cuando $n$ crece?
+  en: What happens to $s$ when $n$ grows?
+explicacion:
+  es: La t tiende a la normal estándar ([[distribucion-t-de-student|t de Student]]).
+  en: The t tends to the standard normal ([[distribucion-t-de-student|Student's t]]).

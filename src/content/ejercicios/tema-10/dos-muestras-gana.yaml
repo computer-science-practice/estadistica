@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: Las esperas en A tienen media 10 y $\sigma = 9$; en B, media 12 y $\sigma = 12$. Se miden 36 en
+    A y 64 en B, por separado. ¿Cuál es la probabilidad de que la media de A salga **mayor** que la de
+    B?
+  en: Waits at A have mean 10 and $\sigma = 9$; at B, mean 12 and $\sigma = 12$. 36 are measured at A
+    and 64 at B, separately. What is the probability that the mean of A comes out **larger** than that
+    of B?
+respuesta:
+  valor: 0,1729
+decimales: 3
+pistas:
+- es: Trabaja con $\bar{X}_A - \bar{X}_B$.
+  en: Work with $\bar{X}_A - \bar{X}_B$.
+explicacion:
+  es: $\bar{X}_A - \bar{X}_B \approx N(-2,\ \sqrt{2{,}25 + 2{,}25})$, con desviación $2{,}1213$; $z =
+    \dfrac{2}{2{,}1213} \approx 0{,}94$ y $1 - 0{,}8264 \approx 0{,}173$ ([[teorema-del-limite-central|teorema
+    del límite central]]).
+  en: $\bar{X}_A - \bar{X}_B \approx N(-2,\ \sqrt{2{,}25 + 2{,}25})$, with deviation $2{,}1213$; $z =
+    \dfrac{2}{2{,}1213} \approx 0{,}94$ and $1 - 0{,}8264 \approx 0{,}173$ ([[teorema-del-limite-central|central
+    limit theorem]]).

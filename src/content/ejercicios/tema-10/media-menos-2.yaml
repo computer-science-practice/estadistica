@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: Una población normal tiene media $60$ y desviación típica $15$. ¿Cuál es la probabilidad de que
+    la media de $25$ datos sea **menor que** $56{,}4$?
+  en: A normal population has mean $60$ and standard deviation $15$. What is the probability that the
+    mean of $25$ data is **less than** $56{,}4$?
+respuesta:
+  valor: 0,1151
+decimales: 4
+pistas:
+- es: Tipifica con el error estándar.
+  en: Standardise with the standard error.
+explicacion:
+  es: $z = \dfrac{56{,}4 - 60}{3} = -1{,}2$ y $P(Z < -1{,}2) = 0{,}1151$ ([[teorema-del-limite-central|distribución
+    de la media]]).
+  en: $z = \dfrac{56{,}4 - 60}{3} = -1{,}2$ and $P(Z < -1{,}2) = 0{,}1151$ ([[teorema-del-limite-central|distribution
+    of the mean]]).

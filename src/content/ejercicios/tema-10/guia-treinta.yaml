@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- teorema-del-limite-central
+enunciado:
+  es: La población es muy asimétrica. ¿Con qué muestra es más de fiar tratar la media como una normal?
+  en: The population is very skewed. With which sample is it most reliable to treat the mean as a normal?
+opciones:
+- texto:
+    es: Con ninguna de ellas
+    en: With none of them
+  porque:
+    es: El teorema no pide una población normal.
+    en: The theorem does not ask for a normal population.
+- texto:
+    es: Con la de 200 datos
+    en: With the one of 200 data
+  correcta: true
+  porque:
+    es: Cuantos más datos, mejor.
+    en: The more data, the better.
+- texto:
+    es: Con la de 5 datos
+    en: With the one of 5 data
+  porque:
+    es: La media aún conserva la asimetría.
+    en: The mean still keeps the skewness.
+- texto:
+    es: Con la de 15 datos
+    en: With the one of 15 data
+  porque:
+    es: No llega a la guía de 30.
+    en: It does not reach the guide of 30.
+pistas:
+- es: La guía es $n \ge 30$.
+  en: The guide is $n \ge 30$.
+explicacion:
+  es: Cuanto más rara la población, más datos hacen falta ([[teorema-del-limite-central|teorema del límite
+    central]]).
+  en: The odder the population, the more data are needed ([[teorema-del-limite-central|central limit theorem]]).
