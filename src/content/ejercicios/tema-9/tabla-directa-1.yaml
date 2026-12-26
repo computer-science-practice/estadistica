@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- normal-estandar
+enunciado:
+  es: 'Usa la tabla de la normal: ¿cuánto vale $P(Z \le 1{,}36)$?'
+  en: 'Use the normal table: what is $P(Z \le 1{,}36)$?'
+respuesta:
+  valor: 0,9131
+decimales: 4
+pistas:
+- es: La fila es el primer decimal y la columna, el segundo.
+  en: The row is the first decimal and the column, the second.
+explicacion:
+  es: 'Fila $1{,}3$ y columna $0{,}06$: $0{,}9131$ ([[normal-estandar|normal estándar]]).'
+  en: 'Row $1{,}3$ and column $0{,}06$: $0{,}9131$ ([[normal-estandar|standard normal]]).'

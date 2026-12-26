@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- normal-estandar
+enunciado:
+  es: $X \sim N(100, 20)$. ¿Cuánto vale $P(85 \le X \le 130)$?
+  en: $X \sim N(100, 20)$. What is $P(85 \le X \le 130)$?
+respuesta:
+  valor: 0,706565
+decimales: 3
+pistas:
+- es: Tipifica los dos extremos y resta.
+  en: Standardise both ends and subtract.
+explicacion:
+  es: 'Los extremos son $z_1 = -0{,}75$ y $z_2 = 1{,}5$: $0{,}9332 - 0{,}2266 = 0{,}7066$ ([[normal-estandar|tipificar]]).'
+  en: 'The ends are $z_1 = -0{,}75$ and $z_2 = 1{,}5$: $0{,}9332 - 0{,}2266 = 0{,}7066$ ([[normal-estandar|standardising]]).'

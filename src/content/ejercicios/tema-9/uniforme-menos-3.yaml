@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-uniforme
+enunciado:
+  es: $X \sim U(0, 30)$. ¿Cuánto vale $P(X \le 24)$?
+  en: $X \sim U(0, 30)$. What is $P(X \le 24)$?
+respuesta:
+  valor: 0,8
+pistas:
+- es: Lo que mide el trozo entre lo que mide todo.
+  en: The length of the piece over the length of the whole.
+explicacion:
+  es: $\dfrac{24 - 0}{30 - 0} = 0{,}8$ ([[distribucion-uniforme|uniforme]]).
+  en: $\dfrac{24 - 0}{30 - 0} = 0{,}8$ ([[distribucion-uniforme|uniform]]).

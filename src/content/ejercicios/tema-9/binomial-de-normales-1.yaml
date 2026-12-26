@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- normal-estandar
+- distribucion-binomial
+enunciado:
+  es: Un trayecto dura $N(18, 4)$ minutos, independiente cada día. ¿Cuál es la probabilidad de pasar de
+    $24$ minutos **al menos un día** de $5$?
+  en: A journey lasts $N(18, 4)$ minutes, independently each day. What is the probability of going over
+    $24$ minutes **on at least one day** out of $5$?
+respuesta:
+  valor: 0,292287
+decimales: 3
+pistas:
+- es: Primero, la probabilidad de no pasar un día; después, la de no pasar ninguno.
+  en: First, the probability of not going over one day; then, of not going over any day.
+explicacion:
+  es: $P(X \le 24) \approx 0{,}9332$ y $1 - 0{,}9332^{5} \approx 0{,}292$ ([[normal-estandar|normal]]).
+  en: $P(X \le 24) \approx 0{,}9332$ and $1 - 0{,}9332^{5} \approx 0{,}292$ ([[normal-estandar|normal]]).

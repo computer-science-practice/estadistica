@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- distribucion-exponencial
+enunciado:
+  es: Una bici tiene dos luces, y cada una dura un tiempo exponencial de media 4 años, independientes.
+    ¿Cuál es la probabilidad de que las **dos** sigan funcionando a los 2 años?
+  en: A bike has two lights, and each lasts an exponential time with mean 4 years, independent. What is
+    the probability that **both** still work after 2 years?
+respuesta:
+  valor: 0,3679
+decimales: 4
+pistas:
+- es: Calcula la de una y usa la independencia.
+  en: Compute that of one and use independence.
+explicacion:
+  es: 'Una: $e^{-\frac{2}{4}} \approx 0{,}6065$. Las dos: $\left(e^{-0{,}5}\right)^2 = e^{-1} \approx
+    0{,}3679$ ([[distribucion-exponencial|exponencial]]).'
+  en: 'One: $e^{-\frac{2}{4}} \approx 0{,}6065$. Both: $\left(e^{-0{,}5}\right)^2 = e^{-1} \approx 0{,}3679$
+    ([[distribucion-exponencial|exponential]]).'

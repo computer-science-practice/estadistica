@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- normal-estandar
+enunciado:
+  es: $X \sim N(250, 20)$. ¿Qué valor deja **por debajo** el $99$ % de la probabilidad? Usa `qnorm(0.99)`,
+    que da $2{,}3263$.
+  en: $X \sim N(250, 20)$. Which value leaves $99$ % of the probability **below** it? Use `qnorm(0.99)`,
+    which gives $2{,}3263$.
+respuesta:
+  valor: 296,527
+decimales: 2
+pistas:
+- es: Deshaz la tipificación.
+  en: Undo the standardisation.
+explicacion:
+  es: $x = \mu + z\sigma = 250 + 2{,}3263 \cdot 20 \approx 296{,}53$ ([[normal-estandar|tipificar]]).
+  en: $x = \mu + z\sigma = 250 + 2{,}3263 \cdot 20 \approx 296{,}53$ ([[normal-estandar|standardising]]).

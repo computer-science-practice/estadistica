@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- normal-estandar
+enunciado:
+  es: Las notas de un examen son $N(6, 1{,}5)$. ¿En qué percentil está un 7,5?
+  en: The marks of an exam are $N(6, 1{,}5)$. At which percentile is a 7,5?
+opciones:
+- texto:
+    es: En el 75
+    en: At the 75th
+  porque:
+    es: No es la nota pasada a porcentaje.
+    en: It is not the mark as a percentage.
+- texto:
+    es: En el 95
+    en: At the 95th
+  porque:
+    es: Haría falta $z = 1{,}645$.
+    en: It would need $z = 1{,}645$.
+- texto:
+    es: En el 84
+    en: At the 84th
+  correcta: true
+  porque:
+    es: $z = 1$ y $P(Z \le 1) = 0{,}8413$.
+    en: $z = 1$ and $P(Z \le 1) = 0{,}8413$.
+- texto:
+    es: En el 68
+    en: At the 68th
+  porque:
+    es: Eso es lo que hay entre 4,5 y 7,5.
+    en: That is what is between 4,5 and 7,5.
+pistas:
+- es: Calcula la probabilidad de sacar menos.
+  en: Compute the probability of getting less.
+explicacion:
+  es: El 84 % saca menos de 7,5 ([[normal-estandar|tipificar]]).
+  en: 84 % get less than 7,5 ([[normal-estandar|standardising]]).

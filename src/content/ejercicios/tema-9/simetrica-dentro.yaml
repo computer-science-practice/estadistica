@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- normal-estandar
+enunciado:
+  es: ¿Cuánto vale $P(-1{,}5 \le Z \le 1{,}5)$?
+  en: What is $P(-1{,}5 \le Z \le 1{,}5)$?
+respuesta:
+  valor: 0,8664
+decimales: 4
+pistas:
+- es: Las dos colas son iguales.
+  en: The two tails are equal.
+explicacion:
+  es: $2 \cdot 0{,}9332 - 1 = 0{,}8664$ ([[normal-estandar|normal estándar]]).
+  en: $2 \cdot 0{,}9332 - 1 = 0{,}8664$ ([[normal-estandar|standard normal]]).

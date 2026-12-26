@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- normal-estandar
+enunciado:
+  es: $X \sim N(30, \sigma)$ y $P(X \le 40) = 0{,}8944$. ¿Cuánto vale $\sigma$? Usa la tabla.
+  en: $X \sim N(30, \sigma)$ and $P(X \le 40) = 0{,}8944$. What is $\sigma$? Use the table.
+respuesta:
+  valor: '8'
+etiqueta:
+  es: $\sigma =$
+  en: $\sigma =$
+decimales: 1
+pistas:
+- es: Busca el $z$ de esa probabilidad.
+  en: Look for the $z$ of that probability.
+explicacion:
+  es: En la tabla, $z = 1{,}25$, así que $\sigma = \dfrac{40 - 30}{1{,}25} = 8$ ([[normal-estandar|tipificar]]).
+  en: In the table, $z = 1{,}25$, so $\sigma = \dfrac{40 - 30}{1{,}25} = 8$ ([[normal-estandar|standardising]]).

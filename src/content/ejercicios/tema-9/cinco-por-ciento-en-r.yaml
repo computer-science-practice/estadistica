@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- normal-estandar
+enunciado:
+  es: Los trayectos son $N(18, 4)$. ¿Qué instrucción da el tiempo que **se supera** el 10 % de los días?
+  en: Journeys are $N(18, 4)$. Which instruction gives the time that is **exceeded** on 10 % of the days?
+opciones:
+- texto:
+    es: '`1 - pnorm(10, 18, 4)`'
+    en: '`1 - pnorm(10, 18, 4)`'
+  porque:
+    es: Es la probabilidad de pasar de 10 minutos.
+    en: It is the probability of going over 10 minutes.
+- texto:
+    es: '`pnorm(0.90, 18, 4)`'
+    en: '`pnorm(0.90, 18, 4)`'
+  porque:
+    es: La `p` da probabilidades, no tiempos.
+    en: '`p` gives probabilities, not times.'
+- texto:
+    es: '`qnorm(0.90, 18, 4)`'
+    en: '`qnorm(0.90, 18, 4)`'
+  correcta: true
+  porque:
+    es: Deja el 90 % por debajo y el 10 % por encima.
+    en: It leaves 90 % below and 10 % above.
+- texto:
+    es: '`qnorm(0.10, 18, 4)`'
+    en: '`qnorm(0.10, 18, 4)`'
+  porque:
+    es: Deja el 10 % por debajo.
+    en: It leaves 10 % below.
+pistas:
+- es: La `q` recibe la probabilidad que queda **por debajo**.
+  en: '`q` takes the probability left **below**.'
+explicacion:
+  es: Sale $18 + 1{,}2816 \cdot 4 \approx 23{,}13$ minutos ([[normal-estandar|normal]]).
+  en: It gives $18 + 1{,}2816 \cdot 4 \approx 23{,}13$ minutes ([[normal-estandar|normal]]).

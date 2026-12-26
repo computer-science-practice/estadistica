@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- aproximacion-normal-de-la-binomial
+enunciado:
+  es: $X \sim B(150,\ 0{,}4)$ se aproxima con una normal. ¿Cuál es la **desviación típica** de esa normal?
+  en: $X \sim B(150,\ 0{,}4)$ is approximated by a normal. What is the **standard deviation** of that
+    normal?
+respuesta:
+  valor: '6'
+etiqueta:
+  es: $\sigma =$
+  en: $\sigma =$
+pistas:
+- es: La misma que la de la binomial.
+  en: The same as that of the binomial.
+explicacion:
+  es: $\sqrt{150 \cdot 0{,}4 \cdot 0{,}6} = \sqrt{36} = 6$ ([[aproximacion-normal-de-la-binomial|aproximación]]).
+  en: $\sqrt{150 \cdot 0{,}4 \cdot 0{,}6} = \sqrt{36} = 6$ ([[aproximacion-normal-de-la-binomial|approximation]]).

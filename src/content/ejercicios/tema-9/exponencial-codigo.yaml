@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- distribucion-exponencial
+enunciado:
+  es: Llegan 12 usuarios por hora de media. ¿Qué instrucción da la probabilidad de esperar **más de 10
+    minutos**?
+  en: On average 12 users arrive per hour. Which instruction gives the probability of waiting **more than
+    10 minutes**?
+opciones:
+- texto:
+    es: '`1 - pexp(10, rate = 12)`'
+    en: '`1 - pexp(10, rate = 12)`'
+  porque:
+    es: Mezcla horas y minutos.
+    en: It mixes hours and minutes.
+- texto:
+    es: '`pexp(10, rate = 12/60)`'
+    en: '`pexp(10, rate = 12/60)`'
+  porque:
+    es: Es esperar 10 minutos o menos.
+    en: It is waiting 10 minutes or less.
+- texto:
+    es: '`1 - pexp(10, rate = 60/12)`'
+    en: '`1 - pexp(10, rate = 60/12)`'
+  porque:
+    es: $\dfrac{60}{12}$ es la media en minutos, no el ritmo.
+    en: $\dfrac{60}{12}$ is the mean in minutes, not the rate.
+- texto:
+    es: '`1 - pexp(10, rate = 12/60)`'
+    en: '`1 - pexp(10, rate = 12/60)`'
+  correcta: true
+  porque:
+    es: El ritmo y el tiempo, los dos en minutos.
+    en: The rate and the time, both in minutes.
+pistas:
+- es: '`rate` es $\lambda$.'
+  en: '`rate` is $\lambda$.'
+explicacion:
+  es: Sale $e^{-2} \approx 0{,}1353$ ([[distribucion-exponencial|exponencial]]).
+  en: It gives $e^{-2} \approx 0{,}1353$ ([[distribucion-exponencial|exponential]]).

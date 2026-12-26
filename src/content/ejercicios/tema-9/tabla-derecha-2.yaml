@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- normal-estandar
+enunciado:
+  es: 'Usa la tabla de la normal: ¿cuánto vale $P(Z > 1{,}5)$?'
+  en: 'Use the normal table: what is $P(Z > 1{,}5)$?'
+respuesta:
+  valor: 0,0668
+decimales: 4
+pistas:
+- es: La tabla da el área a la izquierda.
+  en: The table gives the area to the left.
+explicacion:
+  es: $1 - 0{,}9332 = 0{,}0668$ ([[normal-estandar|normal estándar]]).
+  en: $1 - 0{,}9332 = 0{,}0668$ ([[normal-estandar|standard normal]]).

@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- normal-estandar
+enunciado:
+  es: $X \sim N(18, 4)$. ¿Cuánto vale $P(X \le 20)$?
+  en: $X \sim N(18, 4)$. What is $P(X \le 20)$?
+respuesta:
+  valor: 0,6915
+decimales: 4
+pistas:
+- es: Tipifica y mira la tabla.
+  en: Standardise and look at the table.
+explicacion:
+  es: $z = \dfrac{20 - 18}{4} = 0{,}5$ y $P(Z \le 0{,}5) = 0{,}6915$ ([[normal-estandar|tipificar]]).
+  en: $z = \dfrac{20 - 18}{4} = 0{,}5$ and $P(Z \le 0{,}5) = 0{,}6915$ ([[normal-estandar|standardising]]).

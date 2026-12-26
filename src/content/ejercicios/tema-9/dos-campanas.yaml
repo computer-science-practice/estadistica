@@ -1,0 +1,58 @@
+tipo: test
+dificultad: baja
+conceptos:
+- distribucion-normal
+enunciado:
+  es: ¿Cuál es la desviación típica **mayor**?
+  en: Which one has the **larger** standard deviation?
+figura:
+  grafica:
+    descripcion:
+      es: 'Dos campanas centradas en 10: la A es alta y estrecha; la B, baja y ancha.'
+      en: 'Two bells centred at 10: A is tall and narrow; B is low and wide.'
+    x:
+    - 0
+    - 20
+    y:
+    - 0
+    - 0.25
+    curvas:
+    - f: 1/(2raiz(2pi))*exp(-(x-10)^2/8)
+      nombre: A
+    - f: 1/(4raiz(2pi))*exp(-(x-10)^2/32)
+      nombre: B
+    paso:
+    - 2
+    - 0.05
+opciones:
+- texto:
+    es: La de la curva A
+    en: That of curve A
+  porque:
+    es: Es más alta porque sus valores están más juntos.
+    en: It is taller because its values are closer together.
+- texto:
+    es: Son iguales, porque el centro es el mismo
+    en: They are equal, because the centre is the same
+  porque:
+    es: El centro es la media, no la dispersión.
+    en: The centre is the mean, not the spread.
+- texto:
+    es: La de la curva B
+    en: That of curve B
+  correcta: true
+  porque:
+    es: 'Es más ancha: los valores se separan más de la media.'
+    en: 'It is wider: the values are further from the mean.'
+- texto:
+    es: No se puede saber sin los datos
+    en: It cannot be known without the data
+  porque:
+    es: La anchura de la campana lo dice.
+    en: The width of the bell tells it.
+pistas:
+- es: Las dos encierran la misma área.
+  en: Both enclose the same area.
+explicacion:
+  es: La A es $N(10, 2)$ y la B, $N(10, 4)$ ([[distribucion-normal|normal]]).
+  en: A is $N(10, 2)$ and B, $N(10, 4)$ ([[distribucion-normal|normal]]).

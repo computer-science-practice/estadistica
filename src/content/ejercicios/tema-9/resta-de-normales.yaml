@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- suma-de-normales
+enunciado:
+  es: $X \sim N(24, 5)$ e $Y \sim N(20, 12)$ son independientes. ¿Qué distribución tiene $X - Y$?
+  en: $X \sim N(24, 5)$ and $Y \sim N(20, 12)$ are independent. What distribution does $X - Y$ have?
+opciones:
+- texto:
+    es: La normal $N(4, 7)$
+    en: The normal $N(4, 7)$
+  porque:
+    es: Las dispersiones no se restan.
+    en: Spreads are not subtracted.
+- texto:
+    es: La normal $N(4, 17)$
+    en: The normal $N(4, 17)$
+  porque:
+    es: Suma las desviaciones típicas.
+    en: It adds the standard deviations.
+- texto:
+    es: La normal $N(44, 13)$
+    en: The normal $N(44, 13)$
+  porque:
+    es: Las medias se restan.
+    en: The means are subtracted.
+- texto:
+    es: La normal $N(4, 13)$
+    en: The normal $N(4, 13)$
+  correcta: true
+  porque:
+    es: $\sqrt{25 + 144} = 13$.
+    en: $\sqrt{25 + 144} = 13$.
+pistas:
+- es: La resta también suma varianzas.
+  en: The difference also adds variances.
+explicacion:
+  es: $\mu = 24 - 20 = 4$ y $\sigma = 13$ ([[suma-de-normales|resta de normales]]).
+  en: $\mu = 24 - 20 = 4$ and $\sigma = 13$ ([[suma-de-normales|difference of normals]]).

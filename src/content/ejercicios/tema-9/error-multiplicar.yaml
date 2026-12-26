@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- suma-de-normales
+enunciado:
+  es: Cada bici pesa $N(24, 1)$ kg y hay 16 independientes. Alguien dice que el total es $N(384, 16)$,
+    "porque se multiplica todo por 16". ¿Qué falla?
+  en: Each bike weighs $N(24, 1)$ kg and there are 16 independent ones. Someone says that the total is
+    $N(384, 16)$, "because everything is multiplied by 16". What is wrong?
+opciones:
+- texto:
+    es: La desviación típica del total es 1, como la de una
+    en: The standard deviation of the total is 1, as for one
+  porque:
+    es: 'Las varianzas se suman: $16 \cdot 1^2$.'
+    en: 'Variances are added: $16 \cdot 1^2$.'
+- texto:
+    es: El total no puede seguir una normal
+    en: The total cannot follow a normal
+  porque:
+    es: La suma de normales independientes es normal.
+    en: The sum of independent normals is normal.
+- texto:
+    es: Son 16 pesos distintos, no uno repetido 16 veces
+    en: They are 16 different weights, not one repeated 16 times
+  correcta: true
+  porque:
+    es: 'Unos pesan de más y otros de menos: la desviación típica es 4.'
+    en: 'Some weigh more and others less: the standard deviation is 4.'
+- texto:
+    es: La media del total no es 384 kg
+    en: The mean of the total is not 384 kg
+  porque:
+    es: 'Sí lo es: $16 \cdot 24$.'
+    en: 'It is: $16 \cdot 24$.'
+pistas:
+- es: Compara $16X$ con $X_1 + \dots + X_{16}$.
+  en: Compare $16X$ with $X_1 + \dots + X_{16}$.
+explicacion:
+  es: 'Es $N(384, 4)$: con $16X$ sí sería 16 ([[suma-de-normales|suma de normales]]).'
+  en: 'It is $N(384, 4)$: with $16X$ it would be 16 ([[suma-de-normales|sum of normals]]).'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- aproximacion-normal-de-la-binomial
+enunciado:
+  es: Un servicio acierta la hora de llegada el 80 % de las veces. En 400 viajes, aproxima con la normal,
+    con corrección por continuidad, la probabilidad de acertar **330 o más**.
+  en: A service gets the arrival time right 80 % of the time. In 400 trips, approximate with the normal,
+    with continuity correction, the probability of getting **330 or more** right.
+respuesta:
+  valor: 0,1175
+decimales: 2
+pistas:
+- es: La barra del 330 empieza en 329,5.
+  en: The bar of 330 starts at 329,5.
+explicacion:
+  es: '$\mu = 320$, $\sigma = \sqrt{400 \cdot 0{,}8 \cdot 0{,}2} = 8$ y $z = \dfrac{329{,}5 - 320}{8}
+    = 1{,}1875$: sale $0{,}1175$ con R y, con la tabla, $1 - 0{,}8830 = 0{,}117$ ([[aproximacion-normal-de-la-binomial|aproximación]]).'
+  en: '$\mu = 320$, $\sigma = \sqrt{400 \cdot 0{,}8 \cdot 0{,}2} = 8$ and $z = \dfrac{329{,}5 - 320}{8}
+    = 1{,}1875$: it gives $0{,}1175$ with R and, with the table, $1 - 0{,}8830 = 0{,}117$ ([[aproximacion-normal-de-la-binomial|approximation]]).'

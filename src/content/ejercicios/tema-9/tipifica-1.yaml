@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- normal-estandar
+enunciado:
+  es: $X \sim N(50, 8)$. ¿Qué $z$ corresponde a $x = 62$?
+  en: $X \sim N(50, 8)$. Which $z$ corresponds to $x = 62$?
+respuesta:
+  valor: 1,5
+etiqueta:
+  es: $z =$
+  en: $z =$
+pistas:
+- es: Resta la media y divide entre la desviación típica.
+  en: Subtract the mean and divide by the standard deviation.
+explicacion:
+  es: $z = \dfrac{62 - 50}{8} = 1{,}5$ ([[normal-estandar|tipificar]]).
+  en: $z = \dfrac{62 - 50}{8} = 1{,}5$ ([[normal-estandar|standardising]]).

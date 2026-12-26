@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-uniforme
+enunciado:
+  es: Una descarga tarda entre 20 y 50 segundos, y cualquier duración es igual de fácil. ¿Qué tiempo se
+    supera el 20 % de las veces?
+  en: A download takes between 20 and 50 seconds, and any duration is equally likely. What time is exceeded
+    20 % of the time?
+respuesta:
+  valor: '44'
+pistas:
+- es: Deja el 80 % por debajo.
+  en: It leaves 80 % below.
+explicacion:
+  es: $20 + 0{,}8 \cdot (50 - 20) = 44$ segundos ([[distribucion-uniforme|uniforme]]).
+  en: $20 + 0{,}8 \cdot (50 - 20) = 44$ seconds ([[distribucion-uniforme|uniform]]).

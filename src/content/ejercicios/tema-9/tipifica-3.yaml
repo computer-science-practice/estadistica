@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- normal-estandar
+enunciado:
+  es: $X \sim N(100, 15)$. ¿Qué $z$ corresponde a $x = 127$?
+  en: $X \sim N(100, 15)$. Which $z$ corresponds to $x = 127$?
+respuesta:
+  valor: 1,8
+etiqueta:
+  es: $z =$
+  en: $z =$
+pistas:
+- es: Resta la media y divide entre la desviación típica.
+  en: Subtract the mean and divide by the standard deviation.
+explicacion:
+  es: $z = \dfrac{127 - 100}{15} = 1{,}8$ ([[normal-estandar|tipificar]]).
+  en: $z = \dfrac{127 - 100}{15} = 1{,}8$ ([[normal-estandar|standardising]]).

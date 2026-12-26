@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- normal-estandar
+enunciado:
+  es: En la normal estándar, ¿qué $z$ deja **por debajo** solo el 10 %? Usa que $P(Z \le 1{,}28) \approx
+    0{,}9$.
+  en: In the standard normal, which $z$ leaves only 10 % **below** it? Use that $P(Z \le 1{,}28) \approx
+    0{,}9$.
+respuesta:
+  valor: -1,28155
+etiqueta:
+  es: $z =$
+  en: $z =$
+decimales: 2
+pistas:
+- es: La campana es simétrica.
+  en: The bell is symmetric.
+explicacion:
+  es: Si 1,28 deja el 10 % por encima, $-1{,}28$ lo deja por debajo ([[normal-estandar|normal estándar]]).
+  en: If 1,28 leaves 10 % above, $-1{,}28$ leaves it below ([[normal-estandar|standard normal]]).

@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- normal-estandar
+enunciado:
+  es: 'Usa la tabla de la normal: ¿cuánto vale $P(Z \le 0{,}52)$?'
+  en: 'Use the normal table: what is $P(Z \le 0{,}52)$?'
+respuesta:
+  valor: 0,6985
+decimales: 4
+pistas:
+- es: La fila es el primer decimal y la columna, el segundo.
+  en: The row is the first decimal and the column, the second.
+explicacion:
+  es: 'Fila $0{,}5$ y columna $0{,}02$: $0{,}6985$ ([[normal-estandar|normal estándar]]).'
+  en: 'Row $0{,}5$ and column $0{,}02$: $0{,}6985$ ([[normal-estandar|standard normal]]).'

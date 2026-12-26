@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- normal-estandar
+enunciado:
+  es: $X \sim N(18, 4)$. ¿Cuánto vale $P(15 \le X \le 22)$?
+  en: $X \sim N(18, 4)$. What is $P(15 \le X \le 22)$?
+respuesta:
+  valor: 0,614717
+decimales: 3
+pistas:
+- es: Tipifica los dos extremos y resta.
+  en: Standardise both ends and subtract.
+explicacion:
+  es: 'Los extremos son $z_1 = -0{,}75$ y $z_2 = 1$: $0{,}8413 - 0{,}2266 = 0{,}6147$ ([[normal-estandar|tipificar]]).'
+  en: 'The ends are $z_1 = -0{,}75$ and $z_2 = 1$: $0{,}8413 - 0{,}2266 = 0{,}6147$ ([[normal-estandar|standardising]]).'

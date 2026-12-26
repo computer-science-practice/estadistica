@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- normal-estandar
+enunciado:
+  es: $X \sim N(120, \sigma)$ y $P(X \le 99) = 0{,}0808$. ¿Cuánto vale $\sigma$? Usa la tabla.
+  en: $X \sim N(120, \sigma)$ and $P(X \le 99) = 0{,}0808$. What is $\sigma$? Use the table.
+respuesta:
+  valor: '15'
+etiqueta:
+  es: $\sigma =$
+  en: $\sigma =$
+decimales: 1
+pistas:
+- es: Busca el $z$ de esa probabilidad.
+  en: Look for the $z$ of that probability.
+explicacion:
+  es: En la tabla, $z = -1{,}4$, así que $\sigma = \dfrac{99 - 120}{-1{,}4} = 15$ ([[normal-estandar|tipificar]]).
+  en: In the table, $z = -1{,}4$, so $\sigma = \dfrac{99 - 120}{-1{,}4} = 15$ ([[normal-estandar|standardising]]).

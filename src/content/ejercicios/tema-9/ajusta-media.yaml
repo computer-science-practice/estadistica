@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- normal-estandar
+enunciado:
+  es: Una máquina llena botes con $N(\mu, 5)$ ml, y $\mu$ se puede regular. ¿Cuánto tiene que valer $\mu$
+    para que solo el 2,5 % de los botes tenga **menos de 500 ml**?
+  en: A machine fills cans with $N(\mu, 5)$ ml, and $\mu$ can be adjusted. What must $\mu$ be so that
+    only 2,5 % of the cans have **less than 500 ml**?
+respuesta:
+  valor: 509,79982
+etiqueta:
+  es: $\mu =$
+  en: $\mu =$
+decimales: 1
+pistas:
+- es: Con un 2,5 % por debajo, $z = -1{,}96$.
+  en: With 2,5 % below, $z = -1{,}96$.
+explicacion:
+  es: $\dfrac{500 - \mu}{5} = -1{,}96$, así que $\mu = 500 + 1{,}96 \cdot 5 = 509{,}8$ ([[normal-estandar|tipificar]]).
+  en: $\dfrac{500 - \mu}{5} = -1{,}96$, so $\mu = 500 + 1{,}96 \cdot 5 = 509{,}8$ ([[normal-estandar|standardising]]).

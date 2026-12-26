@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- distribucion-exponencial
+enunciado:
+  es: La probabilidad de esperar más de 8 minutos es 0,3, y la espera es exponencial. ¿Cuál es la espera
+    **media**, en minutos?
+  en: The probability of waiting more than 8 minutes is 0,3, and the wait is exponential. What is the
+    **mean** wait, in minutes?
+respuesta:
+  valor: 6,6447
+etiqueta:
+  es: $E(X) =$
+  en: $E(X) =$
+decimales: 4
+pistas:
+- es: $e^{-8\lambda} = 0{,}3$ y la media es $\dfrac{1}{\lambda}$.
+  en: $e^{-8\lambda} = 0{,}3$ and the mean is $\dfrac{1}{\lambda}$.
+explicacion:
+  es: $\lambda = -\dfrac{\ln 0{,}3}{8} \approx 0{,}1505$ y $\dfrac{1}{\lambda} \approx 6{,}6447$ ([[distribucion-exponencial|exponencial]]).
+  en: $\lambda = -\dfrac{\ln 0{,}3}{8} \approx 0{,}1505$ and $\dfrac{1}{\lambda} \approx 6{,}6447$ ([[distribucion-exponencial|exponential]]).

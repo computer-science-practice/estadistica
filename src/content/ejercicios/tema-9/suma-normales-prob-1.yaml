@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- suma-de-normales
+enunciado:
+  es: Un trayecto tiene dos partes independientes, $N(20, 3)$ y $N(25, 4)$ minutos. ¿Cuál es la probabilidad
+    de tardar **más de** $52$ minutos en total?
+  en: A journey has two independent parts, $N(20, 3)$ and $N(25, 4)$ minutes. What is the probability
+    of taking **more than** $52$ minutes in total?
+respuesta:
+  valor: 0,0808
+decimales: 4
+pistas:
+- es: 'La suma es normal: suma medias y varianzas.'
+  en: 'The sum is normal: add means and variances.'
+explicacion:
+  es: El total es $N(45, 5)$, con $5 = \sqrt{3^2 + 4^2}$; $z = 1{,}4$ y sale $0{,}0808$ ([[suma-de-normales|suma
+    de normales]]).
+  en: The total is $N(45, 5)$, with $5 = \sqrt{3^2 + 4^2}$; $z = 1{,}4$ and it gives $0{,}0808$ ([[suma-de-normales|sum
+    of normals]]).

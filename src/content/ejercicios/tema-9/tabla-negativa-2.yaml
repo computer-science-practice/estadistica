@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- normal-estandar
+enunciado:
+  es: 'Usa la tabla de la normal: ¿cuánto vale $P(Z \le -1{,}96)$?'
+  en: 'Use the normal table: what is $P(Z \le -1{,}96)$?'
+respuesta:
+  valor: 0,025
+decimales: 4
+pistas:
+- es: La campana es simétrica.
+  en: The bell is symmetric.
+explicacion:
+  es: $1 - P(Z \le 1{,}96) = 1 - 0{,}975 = 0{,}025$ ([[normal-estandar|normal estándar]]).
+  en: $1 - P(Z \le 1{,}96) = 1 - 0{,}975 = 0{,}025$ ([[normal-estandar|standard normal]]).

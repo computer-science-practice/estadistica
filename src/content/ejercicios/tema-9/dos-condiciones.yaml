@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- normal-estandar
+enunciado:
+  es: En una normal, $P(X \le 12) = 0{,}1587$ y $P(X \le 24) = 0{,}9772$. ¿Cuánto vale la **media**?
+  en: In a normal, $P(X \le 12) = 0{,}1587$ and $P(X \le 24) = 0{,}9772$. What is the **mean**?
+respuesta:
+  valor: '16'
+etiqueta:
+  es: $\mu =$
+  en: $\mu =$
+decimales: 1
+pistas:
+- es: 'Busca los dos $z$: son enteros.'
+  en: 'Look for both $z$: they are integers.'
+explicacion:
+  es: '$z = -1$ para 12 y $z = 2$ para 24: hay 3 desviaciones típicas en 12 unidades, así que $\sigma
+    = 4$ y $\mu = 12 + 4 = 16$ ([[normal-estandar|tipificar]]).'
+  en: '$z = -1$ for 12 and $z = 2$ for 24: there are 3 standard deviations in 12 units, so $\sigma = 4$
+    and $\mu = 12 + 4 = 16$ ([[normal-estandar|standardising]]).'

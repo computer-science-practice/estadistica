@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-normal
+enunciado:
+  es: $X \sim N(40, 6)$. Con esta salida, ¿cuánto vale $P(X > 49)$?
+  en: $X \sim N(40, 6)$. With this output, what is $P(X > 49)$?
+figura:
+  codigo:
+    es: '> pnorm(c(31, 40, 49), mean = 40, sd = 6)
+
+      [1] 0.0668072 0.5000000 0.9331928'
+    en: '> pnorm(c(31, 40, 49), mean = 40, sd = 6)
+
+      [1] 0.0668072 0.5000000 0.9331928'
+respuesta:
+  valor: 0,0668
+decimales: 4
+pistas:
+- es: El tercer número es $P(X \le 49)$.
+  en: The third number is $P(X \le 49)$.
+explicacion:
+  es: $1 - 0{,}9332 = 0{,}0668$, igual que $P(X \le 31)$, porque 31 y 49 están a la misma distancia de
+    40 ([[distribucion-normal|normal]]).
+  en: $1 - 0{,}9332 = 0{,}0668$, the same as $P(X \le 31)$, because 31 and 49 are at the same distance
+    from 40 ([[distribucion-normal|normal]]).

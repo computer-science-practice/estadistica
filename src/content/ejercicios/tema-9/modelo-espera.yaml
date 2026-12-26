@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- distribucion-exponencial
+enunciado:
+  es: Las averías ocurren al azar con un ritmo constante. ¿Qué modelo sigue el **tiempo** entre una y
+    la siguiente?
+  en: Faults happen at random at a constant rate. Which model does the **time** between one and the next
+    follow?
+opciones:
+- texto:
+    es: Una uniforme
+    en: A uniform
+  porque:
+    es: Las esperas cortas son más probables que las largas.
+    en: Short waits are more likely than long ones.
+- texto:
+    es: Una binomial
+    en: A binomial
+  porque:
+    es: El tiempo es continuo y no hay intentos.
+    en: Time is continuous and there are no trials.
+- texto:
+    es: Una Poisson
+    en: A Poisson
+  porque:
+    es: Cuenta cuántas averías hay, no cuánto se espera.
+    en: It counts how many faults there are, not how long the wait is.
+- texto:
+    es: Una exponencial
+    en: An exponential
+  correcta: true
+  porque:
+    es: Es el tiempo hasta la siguiente vez.
+    en: It is the time until the next occurrence.
+pistas:
+- es: ¿Se cuenta o se mide?
+  en: Is it counted or measured?
+explicacion:
+  es: Poisson cuenta las veces y la exponencial mide la espera ([[distribucion-exponencial|exponencial]]).
+  en: Poisson counts the occurrences and the exponential measures the wait ([[distribucion-exponencial|exponential]]).

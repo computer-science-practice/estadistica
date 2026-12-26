@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- normal-estandar
+enunciado:
+  es: ¿Qué da `pnorm(30, mean = 25, sd = 5)`?
+  en: What does `pnorm(30, mean = 25, sd = 5)` give?
+opciones:
+- texto:
+    es: La probabilidad de que $X$ sea más de 30
+    en: The probability that $X$ is more than 30
+  porque:
+    es: Eso es `1 - pnorm(30, 25, 5)`.
+    en: That is `1 - pnorm(30, 25, 5)`.
+- texto:
+    es: El valor que deja el 30 % por debajo
+    en: The value that leaves 30 % below it
+  porque:
+    es: Eso es `qnorm(0.30, 25, 5)`.
+    en: That is `qnorm(0.30, 25, 5)`.
+- texto:
+    es: La probabilidad de que $X$ sea 30 o menos
+    en: The probability that $X$ is 30 or less
+  correcta: true
+  porque:
+    es: Es $P(X \le 30)$.
+    en: It is $P(X \le 30)$.
+- texto:
+    es: La altura de la campana en el punto 30
+    en: The height of the bell at 30
+  porque:
+    es: Eso es `dnorm(30, 25, 5)`.
+    en: That is `dnorm(30, 25, 5)`.
+pistas:
+- es: La `p` es la acumulada.
+  en: '`p` is the cumulative one.'
+explicacion:
+  es: Aquí $z = 1$ y sale $0{,}8413$ ([[normal-estandar|normal]]).
+  en: Here $z = 1$ and it gives $0{,}8413$ ([[normal-estandar|normal]]).

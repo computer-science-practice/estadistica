@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- normal-estandar
+enunciado:
+  es: $X \sim N(10, 2{,}5)$. ¿Cuánto vale $P(6 \le X \le 13)$?
+  en: $X \sim N(10, 2{,}5)$. What is $P(6 \le X \le 13)$?
+respuesta:
+  valor: 0,830131
+decimales: 3
+pistas:
+- es: Tipifica los dos extremos y resta.
+  en: Standardise both ends and subtract.
+explicacion:
+  es: 'Los extremos son $z_1 = -1{,}6$ y $z_2 = 1{,}2$: $0{,}8849 - 0{,}0548 = 0{,}8301$ ([[normal-estandar|tipificar]]).'
+  en: 'The ends are $z_1 = -1{,}6$ and $z_2 = 1{,}2$: $0{,}8849 - 0{,}0548 = 0{,}8301$ ([[normal-estandar|standardising]]).'

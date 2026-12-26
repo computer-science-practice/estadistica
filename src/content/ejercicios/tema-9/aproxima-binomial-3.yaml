@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- aproximacion-normal-de-la-binomial
+enunciado:
+  es: $X \sim B(400,\ 0{,}5)$. Aproxima $P(X \le 185)$ con la normal **y la corrección por continuidad**.
+  en: $X \sim B(400,\ 0{,}5)$. Approximate $P(X \le 185)$ with the normal **and the continuity correction**.
+respuesta:
+  valor: 0,073529
+decimales: 2
+pistas:
+- es: 'Medio punto más: hasta $185{,}5$.'
+  en: 'Half a point more: up to $185{,}5$.'
+explicacion:
+  es: $\mu = 200$, $\sigma = 10$ y $z = \dfrac{185{,}5 - 200}{10} \approx -1{,}45$, que da $0{,}0735$.
+    La exacta es $0{,}0735$ ([[aproximacion-normal-de-la-binomial|aproximación]]).
+  en: $\mu = 200$, $\sigma = 10$ and $z = \dfrac{185{,}5 - 200}{10} \approx -1{,}45$, which gives $0{,}0735$.
+    The exact one is $0{,}0735$ ([[aproximacion-normal-de-la-binomial|approximation]]).

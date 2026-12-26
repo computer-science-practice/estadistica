@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-exponencial
+enunciado:
+  es: Llegan usuarios al azar, $24$ por hora de media. ¿Cuál es la probabilidad de que el siguiente tarde
+    $5$ minutos **o menos**?
+  en: Users arrive at random, $24$ per hour on average. What is the probability that the next one takes
+    $5$ minutes **or less**?
+respuesta:
+  valor: 0,8647
+decimales: 4
+pistas:
+- es: Pasa $\lambda$ a llegadas por minuto.
+  en: Convert $\lambda$ to arrivals per minute.
+explicacion:
+  es: $\lambda = \dfrac{24}{60} = 0{,}4$ y $1 - e^{-0{,}4 \cdot 5} \approx 0{,}8647$ ([[distribucion-exponencial|exponencial]]).
+  en: $\lambda = \dfrac{24}{60} = 0{,}4$ and $1 - e^{-0{,}4 \cdot 5} \approx 0{,}8647$ ([[distribucion-exponencial|exponential]]).

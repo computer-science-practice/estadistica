@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- normal-estandar
+enunciado:
+  es: $X \sim N(7{,}2, 0{,}8)$. ¿Cuánto vale $P(X \le 6{,}8)$?
+  en: $X \sim N(7{,}2, 0{,}8)$. What is $P(X \le 6{,}8)$?
+respuesta:
+  valor: 0,3085
+decimales: 4
+pistas:
+- es: Tipifica y mira la tabla.
+  en: Standardise and look at the table.
+explicacion:
+  es: $z = \dfrac{6{,}8 - 7{,}2}{0{,}8} = -0{,}5$ y $P(Z \le -0{,}5) = 1 - 0{,}6915 = 0{,}3085$ ([[normal-estandar|tipificar]]).
+  en: $z = \dfrac{6{,}8 - 7{,}2}{0{,}8} = -0{,}5$ and $P(Z \le -0{,}5) = 1 - 0{,}6915 = 0{,}3085$ ([[normal-estandar|standardising]]).

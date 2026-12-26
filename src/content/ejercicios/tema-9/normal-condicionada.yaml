@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- distribucion-normal
+enunciado:
+  es: Un trayecto dura $N(18, 4)$ minutos. Ya han pasado 18 y no se ha llegado. ¿Cuál es la probabilidad
+    de tardar más de 22?
+  en: A journey lasts $N(18, 4)$ minutes. 18 have already passed and we have not arrived. What is the
+    probability of taking more than 22?
+respuesta:
+  valor: 0,3173
+decimales: 3
+pistas:
+- es: Es una probabilidad condicionada.
+  en: It is a conditional probability.
+explicacion:
+  es: $\dfrac{P(X > 22)}{P(X > 18)} = \dfrac{0{,}1587}{0{,}5} \approx 0{,}317$ ([[distribucion-normal|normal]]).
+  en: $\dfrac{P(X > 22)}{P(X > 18)} = \dfrac{0{,}1587}{0{,}5} \approx 0{,}317$ ([[distribucion-normal|normal]]).

@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-uniforme
+enunciado:
+  es: $X \sim U(0, 20)$. ¿Cuánto vale $P(6 < X < 11)$?
+  en: $X \sim U(0, 20)$. What is $P(6 < X < 11)$?
+respuesta:
+  valor: 0,25
+pistas:
+- es: Lo que mide el trozo entre lo que mide el intervalo.
+  en: The length of the piece over that of the interval.
+explicacion:
+  es: $\dfrac{11 - 6}{20 - 0} = 0{,}25$ ([[distribucion-uniforme|uniforme]]).
+  en: $\dfrac{11 - 6}{20 - 0} = 0{,}25$ ([[distribucion-uniforme|uniform]]).

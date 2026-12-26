@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-exponencial
+enunciado:
+  es: Llegan usuarios al azar, $3$ por hora de media. ¿Cuál es la probabilidad de que el siguiente tarde
+    $40$ minutos **o menos**?
+  en: Users arrive at random, $3$ per hour on average. What is the probability that the next one takes
+    $40$ minutes **or less**?
+respuesta:
+  valor: 0,8647
+decimales: 4
+pistas:
+- es: Pasa $\lambda$ a llegadas por minuto.
+  en: Convert $\lambda$ to arrivals per minute.
+explicacion:
+  es: $\lambda = \dfrac{3}{60} = 0{,}05$ y $1 - e^{-0{,}05 \cdot 40} \approx 0{,}8647$ ([[distribucion-exponencial|exponencial]]).
+  en: $\lambda = \dfrac{3}{60} = 0{,}05$ and $1 - e^{-0{,}05 \cdot 40} \approx 0{,}8647$ ([[distribucion-exponencial|exponential]]).

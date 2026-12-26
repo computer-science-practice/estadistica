@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- normal-estandar
+enunciado:
+  es: Un eje mide $N(10, 0{,}02)$ mm y sirve si está entre 9,97 y 10,05. ¿Qué parte de los ejes **no**
+    sirve?
+  en: An axle measures $N(10, 0{,}02)$ mm and is valid if it is between 9,97 and 10,05. What part of the
+    axles is **not** valid?
+respuesta:
+  valor: 0,073
+decimales: 3
+pistas:
+- es: Suma las dos colas.
+  en: Add the two tails.
+explicacion:
+  es: $P(Z < -1{,}5) + P(Z > 2{,}5) = 0{,}0668 + 0{,}0062 = 0{,}073$ ([[normal-estandar|tipificar]]).
+  en: $P(Z < -1{,}5) + P(Z > 2{,}5) = 0{,}0668 + 0{,}0062 = 0{,}073$ ([[normal-estandar|standardising]]).

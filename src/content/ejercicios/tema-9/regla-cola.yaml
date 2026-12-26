@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- regla-68-95-99
+enunciado:
+  es: $X \sim N(100, 15)$. Con la regla del 68, 95 y 99,7 %, ¿qué porcentaje de los valores pasa de 130,
+    más o menos?
+  en: $X \sim N(100, 15)$. With the 68, 95 and 99,7 % rule, what percentage of the values is over 130,
+    roughly?
+opciones:
+- texto:
+    es: El 16 % de los valores
+    en: 16 % of the values
+  porque:
+    es: Eso es lo que pasa de 115.
+    en: That is what is over 115.
+- texto:
+    es: El 5 % de los valores
+    en: 5 % of the values
+  porque:
+    es: Eso cuenta las dos colas.
+    en: That counts both tails.
+- texto:
+    es: El 2,5 % de los valores
+    en: 2,5 % of the values
+  correcta: true
+  porque:
+    es: Fuera de 70 y 130 queda el 5 %, la mitad a cada lado.
+    en: Outside 70 and 130 there is 5 %, half on each side.
+- texto:
+    es: El 95 % de los valores
+    en: 95 % of the values
+  porque:
+    es: Eso es lo que queda dentro.
+    en: That is what is inside.
+pistas:
+- es: 130 está a dos desviaciones típicas.
+  en: 130 is two standard deviations away.
+explicacion:
+  es: $\dfrac{100 - 95}{2} = 2{,}5$ ([[regla-68-95-99|regla]]).
+  en: $\dfrac{100 - 95}{2} = 2{,}5$ ([[regla-68-95-99|rule]]).

@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-exponencial
+enunciado:
+  es: $X \sim Exp(0{,}2)$. ¿Cuánto vale $P(X > 5)$?
+  en: $X \sim Exp(0{,}2)$. What is $P(X > 5)$?
+respuesta:
+  valor: 0,3679
+decimales: 4
+pistas:
+- es: $P(X > x) = e^{-\lambda x}$.
+  en: $P(X > x) = e^{-\lambda x}$.
+explicacion:
+  es: $e^{-0{,}2 \cdot 5} = e^{-1} \approx 0{,}3679$ ([[distribucion-exponencial|exponencial]]).
+  en: $e^{-0{,}2 \cdot 5} = e^{-1} \approx 0{,}3679$ ([[distribucion-exponencial|exponential]]).

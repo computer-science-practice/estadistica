@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- distribucion-uniforme
+enunciado:
+  es: ¿Qué variable se parece más a una **uniforme**?
+  en: Which variable is closest to a **uniform**?
+opciones:
+- texto:
+    es: El segundo exacto, de 0 a 60, en que empieza un viaje
+    en: The exact second, from 0 to 60, at which a trip starts
+  correcta: true
+  porque:
+    es: Ningún segundo es más fácil que otro.
+    en: No second is more likely than another.
+- texto:
+    es: El número de bicis libres de una estación
+    en: The number of free bikes in a station
+  porque:
+    es: Es discreta y depende de la hora.
+    en: It is discrete and depends on the time.
+- texto:
+    es: Lo que mide una persona adulta elegida al azar
+    en: The height of an adult chosen at random
+  porque:
+    es: 'Hay muchas cerca de la media: se parece más a una normal.'
+    en: 'There are many close to the mean: it is closer to a normal.'
+- texto:
+    es: El tiempo hasta la próxima avería
+    en: The time until the next fault
+  porque:
+    es: 'Las esperas cortas son más probables: exponencial.'
+    en: 'Short waits are more likely: exponential.'
+pistas:
+- es: Todos los valores tienen que ser igual de fáciles.
+  en: All the values must be equally likely.
+explicacion:
+  es: Es la que no tiene ninguna zona preferida ([[distribucion-uniforme|uniforme]]).
+  en: It is the one without any preferred zone ([[distribucion-uniforme|uniform]]).

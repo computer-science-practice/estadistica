@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- distribucion-exponencial
+- distribucion-de-poisson
+enunciado:
+  es: Llegan usuarios con un ritmo de 4 por hora. "No llega nadie en 30 minutos" y "la espera pasa de
+    30 minutos" son el mismo suceso. ¿Cuál es su probabilidad?
+  en: Users arrive at a rate of 4 per hour. "Nobody arrives in 30 minutes" and "the wait is over 30 minutes"
+    are the same event. What is its probability?
+respuesta:
+  valor: 0,1353
+decimales: 4
+pistas:
+- es: Con Poisson, $\lambda = 2$ en media hora.
+  en: With Poisson, $\lambda = 2$ in half an hour.
+explicacion:
+  es: 'Poisson: $P(N = 0) = e^{-2}$; exponencial: $P(X > 30) = e^{-\frac{4}{60} \cdot 30} = e^{-2} \approx
+    0{,}1353$ ([[distribucion-exponencial|exponencial]]).'
+  en: 'Poisson: $P(N = 0) = e^{-2}$; exponential: $P(X > 30) = e^{-\frac{4}{60} \cdot 30} = e^{-2} \approx
+    0{,}1353$ ([[distribucion-exponencial|exponential]]).'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- distribucion-normal
+enunciado:
+  es: Las esperas de una estación tienen media 4 minutos y desviación típica 5. ¿Pueden seguir una normal?
+  en: The waits at a station have mean 4 minutes and standard deviation 5. Can they follow a normal?
+opciones:
+- texto:
+    es: 'Sí: cualquier variable continua sigue una normal'
+    en: 'Yes: any continuous variable follows a normal'
+  porque:
+    es: Hay muchas otras, como la exponencial.
+    en: There are many others, such as the exponential.
+- texto:
+    es: 'Sí: basta con conocer la media y la desviación'
+    en: 'Yes: it is enough to know the mean and the deviation'
+  porque:
+    es: Dos números no dicen la forma.
+    en: Two numbers do not tell the shape.
+- texto:
+    es: 'No: la desviación típica no puede pasar de la media'
+    en: 'No: the standard deviation cannot exceed the mean'
+  porque:
+    es: Sí puede, por ejemplo con temperaturas.
+    en: It can, for example with temperatures.
+- texto:
+    es: 'No: daría mucha probabilidad a esperas negativas'
+    en: 'No: it would give a lot of probability to negative waits'
+  correcta: true
+  porque:
+    es: $P(X < 0) = P(Z < -0{,}8) \approx 0{,}21$.
+    en: $P(X < 0) = P(Z < -0{,}8) \approx 0{,}21$.
+pistas:
+- es: Calcula $P(X < 0)$ con esa normal.
+  en: Compute $P(X < 0)$ with that normal.
+explicacion:
+  es: Con esos números, los datos son asimétricos, con una cola larga a la derecha ([[distribucion-normal|normal]]).
+  en: With those numbers, the data are skewed, with a long tail on the right ([[distribucion-normal|normal]]).

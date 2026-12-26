@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-normal
+enunciado:
+  es: $X \sim N(75, 12)$. ¿Cuánto vale $P(X > 75)$?
+  en: $X \sim N(75, 12)$. What is $P(X > 75)$?
+respuesta:
+  valor: 0,5
+pistas:
+- es: La campana es simétrica alrededor de la media.
+  en: The bell is symmetric around the mean.
+explicacion:
+  es: Media campana queda a cada lado ([[distribucion-normal|normal]]).
+  en: Half the bell is on each side ([[distribucion-normal|normal]]).

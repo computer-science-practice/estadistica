@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-uniforme
+enunciado:
+  es: $X \sim U(0, 14)$. ¿Cuál es su media?
+  en: $X \sim U(0, 14)$. What is its mean?
+respuesta:
+  valor: '7'
+etiqueta:
+  es: $E(X) =$
+  en: $E(X) =$
+pistas:
+- es: El centro del intervalo.
+  en: The centre of the interval.
+explicacion:
+  es: $\dfrac{0 + 14}{2} = 7$ ([[distribucion-uniforme|uniforme]]).
+  en: $\dfrac{0 + 14}{2} = 7$ ([[distribucion-uniforme|uniform]]).

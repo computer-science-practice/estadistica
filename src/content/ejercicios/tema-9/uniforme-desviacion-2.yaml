@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-uniforme
+enunciado:
+  es: $X \sim U(5, 35)$. ¿Cuál es su desviación típica?
+  en: $X \sim U(5, 35)$. What is its standard deviation?
+respuesta:
+  valor: 8,6603
+etiqueta:
+  es: $\sigma =$
+  en: $\sigma =$
+decimales: 4
+pistas:
+- es: La varianza es $\dfrac{(b - a)^2}{12}$.
+  en: The variance is $\dfrac{(b - a)^2}{12}$.
+explicacion:
+  es: $\sqrt{\dfrac{30^2}{12}} \approx 8{,}6603$ ([[distribucion-uniforme|uniforme]]).
+  en: $\sqrt{\dfrac{30^2}{12}} \approx 8{,}6603$ ([[distribucion-uniforme|uniform]]).

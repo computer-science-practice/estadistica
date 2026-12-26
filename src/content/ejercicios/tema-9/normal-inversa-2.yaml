@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- normal-estandar
+enunciado:
+  es: $X \sim N(70, 12)$. ¿Qué valor deja **por debajo** el $95$ % de la probabilidad? Usa `qnorm(0.95)`,
+    que da $1{,}6449$.
+  en: $X \sim N(70, 12)$. Which value leaves $95$ % of the probability **below** it? Use `qnorm(0.95)`,
+    which gives $1{,}6449$.
+respuesta:
+  valor: 89,7382
+decimales: 2
+pistas:
+- es: Deshaz la tipificación.
+  en: Undo the standardisation.
+explicacion:
+  es: $x = \mu + z\sigma = 70 + 1{,}6449 \cdot 12 \approx 89{,}74$ ([[normal-estandar|tipificar]]).
+  en: $x = \mu + z\sigma = 70 + 1{,}6449 \cdot 12 \approx 89{,}74$ ([[normal-estandar|standardising]]).

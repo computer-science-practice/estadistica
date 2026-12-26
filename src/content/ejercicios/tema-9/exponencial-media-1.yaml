@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-exponencial
+enunciado:
+  es: A un taller llegan bicis al azar, $12$ por hora de media. ¿Cuántos **minutos** pasan de media hasta
+    la siguiente?
+  en: Bikes arrive at a workshop at random, $12$ per hour on average. How many **minutes** pass on average
+    until the next one?
+respuesta:
+  valor: '5'
+etiqueta:
+  es: $E(X) =$
+  en: $E(X) =$
+pistas:
+- es: La media es $\dfrac{1}{\lambda}$, con $\lambda$ por minuto.
+  en: The mean is $\dfrac{1}{\lambda}$, with $\lambda$ per minute.
+explicacion:
+  es: $\lambda = \dfrac{12}{60}$ por minuto y $\dfrac{1}{\lambda} = \dfrac{60}{12} = 5$ minutos ([[distribucion-exponencial|exponencial]]).
+  en: $\lambda = \dfrac{12}{60}$ per minute and $\dfrac{1}{\lambda} = \dfrac{60}{12} = 5$ minutes ([[distribucion-exponencial|exponential]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- distribucion-exponencial
+enunciado:
+  es: Una luz dura un tiempo exponencial de media 5 años. ¿Cuántos **años** de garantía se pueden dar
+    para que solo falle en ese plazo el 10 %?
+  en: A light lasts an exponential time with mean 5 years. How many **years** of guarantee can be given
+    so that only 10 % fail in that period?
+respuesta:
+  valor: 0,5268
+decimales: 4
+pistas:
+- es: Resuelve $1 - e^{-\lambda x} = 0{,}1$.
+  en: Solve $1 - e^{-\lambda x} = 0{,}1$.
+explicacion:
+  es: $\lambda = \dfrac{1}{5} = 0{,}2$ y $x = -\dfrac{\ln 0{,}9}{0{,}2} \approx 0{,}5268$ ([[distribucion-exponencial|exponencial]]).
+  en: $\lambda = \dfrac{1}{5} = 0{,}2$ and $x = -\dfrac{\ln 0{,}9}{0{,}2} \approx 0{,}5268$ ([[distribucion-exponencial|exponential]]).

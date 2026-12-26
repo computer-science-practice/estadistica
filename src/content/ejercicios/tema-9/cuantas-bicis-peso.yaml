@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- suma-de-normales
+enunciado:
+  es: Cada bici pesa $N(24, 1)$ kg, independientes. ¿Cuál es la probabilidad de que 9 bicis pesen **entre
+    213 y 219 kg**?
+  en: Each bike weighs $N(24, 1)$ kg, independent. What is the probability that 9 bikes weigh **between
+    213 and 219 kg**?
+respuesta:
+  valor: 0,6827
+decimales: 3
+pistas:
+- es: El total es $N(216, 3)$.
+  en: The total is $N(216, 3)$.
+explicacion:
+  es: '$\sqrt{9 \cdot 1^2} = 3$, y 213 y 219 están a una desviación típica de 216: el 68,27 % ([[suma-de-normales|suma
+    de normales]]).'
+  en: '$\sqrt{9 \cdot 1^2} = 3$, and 213 and 219 are one standard deviation away from 216: 68,27 % ([[suma-de-normales|sum
+    of normals]]).'

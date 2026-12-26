@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-68-95-99
+enunciado:
+  es: La duración de un trayecto es $N(30, 5)$. ¿Entre qué valores está, más o menos, el 95 % de los días?
+  en: The duration of a journey is $N(30, 5)$. Between which values is it, roughly, on 95 % of the days?
+opciones:
+- texto:
+    es: Entre 0 y 60
+    en: Between 0 and 60
+  porque:
+    es: 'Son seis desviaciones típicas: casi el 100 %.'
+    en: 'That is six standard deviations: almost 100 %.'
+- texto:
+    es: Entre 25 y 35
+    en: Between 25 and 35
+  porque:
+    es: Eso es el 68 %.
+    en: That is 68 %.
+- texto:
+    es: Entre 15 y 45
+    en: Between 15 and 45
+  porque:
+    es: Eso es el 99,7 %.
+    en: That is 99,7 %.
+- texto:
+    es: Entre 20 y 40
+    en: Between 20 and 40
+  correcta: true
+  porque:
+    es: La media más y menos dos desviaciones típicas.
+    en: The mean plus and minus two standard deviations.
+pistas:
+- es: Dos desviaciones típicas a cada lado.
+  en: Two standard deviations on each side.
+explicacion:
+  es: $30 \pm 2 \cdot 5$ ([[regla-68-95-99|regla del 68, 95 y 99,7 %]]).
+  en: $30 \pm 2 \cdot 5$ ([[regla-68-95-99|68, 95 and 99,7 % rule]]).

@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- normal-estandar
+enunciado:
+  es: $X \sim N(40, 8)$. ¿Cuánto vale $P(42 \le X \le 50)$?
+  en: $X \sim N(40, 8)$. What is $P(42 \le X \le 50)$?
+respuesta:
+  valor: 0,295644
+decimales: 3
+pistas:
+- es: Tipifica los dos extremos y resta.
+  en: Standardise both ends and subtract.
+explicacion:
+  es: 'Los extremos son $z_1 = 0{,}25$ y $z_2 = 1{,}25$: $0{,}8944 - 0{,}5987 = 0{,}2957$ ([[normal-estandar|tipificar]]).'
+  en: 'The ends are $z_1 = 0{,}25$ and $z_2 = 1{,}25$: $0{,}8944 - 0{,}5987 = 0{,}2957$ ([[normal-estandar|standardising]]).'

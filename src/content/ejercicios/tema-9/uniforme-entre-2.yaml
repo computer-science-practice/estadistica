@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-uniforme
+enunciado:
+  es: $X \sim U(10, 50)$. ¿Cuánto vale $P(24 < X < 50)$?
+  en: $X \sim U(10, 50)$. What is $P(24 < X < 50)$?
+respuesta:
+  valor: 0,65
+pistas:
+- es: Lo que mide el trozo entre lo que mide el intervalo.
+  en: The length of the piece over that of the interval.
+explicacion:
+  es: $\dfrac{50 - 24}{50 - 10} = 0{,}65$ ([[distribucion-uniforme|uniforme]]).
+  en: $\dfrac{50 - 24}{50 - 10} = 0{,}65$ ([[distribucion-uniforme|uniform]]).

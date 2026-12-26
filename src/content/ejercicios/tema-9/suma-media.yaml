@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- suma-de-normales
+enunciado:
+  es: $X \sim N(20, 6)$ e $Y \sim N(15, 8)$ son independientes. ¿Cuál es la desviación típica de $X +
+    Y$?
+  en: $X \sim N(20, 6)$ and $Y \sim N(15, 8)$ are independent. What is the standard deviation of $X +
+    Y$?
+respuesta:
+  valor: '10'
+etiqueta:
+  es: $\sigma =$
+  en: $\sigma =$
+pistas:
+- es: Suma las varianzas.
+  en: Add the variances.
+explicacion:
+  es: $\sqrt{6^2 + 8^2} = \sqrt{100} = 10$ ([[suma-de-normales|suma de normales]]).
+  en: $\sqrt{6^2 + 8^2} = \sqrt{100} = 10$ ([[suma-de-normales|sum of normals]]).

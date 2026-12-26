@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- normal-estandar
+enunciado:
+  es: En un examen las notas son $N(5, 2)$ y en otro, $N(7, 1)$. ¿Qué nota deja por debajo a **más** compañeros?
+  en: In one exam the marks are $N(5, 2)$ and in another, $N(7, 1)$. Which mark leaves **more** classmates
+    below?
+opciones:
+- texto:
+    es: Un 8 en el segundo
+    en: An 8 in the second
+  porque:
+    es: $z = 1$.
+    en: $z = 1$.
+- texto:
+    es: Un 8,5 en el segundo
+    en: An 8,5 in the second
+  porque:
+    es: $z = 1{,}5$, menos que 1,7.
+    en: $z = 1{,}5$, less than 1,7.
+- texto:
+    es: Un 8,4 en el primero
+    en: An 8,4 in the first
+  correcta: true
+  porque:
+    es: $z = \dfrac{8{,}4 - 5}{2} = 1{,}7$.
+    en: $z = \dfrac{8{,}4 - 5}{2} = 1{,}7$.
+- texto:
+    es: Un 7 en el primero
+    en: A 7 in the first
+  porque:
+    es: $z = 1$.
+    en: $z = 1$.
+pistas:
+- es: Tipifica las cuatro.
+  en: Standardise all four.
+explicacion:
+  es: La $z$ más alta es la mejor posición ([[normal-estandar|tipificar]]).
+  en: The highest $z$ is the best position ([[normal-estandar|standardising]]).

@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- normal-estandar
+enunciado:
+  es: $X \sim N(250, 40)$. ¿Cuánto vale $P(X \le 210)$?
+  en: $X \sim N(250, 40)$. What is $P(X \le 210)$?
+respuesta:
+  valor: 0,1587
+decimales: 4
+pistas:
+- es: Tipifica y mira la tabla.
+  en: Standardise and look at the table.
+explicacion:
+  es: $z = \dfrac{210 - 250}{40} = -1$ y $P(Z \le -1) = 1 - 0{,}8413 = 0{,}1587$ ([[normal-estandar|tipificar]]).
+  en: $z = \dfrac{210 - 250}{40} = -1$ and $P(Z \le -1) = 1 - 0{,}8413 = 0{,}1587$ ([[normal-estandar|standardising]]).

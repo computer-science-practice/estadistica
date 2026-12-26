@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-68-95-99
+enunciado:
+  es: $X \sim N(200, 30)$. ¿Qué parte de los valores está, más o menos, entre 170 y 230?
+  en: $X \sim N(200, 30)$. What part of the values is, roughly, between 170 and 230?
+opciones:
+- texto:
+    es: El 99,7 % de los valores
+    en: 99,7 % of the values
+  porque:
+    es: Haría falta ir de 110 a 290.
+    en: It would have to go from 110 to 290.
+- texto:
+    es: El 95 % de los valores
+    en: 95 % of the values
+  porque:
+    es: Haría falta ir de 140 a 260.
+    en: It would have to go from 140 to 260.
+- texto:
+    es: El 68 % de los valores
+    en: 68 % of the values
+  correcta: true
+  porque:
+    es: Es una desviación típica a cada lado.
+    en: It is one standard deviation on each side.
+- texto:
+    es: El 50 % de los valores
+    en: 50 % of the values
+  porque:
+    es: La mitad está por debajo de 200, no en ese intervalo.
+    en: Half is below 200, not in that interval.
+pistas:
+- es: ¿Cuántas desviaciones típicas hay hasta 230?
+  en: How many standard deviations are there up to 230?
+explicacion:
+  es: $\dfrac{230 - 200}{30} = 1$ ([[regla-68-95-99|regla]]).
+  en: $\dfrac{230 - 200}{30} = 1$ ([[regla-68-95-99|rule]]).

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- suma-de-normales
+enunciado:
+  es: La temperatura media de un día es $N(20, 5)$ en °C. En °F es $F = 1{,}8C + 32$. ¿Qué distribución
+    tiene $F$?
+  en: The mean temperature of a day is $N(20, 5)$ in °C. In °F it is $F = 1{,}8C + 32$. What distribution
+    does $F$ have?
+opciones:
+- texto:
+    es: La normal $N(68, 41)$
+    en: The normal $N(68, 41)$
+  porque:
+    es: El 32 no cambia la dispersión.
+    en: The 32 does not change the spread.
+- texto:
+    es: La normal $N(36, 9)$
+    en: The normal $N(36, 9)$
+  porque:
+    es: Falta sumar 32 a la media.
+    en: 32 must be added to the mean.
+- texto:
+    es: La normal $N(68, 9)$
+    en: The normal $N(68, 9)$
+  correcta: true
+  porque:
+    es: Media $1{,}8 \cdot 20 + 32$ y desviación $1{,}8 \cdot 5$.
+    en: Mean $1{,}8 \cdot 20 + 32$ and deviation $1{,}8 \cdot 5$.
+- texto:
+    es: Deja de ser una normal
+    en: It is no longer a normal
+  porque:
+    es: Al cambiar de escala sigue siéndolo.
+    en: It still is after a change of scale.
+pistas:
+- es: El 32 desplaza y el 1,8 estira.
+  en: 32 shifts and 1,8 stretches.
+explicacion:
+  es: $aX + b \sim N(a\mu + b,\ |a|\sigma)$ ([[suma-de-normales|cambio de escala]]).
+  en: $aX + b \sim N(a\mu + b,\ |a|\sigma)$ ([[suma-de-normales|change of scale]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- normal-estandar
+enunciado:
+  es: La batería de una bici eléctrica dura $X \sim N(500, 50)$ km. ¿Cuál es la probabilidad de que dure
+    **más de** $620$ km?
+  en: The battery of an electric bike lasts $X \sim N(500, 50)$ km. What is the probability that it lasts
+    **more than** $620$ km?
+respuesta:
+  valor: 0,0082
+decimales: 4
+pistas:
+- es: Resta de 1 lo que queda a la izquierda.
+  en: Subtract from 1 what is on the left.
+explicacion:
+  es: $z = 2{,}4$ y $P(Z > 2{,}4) = 0{,}0082$ ([[normal-estandar|tipificar]]).
+  en: $z = 2{,}4$ and $P(Z > 2{,}4) = 0{,}0082$ ([[normal-estandar|standardising]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- suma-de-normales
+enunciado:
+  es: Por la ruta A se tarda $N(15, 5)$ minutos y por la B, $N(12, 12)$, independientes. ¿Cuál es la probabilidad
+    de que **A sea más rápida** que B?
+  en: Route A takes $N(15, 5)$ minutes and route B, $N(12, 12)$, independent. What is the probability
+    that **A is faster** than B?
+respuesta:
+  valor: 0,408747
+decimales: 3
+pistas:
+- es: Pregunta si $A - B$ es negativa.
+  en: Ask whether $A - B$ is negative.
+explicacion:
+  es: $A - B \sim N(3, 13)$ y $P(A - B < 0) = P\left(Z < \dfrac{0 - (3)}{13}\right) = P(Z < -0{,}23) \approx
+    0{,}409$ ([[suma-de-normales|resta de normales]]).
+  en: $A - B \sim N(3, 13)$ and $P(A - B < 0) = P\left(Z < \dfrac{0 - (3)}{13}\right) = P(Z < -0{,}23)
+    \approx 0{,}409$ ([[suma-de-normales|difference of normals]]).

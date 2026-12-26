@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-uniforme
+enunciado:
+  es: $X \sim U(10, 25)$. ¿Cuál es su media?
+  en: $X \sim U(10, 25)$. What is its mean?
+respuesta:
+  valor: 17,5
+etiqueta:
+  es: $E(X) =$
+  en: $E(X) =$
+pistas:
+- es: El centro del intervalo.
+  en: The centre of the interval.
+explicacion:
+  es: $\dfrac{10 + 25}{2} = 17{,}5$ ([[distribucion-uniforme|uniforme]]).
+  en: $\dfrac{10 + 25}{2} = 17{,}5$ ([[distribucion-uniforme|uniform]]).

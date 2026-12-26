@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-exponencial
+enunciado:
+  es: $X \sim Exp(0{,}5)$. ¿Cuánto vale $P(X > 3)$?
+  en: $X \sim Exp(0{,}5)$. What is $P(X > 3)$?
+respuesta:
+  valor: 0,2231
+decimales: 4
+pistas:
+- es: $P(X > x) = e^{-\lambda x}$.
+  en: $P(X > x) = e^{-\lambda x}$.
+explicacion:
+  es: $e^{-0{,}5 \cdot 3} = e^{-1{,}5} \approx 0{,}2231$ ([[distribucion-exponencial|exponencial]]).
+  en: $e^{-0{,}5 \cdot 3} = e^{-1{,}5} \approx 0{,}2231$ ([[distribucion-exponencial|exponential]]).

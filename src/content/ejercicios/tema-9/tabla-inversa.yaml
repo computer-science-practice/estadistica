@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- normal-estandar
+enunciado:
+  es: En la tabla de la normal, ¿qué $z$ cumple $P(Z \le z) = 0{,}8508$?
+  en: In the normal table, which $z$ satisfies $P(Z \le z) = 0{,}8508$?
+respuesta:
+  valor: 1,04
+etiqueta:
+  es: $z =$
+  en: $z =$
+pistas:
+- es: Busca 0,8508 **dentro** de la tabla.
+  en: Look for 0,8508 **inside** the table.
+explicacion:
+  es: Está en la fila 1,0 y la columna 0,04 ([[normal-estandar|normal estándar]]).
+  en: It is in row 1,0 and column 0,04 ([[normal-estandar|standard normal]]).

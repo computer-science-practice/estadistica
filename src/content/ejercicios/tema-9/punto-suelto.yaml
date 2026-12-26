@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-normal
+enunciado:
+  es: $X \sim N(18, 4)$. ¿Cuánto vale $P(X = 18)$?
+  en: $X \sim N(18, 4)$. What is $P(X = 18)$?
+respuesta:
+  valor: '0'
+pistas:
+- es: $X$ es continua.
+  en: $X$ is continuous.
+explicacion:
+  es: Encima de un solo punto no hay área ([[distribucion-normal|normal]]).
+  en: Above a single point there is no area ([[distribucion-normal|normal]]).

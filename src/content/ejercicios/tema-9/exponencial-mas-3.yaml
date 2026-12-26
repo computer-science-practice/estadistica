@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-exponencial
+enunciado:
+  es: $X \sim Exp(0{,}05)$. ¿Cuánto vale $P(X > 30)$?
+  en: $X \sim Exp(0{,}05)$. What is $P(X > 30)$?
+respuesta:
+  valor: 0,2231
+decimales: 4
+pistas:
+- es: $P(X > x) = e^{-\lambda x}$.
+  en: $P(X > x) = e^{-\lambda x}$.
+explicacion:
+  es: $e^{-0{,}05 \cdot 30} = e^{-1{,}5} \approx 0{,}2231$ ([[distribucion-exponencial|exponencial]]).
+  en: $e^{-0{,}05 \cdot 30} = e^{-1{,}5} \approx 0{,}2231$ ([[distribucion-exponencial|exponential]]).

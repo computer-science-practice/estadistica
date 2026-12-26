@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- normal-estandar
+enunciado:
+  es: $X \sim N(50, 10)$. ¿Cuál es el extremo **superior** del intervalo centrado en la media que contiene
+    el 90 % de la probabilidad?
+  en: $X \sim N(50, 10)$. What is the **upper** end of the interval centred at the mean that contains
+    90 % of the probability?
+respuesta:
+  valor: 66,4485
+decimales: 1
+pistas:
+- es: Fuera queda el 10 %, la mitad a cada lado.
+  en: 10 % is left outside, half on each side.
+explicacion:
+  es: 'Hasta ahí hay un $90 + 5 = 95$ %, con $z = 1{,}6449$: $50 + 1{,}6449 \cdot 10 \approx 66{,}4$ ([[normal-estandar|tipificar]]).'
+  en: 'Up to there there is $90 + 5 = 95$ %, with $z = 1{,}6449$: $50 + 1{,}6449 \cdot 10 \approx 66{,}4$
+    ([[normal-estandar|standardising]]).'

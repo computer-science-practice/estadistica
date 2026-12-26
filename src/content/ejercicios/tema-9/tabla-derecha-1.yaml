@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- normal-estandar
+enunciado:
+  es: 'Usa la tabla de la normal: ¿cuánto vale $P(Z > 0{,}84)$?'
+  en: 'Use the normal table: what is $P(Z > 0{,}84)$?'
+respuesta:
+  valor: 0,2005
+decimales: 4
+pistas:
+- es: La tabla da el área a la izquierda.
+  en: The table gives the area to the left.
+explicacion:
+  es: $1 - 0{,}7995 = 0{,}2005$ ([[normal-estandar|normal estándar]]).
+  en: $1 - 0{,}7995 = 0{,}2005$ ([[normal-estandar|standard normal]]).

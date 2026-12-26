@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-exponencial
+enunciado:
+  es: $X \sim Exp(0{,}1)$. ¿Cuál es su **mediana**, el valor con la mitad de la probabilidad a cada lado?
+  en: $X \sim Exp(0{,}1)$. What is its **median**, the value with half of the probability on each side?
+respuesta:
+  valor: 6,9315
+decimales: 4
+pistas:
+- es: Resuelve $e^{-0{,}1x} = 0{,}5$.
+  en: Solve $e^{-0{,}1x} = 0{,}5$.
+explicacion:
+  es: '$x = \dfrac{\ln 2}{0{,}1} \approx 6{,}9315$. Es menor que la media, 10: la cola derecha tira de
+    ella ([[distribucion-exponencial|exponencial]]).'
+  en: '$x = \dfrac{\ln 2}{0{,}1} \approx 6{,}9315$. It is less than the mean, 10: the right tail pulls
+    it ([[distribucion-exponencial|exponential]]).'

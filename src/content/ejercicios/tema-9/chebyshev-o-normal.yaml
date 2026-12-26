@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- regla-68-95-99
+enunciado:
+  es: Unos datos tienen media 50 y desviación típica 10, con una forma desconocida y muy asimétrica. ¿Qué
+    se puede asegurar del intervalo de 30 a 70?
+  en: Some data have mean 50 and standard deviation 10, with an unknown and very skewed shape. What can
+    be guaranteed about the interval from 30 to 70?
+opciones:
+- texto:
+    es: Que contiene al menos el 95 % de los datos
+    en: That it contains at least 95 % of the data
+  porque:
+    es: Solo la normal lo da por hecho.
+    en: Only the normal takes it for granted.
+- texto:
+    es: Que contiene justo el 95 % de los datos
+    en: That it contains exactly 95 % of the data
+  porque:
+    es: Eso es de la normal, y además aproximado.
+    en: That is for the normal, and approximate.
+- texto:
+    es: Que contiene al menos el 75 % de los datos
+    en: That it contains at least 75 % of the data
+  correcta: true
+  porque:
+    es: Es Chebyshev, que vale para cualquier forma.
+    en: It is Chebyshev, which works for any shape.
+- texto:
+    es: Nada, porque no se sabe la forma
+    en: Nothing, because the shape is unknown
+  porque:
+    es: Chebyshev no la necesita.
+    en: Chebyshev does not need it.
+pistas:
+- es: La regla del 95 % es solo de la normal.
+  en: The 95 % rule is only for the normal.
+explicacion:
+  es: $1 - \dfrac{1}{2^2} = 0{,}75$ ([[desigualdad-de-chebyshev|Chebyshev]]).
+  en: $1 - \dfrac{1}{2^2} = 0{,}75$ ([[desigualdad-de-chebyshev|Chebyshev]]).

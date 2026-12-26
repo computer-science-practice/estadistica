@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- distribucion-uniforme
+enunciado:
+  es: La furgoneta pasa cada 20 minutos y se llega al azar, así que la espera es $U(0, 20)$. Ya se han
+    esperado 12 minutos. ¿Cuál es la probabilidad de que llegue en los **2 siguientes**?
+  en: The van passes every 20 minutes and we arrive at random, so the wait is $U(0, 20)$. We have already
+    waited 12 minutes. What is the probability that it comes in the **next 2**?
+respuesta:
+  valor: 0,25
+pistas:
+- es: Ahora solo quedan 8 minutos posibles.
+  en: Now only 8 minutes are possible.
+explicacion:
+  es: $\dfrac{P(12 < X < 14)}{P(X > 12)} = \dfrac{0{,}1}{0{,}4} = 0{,}25$. Aquí sí hay memoria, no como
+    en la exponencial ([[distribucion-uniforme|uniforme]]).
+  en: $\dfrac{P(12 < X < 14)}{P(X > 12)} = \dfrac{0{,}1}{0{,}4} = 0{,}25$. Here there is memory, unlike
+    in the exponential ([[distribucion-uniforme|uniform]]).

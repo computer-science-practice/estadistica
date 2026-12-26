@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- aproximacion-normal-de-la-binomial
+enunciado:
+  es: ¿Cuál de estas binomiales se puede aproximar con una normal?
+  en: Which of these binomials can be approximated by a normal?
+opciones:
+- texto:
+    es: La de $n = 80$ y $p = 0{,}4$
+    en: The one with $n = 80$ and $p = 0{,}4$
+  correcta: true
+  porque:
+    es: $np = 32$ y $n(1 - p) = 48$.
+    en: $np = 32$ and $n(1 - p) = 48$.
+- texto:
+    es: La de $n = 8$ y $p = 0{,}5$
+    en: The one with $n = 8$ and $p = 0{,}5$
+  porque:
+    es: $np = 4$, menos de 5.
+    en: $np = 4$, less than 5.
+- texto:
+    es: La de $n = 40$ y $p = 0{,}95$
+    en: The one with $n = 40$ and $p = 0{,}95$
+  porque:
+    es: $n(1 - p) = 2$, menos de 5.
+    en: $n(1 - p) = 2$, less than 5.
+- texto:
+    es: La de $n = 100$ y $p = 0{,}01$
+    en: The one with $n = 100$ and $p = 0{,}01$
+  porque:
+    es: '$np = 1$: es muy asimétrica.'
+    en: '$np = 1$: it is very skewed.'
+pistas:
+- es: Se esperan al menos 5 éxitos y 5 fracasos.
+  en: At least 5 successes and 5 failures are expected.
+explicacion:
+  es: Tienen que cumplirse las dos condiciones ([[aproximacion-normal-de-la-binomial|aproximación]]).
+  en: Both conditions must be met ([[aproximacion-normal-de-la-binomial|approximation]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- normal-estandar
+enunciado:
+  es: $X \sim N(18, 4)$. ¿Qué valor deja **por debajo** el $90$ % de la probabilidad? Usa `qnorm(0.9)`,
+    que da $1{,}2816$.
+  en: $X \sim N(18, 4)$. Which value leaves $90$ % of the probability **below** it? Use `qnorm(0.9)`,
+    which gives $1{,}2816$.
+respuesta:
+  valor: 23,1262
+decimales: 2
+pistas:
+- es: Deshaz la tipificación.
+  en: Undo the standardisation.
+explicacion:
+  es: $x = \mu + z\sigma = 18 + 1{,}2816 \cdot 4 \approx 23{,}13$ ([[normal-estandar|tipificar]]).
+  en: $x = \mu + z\sigma = 18 + 1{,}2816 \cdot 4 \approx 23{,}13$ ([[normal-estandar|standardising]]).

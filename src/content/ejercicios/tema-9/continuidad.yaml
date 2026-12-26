@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- aproximacion-normal-de-la-binomial
+enunciado:
+  es: Se aproxima $P(X \ge 60)$ de una binomial con una normal $Y$. ¿Qué probabilidad de $Y$ se calcula?
+  en: $P(X \ge 60)$ of a binomial is approximated by a normal $Y$. Which probability of $Y$ is computed?
+opciones:
+- texto:
+    es: La de que $Y$ sea 60,5 o más
+    en: That of $Y$ being 60,5 or more
+  porque:
+    es: Deja fuera la barra del 60.
+    en: It leaves out the bar of 60.
+- texto:
+    es: La de que $Y$ sea 59 o más
+    en: That of $Y$ being 59 or more
+  porque:
+    es: Se añade medio punto, no uno.
+    en: Half a point is added, not one.
+- texto:
+    es: La de que $Y$ sea 59,5 o más
+    en: That of $Y$ being 59,5 or more
+  correcta: true
+  porque:
+    es: El 60 tiene que quedar dentro.
+    en: 60 must be inside.
+- texto:
+    es: La de que $Y$ sea justo 60
+    en: That of $Y$ being exactly 60
+  porque:
+    es: En una continua vale 0.
+    en: In a continuous variable it is 0.
+pistas:
+- es: La barra del 60 va de 59,5 a 60,5.
+  en: The bar of 60 goes from 59,5 to 60,5.
+explicacion:
+  es: Se empieza donde empieza la barra del 60 ([[aproximacion-normal-de-la-binomial|continuidad]]).
+  en: It starts where the bar of 60 starts ([[aproximacion-normal-de-la-binomial|continuity]]).

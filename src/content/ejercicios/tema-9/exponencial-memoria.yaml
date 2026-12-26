@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-exponencial
+enunciado:
+  es: La espera hasta el siguiente usuario es exponencial de media 10 minutos. Ya se han esperado 15.
+    ¿Cuál es la probabilidad de esperar **otros 10** o más?
+  en: The wait until the next user is exponential with mean 10 minutes. We have already waited 15. What
+    is the probability of waiting **another 10** or more?
+respuesta:
+  valor: 0,3679
+decimales: 4
+pistas:
+- es: No tiene memoria.
+  en: It has no memory.
+explicacion:
+  es: $e^{-0{,}1 \cdot 10} = e^{-1} \approx 0{,}3679$, como al principio ([[distribucion-exponencial|exponencial]]).
+  en: $e^{-0{,}1 \cdot 10} = e^{-1} \approx 0{,}3679$, as at the start ([[distribucion-exponencial|exponential]]).

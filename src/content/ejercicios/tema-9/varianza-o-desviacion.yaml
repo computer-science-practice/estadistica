@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- distribucion-normal
+enunciado:
+  es: Un libro escribe $X \sim N(50, 16)$ y dice que el 16 es la **varianza**. ¿Qué se escribe en R para
+    $P(X \le 54)$?
+  en: A book writes $X \sim N(50, 16)$ and says that 16 is the **variance**. What do we write in R for
+    $P(X \le 54)$?
+opciones:
+- texto:
+    es: '`pnorm(54, 50, 16)`'
+    en: '`pnorm(54, 50, 16)`'
+  porque:
+    es: Usa la varianza como si fuera la desviación típica.
+    en: It uses the variance as if it were the standard deviation.
+- texto:
+    es: '`dnorm(54, 50, 4)`'
+    en: '`dnorm(54, 50, 4)`'
+  porque:
+    es: '`dnorm` da la altura, no el área.'
+    en: '`dnorm` gives the height, not the area.'
+- texto:
+    es: '`pnorm(54, 50, 4)`'
+    en: '`pnorm(54, 50, 4)`'
+  correcta: true
+  porque:
+    es: R pide la desviación típica, $\sqrt{16} = 4$.
+    en: R asks for the standard deviation, $\sqrt{16} = 4$.
+- texto:
+    es: '`pnorm(54, 50, 256)`'
+    en: '`pnorm(54, 50, 256)`'
+  porque:
+    es: Eleva al cuadrado en vez de hacer la raíz.
+    en: It squares instead of taking the root.
+pistas:
+- es: El tercer argumento se llama `sd`.
+  en: The third argument is called `sd`.
+explicacion:
+  es: $z = \dfrac{54 - 50}{4} = 1$ y sale $0{,}8413$ ([[distribucion-normal|normal]]).
+  en: $z = \dfrac{54 - 50}{4} = 1$ and it gives $0{,}8413$ ([[distribucion-normal|normal]]).
