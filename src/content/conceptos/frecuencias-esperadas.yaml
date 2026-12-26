@@ -1,0 +1,14 @@
+nombre: { es: "Frecuencias esperadas", en: "Expected frequencies" }
+tipo: definicion
+definicion:
+  es: "Los recuentos que habría, de media, si $H_0$ fuera cierta."
+  en: "The counts there would be, on average, if $H_0$ were true."
+formula: "E = \\dfrac{\\text{fila} \\cdot \\text{columna}}{\\text{total}} || E = \\dfrac{\\text{row} \\cdot \\text{column}}{\\text{total}}"
+ejemplo:
+  es: "Fila de 150, columna de 76 y total de 240: $E = 47{,}5$."
+  en: "Row of 150, column of 76 and total of 240: $E = 47{,}5$."
+alias: { es: ["tabla de contingencia", "observadas"], en: ["contingency table", "observed"] }
+relacionados: [tabla-de-doble-entrada, estadistico-chi-cuadrado, sucesos-independientes]
+errores:
+  - es: "Redondear las esperadas a enteros."
+    en: "Rounding the expected ones to integers."

@@ -1,0 +1,11 @@
+nombre: { es: "Residuos de una tabla", en: "Residuals of a table" }
+tipo: definicion
+definicion:
+  es: "Dicen en qué casillas hay más o menos casos de los esperados. Llaman la atención los que pasan de 2 en valor absoluto."
+  en: "They say in which cells there are more or fewer cases than expected. Those over 2 in absolute value stand out."
+formula: "\\dfrac{O - E}{\\sqrt{E}}"
+ejemplo:
+  es: "Con $O = 50$ y $E = 28{,}5$, el residuo es 4,03."
+  en: "With $O = 50$ and $E = 28{,}5$, the residual is 4,03."
+alias: { es: ["residuos de Pearson"], en: ["Pearson residuals"] }
+relacionados: [contraste-de-independencia, frecuencias-esperadas]

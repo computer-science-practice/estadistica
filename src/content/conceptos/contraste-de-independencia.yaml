@@ -1,0 +1,13 @@
+nombre: { es: "Contraste de independencia", en: "Test of independence" }
+tipo: metodo
+definicion:
+  es: "Contrasta si dos variables cualitativas son independientes con el estadístico chi-cuadrado y $(f - 1)(c - 1)$ grados de libertad."
+  en: "It tests whether two categorical variables are independent with the chi-squared statistic and $(f - 1)(c - 1)$ degrees of freedom."
+ejemplo:
+  es: "`chisq.test(table(viajes$barrio, viajes$abono))`"
+  en: "`chisq.test(table(trips$district, trips$pass))`"
+alias: { es: ["homogeneidad", "chisq.test"], en: ["homogeneity", "chisq.test"] }
+relacionados: [frecuencias-esperadas, estadistico-chi-cuadrado, residuos-de-una-tabla, contraste-de-dos-proporciones]
+errores:
+  - es: "Exigir que las observadas sean al menos 5: son las esperadas."
+    en: "Requiring the observed ones to be at least 5: it is the expected ones."

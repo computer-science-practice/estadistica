@@ -1,0 +1,205 @@
+---
+title: 'Topic 14. Contingency tables and the chi-squared test'
+description: 'The chi-squared test: comparing the observed with the expected, finding out whether two categorical variables are independent and checking whether some data follow a given distribution.'
+sidebar:
+  label: '14. Contingency tables and the chi-squared test'
+  order: 14
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Topic 13 compares two means or two proportions. What if the variables are **categorical** with several categories, such as the district or the type of pass? There are no means to subtract: only **counts**. The chi-squared test compares the counts we have with those we would have if $H_0$ were true.
+
+## The observed and the expected
+
+This is the two-way table (topic 3) of the 240 trips. In this topic it is also called a **contingency table**:
+
+| | Holiday | Weekday | Total |
+|---|---:|---:|---:|
+| Annual | 26 | 124 | 150 |
+| Casual | 50 | 40 | 90 |
+| Total | 76 | 164 | 240 |
+
+Is the pass related to the type of day? If they were **independent**, the proportion of holidays would be the same in both rows: that of the total, $\dfrac{76}{240}$. Out of the 150 trips by pass holders, $150 \cdot \dfrac{76}{240} = 47{,}5$ should be on holidays, and there are only 26.
+
+<Explica concepto="frecuencias-esperadas">
+
+The **expected frequency** of a cell is the one there would be, on average, if the two variables were independent:
+
+$$
+E = \dfrac{\text{total of its row} \cdot \text{total of its column}}{\text{total}}
+$$
+
+Those in the data are the **observed** ones, $O$. The expected ones may have decimals and have the same totals as the observed ones.
+
+</Explica>
+
+Here they are:
+
+| | Holiday | Weekday | Total |
+|---|---:|---:|---:|
+| Annual | 47,5 | 102,5 | 150 |
+| Casual | 28,5 | 61,5 | 90 |
+| Total | 76 | 164 | 240 |
+
+## The chi-squared statistic
+
+To put all the cells together in a single number, each difference is squared (so that they do not cancel out) and divided by the expected one: missing by 20 is a lot if 28 were expected and little if 1000 were expected.
+
+<Explica concepto="estadistico-chi-cuadrado">
+
+$$
+\chi^2 = \sum \dfrac{(O - E)^2}{E}
+$$
+
+**All** the cells are added, without the totals. It is 0 if the observed matches the expected and grows the further apart they are.
+
+</Explica>
+
+In the example:
+
+$$
+\chi^2 = \dfrac{(26 - 47{,}5)^2}{47{,}5} + \dfrac{(124 - 102{,}5)^2}{102{,}5} + \dfrac{(50 - 28{,}5)^2}{28{,}5} + \dfrac{(40 - 61{,}5)^2}{61{,}5} \approx 37{,}98
+$$
+
+Is that a lot? It depends on what comes out by chance. If $H_0$ is true, $\chi^2$ approximately follows the **chi-squared distribution**.
+
+<Explica concepto="distribucion-chi-cuadrado">
+
+The **chi-squared distribution** only takes positive values, is skewed to the right and depends on the degrees of freedom, which are also its mean. In R, `pchisq` gives the cumulative probability and `qchisq`, the critical values.
+
+</Explica>
+
+<Grafica
+	x={[0, 14]}
+	y={[0, 0.27]}
+	curvas={[{ f: 'raiz(x)*exp(-x/2)/raiz(2pi)' }]}
+	areas={[{ f: 'raiz(x)*exp(-x/2)/raiz(2pi)', desde: 7.8147, hasta: 14 }]}
+	verticales={[7.8147]}
+	paso={[2, 0.1]}
+	ejes={['χ²', '']}
+	descripcion="The chi-squared distribution with 3 degrees of freedom: it rises quickly, peaks at 1 and falls slowly to the right. The tail from 7,8147 on is shaded."
+	pie="Chi-squared with 3 degrees of freedom. 5 % lies to the right of 7,8147."
+/>
+
+The p-value is **always the right tail**: only large values go against $H_0$. The critical values are in the [chi-squared table](/estadistica/en/tablas/#chi-squared).
+
+## Test of independence
+
+<Explica concepto="contraste-de-independencia">
+
+It tests whether two categorical variables are related:
+
+- $H_0$: they are independent. $H_1$: they are not.
+- Statistic: $\chi^2$, with $(f - 1)(c - 1)$ degrees of freedom in a table with $f$ rows and $c$ columns.
+- Condition: all the **expected** frequencies are at least 5.
+
+</Explica>
+
+Why those degrees of freedom? With the totals fixed, in a $2 \times 2$ table knowing one cell is enough to work out the others: there is 1 degree of freedom. The critical value at 5 % is 3,8415, and 37,98 is well above it: the pass and the type of day are **not** independent.
+
+```r
+tab <- table(trips$pass, trips$daytype)
+chisq.test(tab, correct = FALSE)
+```
+
+```text
+	Pearson's Chi-squared test
+
+data:  tab
+X-squared = 37.977, df = 1, p-value = 7.159e-10
+```
+
+In $2 \times 2$ tables, R applies by default a **continuity correction** that lowers the statistic a little (it would give 36,23). With `correct = FALSE` we get the same as by hand. In larger tables it never applies it.
+
+And is the district related to the pass?
+
+```r
+chisq.test(table(trips$district, trips$pass))
+```
+
+```text
+	Pearson's Chi-squared test
+
+data:  table(trips$district, trips$pass)
+X-squared = 1.1764, df = 3, p-value = 0.7587
+```
+
+The table is $4 \times 2$, with 3 degrees of freedom, and the p-value, 0,7587: there is no evidence of a relation.
+
+The same calculation works if instead of one sample with two variables there are **several samples** and the question is whether they are distributed alike: it is then called a test of **homogeneity**. With two samples and two categories it is the test for two proportions of topic 13, because $\chi^2 = z^2$.
+
+## Where the difference is
+
+The test says that there is a relation, not **where**. To see it, we look cell by cell.
+
+<Explica concepto="residuos-de-una-tabla">
+
+The **residual** of a cell is
+
+$$
+\dfrac{O - E}{\sqrt{E}}
+$$
+
+It is positive if there are more cases than expected and negative if there are fewer. Those over 2 in absolute value are the ones that stand out. The sum of their squares is $\chi^2$.
+
+</Explica>
+
+```r
+round(chisq.test(tab)$residuals, 2)
+```
+
+```text
+         holiday weekday
+  annual   -3.12    2.12
+  casual    4.03   -2.74
+```
+
+Casual users have many more trips on holidays than expected (4,03), and pass holders, many fewer (−3,12).
+
+Be careful with the conclusion: a relation does **not** mean that one variable causes the other. And a huge $\chi^2$ does not mean that the relation is strong: it also grows with the number of data.
+
+## Goodness of fit
+
+The same idea works with **a single** variable: are the data distributed as a model says?
+
+<Explica concepto="bondad-de-ajuste">
+
+It tests whether a variable follows a given distribution. With $n$ data and $k$ categories with probabilities $p_i$:
+
+- Expected: $E_i = n \cdot p_i$.
+- Statistic: $\chi^2 = \sum \dfrac{(O_i - E_i)^2}{E_i}$, with $k - 1$ degrees of freedom.
+- Condition: all the expected ones are at least 5.
+
+If some $p_i$ depends on a parameter **estimated from the same data**, another degree of freedom is subtracted for each one.
+
+</Explica>
+
+**Example.** In one month there were 100 faults from Monday to Friday: 28, 17, 15, 18 and 22. Are they evenly distributed? $H_0$: each day has probability $\dfrac{1}{5}$. We expect 20 a day:
+
+$$
+\chi^2 = \dfrac{8^2 + 3^2 + 5^2 + 2^2 + 2^2}{20} = \dfrac{106}{20} = 5{,}3
+$$
+
+With 4 degrees of freedom, the critical value at 5 % is 9,4877: it is not rejected. Monday looks worse, but it may be chance.
+
+```r
+faults <- c(28, 17, 15, 18, 22)
+chisq.test(faults)
+```
+
+```text
+	Chi-squared test for given probabilities
+
+data:  faults
+X-squared = 5.3, df = 4, p-value = 0.2579
+```
+
+With nothing else, `chisq.test` assumes that all the categories are equally likely. For another distribution we give it `p`: for example, `chisq.test(faults, p = c(0.3, 0.2, 0.1, 0.2, 0.2))`.
+
+If some expected frequency does not reach 5, similar **categories are merged** until they do, and then there are fewer degrees of freedom.
+
+:::caution
+The test is done with **counts**, never with percentages or means. With percentages, 28 % and 17 % would give the same with 100 faults as with 10 000, and that is not equally convincing.
+:::

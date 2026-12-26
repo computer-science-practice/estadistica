@@ -1,0 +1,13 @@
+nombre: { es: "Bondad de ajuste", en: "Goodness of fit" }
+tipo: metodo
+definicion:
+  es: "Contrasta si una variable sigue un reparto dado, con $E_i = n \\cdot p_i$ y $k - 1$ grados de libertad."
+  en: "It tests whether a variable follows a given distribution, with $E_i = n \\cdot p_i$ and $k - 1$ degrees of freedom."
+formula: "\\chi^2 = \\sum \\dfrac{(O_i - E_i)^2}{E_i}"
+ejemplo:
+  es: "¿Se reparten por igual las averías entre los cinco días?"
+  en: "Are the faults evenly distributed among the five days?"
+relacionados: [estadistico-chi-cuadrado, frecuencias-esperadas, contraste-de-hipotesis]
+errores:
+  - es: "Usar porcentajes en lugar de recuentos."
+    en: "Using percentages instead of counts."

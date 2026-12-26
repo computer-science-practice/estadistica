@@ -29,7 +29,7 @@ A full explanation of each topic in the subject.
 11. [Confidence intervals](tema-11/)
 12. [Hypothesis testing](tema-12/)
 13. [Two-sample tests](tema-13/)
-14. Contingency tables and the chi-squared test
+14. [Contingency tables and the chi-squared test](tema-14/)
 15. Analysis of variance (ANOVA)
 
 ## Regression

@@ -1,0 +1,14 @@
+nombre: { es: "Estadístico chi-cuadrado", en: "Chi-squared statistic" }
+tipo: definicion
+definicion:
+  es: "Mide cuánto se separan los recuentos observados de los esperados."
+  en: "It measures how far the observed counts are from the expected ones."
+formula: "\\chi^2 = \\sum \\dfrac{(O - E)^2}{E}"
+ejemplo:
+  es: "Si se esperan 20 al día y salen 28, 17, 15, 18 y 22, $\\chi^2 = 5{,}3$."
+  en: "If 20 a day are expected and we get 28, 17, 15, 18 and 22, $\\chi^2 = 5{,}3$."
+alias: { es: ["chi cuadrado", "ji-cuadrado"], en: ["chi-square"] }
+relacionados: [frecuencias-esperadas, distribucion-chi-cuadrado]
+errores:
+  - es: "Dividir entre lo observado en lugar de entre lo esperado."
+    en: "Dividing by the observed instead of by the expected."

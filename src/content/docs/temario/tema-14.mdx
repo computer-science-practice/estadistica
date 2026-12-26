@@ -1,0 +1,205 @@
+---
+title: 'Tema 14. Tablas de contingencia y prueba chi-cuadrado'
+description: 'La prueba chi-cuadrado: comparar lo observado con lo esperado, saber si dos variables cualitativas son independientes y comprobar si unos datos siguen un reparto dado.'
+sidebar:
+  label: '14. Tablas de contingencia y prueba chi-cuadrado'
+  order: 14
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+El tema 13 compara dos medias o dos proporciones. ¿Y si las variables son **cualitativas** con varias categorías, como el barrio o el tipo de abono? No hay medias que restar: solo **recuentos**. La prueba chi-cuadrado compara los recuentos que hay con los que habría si $H_0$ fuera cierta.
+
+## Lo observado y lo esperado
+
+Esta es la tabla de doble entrada (tema 3) de los 240 viajes. En este tema se llama también **tabla de contingencia**:
+
+| | Festivo | Laborable | Total |
+|---|---:|---:|---:|
+| Anual | 26 | 124 | 150 |
+| Ocasional | 50 | 40 | 90 |
+| Total | 76 | 164 | 240 |
+
+¿Tiene que ver el abono con el tipo de día? Si fueran **independientes**, la proporción de festivos sería la misma en las dos filas: la del total, $\dfrac{76}{240}$. De los 150 viajes de abonados, tocarían $150 \cdot \dfrac{76}{240} = 47{,}5$ en festivo, y solo hay 26.
+
+<Explica concepto="frecuencias-esperadas">
+
+La **frecuencia esperada** de una casilla es la que habría, de media, si las dos variables fueran independientes:
+
+$$
+E = \dfrac{\text{total de su fila} \cdot \text{total de su columna}}{\text{total}}
+$$
+
+Las que hay en los datos son las **observadas**, $O$. Las esperadas pueden tener decimales y tienen los mismos totales que las observadas.
+
+</Explica>
+
+Aquí salen estas:
+
+| | Festivo | Laborable | Total |
+|---|---:|---:|---:|
+| Anual | 47,5 | 102,5 | 150 |
+| Ocasional | 28,5 | 61,5 | 90 |
+| Total | 76 | 164 | 240 |
+
+## El estadístico chi-cuadrado
+
+Para juntar todas las casillas en un solo número, cada diferencia se eleva al cuadrado (así no se cancelan) y se divide entre lo esperado: fallar por 20 es mucho si se esperaban 28 y poco si se esperaban 1000.
+
+<Explica concepto="estadistico-chi-cuadrado">
+
+$$
+\chi^2 = \sum \dfrac{(O - E)^2}{E}
+$$
+
+Se suman **todas** las casillas, sin los totales. Vale 0 si lo observado coincide con lo esperado y crece cuanto más se separan.
+
+</Explica>
+
+En el ejemplo:
+
+$$
+\chi^2 = \dfrac{(26 - 47{,}5)^2}{47{,}5} + \dfrac{(124 - 102{,}5)^2}{102{,}5} + \dfrac{(50 - 28{,}5)^2}{28{,}5} + \dfrac{(40 - 61{,}5)^2}{61{,}5} \approx 37{,}98
+$$
+
+¿Es mucho? Depende de lo que salga por azar. Si $H_0$ es cierta, $\chi^2$ sigue aproximadamente la **distribución chi-cuadrado**.
+
+<Explica concepto="distribucion-chi-cuadrado">
+
+La **distribución chi-cuadrado** solo toma valores positivos, es asimétrica a la derecha y depende de los grados de libertad, que además son su media. En R, `pchisq` da la probabilidad acumulada y `qchisq`, los valores críticos.
+
+</Explica>
+
+<Grafica
+	x={[0, 14]}
+	y={[0, 0.27]}
+	curvas={[{ f: 'raiz(x)*exp(-x/2)/raiz(2pi)' }]}
+	areas={[{ f: 'raiz(x)*exp(-x/2)/raiz(2pi)', desde: 7.8147, hasta: 14 }]}
+	verticales={[7.8147]}
+	paso={[2, 0.1]}
+	ejes={['χ²', '']}
+	descripcion="La distribución chi-cuadrado con 3 grados de libertad: sube deprisa, tiene el máximo en 1 y baja despacio hacia la derecha. Está sombreada la cola a partir de 7,8147."
+	pie="Chi-cuadrado con 3 grados de libertad. A la derecha de 7,8147 queda un 5 %."
+/>
+
+El p-valor es **siempre la cola derecha**: solo los valores grandes van en contra de $H_0$. Los valores críticos están en la [tabla de la chi-cuadrado](/estadistica/tablas/#chi-cuadrado).
+
+## Contraste de independencia
+
+<Explica concepto="contraste-de-independencia">
+
+Contrasta si dos variables cualitativas tienen relación:
+
+- $H_0$: son independientes. $H_1$: no lo son.
+- Estadístico: $\chi^2$, con $(f - 1)(c - 1)$ grados de libertad en una tabla de $f$ filas y $c$ columnas.
+- Condición: todas las frecuencias **esperadas** son al menos 5.
+
+</Explica>
+
+¿Por qué esos grados de libertad? Con los totales fijos, en una tabla de $2 \times 2$ basta conocer una casilla para sacar las demás: hay 1 grado de libertad. El valor crítico al 5 % es 3,8415, y 37,98 lo pasa de sobra: el abono y el tipo de día **no** son independientes.
+
+```r
+tabla <- table(viajes$abono, viajes$jornada)
+chisq.test(tabla, correct = FALSE)
+```
+
+```text
+	Pearson's Chi-squared test
+
+data:  tabla
+X-squared = 37.977, df = 1, p-value = 7.159e-10
+```
+
+En tablas de $2 \times 2$, R aplica por defecto una **corrección de continuidad** que baja un poco el estadístico (daría 36,23). Con `correct = FALSE` sale lo mismo que a mano. En tablas más grandes no la aplica nunca.
+
+¿Y el barrio, tiene que ver con el abono?
+
+```r
+chisq.test(table(viajes$barrio, viajes$abono))
+```
+
+```text
+	Pearson's Chi-squared test
+
+data:  table(viajes$barrio, viajes$abono)
+X-squared = 1.1764, df = 3, p-value = 0.7587
+```
+
+La tabla es de $4 \times 2$, con 3 grados de libertad, y el p-valor, 0,7587: no hay pruebas de relación.
+
+El mismo cálculo sirve si en vez de una muestra con dos variables hay **varias muestras** y se pregunta si se reparten igual: entonces se llama contraste de **homogeneidad**. Con dos muestras y dos categorías es el contraste de dos proporciones del tema 13, porque $\chi^2 = z^2$.
+
+## Dónde está la diferencia
+
+La prueba dice que hay relación, no **dónde**. Para verlo se mira casilla a casilla.
+
+<Explica concepto="residuos-de-una-tabla">
+
+El **residuo** de una casilla es
+
+$$
+\dfrac{O - E}{\sqrt{E}}
+$$
+
+Es positivo si hay más casos de los esperados y negativo si hay menos. Los que pasan de 2 en valor absoluto son los que llaman la atención. La suma de sus cuadrados es $\chi^2$.
+
+</Explica>
+
+```r
+round(chisq.test(tabla)$residuals, 2)
+```
+
+```text
+            festivo laborable
+  anual       -3.12      2.12
+  ocasional    4.03     -2.74
+```
+
+Los ocasionales tienen muchos más viajes en festivo de los esperados (4,03), y los abonados, muchos menos (−3,12).
+
+Cuidado con lo que se concluye: que haya relación **no** quiere decir que una variable cause la otra. Y un $\chi^2$ enorme no quiere decir que la relación sea fuerte: también crece con el número de datos.
+
+## Bondad de ajuste
+
+La misma idea sirve con **una sola** variable: ¿se reparten los datos como dice un modelo?
+
+<Explica concepto="bondad-de-ajuste">
+
+Contrasta si una variable sigue un reparto dado. Con $n$ datos y $k$ categorías de probabilidades $p_i$:
+
+- Esperadas: $E_i = n \cdot p_i$.
+- Estadístico: $\chi^2 = \sum \dfrac{(O_i - E_i)^2}{E_i}$, con $k - 1$ grados de libertad.
+- Condición: todas las esperadas son al menos 5.
+
+Si alguna $p_i$ depende de un parámetro **estimado con los mismos datos**, se resta otro grado de libertad por cada uno.
+
+</Explica>
+
+**Ejemplo.** En un mes hubo 100 averías de lunes a viernes: 28, 17, 15, 18 y 22. ¿Se reparten por igual? $H_0$: cada día tiene probabilidad $\dfrac{1}{5}$. Se esperan 20 al día:
+
+$$
+\chi^2 = \dfrac{8^2 + 3^2 + 5^2 + 2^2 + 2^2}{20} = \dfrac{106}{20} = 5{,}3
+$$
+
+Con 4 grados de libertad, el valor crítico al 5 % es 9,4877: no se rechaza. El lunes parece peor, pero puede ser azar.
+
+```r
+averias <- c(28, 17, 15, 18, 22)
+chisq.test(averias)
+```
+
+```text
+	Chi-squared test for given probabilities
+
+data:  averias
+X-squared = 5.3, df = 4, p-value = 0.2579
+```
+
+Sin más datos, `chisq.test` supone que todas las categorías son igual de probables. Para otro reparto se le da `p`: por ejemplo, `chisq.test(averias, p = c(0.3, 0.2, 0.1, 0.2, 0.2))`.
+
+Si alguna esperada no llega a 5, se **juntan categorías** parecidas hasta que lleguen, y entonces hay menos grados de libertad.
+
+:::caution
+La prueba se hace con **recuentos**, nunca con porcentajes ni con medias. Con porcentajes, 28 % y 17 % darían lo mismo con 100 averías que con 10 000, y no es igual de convincente.
+:::

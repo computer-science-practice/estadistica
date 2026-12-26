@@ -1,0 +1,10 @@
+nombre: { es: "Distribución chi-cuadrado", en: "Chi-squared distribution" }
+tipo: definicion
+definicion:
+  es: "Distribución de valores positivos y asimétrica a la derecha. Su media son los grados de libertad."
+  en: "Distribution of positive values, skewed to the right. Its mean is the degrees of freedom."
+ejemplo:
+  es: "Con 1 grado de libertad, el 5 % pasa de 3,8415."
+  en: "With 1 degree of freedom, 5 % exceed 3,8415."
+alias: { es: ["pchisq", "qchisq", "ji-cuadrado"], en: ["pchisq", "qchisq", "chi-square"] }
+relacionados: [grados-de-libertad, estadistico-chi-cuadrado, p-valor]
