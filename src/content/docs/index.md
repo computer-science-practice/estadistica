@@ -55,7 +55,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 12. [Contraste de hipótesis](temario/tema-12/) · [resumen](resumen/tema-12/) · [ejercicios](ejercicios/tema-12/) · [examen](ejercicios/tema-12/examen/)
 13. [Contrastes con dos muestras](temario/tema-13/) · [resumen](resumen/tema-13/) · [ejercicios](ejercicios/tema-13/) · [examen](ejercicios/tema-13/examen/)
 14. [Tablas de contingencia y prueba chi-cuadrado](temario/tema-14/) · [resumen](resumen/tema-14/) · [ejercicios](ejercicios/tema-14/) · [examen](ejercicios/tema-14/examen/)
-15. Análisis de la varianza (ANOVA)
+15. [Análisis de la varianza (ANOVA)](temario/tema-15/) · [resumen](resumen/tema-15/) · [ejercicios](ejercicios/tema-15/) · [examen](ejercicios/tema-15/examen/)
 
 ### Regresión
 

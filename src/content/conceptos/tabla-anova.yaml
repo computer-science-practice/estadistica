@@ -1,0 +1,11 @@
+nombre: { es: "Tabla ANOVA", en: "ANOVA table" }
+tipo: metodo
+definicion:
+  es: "Ordena sumas de cuadrados, grados de libertad y medias cuadráticas para calcular $F$."
+  en: "It arranges sums of squares, degrees of freedom and mean squares to compute $F$."
+formula: "F = \\dfrac{SC_E/(k - 1)}{SC_D/(n - k)}"
+ejemplo:
+  es: "$F = \\dfrac{56/2}{30/9} = 8{,}4$."
+  en: "$F = \\dfrac{56/2}{30/9} = 8{,}4$."
+alias: { es: ["media cuadrática", "estadístico F"], en: ["mean square", "F statistic"] }
+relacionados: [sumas-de-cuadrados, analisis-de-la-varianza, contraste-de-dos-varianzas, grados-de-libertad]

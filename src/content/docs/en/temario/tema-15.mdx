@@ -1,0 +1,197 @@
+---
+title: 'Topic 15. Analysis of variance (ANOVA)'
+description: 'Analysis of variance (ANOVA): comparing the means of three or more groups with a single test, reading its table, checking the conditions and then seeing which groups differ.'
+sidebar:
+  label: '15. Analysis of variance (ANOVA)'
+  order: 15
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Datos from '@computer-science-practice/toolkit/components/Datos.astro';
+
+Is the mean distance of the trips different depending on the **district**? There are four districts, and the t from topic 13 only compares two means. **Analysis of variance**, ANOVA, compares them all at once.
+
+## Why not compare two at a time
+
+With 4 groups there are $\binom{4}{2} = 6$ pairs. If a test with $\alpha = 0{,}05$ is done for each one and all the means are equal, the probability of finding **some** false difference is no longer 0,05. If they were independent, it would be:
+
+$$
+1 - 0{,}95^6 \approx 0{,}2649
+$$
+
+With 10 groups (45 pairs), it is over 0,9. A single test for all of them is needed.
+
+<Explica concepto="analisis-de-la-varianza">
+
+**Analysis of variance** (ANOVA) tests whether the means of $k$ independent groups are equal:
+
+- $H_0: \mu_1 = \mu_2 = \dots = \mu_k$
+- $H_1$: **some** mean is different from another.
+
+The variable that forms the groups is categorical and is called a **factor**; the one measured is quantitative.
+
+</Explica>
+
+Rejecting $H_0$ does not mean that they are **all** different: it is enough for one to stand apart.
+
+## The idea: between groups and within groups
+
+Three workshops repair punctures, and four repairs are timed at each one (minutes):
+
+| Workshop | Data | Mean |
+|---|---|---:|
+| A | 8, 10, 9, 13 | 10 |
+| B | 12, 14, 15, 15 | 14 |
+| C | 8, 10, 7, 11 | 9 |
+
+The means do not match, but the times within each workshop vary too. The question is whether the means are **further** apart than that internal variation would explain.
+
+<Explica concepto="sumas-de-cuadrados">
+
+With $\bar{x}$ the mean of all the data, $\bar{x}_i$ that of group $i$ and $n_i$ its size:
+
+- **Between groups:** $SC_E = \sum n_i(\bar{x}_i - \bar{x})^2$. How far the means are from the overall mean.
+- **Within groups:** $SC_D = \sum (n_i - 1)s_i^2$. How far the data are from the mean of their group.
+
+Together they give the **total** variation: $SC_T = \sum (x - \bar{x})^2 = SC_E + SC_D$.
+
+</Explica>
+
+(In Spanish, $SC$ stands for "suma de cuadrados", sum of squares; $E$ for "entre", between, and $D$ for "dentro", within).
+
+In the example, the overall mean is $\bar{x} = \dfrac{132}{12} = 11$:
+
+$$
+SC_E = 4(10 - 11)^2 + 4(14 - 11)^2 + 4(9 - 11)^2 = 4 + 36 + 16 = 56
+$$
+
+Within, the squared deviations add up to 14 in A, 6 in B and 10 in C:
+
+$$
+SC_D = 14 + 6 + 10 = 30
+$$
+
+In total, $56 + 30 = 86$.
+
+## The ANOVA table
+
+The two sums cannot be compared as they are, because one comes from 3 means and the other from 12 data. Each one is divided by its degrees of freedom.
+
+<Explica concepto="tabla-anova">
+
+| | Sum of squares | Degrees of freedom | Mean square |
+|---|---|---|---|
+| Between groups | $SC_E$ | $k - 1$ | $MC_E = \dfrac{SC_E}{k - 1}$ |
+| Within | $SC_D$ | $n - k$ | $MC_D = \dfrac{SC_D}{n - k}$ |
+
+The statistic is their quotient:
+
+$$
+F = \dfrac{MC_E}{MC_D} \qquad \text{Fisher's F with } k - 1 \text{ and } n - k \text{ degrees of freedom}
+$$
+
+If $H_0$ is true, $F$ is around 1. The p-value is the **right tail**.
+
+</Explica>
+
+$MC_D$ is the common variance of topic 13, now with all the groups. With the workshops:
+
+$$
+F = \dfrac{56/2}{30/9} = \dfrac{28}{30/9} = 8{,}4
+$$
+
+The critical value at 5 % with 2 and 9 degrees of freedom is 4,2565 ([F table](/estadistica/en/tablas/#fishers-f-005-on-the-right)): we reject that the three workshops take the same time.
+
+```r
+minutes <- c(8, 10, 9, 13, 12, 14, 15, 15, 8, 10, 7, 11)
+workshop <- rep(c("A", "B", "C"), each = 4)
+summary(aov(minutes ~ workshop))
+```
+
+```text
+            Df Sum Sq Mean Sq F value  Pr(>F)
+workshop     2     56  28.000     8.4 0.00875 **
+Residuals    9     30   3.333
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+```
+
+`rep(..., each = 4)` repeats each letter 4 times: that way, each time goes with its workshop. The `Residuals` row is the one within groups. The stars mark small p-values: `*`, below 0,05; `**`, below 0,01.
+
+With the trips, the distance by district:
+
+```r
+model <- aov(distance ~ district, data = trips)
+summary(model)
+```
+
+```text
+             Df Sum Sq Mean Sq F value Pr(>F)
+district      3   15.2   5.078   3.297 0.0212 *
+Residuals   236  363.5   1.540
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+```
+
+The p-value is 0,0212: some district has a different mean distance.
+
+<Datos
+	tipo="caja"
+	cajas={[
+		{ nombre: 'Centre', min: 0.6, q1: 2, mediana: 2.7, q3: 3.6, max: 5.8 },
+		{ nombre: 'Station', min: 0.8, q1: 2, mediana: 2.65, q3: 3.6, max: 5.9 },
+		{ nombre: 'Harbour', min: 1.7, q1: 2.7, mediana: 3.3, q3: 4.6, max: 5.8 },
+		{ nombre: 'University', min: 1.3, q1: 2.4, mediana: 3.05, q3: 3.9, max: 6 },
+	]}
+	eje="distance (km)"
+	descripcion="Box plots of the distance by district. Centre and Station are almost the same, with medians of 2,7 and 2,65; University, 3,05, and Harbour, the highest, 3,3. The boxes overlap a lot."
+	pie="Distance of the trips by district (without the outliers)."
+/>
+
+## The conditions
+
+<Explica concepto="condiciones-del-anova">
+
+- The groups are **independent** and each value stands on its own.
+- Each population is **normal**, or the groups are large (30 data or more).
+- All the populations have the **same variance**. As a quick rule, the largest standard deviation should not exceed **twice** the smallest.
+
+</Explica>
+
+In the districts, the standard deviations go from 1,15 to 1,29: there is no problem. If the variances are very different, `oneway.test(distance ~ district, data = trips)` does Welch's version, which does not require them to be equal.
+
+## Which groups are different?
+
+ANOVA says that there is **some** difference, not which one. If $H_0$ is rejected, the pairs are compared, but with a correction so as not to go back to the initial problem.
+
+<Explica concepto="comparaciones-multiples">
+
+When doing $m$ tests, the probability of making **some** type I error grows with $m$. There are two ways of keeping it at $\alpha$:
+
+- **Bonferroni:** use $\dfrac{\alpha}{m}$ in each test (or multiply each p-value by $m$). It works for any set of tests, but it is very cautious.
+- **Tukey:** it is designed to compare all the pairs of means after an ANOVA. It is less cautious than Bonferroni and is the usual one.
+
+</Explica>
+
+```r
+TukeyHSD(aov(minutes ~ workshop))
+```
+
+```text
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = minutes ~ workshop)
+
+$workshop
+    diff        lwr       upr     p adj
+B-A    4  0.3955363  7.604464 0.0310140
+C-A   -1 -4.6044637  2.604464 0.7270477
+C-B   -5 -8.6044637 -1.395536 0.0094937
+```
+
+Each row is a pair: the difference of means (`diff`), its interval (`lwr`, `upr`) and the p-value already corrected (`p adj`). Workshop B takes longer than A and than C; between A and C there is no evidence of a difference: their interval contains 0.
+
+In the districts, the pairs that differ are Harbour and Centre (0,0297) and Harbour and Station (0,0253).
+
+If ANOVA does **not** reject $H_0$, we do not go on looking for pairs.

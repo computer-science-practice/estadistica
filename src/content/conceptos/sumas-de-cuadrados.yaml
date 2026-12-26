@@ -1,0 +1,14 @@
+nombre: { es: "Sumas de cuadrados", en: "Sums of squares" }
+tipo: definicion
+definicion:
+  es: "Reparten la variación total en la que hay entre las medias de los grupos y la que hay dentro de ellos."
+  en: "They split the total variation into that between the group means and that within the groups."
+formula: "SC_T = SC_E + SC_D"
+ejemplo:
+  es: "Con medias 10, 14 y 9 y cuatro datos por grupo, $SC_E = 56$."
+  en: "With means 10, 14 and 9 and four data per group, $SC_E = 56$."
+alias: { es: ["variación entre grupos", "variación dentro de los grupos"], en: ["between-group variation", "within-group variation"] }
+relacionados: [tabla-anova, varianza-y-desviacion-tipica, cuasivarianza]
+errores:
+  - es: "Olvidar multiplicar por el tamaño de cada grupo en $SC_E$."
+    en: "Forgetting to multiply by the size of each group in $SC_E$."

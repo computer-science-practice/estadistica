@@ -30,7 +30,7 @@ Versión condensada de cada tema, pensada para repasar.
 12. [Contraste de hipótesis](tema-12/)
 13. [Contrastes con dos muestras](tema-13/)
 14. [Tablas de contingencia y prueba chi-cuadrado](tema-14/)
-15. Análisis de la varianza (ANOVA)
+15. [Análisis de la varianza (ANOVA)](tema-15/)
 
 ## Regresión
 

@@ -1,0 +1,195 @@
+---
+title: 'Tema 15. Análisis de la varianza (ANOVA)'
+description: 'El análisis de la varianza (ANOVA): comparar las medias de tres o más grupos con un solo contraste, leer su tabla, comprobar las condiciones y ver después qué grupos son distintos.'
+sidebar:
+  label: '15. Análisis de la varianza (ANOVA)'
+  order: 15
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Datos from '@computer-science-practice/toolkit/components/Datos.astro';
+
+¿Es distinta la distancia media de los viajes según el **barrio**? Hay cuatro barrios, y la t del tema 13 solo compara dos medias. El **análisis de la varianza**, ANOVA, las compara todas a la vez.
+
+## Por qué no comparar de dos en dos
+
+Con 4 grupos hay $\binom{4}{2} = 6$ parejas. Si se hace un contraste con $\alpha = 0{,}05$ para cada una y todas las medias son iguales, la probabilidad de encontrar **alguna** diferencia falsa ya no es 0,05. Si fueran independientes, sería:
+
+$$
+1 - 0{,}95^6 \approx 0{,}2649
+$$
+
+Con 10 grupos (45 parejas), pasa de 0,9. Hace falta un único contraste para todas.
+
+<Explica concepto="analisis-de-la-varianza">
+
+El **análisis de la varianza** (ANOVA) contrasta si las medias de $k$ grupos independientes son iguales:
+
+- $H_0: \mu_1 = \mu_2 = \dots = \mu_k$
+- $H_1$: **alguna** media es distinta de otra.
+
+La variable que forma los grupos es cualitativa y se llama **factor**; la que se mide es cuantitativa.
+
+</Explica>
+
+Rechazar $H_0$ no quiere decir que **todas** sean distintas: basta con que una se aparte.
+
+## La idea: entre grupos y dentro de los grupos
+
+Tres talleres reparan pinchazos, y se cronometran cuatro reparaciones en cada uno (minutos):
+
+| Taller | Datos | Media |
+|---|---|---:|
+| A | 8, 10, 9, 13 | 10 |
+| B | 12, 14, 15, 15 | 14 |
+| C | 8, 10, 7, 11 | 9 |
+
+Las medias no coinciden, pero dentro de cada taller los tiempos también cambian. La pregunta es si las medias se separan **más** de lo que explicaría esa variación interna.
+
+<Explica concepto="sumas-de-cuadrados">
+
+Con $\bar{x}$ la media de todos los datos, $\bar{x}_i$ la del grupo $i$ y $n_i$ su tamaño:
+
+- **Entre grupos:** $SC_E = \sum n_i(\bar{x}_i - \bar{x})^2$. Lo que se apartan las medias de la media general.
+- **Dentro de los grupos:** $SC_D = \sum (n_i - 1)s_i^2$. Lo que se apartan los datos de la media de su grupo.
+
+Juntas dan la variación **total**: $SC_T = \sum (x - \bar{x})^2 = SC_E + SC_D$.
+
+</Explica>
+
+En el ejemplo, la media general es $\bar{x} = \dfrac{132}{12} = 11$:
+
+$$
+SC_E = 4(10 - 11)^2 + 4(14 - 11)^2 + 4(9 - 11)^2 = 4 + 36 + 16 = 56
+$$
+
+Dentro, las desviaciones al cuadrado suman 14 en A, 6 en B y 10 en C:
+
+$$
+SC_D = 14 + 6 + 10 = 30
+$$
+
+En total, $56 + 30 = 86$.
+
+## La tabla ANOVA
+
+Las dos sumas no se pueden comparar tal cual, porque una sale de 3 medias y la otra de 12 datos. Cada una se divide entre sus grados de libertad.
+
+<Explica concepto="tabla-anova">
+
+| | Suma de cuadrados | Grados de libertad | Media cuadrática |
+|---|---|---|---|
+| Entre grupos | $SC_E$ | $k - 1$ | $MC_E = \dfrac{SC_E}{k - 1}$ |
+| Dentro | $SC_D$ | $n - k$ | $MC_D = \dfrac{SC_D}{n - k}$ |
+
+El estadístico es su cociente:
+
+$$
+F = \dfrac{MC_E}{MC_D} \qquad \text{F de Fisher con } k - 1 \text{ y } n - k \text{ grados de libertad}
+$$
+
+Si $H_0$ es cierta, $F$ ronda 1. El p-valor es la **cola derecha**.
+
+</Explica>
+
+$MC_D$ es la varianza común del tema 13, ahora con todos los grupos. Con los talleres:
+
+$$
+F = \dfrac{56/2}{30/9} = \dfrac{28}{30/9} = 8{,}4
+$$
+
+El valor crítico al 5 % con 2 y 9 grados de libertad es 4,2565 ([tabla de la F](/estadistica/tablas/#f-de-fisher-005-a-la-derecha)): se rechaza que los tres talleres tarden lo mismo.
+
+```r
+minutos <- c(8, 10, 9, 13, 12, 14, 15, 15, 8, 10, 7, 11)
+taller <- rep(c("A", "B", "C"), each = 4)
+summary(aov(minutos ~ taller))
+```
+
+```text
+            Df Sum Sq Mean Sq F value  Pr(>F)
+taller       2     56  28.000     8.4 0.00875 **
+Residuals    9     30   3.333
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+```
+
+`rep(..., each = 4)` repite cada letra 4 veces: así, cada tiempo va con su taller. La fila `Residuals` es la de dentro de los grupos. Las estrellas marcan los p-valores pequeños: `*`, por debajo de 0,05; `**`, por debajo de 0,01.
+
+Con los viajes, la distancia según el barrio:
+
+```r
+modelo <- aov(distancia ~ barrio, data = viajes)
+summary(modelo)
+```
+
+```text
+             Df Sum Sq Mean Sq F value Pr(>F)
+barrio        3   15.2   5.078   3.297 0.0212 *
+Residuals   236  363.5   1.540
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+```
+
+El p-valor es 0,0212: algún barrio tiene una distancia media distinta.
+
+<Datos
+	tipo="caja"
+	cajas={[
+		{ nombre: 'Centro', min: 0.6, q1: 2, mediana: 2.7, q3: 3.6, max: 5.8 },
+		{ nombre: 'Estación', min: 0.8, q1: 2, mediana: 2.65, q3: 3.6, max: 5.9 },
+		{ nombre: 'Puerto', min: 1.7, q1: 2.7, mediana: 3.3, q3: 4.6, max: 5.8 },
+		{ nombre: 'Universidad', min: 1.3, q1: 2.4, mediana: 3.05, q3: 3.9, max: 6 },
+	]}
+	eje="distancia (km)"
+	descripcion="Diagramas de caja de la distancia por barrio. Centro y Estación son casi iguales, con medianas de 2,7 y 2,65; Universidad, 3,05, y Puerto, la más alta, 3,3. Las cajas se solapan mucho."
+	pie="Distancia de los viajes por barrio (sin los atípicos)."
+/>
+
+## Las condiciones
+
+<Explica concepto="condiciones-del-anova">
+
+- Los grupos son **independientes** y cada dato va por su cuenta.
+- Cada población es **normal**, o los grupos son grandes (30 datos o más).
+- Todas las poblaciones tienen la **misma varianza**. Como regla rápida, la mayor desviación típica no debe pasar del **doble** de la menor.
+
+</Explica>
+
+En los barrios, las desviaciones típicas van de 1,15 a 1,29: no hay problema. Si las varianzas son muy distintas, `oneway.test(distancia ~ barrio, data = viajes)` hace la versión de Welch, que no pide que sean iguales.
+
+## ¿Qué grupos son distintos?
+
+El ANOVA dice que hay **alguna** diferencia, no cuál. Si se rechaza $H_0$, se comparan las parejas, pero corrigiendo para no volver al problema del principio.
+
+<Explica concepto="comparaciones-multiples">
+
+Al hacer $m$ contrastes, la probabilidad de cometer **algún** error de tipo I crece con $m$. Hay dos maneras de mantenerla en $\alpha$:
+
+- **Bonferroni:** se usa $\dfrac{\alpha}{m}$ en cada contraste (o se multiplica por $m$ cada p-valor). Vale para cualquier grupo de contrastes, pero es muy prudente.
+- **Tukey:** está pensado para comparar todas las parejas de medias tras un ANOVA. Es menos prudente que Bonferroni y es el habitual.
+
+</Explica>
+
+```r
+TukeyHSD(aov(minutos ~ taller))
+```
+
+```text
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = minutos ~ taller)
+
+$taller
+    diff        lwr       upr     p adj
+B-A    4  0.3955363  7.604464 0.0310140
+C-A   -1 -4.6044637  2.604464 0.7270477
+C-B   -5 -8.6044637 -1.395536 0.0094937
+```
+
+Cada fila es una pareja: la diferencia de medias (`diff`), su intervalo (`lwr`, `upr`) y el p-valor ya corregido (`p adj`). El taller B tarda más que A y que C; entre A y C no hay pruebas de diferencia: su intervalo contiene el 0.
+
+En los barrios, las parejas que se distinguen son Puerto con Centro (0,0297) y Puerto con Estación (0,0253).
+
+Si el ANOVA **no** rechaza $H_0$, no se siguen buscando parejas.

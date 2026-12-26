@@ -1,0 +1,14 @@
+nombre: { es: "Comparaciones múltiples", en: "Multiple comparisons" }
+tipo: metodo
+definicion:
+  es: "Comparar muchas parejas sin que se dispare la probabilidad de un error de tipo I: con Tukey o con Bonferroni."
+  en: "Comparing many pairs without the probability of a type I error soaring: with Tukey or with Bonferroni."
+formula: "\\alpha_{\\text{Bonferroni}} = \\dfrac{\\alpha}{m}"
+ejemplo:
+  es: "Con 6 parejas y $\\alpha = 0{,}05$, cada contraste se hace con 0,0083."
+  en: "With 6 pairs and $\\alpha = 0{,}05$, each test is done with 0,0083."
+alias: { es: ["Bonferroni", "Tukey", "TukeyHSD"], en: ["Bonferroni", "Tukey", "TukeyHSD"] }
+relacionados: [analisis-de-la-varianza, errores-tipo-i-y-ii, nivel-de-significacion]
+errores:
+  - es: "Hacer una t para cada pareja con $\\alpha = 0{,}05$."
+    en: "Doing a t for each pair with $\\alpha = 0{,}05$."

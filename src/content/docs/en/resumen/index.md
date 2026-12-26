@@ -30,7 +30,7 @@ A condensed version of each topic, for revision.
 12. [Hypothesis testing](tema-12/)
 13. [Two-sample tests](tema-13/)
 14. [Contingency tables and the chi-squared test](tema-14/)
-15. Analysis of variance (ANOVA)
+15. [Analysis of variance (ANOVA)](tema-15/)
 
 ## Regression
 

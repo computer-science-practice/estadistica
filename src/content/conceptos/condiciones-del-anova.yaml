@@ -1,0 +1,10 @@
+nombre: { es: "Condiciones del ANOVA", en: "ANOVA conditions" }
+tipo: definicion
+definicion:
+  es: "Grupos independientes, poblaciones normales (o grupos grandes) y varianzas iguales."
+  en: "Independent groups, normal populations (or large groups) and equal variances."
+ejemplo:
+  es: "Con $s$ de 1,2, 1,5 y 2, la mayor no pasa del doble de la menor."
+  en: "With $s$ of 1,2, 1,5 and 2, the largest does not exceed twice the smallest."
+alias: { es: ["homocedasticidad", "oneway.test"], en: ["homoscedasticity", "oneway.test"] }
+relacionados: [analisis-de-la-varianza, contraste-de-welch, muestras-independientes-y-apareadas]

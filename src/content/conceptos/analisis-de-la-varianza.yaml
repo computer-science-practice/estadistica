@@ -1,0 +1,13 @@
+nombre: { es: "Análisis de la varianza (ANOVA)", en: "Analysis of variance (ANOVA)" }
+tipo: metodo
+definicion:
+  es: "Contraste de que las medias de varios grupos independientes son iguales."
+  en: "Test of whether the means of several independent groups are equal."
+ejemplo:
+  es: "¿Es igual la distancia media en los cuatro barrios?"
+  en: "Is the mean distance the same in the four districts?"
+alias: { es: ["ANOVA", "factor", "aov"], en: ["ANOVA", "factor", "aov"] }
+relacionados: [contraste-de-dos-medias, tabla-anova, condiciones-del-anova, comparaciones-multiples]
+errores:
+  - es: "Leer \"se rechaza $H_0$\" como \"todas las medias son distintas\"."
+    en: "Reading \"$H_0$ is rejected\" as \"all the means are different\"."
