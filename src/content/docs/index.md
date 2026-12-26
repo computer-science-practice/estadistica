@@ -51,7 +51,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 ### Inferencia
 
 10. [Distribución de la media y teorema del límite central](temario/tema-10/) · [resumen](resumen/tema-10/) · [ejercicios](ejercicios/tema-10/) · [examen](ejercicios/tema-10/examen/)
-11. Intervalos de confianza
+11. [Intervalos de confianza](temario/tema-11/) · [resumen](resumen/tema-11/) · [ejercicios](ejercicios/tema-11/) · [examen](ejercicios/tema-11/examen/)
 12. Contraste de hipótesis
 13. Contrastes con dos muestras
 14. Tablas de contingencia y prueba chi-cuadrado

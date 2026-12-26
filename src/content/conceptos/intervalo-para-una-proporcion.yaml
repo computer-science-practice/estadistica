@@ -1,0 +1,14 @@
+nombre: { es: "Intervalo para una proporción", en: "Interval for a proportion" }
+tipo: metodo
+definicion:
+  es: "Usa la normal, con $\\hat{p}$ en el error estándar."
+  en: "It uses the normal, with $\\hat{p}$ in the standard error."
+formula: "\\hat{p} \\pm z_{\\alpha/2}\\sqrt{\\dfrac{\\hat{p}(1 - \\hat{p})}{n}}"
+ejemplo:
+  es: "Con 90 de 240: $0{,}375 \\pm 0{,}0612$."
+  en: "With 90 out of 240: $0{,}375 \\pm 0{,}0612$."
+alias: { es: ["prop.test"], en: ["prop.test"] }
+relacionados: [intervalo-de-confianza, proporcion-muestral]
+errores:
+  - es: "Usar la t: con proporciones, siempre la normal."
+    en: "Using the t: with proportions, always the normal."

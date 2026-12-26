@@ -26,7 +26,7 @@ A condensed version of each topic, for revision.
 ## Inference
 
 10. [Distribution of the mean and the central limit theorem](tema-10/)
-11. Confidence intervals
+11. [Confidence intervals](tema-11/)
 12. Hypothesis testing
 13. Two-sample tests
 14. Contingency tables and the chi-squared test

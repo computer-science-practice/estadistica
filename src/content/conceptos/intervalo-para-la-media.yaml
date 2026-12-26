@@ -1,0 +1,14 @@
+nombre: { es: "Intervalo para la media", en: "Interval for the mean" }
+tipo: metodo
+definicion:
+  es: "Con $\\sigma$ conocida se usa la normal; con $s$, la t con $n - 1$ grados de libertad."
+  en: "With known $\\sigma$ the normal is used; with $s$, the t with $n - 1$ degrees of freedom."
+formula: "\\bar{x} \\pm t_{\\alpha/2}\\,\\dfrac{s}{\\sqrt{n}}"
+ejemplo:
+  es: "Con $n = 16$, $\\bar{x} = 33{,}5$ y $s = 4$: $33{,}5 \\pm 2{,}1314$."
+  en: "With $n = 16$, $\\bar{x} = 33{,}5$ and $s = 4$: $33{,}5 \\pm 2{,}1314$."
+alias: { es: ["t.test", "conf.int"], en: ["t.test", "conf.int"] }
+relacionados: [intervalo-de-confianza, distribucion-t-de-student, error-estandar]
+errores:
+  - es: "Usar 1,96 con pocos datos y $\\sigma$ desconocida."
+    en: "Using 1,96 with few data and unknown $\\sigma$."

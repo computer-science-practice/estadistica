@@ -1,0 +1,13 @@
+nombre: { es: "Margen de error", en: "Margin of error" }
+tipo: definicion
+definicion:
+  es: "Lo que se suma y se resta a la estimación: valor crítico por error estándar."
+  en: "What is added to and subtracted from the estimate: critical value times standard error."
+formula: "E = z_{\\alpha/2}\\,\\dfrac{\\sigma}{\\sqrt{n}}"
+ejemplo:
+  es: "En el intervalo $(7{,}42;\\ 9{,}38)$ es 0,98."
+  en: "In the interval $(7{,}42;\\ 9{,}38)$ it is 0,98."
+relacionados: [valor-critico, error-estandar, tamano-de-la-muestra]
+errores:
+  - es: "Creer que incluye los errores de una muestra mal elegida."
+    en: "Believing that it includes the errors of a badly chosen sample."

@@ -26,7 +26,7 @@ Versión condensada de cada tema, pensada para repasar.
 ## Inferencia
 
 10. [Distribución de la media y teorema del límite central](tema-10/)
-11. Intervalos de confianza
+11. [Intervalos de confianza](tema-11/)
 12. Contraste de hipótesis
 13. Contrastes con dos muestras
 14. Tablas de contingencia y prueba chi-cuadrado

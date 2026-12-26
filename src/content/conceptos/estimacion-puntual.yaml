@@ -1,0 +1,13 @@
+nombre: { es: "Estimación puntual", en: "Point estimate" }
+tipo: definicion
+definicion:
+  es: "Un solo número, calculado con la muestra, para un parámetro desconocido."
+  en: "A single number, computed from the sample, for an unknown parameter."
+ejemplo:
+  es: "$\\bar{x} = 17{,}2$ minutos estima la duración media de todos los viajes."
+  en: "$\\bar{x} = 17{,}2$ minutes estimates the mean duration of all the trips."
+alias: { es: ["estimador"], en: ["estimator"] }
+relacionados: [intervalo-de-confianza, parametro-y-estadistico]
+errores:
+  - es: "Darla sin decir cuánto puede fallar."
+    en: "Giving it without saying how wrong it can be."

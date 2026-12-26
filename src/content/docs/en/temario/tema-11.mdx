@@ -1,0 +1,199 @@
+---
+title: 'Topic 11. Confidence intervals'
+description: 'Giving an estimate with its margin of error: what confidence is, intervals for the mean and for a proportion, and how many data are needed.'
+sidebar:
+  label: '11. Confidence intervals'
+  order: 11
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+"Trips last 17,2 minutes on average" is an incomplete sentence: it comes from a sample, and another sample would have given another number. It is better to say "between 16,3 and 18,1, with 95 % confidence". This topic teaches how to compute those two numbers and understand what they mean.
+
+## Estimating with a number or with an interval
+
+<Explica concepto="estimacion-puntual">
+
+A **point estimate** gives a single number for an unknown parameter: the sample mean $\bar{x}$ estimates $\mu$, the proportion $\hat{p}$ estimates $p$ and the sample variance $s^2$ estimates $\sigma^2$.
+
+</Explica>
+
+All three are **unbiased** estimates: some samples give more and others less, but on average they are right. That is the reason for dividing by $n - 1$ in $s^2$.
+
+What is missing is knowing how wrong it can be.
+
+<Explica concepto="intervalo-de-confianza">
+
+A **confidence interval** is an interval computed from the sample that is meant to contain the parameter. It almost always has the form
+
+$$
+\text{estimate} \pm \text{margin of error}
+$$
+
+</Explica>
+
+<Explica concepto="margen-de-error">
+
+The **margin of error** is the [[valor-critico|critical value]] multiplied by the [[error-estandar|standard error]]. The interval is twice as long as the margin, and the estimate is right at the centre.
+
+</Explica>
+
+## What confidence means
+
+<Explica concepto="nivel-de-confianza">
+
+The **confidence level**, $1 - \alpha$, is the part of the samples whose interval contains the parameter. With 95 %, if the sampling were repeated many times, about 95 out of every 100 intervals would be right.
+
+</Explica>
+
+Here are 20 samples of 40 values from a population with mean 17, each with its 95 % interval. One of them does not contain 17. That is to be expected: 1 out of 20.
+
+<Grafica
+	x={[11, 23]}
+	y={[0, 21]}
+	paso={[1, 5]}
+	ejes={['', '']}
+	verticales={[17]}
+	segmentos={[{ desde: [15.01, 1], hasta: [19.94, 1] }, { desde: [14.84, 2], hasta: [18.42, 2] }, { desde: [15.21, 3], hasta: [19.97, 3] }, { desde: [14.91, 4], hasta: [19.34, 4] }, { desde: [14.69, 5], hasta: [19.35, 5] }, { desde: [15.16, 6], hasta: [19.83, 6] }, { desde: [13.76, 7], hasta: [17.99, 7] }, { desde: [16.27, 8], hasta: [20.32, 8] }, { desde: [12.19, 9], hasta: [16.91, 9], color: 2 }, { desde: [15.82, 10], hasta: [20.44, 10] }, { desde: [15.13, 11], hasta: [19.94, 11] }, { desde: [14.83, 12], hasta: [19.35, 12] }, { desde: [14.16, 13], hasta: [18.46, 13] }, { desde: [16.03, 14], hasta: [21.03, 14] }, { desde: [14.34, 15], hasta: [18.12, 15] }, { desde: [16.11, 16], hasta: [20.98, 16] }, { desde: [14.61, 17], hasta: [20.06, 17] }, { desde: [15.98, 18], hasta: [21.34, 18] }, { desde: [14.44, 19], hasta: [18.37, 19] }, { desde: [14.23, 20], hasta: [18.48, 20] }]}
+	descripcion="Twenty horizontal segments, one per sample, and a vertical line at 17. Nineteen cross it and one does not."
+	pie="95 % intervals of 20 samples. In another colour, the one that does not contain the population mean."
+/>
+
+What fails or succeeds is the **method**. Once computed, an interval contains the parameter or does not, and we do not know which. That is why it is not correct to say "there is a 95 % probability that $\mu$ is between 16,3 and 18,1": $\mu$ is a fixed number, it does not depend on chance. We say "with 95 % **confidence**".
+
+It says nothing about the individual data either: the mean being between 16,3 and 18,1 does not mean that 95 % of the trips last that long.
+
+<Explica concepto="valor-critico">
+
+The **critical value** $z_{\alpha/2}$ is the one that leaves a probability $\dfrac{\alpha}{2}$ on its right in the standard normal. With Student's t it is written $t_{\alpha/2}$.
+
+| Confidence | $\alpha$ | $z_{\alpha/2}$ |
+|---|---:|---:|
+| 90 % | 0,10 | 1,645 |
+| 95 % | 0,05 | 1,96 |
+| 99 % | 0,01 | 2,576 |
+
+</Explica>
+
+With 95 % there is 5 % left, shared between the two tails. In R it is `qnorm(0.975)`, **not** `qnorm(0.95)`.
+
+## Interval for the mean
+
+<Explica concepto="intervalo-para-la-media">
+
+With a random sample from a normal population, or with $n \ge 30$, the confidence interval for $\mu$ is
+
+$$
+\begin{aligned}
+\text{known } \sigma: &\quad \bar{x} \pm z_{\alpha/2}\,\dfrac{\sigma}{\sqrt{n}} \\
+\text{unknown } \sigma: &\quad \bar{x} \pm t_{\alpha/2}\,\dfrac{s}{\sqrt{n}} \quad \text{with } n - 1 \text{ degrees of freedom}
+\end{aligned}
+$$
+
+</Explica>
+
+It comes from the previous topic: 95 % of the time, $\bar{X}$ is within 1,96 standard errors of $\mu$. Then $\mu$ is also within 1,96 standard errors of $\bar{X}$.
+
+**Example with known σ.** From years of records we know that the waiting time on the phone has $\sigma = 3$ minutes. In 36 calls this month, the mean is 8,4. With 95 %:
+
+$$
+8{,}4 \pm 1{,}96 \cdot \dfrac{3}{\sqrt{36}} = 8{,}4 \pm 0{,}98
+$$
+
+The interval is $(7{,}42;\ 9{,}38)$ minutes.
+
+**Example with unknown σ.** In 16 batteries, the mean is 33,5 km and $s = 4$. The duration is assumed to be normal. With 15 degrees of freedom, the table gives $t_{0,025} = 2{,}1314$:
+
+$$
+33{,}5 \pm 2{,}1314 \cdot \dfrac{4}{\sqrt{16}} = 33{,}5 \pm 2{,}1314
+$$
+
+The interval is $(31{,}3686;\ 35{,}6314)$ km. With the normal it would have been narrower than it should.
+
+In R, `t.test` gives the interval among other things (the rest is explained in topic 12). With the 240 trips:
+
+```r
+t.test(trips$duration)$conf.int
+t.test(trips$duration, conf.level = 0.99)$conf.int
+```
+
+```text
+[1] 16.28110 18.12473
+attr(,"conf.level")
+[1] 0.95
+[1] 15.98788 18.41795
+attr(,"conf.level")
+[1] 0.99
+```
+
+And by hand, if we only have the mean and the standard deviation:
+
+```r
+33.5 + c(-1, 1) * qt(0.975, df = 15) * 4 / sqrt(16)
+```
+
+```text
+[1] 31.36855 35.63145
+```
+
+## Interval for a proportion
+
+<Explica concepto="intervalo-para-una-proporcion">
+
+If the sample has at least 5 cases that meet the condition and 5 that do not, the confidence interval for a proportion $p$ is
+
+$$
+\hat{p} \pm z_{\alpha/2}\sqrt{\dfrac{\hat{p}(1 - \hat{p})}{n}}
+$$
+
+</Explica>
+
+The standard error uses $\hat{p}$ because $p$ is unknown: it is exactly what we are looking for.
+
+**Example.** In the Ribabici sample, 90 of the 240 trips are by casual users. $\hat{p} = \dfrac{90}{240} = 0{,}375$ and, with 95 %,
+
+$$
+0{,}375 \pm 1{,}96\sqrt{\dfrac{0{,}375 \cdot 0{,}625}{240}} \approx 0{,}375 \pm 0{,}0612
+$$
+
+Between 31,4 % and 43,6 % of the trips are by casual users.
+
+```r
+p <- 90 / 240
+p + c(-1, 1) * qnorm(0.975) * sqrt(p * (1 - p) / 240)
+```
+
+```text
+[1] 0.3137511 0.4362489
+```
+
+`prop.test(90, 240)` also gives an interval, but it uses a slightly more precise formula and the result is a bit different.
+
+## Narrower: less confidence or more data
+
+An interval is useful if it is narrow. There are only two ways of achieving it:
+
+- **Lowering the confidence.** From 95 to 90 % the critical value goes from 1,96 to 1,645, but it fails more often.
+- **Increasing the sample.** It costs more, because the margin falls with $\sqrt{n}$: half the margin needs four times more data.
+
+<Explica concepto="tamano-de-la-muestra">
+
+For the margin of error not to exceed $E$, the **sample size** must be at least
+
+$$
+\begin{aligned}
+\text{mean:} &\quad n \ge \left(\dfrac{z_{\alpha/2}\,\sigma}{E}\right)^2 \\
+\text{proportion:} &\quad n \ge \dfrac{z_{\alpha/2}^2\,p(1 - p)}{E^2}
+\end{aligned}
+$$
+
+It is **always rounded up**.
+
+</Explica>
+
+The formula asks for $\sigma$ or $p$ before having the data. For $\sigma$ we use the one from a previous study or from a small trial sample. For $p$, if we have no idea, we put $p = 0{,}5$, which is the case that needs the most data.
+
+**Examples.** To estimate the mean duration with a margin of 1 minute and 95 % confidence, with $\sigma \approx 7$, we need $\left(\dfrac{1{,}96 \cdot 7}{1}\right)^2 = 188{,}2384$, that is, 189 trips. For a proportion with a margin of 3 points, without knowing anything about it, $\dfrac{1{,}96^2 \cdot 0{,}25}{0{,}03^2} \approx 1067{,}1$: 1068 people. That is why so many surveys ask about a thousand.
+
+The margin of error only covers the error due to **chance**. If the sample is badly chosen (topic 1), the interval is narrow and wrong.

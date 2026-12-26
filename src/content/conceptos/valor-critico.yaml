@@ -1,0 +1,13 @@
+nombre: { es: "Valor crítico", en: "Critical value" }
+tipo: definicion
+definicion:
+  es: "Valor de la normal o de la t que deja una probabilidad $\\dfrac{\\alpha}{2}$ a su derecha."
+  en: "Value of the normal or the t that leaves a probability $\\dfrac{\\alpha}{2}$ on its right."
+ejemplo:
+  es: "Para un 95 %, 1,96 en la normal."
+  en: "For 95 %, 1,96 in the normal."
+alias: { es: ["z alfa medios", "1,96", "qnorm(0.975)"], en: ["z alpha over two", "1,96", "qnorm(0.975)"] }
+relacionados: [nivel-de-confianza, normal-estandar, distribucion-t-de-student]
+errores:
+  - es: "Usar `qnorm(0.95)` para un 95 %: es `qnorm(0.975)`."
+    en: "Using `qnorm(0.95)` for 95 %: it is `qnorm(0.975)`."

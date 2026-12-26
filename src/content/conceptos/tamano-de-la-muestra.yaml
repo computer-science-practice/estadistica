@@ -1,0 +1,13 @@
+nombre: { es: "Tamaño de la muestra", en: "Sample size" }
+tipo: metodo
+definicion:
+  es: "Los datos que hacen falta para que el margen de error no pase de un valor $E$."
+  en: "The data needed for the margin of error not to exceed a value $E$."
+formula: "n \\ge \\left(\\dfrac{z_{\\alpha/2}\\,\\sigma}{E}\\right)^2"
+ejemplo:
+  es: "Para una proporción con margen 0,03 y un 95 %, 1068."
+  en: "For a proportion with margin 0,03 and 95 %, 1068."
+relacionados: [margen-de-error, error-estandar]
+errores:
+  - es: "Redondear hacia abajo."
+    en: "Rounding down."

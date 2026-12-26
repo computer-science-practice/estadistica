@@ -1,0 +1,199 @@
+---
+title: 'Tema 11. Intervalos de confianza'
+description: 'Dar una estimación con su margen de error: qué es la confianza, intervalos para la media y para una proporción, y cuántos datos hacen falta.'
+sidebar:
+  label: '11. Intervalos de confianza'
+  order: 11
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+"Los viajes duran 17,2 minutos de media" es una frase incompleta: sale de una muestra y otra muestra habría dado otro número. Es mejor decir "entre 16,3 y 18,1, con una confianza del 95 %". Este tema enseña a calcular esos dos números y a entender qué significan.
+
+## Estimar con un número o con un intervalo
+
+<Explica concepto="estimacion-puntual">
+
+Una **estimación puntual** da un solo número para un parámetro desconocido: la media de la muestra $\bar{x}$ estima $\mu$, la proporción $\hat{p}$ estima $p$ y la cuasivarianza $s^2$ estima $\sigma^2$.
+
+</Explica>
+
+Las tres son estimaciones **sin sesgo**: unas muestras dan de más y otras de menos, pero de media aciertan. Ese es el motivo de dividir entre $n - 1$ en $s^2$.
+
+Lo que falta es saber cuánto puede fallar.
+
+<Explica concepto="intervalo-de-confianza">
+
+Un **intervalo de confianza** es un intervalo calculado con la muestra que pretende contener el parámetro. Casi siempre tiene la forma
+
+$$
+\text{estimación} \pm \text{margen de error}
+$$
+
+</Explica>
+
+<Explica concepto="margen-de-error">
+
+El **margen de error** es el [[valor-critico]] multiplicado por el [[error-estandar]]. El intervalo mide el doble del margen, y la estimación está justo en el centro.
+
+</Explica>
+
+## Qué significa la confianza
+
+<Explica concepto="nivel-de-confianza">
+
+El **nivel de confianza**, $1 - \alpha$, es la parte de las muestras cuyo intervalo contiene el parámetro. Con un 95 %, si se repitiera el muestreo muchas veces, unos 95 de cada 100 intervalos acertarían.
+
+</Explica>
+
+Aquí hay 20 muestras de 40 valores de una población de media 17, cada una con su intervalo del 95 %. Uno no contiene el 17. Es lo esperable: 1 de cada 20.
+
+<Grafica
+	x={[11, 23]}
+	y={[0, 21]}
+	paso={[1, 5]}
+	ejes={['', '']}
+	verticales={[17]}
+	segmentos={[{ desde: [15.01, 1], hasta: [19.94, 1] }, { desde: [14.84, 2], hasta: [18.42, 2] }, { desde: [15.21, 3], hasta: [19.97, 3] }, { desde: [14.91, 4], hasta: [19.34, 4] }, { desde: [14.69, 5], hasta: [19.35, 5] }, { desde: [15.16, 6], hasta: [19.83, 6] }, { desde: [13.76, 7], hasta: [17.99, 7] }, { desde: [16.27, 8], hasta: [20.32, 8] }, { desde: [12.19, 9], hasta: [16.91, 9], color: 2 }, { desde: [15.82, 10], hasta: [20.44, 10] }, { desde: [15.13, 11], hasta: [19.94, 11] }, { desde: [14.83, 12], hasta: [19.35, 12] }, { desde: [14.16, 13], hasta: [18.46, 13] }, { desde: [16.03, 14], hasta: [21.03, 14] }, { desde: [14.34, 15], hasta: [18.12, 15] }, { desde: [16.11, 16], hasta: [20.98, 16] }, { desde: [14.61, 17], hasta: [20.06, 17] }, { desde: [15.98, 18], hasta: [21.34, 18] }, { desde: [14.44, 19], hasta: [18.37, 19] }, { desde: [14.23, 20], hasta: [18.48, 20] }]}
+	descripcion="Veinte segmentos horizontales, uno por muestra, y una línea vertical en 17. Diecinueve la cortan y uno no."
+	pie="Intervalos del 95 % de 20 muestras. En otro color, el que no contiene la media de la población."
+/>
+
+Quien falla o acierta es el **método**. Una vez calculado, un intervalo contiene el parámetro o no lo contiene, y no se sabe cuál de las dos. Por eso no es correcto decir "hay un 95 % de probabilidad de que $\mu$ esté entre 16,3 y 18,1": $\mu$ es un número fijo, no depende del azar. Se dice "con una **confianza** del 95 %".
+
+Tampoco dice nada de los datos sueltos: que la media esté entre 16,3 y 18,1 no significa que el 95 % de los viajes dure eso.
+
+<Explica concepto="valor-critico">
+
+El **valor crítico** $z_{\alpha/2}$ es el que deja una probabilidad $\dfrac{\alpha}{2}$ a su derecha en la normal estándar. Con la t de Student se escribe $t_{\alpha/2}$.
+
+| Confianza | $\alpha$ | $z_{\alpha/2}$ |
+|---|---:|---:|
+| 90 % | 0,10 | 1,645 |
+| 95 % | 0,05 | 1,96 |
+| 99 % | 0,01 | 2,576 |
+
+</Explica>
+
+Con un 95 % sobra un 5 %, que se reparte entre las dos colas. En R es `qnorm(0.975)`, **no** `qnorm(0.95)`.
+
+## Intervalo para la media
+
+<Explica concepto="intervalo-para-la-media">
+
+Con una muestra aleatoria de una población normal, o con $n \ge 30$, el intervalo de confianza para $\mu$ es
+
+$$
+\begin{aligned}
+\sigma \text{ conocida:} &\quad \bar{x} \pm z_{\alpha/2}\,\dfrac{\sigma}{\sqrt{n}} \\
+\sigma \text{ desconocida:} &\quad \bar{x} \pm t_{\alpha/2}\,\dfrac{s}{\sqrt{n}} \quad \text{con } n - 1 \text{ grados de libertad}
+\end{aligned}
+$$
+
+</Explica>
+
+Sale del tema anterior: el 95 % de las veces, $\bar{X}$ está a menos de 1,96 errores estándar de $\mu$. Entonces $\mu$ también está a menos de 1,96 errores estándar de $\bar{X}$.
+
+**Ejemplo con σ conocida.** Por años de registros se sabe que la espera al teléfono tiene $\sigma = 3$ minutos. En 36 llamadas de este mes, la media es 8,4. Con un 95 %:
+
+$$
+8{,}4 \pm 1{,}96 \cdot \dfrac{3}{\sqrt{36}} = 8{,}4 \pm 0{,}98
+$$
+
+El intervalo es $(7{,}42;\ 9{,}38)$ minutos.
+
+**Ejemplo con σ desconocida.** En 16 baterías, la media es 33,5 km y $s = 4$. Se supone que la duración es normal. Con 15 grados de libertad, la tabla da $t_{0,025} = 2{,}1314$:
+
+$$
+33{,}5 \pm 2{,}1314 \cdot \dfrac{4}{\sqrt{16}} = 33{,}5 \pm 2{,}1314
+$$
+
+El intervalo es $(31{,}3686;\ 35{,}6314)$ km. Con la normal habría salido más estrecho de lo debido.
+
+En R, `t.test` da el intervalo entre otras cosas (el resto se explica en el tema 12). Con los 240 viajes:
+
+```r
+t.test(viajes$duracion)$conf.int
+t.test(viajes$duracion, conf.level = 0.99)$conf.int
+```
+
+```text
+[1] 16.28110 18.12473
+attr(,"conf.level")
+[1] 0.95
+[1] 15.98788 18.41795
+attr(,"conf.level")
+[1] 0.99
+```
+
+Y a mano, si solo se tienen la media y la desviación típica:
+
+```r
+33.5 + c(-1, 1) * qt(0.975, df = 15) * 4 / sqrt(16)
+```
+
+```text
+[1] 31.36855 35.63145
+```
+
+## Intervalo para una proporción
+
+<Explica concepto="intervalo-para-una-proporcion">
+
+Si en la muestra hay al menos 5 casos que lo cumplen y 5 que no, el intervalo de confianza para una proporción $p$ es
+
+$$
+\hat{p} \pm z_{\alpha/2}\sqrt{\dfrac{\hat{p}(1 - \hat{p})}{n}}
+$$
+
+</Explica>
+
+En el error estándar se pone $\hat{p}$ porque $p$ no se conoce: es justo lo que se busca.
+
+**Ejemplo.** En la muestra de Ribabici, 90 de los 240 viajes son de usuarios ocasionales. $\hat{p} = \dfrac{90}{240} = 0{,}375$ y, con un 95 %,
+
+$$
+0{,}375 \pm 1{,}96\sqrt{\dfrac{0{,}375 \cdot 0{,}625}{240}} \approx 0{,}375 \pm 0{,}0612
+$$
+
+Entre el 31,4 % y el 43,6 % de los viajes son de ocasionales.
+
+```r
+p <- 90 / 240
+p + c(-1, 1) * qnorm(0.975) * sqrt(p * (1 - p) / 240)
+```
+
+```text
+[1] 0.3137511 0.4362489
+```
+
+`prop.test(90, 240)` también da un intervalo, pero usa una fórmula algo más precisa y sale un poco distinto.
+
+## Más estrecho: menos confianza o más datos
+
+Un intervalo es útil si es estrecho. Solo hay dos formas de conseguirlo:
+
+- **Bajar la confianza.** Del 95 al 90 % el valor crítico pasa de 1,96 a 1,645, pero se falla más.
+- **Aumentar la muestra.** Cuesta más, porque el margen baja con $\sqrt{n}$: la mitad de margen pide cuatro veces más datos.
+
+<Explica concepto="tamano-de-la-muestra">
+
+Para que el margen de error no pase de $E$, el **tamaño de la muestra** tiene que ser al menos
+
+$$
+\begin{aligned}
+\text{media:} &\quad n \ge \left(\dfrac{z_{\alpha/2}\,\sigma}{E}\right)^2 \\
+\text{proporción:} &\quad n \ge \dfrac{z_{\alpha/2}^2\,p(1 - p)}{E^2}
+\end{aligned}
+$$
+
+Se redondea **siempre hacia arriba**.
+
+</Explica>
+
+La fórmula pide $\sigma$ o $p$ antes de tener los datos. Para $\sigma$ se usa la de un estudio anterior o la de una muestra pequeña de prueba. Para $p$, si no se tiene ni idea, se pone $p = 0{,}5$, que es el caso en el que hacen falta más datos.
+
+**Ejemplos.** Para estimar la duración media con un margen de 1 minuto y un 95 % de confianza, con $\sigma \approx 7$, hacen falta $\left(\dfrac{1{,}96 \cdot 7}{1}\right)^2 = 188{,}2384$, es decir, 189 viajes. Para una proporción con un margen de 3 puntos, sin saber nada de ella, $\dfrac{1{,}96^2 \cdot 0{,}25}{0{,}03^2} \approx 1067{,}1$: 1068 personas. Por eso tantas encuestas preguntan a unas mil.
+
+El margen de error solo cubre el error del **azar**. Si la muestra está mal elegida (tema 1), el intervalo sale estrecho y equivocado.

@@ -1,0 +1,13 @@
+nombre: { es: "Nivel de confianza", en: "Confidence level" }
+tipo: definicion
+definicion:
+  es: "Parte de las muestras cuyo intervalo contiene el parámetro."
+  en: "Part of the samples whose interval contains the parameter."
+formula: "1 - \\alpha"
+ejemplo:
+  es: "Con un 95 %, falla 1 de cada 20 intervalos."
+  en: "With 95 %, 1 out of 20 intervals fails."
+relacionados: [intervalo-de-confianza, valor-critico]
+errores:
+  - es: "Decir que hay un 95 % de probabilidad de que $\\mu$ esté en un intervalo ya calculado."
+    en: "Saying that there is a 95 % probability that $\\mu$ is in an interval already computed."

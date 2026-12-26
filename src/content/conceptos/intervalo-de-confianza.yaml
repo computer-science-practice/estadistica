@@ -1,0 +1,14 @@
+nombre: { es: "Intervalo de confianza", en: "Confidence interval" }
+tipo: definicion
+definicion:
+  es: "Intervalo calculado con la muestra que contiene el parámetro en un porcentaje conocido de las muestras."
+  en: "Interval computed from the sample that contains the parameter in a known percentage of the samples."
+formula: "\\text{estimación} \\pm \\text{margen de error}"
+ejemplo:
+  es: "La duración media está entre 16,3 y 18,1 minutos, con una confianza del 95 %."
+  en: "The mean duration is between 16,3 and 18,1 minutes, with 95 % confidence."
+alias: { es: ["IC"], en: ["CI"] }
+relacionados: [nivel-de-confianza, margen-de-error, intervalo-para-la-media, intervalo-para-una-proporcion]
+errores:
+  - es: "Pensar que el 95 % de los datos están dentro."
+    en: "Thinking that 95 % of the data are inside."
