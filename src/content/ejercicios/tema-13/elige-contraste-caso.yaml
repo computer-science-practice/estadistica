@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contraste-de-datos-apareados
+enunciado:
+  es: En 40 estaciones se cuentan los viajes de un lunes con sol y los de un lunes con lluvia. ¿Qué contraste
+    responde a si la lluvia baja la media?
+  en: At 40 stations the trips on a sunny Monday and on a rainy Monday are counted. Which test answers
+    whether rain lowers the mean?
+opciones:
+- texto:
+    es: El de varianza común, con 78 grados de libertad
+    en: The common variance one, with 78 degrees of freedom
+  porque:
+    es: Son las mismas estaciones.
+    en: They are the same stations.
+- texto:
+    es: El de dos proporciones, porque se cuentan viajes
+    en: The one for two proportions, because trips are counted
+  porque:
+    es: Cada dato es una cantidad, no un sí o no.
+    en: Each value is a quantity, not a yes or no.
+- texto:
+    es: El de dos varianzas, con 39 y 39 grados de libertad
+    en: The one for two variances, with 39 and 39 degrees of freedom
+  porque:
+    es: Se pregunta por la media.
+    en: The question is about the mean.
+- texto:
+    es: El apareado, con 39 grados de libertad
+    en: The paired one, with 39 degrees of freedom
+  correcta: true
+  porque:
+    es: Cada estación da dos datos.
+    en: Each station provides two values.
+pistas:
+- es: ¿Qué une los dos datos?
+  en: What links the two values?
+explicacion:
+  es: 'Aunque salga significativo, solo se han visto dos lunes: podría ser otra cosa de ese día ([[contraste-de-datos-apareados]]).'
+  en: 'Even if it is significant, only two Mondays have been seen: it could be something else about that
+    day ([[contraste-de-datos-apareados|paired test]]).'

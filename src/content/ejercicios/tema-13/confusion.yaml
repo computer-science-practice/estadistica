@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contraste-de-welch
+enunciado:
+  es: Los viajes de ocasionales duran 6 minutos más que los de abonados (p-valor casi 0). ¿Se puede decir
+    que **tener abono hace** ir más rápido?
+  en: Casual users' trips last 6 minutes longer than pass holders' (p-value almost 0). Can we say that
+    **having a pass makes** people go faster?
+opciones:
+- texto:
+    es: 'Sí: el p-valor es casi 0 y descarta el azar'
+    en: 'Yes: the p-value is almost 0 and rules out chance'
+  porque:
+    es: Descarta el azar, no otras causas.
+    en: It rules out chance, not other causes.
+- texto:
+    es: Sí, con una confianza del 95 %
+    en: Yes, with 95 % confidence
+  porque:
+    es: La confianza es sobre la diferencia, no sobre la causa.
+    en: The confidence is about the difference, not about the cause.
+- texto:
+    es: 'No: hacen falta 30 datos en cada grupo'
+    en: 'No: 30 data are needed in each group'
+  porque:
+    es: Hay 150 y 90.
+    en: There are 150 and 90.
+- texto:
+    es: 'No: el abono no se ha repartido al azar'
+    en: 'No: passes were not assigned at random'
+  correcta: true
+  porque:
+    es: Es un estudio observacional, y pueden hacer rutas distintas.
+    en: It is an observational study, and they may do different routes.
+pistas:
+- es: Recuerda los estudios observacionales del tema 1.
+  en: Remember the observational studies of topic 1.
+explicacion:
+  es: Un contraste dice si hay diferencia, no por qué ([[contraste-de-welch]]).
+  en: A test says whether there is a difference, not why ([[contraste-de-welch|Welch's test]]).

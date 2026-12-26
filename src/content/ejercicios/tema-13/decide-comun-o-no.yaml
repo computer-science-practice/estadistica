@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contraste-de-dos-varianzas
+enunciado:
+  es: Con $n_1 = 21$ y $n_2 = 16$ (poblaciones normales) sale $F = 2{,}1$, con la varianza mayor en el
+    primer grupo. La tabla da $F_{0,05} = 2{,}33$ para 20 y 15 grados de libertad. ¿Qué se concluye en
+    un contraste bilateral con $\alpha = 0{,}1$?
+  en: With $n_1 = 21$ and $n_2 = 16$ (normal populations) we get $F = 2{,}1$, with the larger variance
+    in the first group. The table gives $F_{0,05} = 2{,}33$ for 20 and 15 degrees of freedom. What is
+    the conclusion in a two-sided test with $\alpha = 0{,}1$?
+opciones:
+- texto:
+    es: No se rechaza que las varianzas sean iguales
+    en: It is not rejected that the variances are equal
+  correcta: true
+  porque:
+    es: $2{,}1 < 2{,}33$.
+    en: $2{,}1 < 2{,}33$.
+- texto:
+    es: 'No se puede: hace falta $F_{0,1}$'
+    en: 'It is not possible: $F_{0,1}$ is needed'
+  porque:
+    es: En el bilateral, cada cola tiene $\dfrac{\alpha}{2} = 0{,}05$.
+    en: In the two-sided test, each tail has $\dfrac{\alpha}{2} = 0{,}05$.
+- texto:
+    es: Se rechaza, porque 2,1 es mayor que 1
+    en: It is rejected, because 2,1 is greater than 1
+  porque:
+    es: Hay que comparar con el valor crítico.
+    en: It must be compared with the critical value.
+- texto:
+    es: Se rechaza, porque una varianza es el doble de la otra
+    en: It is rejected, because one variance is twice the other
+  porque:
+    es: Con estas muestras puede pasar por azar.
+    en: With these samples it may happen by chance.
+pistas:
+- es: Con $\alpha = 0{,}1$ bilateral, cada cola es de 0,05.
+  en: With two-sided $\alpha = 0{,}1$, each tail is 0,05.
+explicacion:
+  es: Se podría usar la varianza común ([[contraste-de-dos-varianzas]]).
+  en: The common variance could be used ([[contraste-de-dos-varianzas|test for two variances]]).

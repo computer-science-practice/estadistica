@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- intervalo-para-la-diferencia
+enunciado:
+  es: 'Dos muestras grandes: $\bar{x}_1 - \bar{x}_2 = 5$ y error estándar 2. ¿Cuál es el intervalo del
+    95 % para $\mu_1 - \mu_2$, con la normal?'
+  en: 'Two large samples: $\bar{x}_1 - \bar{x}_2 = 5$ and standard error 2. What is the 95 % interval
+    for $\mu_1 - \mu_2$, using the normal?'
+respuesta:
+  punto:
+  - 1,08
+  - 8,92
+etiqueta:
+  es: $IC =$
+  en: $IC =$
+decimales: 2
+pistas:
+- es: $5 \pm 1{,}96 \cdot 2$.
+  en: $5 \pm 1{,}96 \cdot 2$.
+explicacion:
+  es: El margen es $1{,}96 \cdot 2 = 3{,}92$ ([[intervalo-para-la-diferencia]]).
+  en: The margin is $1{,}96 \cdot 2 = 3{,}92$ ([[intervalo-para-la-diferencia|interval for the difference]]).

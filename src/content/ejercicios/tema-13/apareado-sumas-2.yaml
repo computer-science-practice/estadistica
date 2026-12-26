@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-de-datos-apareados
+enunciado:
+  es: En $16$ parejas, las diferencias cumplen $\sum d_i = 48$ y $\sum d_i^2 = 384$. ¿Cuánto vale el estadístico
+    $t$?
+  en: In $16$ pairs, the differences satisfy $\sum d_i = 48$ and $\sum d_i^2 = 384$. What is the statistic
+    $t$?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $t =$
+  en: $t =$
+decimales: 4
+pistas:
+- es: $s_d^2 = \dfrac{\sum d_i^2 - n\bar{d}^2}{n - 1}$.
+  en: $s_d^2 = \dfrac{\sum d_i^2 - n\bar{d}^2}{n - 1}$.
+explicacion:
+  es: $\bar{d} = 3$, $s_d^2 = \dfrac{384 - 16 \cdot (3)^2}{15} \approx 16$ y $t = \dfrac{3}{\sqrt{16/16}}
+    \approx 3$ ([[contraste-de-datos-apareados]]).
+  en: $\bar{d} = 3$, $s_d^2 = \dfrac{384 - 16 \cdot (3)^2}{15} \approx 16$ and $t = \dfrac{3}{\sqrt{16/16}}
+    \approx 3$ ([[contraste-de-datos-apareados|paired test]]).

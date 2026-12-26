@@ -1,0 +1,32 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- contraste-de-datos-apareados
+enunciado:
+  es: Son datos apareados. ¿Cuánto vale la media de las diferencias (antes − después)?
+  en: These are paired data. What is the mean of the differences (before − after)?
+figura:
+  codigo:
+    es: 'Persona   1   2   3   4
+
+      Antes    12  15  11  18
+
+      Después  10  12  12  13'
+    en: 'Person   1   2   3   4
+
+      Before  12  15  11  18
+
+      After   10  12  12  13'
+respuesta:
+  valor: 2,25
+etiqueta:
+  es: $\bar{d} =$
+  en: $\bar{d} =$
+decimales: 4
+pistas:
+- es: Resta pareja a pareja.
+  en: Subtract pair by pair.
+explicacion:
+  es: Las diferencias son $2;\ 3;\ -1;\ 5$, con media $2{,}25$ ([[contraste-de-datos-apareados]]).
+  en: The differences are $2;\ 3;\ -1;\ 5$, with mean $2{,}25$ ([[contraste-de-datos-apareados|paired
+    test]]).

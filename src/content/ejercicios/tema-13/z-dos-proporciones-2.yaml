@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-de-dos-proporciones
+enunciado:
+  es: 'Lo cumplen $90$ de $300$ en el grupo A y $50$ de $200$ en el B. ¿Cuánto vale el estadístico $z$
+    para $H_0: p_A = p_B$ (A − B)?'
+  en: '$90$ out of $300$ in group A and $50$ out of $200$ in B meet it. What is the statistic $z$ for
+    $H_0: p_A = p_B$ (A − B)?'
+respuesta:
+  valor: 1,219875
+etiqueta:
+  es: $z =$
+  en: $z =$
+decimales: 3
+pistas:
+- es: Usa la proporción común en el error estándar.
+  en: Use the pooled proportion in the standard error.
+explicacion:
+  es: $\hat{p} = \dfrac{140}{500} = 0{,}28$ y $z = \dfrac{0{,}3 - 0{,}25}{\sqrt{0{,}28 \cdot 0{,}72\left(\dfrac{1}{300}
+    + \dfrac{1}{200}\right)}} \approx 1{,}22$ ([[contraste-de-dos-proporciones]]).
+  en: $\hat{p} = \dfrac{140}{500} = 0{,}28$ and $z = \dfrac{0{,}3 - 0{,}25}{\sqrt{0{,}28 \cdot 0{,}72\left(\dfrac{1}{300}
+    + \dfrac{1}{200}\right)}} \approx 1{,}22$ ([[contraste-de-dos-proporciones|test for two proportions]]).

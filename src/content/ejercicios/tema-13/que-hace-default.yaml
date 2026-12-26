@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contraste-de-welch
+enunciado:
+  es: ¿Qué contraste hace `t.test(x, y)` si no se le dice nada más?
+  en: Which test does `t.test(x, y)` do if nothing else is specified?
+opciones:
+- texto:
+    es: El de datos apareados
+    en: The paired one
+  porque:
+    es: Hace falta `paired = TRUE`.
+    en: It needs `paired = TRUE`.
+- texto:
+    es: El de varianza común
+    en: The common variance one
+  porque:
+    es: Hace falta `var.equal = TRUE`.
+    en: It needs `var.equal = TRUE`.
+- texto:
+    es: El de dos varianzas
+    en: The one for two variances
+  porque:
+    es: Es `var.test`.
+    en: That is `var.test`.
+- texto:
+    es: El de Welch, para medias
+    en: Welch's, for means
+  correcta: true
+  porque:
+    es: Es lo que hace por defecto.
+    en: It is the default.
+pistas:
+- es: Es el más prudente.
+  en: It is the most cautious one.
+explicacion:
+  es: Vale con varianzas iguales o distintas ([[contraste-de-welch]]).
+  en: It works with equal or different variances ([[contraste-de-welch|Welch's test]]).

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-de-datos-apareados
+enunciado:
+  es: Se espera $\bar{d} = 2$ con $s_d = 6$. ¿A partir de cuántas parejas sería significativo el contraste
+    **bilateral** al 5 %? Usa 1,96.
+  en: We expect $\bar{d} = 2$ with $s_d = 6$. From how many pairs on would the **two-sided** test be significant
+    at 5 %? Use 1,96.
+respuesta:
+  valor: '35'
+etiqueta:
+  es: $n \ge$
+  en: $n \ge$
+pistas:
+- es: $\dfrac{2}{6/\sqrt{n}} \ge 1{,}96$.
+  en: $\dfrac{2}{6/\sqrt{n}} \ge 1{,}96$.
+explicacion:
+  es: $\sqrt{n} \ge \dfrac{1{,}96 \cdot 6}{2} = 5{,}88$ y $5{,}88^2 = 34{,}5744$; se redondea hacia arriba
+    ([[contraste-de-datos-apareados]]).
+  en: $\sqrt{n} \ge \dfrac{1{,}96 \cdot 6}{2} = 5{,}88$ and $5{,}88^2 = 34{,}5744$; we round up ([[contraste-de-datos-apareados|paired
+    test]]).

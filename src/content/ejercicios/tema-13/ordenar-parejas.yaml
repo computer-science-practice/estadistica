@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- muestras-independientes-y-apareadas
+enunciado:
+  es: En un estudio apareado, alguien **ordena** de menor a mayor los tiempos de cada columna antes de
+    restar. ¿Qué pasa?
+  en: In a paired study, someone **sorts** the times of each column from smallest to largest before subtracting.
+    What happens?
+opciones:
+- texto:
+    es: Nada, porque la media de las diferencias no cambia
+    en: Nothing, because the mean of the differences does not change
+  porque:
+    es: La media no, pero $s_d$ sí.
+    en: The mean does not, but $s_d$ does.
+- texto:
+    es: Se rompen las parejas y $s_d$ sale mal
+    en: The pairs are broken and $s_d$ is wrong
+  correcta: true
+  porque:
+    es: Se restan personas distintas.
+    en: Different people are subtracted.
+- texto:
+    es: Los datos pasan a ser independientes
+    en: The data become independent
+  porque:
+    es: Siguen siendo de las mismas personas.
+    en: They are still from the same people.
+- texto:
+    es: El contraste gana potencia de forma correcta
+    en: The test correctly gains power
+  porque:
+    es: Parece más preciso, pero es falso.
+    en: It looks more precise, but it is false.
+pistas:
+- es: ¿Con quién se resta cada dato?
+  en: Who is each value subtracted from?
+explicacion:
+  es: 'Cada fila es una persona: no se puede tocar una columna sola ([[muestras-independientes-y-apareadas]]).'
+  en: 'Each row is a person: a single column cannot be touched ([[muestras-independientes-y-apareadas|paired
+    samples]]).'

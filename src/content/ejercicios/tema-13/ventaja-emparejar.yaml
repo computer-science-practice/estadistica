@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- muestras-independientes-y-apareadas
+enunciado:
+  es: ¿Qué se gana al probar las dos bicis con las **mismas** personas?
+  en: What is gained by trying both bikes with the **same** people?
+opciones:
+- texto:
+    es: Los datos pasan a ser normales
+    en: The data become normal
+  porque:
+    es: Emparejar no cambia la forma.
+    en: Pairing does not change the shape.
+- texto:
+    es: Se quita el ruido entre personas
+    en: The noise between people is removed
+  correcta: true
+  porque:
+    es: Al restar, cada una se compara consigo misma.
+    en: By subtracting, each one is compared with themselves.
+- texto:
+    es: No hace falta calcular el p-valor
+    en: There is no need to compute the p-value
+  porque:
+    es: Se calcula igual.
+    en: It is computed all the same.
+- texto:
+    es: Hay el doble de personas en la muestra
+    en: There are twice as many people in the sample
+  porque:
+    es: Hay las mismas personas, medidas dos veces.
+    en: There are the same people, measured twice.
+pistas:
+- es: Unas personas son más rápidas que otras.
+  en: Some people are faster than others.
+explicacion:
+  es: Menos ruido, más potencia ([[muestras-independientes-y-apareadas]]).
+  en: Less noise, more power ([[muestras-independientes-y-apareadas|paired samples]]).

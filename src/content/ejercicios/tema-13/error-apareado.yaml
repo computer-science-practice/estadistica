@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- contraste-de-datos-apareados
+enunciado:
+  es: En 16 parejas, $\bar{d} = 2$ y $s_d = 4$. ¿Cuánto vale el estadístico $t$?
+  en: In 16 pairs, $\bar{d} = 2$ and $s_d = 4$. What is the statistic $t$?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $t =$
+  en: $t =$
+pistas:
+- es: $s_d/\sqrt{n}$, con $n$ parejas.
+  en: $s_d/\sqrt{n}$, with $n$ pairs.
+explicacion:
+  es: $t = \dfrac{2}{4/\sqrt{16}} = 2$ ([[contraste-de-datos-apareados]]).
+  en: $t = \dfrac{2}{4/\sqrt{16}} = 2$ ([[contraste-de-datos-apareados|paired test]]).

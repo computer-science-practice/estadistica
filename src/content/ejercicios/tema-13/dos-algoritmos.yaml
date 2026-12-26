@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- muestras-independientes-y-apareadas
+enunciado:
+  es: Dos programas ordenan los mismos 30 ficheros y se anotan los tiempos. ¿Cómo son las muestras?
+  en: Two programs sort the same 30 files and the times are recorded. What are the samples like?
+opciones:
+- texto:
+    es: Apareadas
+    en: Paired
+  correcta: true
+  porque:
+    es: Cada fichero tiene un tiempo con cada programa.
+    en: Each file has a time with each program.
+- texto:
+    es: Independientes
+    en: Independent
+  porque:
+    es: Desordenar uno de los grupos perdería información.
+    en: Shuffling one of the groups would lose information.
+pistas:
+- es: Unos ficheros son más grandes que otros.
+  en: Some files are larger than others.
+explicacion:
+  es: Cada fichero tiene un tiempo con cada programa ([[muestras-independientes-y-apareadas]]).
+  en: Each file has a time with each program ([[muestras-independientes-y-apareadas|paired and independent
+    samples]]).

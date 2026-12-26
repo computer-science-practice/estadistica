@@ -1,0 +1,34 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-de-welch
+enunciado:
+  es: Dos muestras independientes con varianzas distintas. ¿Cuánto vale el estadístico $t$ de Welch (A
+    − B)?
+  en: Two independent samples with different variances. What is Welch's statistic $t$ (A − B)?
+figura:
+  codigo:
+    es: '    n  media  s
+
+      A  40     18  5
+
+      B  50     15  8'
+    en: '    n  mean  s
+
+      A  40    18  5
+
+      B  50    15  8'
+respuesta:
+  valor: 2,173571
+etiqueta:
+  es: $t =$
+  en: $t =$
+decimales: 3
+pistas:
+- es: Cada muestra pone su propia varianza.
+  en: Each sample contributes its own variance.
+explicacion:
+  es: $\sqrt{\dfrac{5^2}{40} + \dfrac{8^2}{50}} \approx 1{,}3802$ y $t = \dfrac{3}{1{,}3802} \approx 2{,}174$
+    ([[contraste-de-welch]]).
+  en: $\sqrt{\dfrac{5^2}{40} + \dfrac{8^2}{50}} \approx 1{,}3802$ and $t = \dfrac{3}{1{,}3802} \approx
+    2{,}174$ ([[contraste-de-welch|Welch's test]]).

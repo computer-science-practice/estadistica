@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contraste-de-welch
+enunciado:
+  es: Con $\alpha = 0{,}05$, ¿qué dice esta salida?
+  en: With $\alpha = 0{,}05$, what does this output say?
+figura:
+  codigo:
+    es: '> t.test(distancia ~ jornada, data = viajes)$p.value
+
+      [1] 0.170304'
+    en: '> t.test(distance ~ daytype, data = trips)$p.value
+
+      [1] 0.170304'
+opciones:
+- texto:
+    es: Los viajes de los festivos son más cortos
+    en: Holiday trips are shorter
+  porque:
+    es: El p-valor no dice en qué sentido.
+    en: The p-value does not say in which direction.
+- texto:
+    es: No hay pruebas de que la distancia media cambie
+    en: There is no evidence that the mean distance changes
+  correcta: true
+  porque:
+    es: El p-valor pasa de 0,05.
+    en: The p-value is over 0,05.
+- texto:
+    es: Los datos están mal, porque el p-valor no es 0,05
+    en: The data are wrong, because the p-value is not 0,05
+  porque:
+    es: El p-valor puede ser cualquiera entre 0 y 1.
+    en: The p-value can be anything between 0 and 1.
+- texto:
+    es: La distancia media es la misma los festivos, seguro
+    en: The mean distance is certainly the same on holidays
+  porque:
+    es: No rechazar no es demostrar.
+    en: Not rejecting is not proving.
+pistas:
+- es: Compara con $\alpha$.
+  en: Compare with $\alpha$.
+explicacion:
+  es: $H_0$ dice que las dos medias son iguales ([[contraste-de-welch]]).
+  en: $H_0$ says that both means are equal ([[contraste-de-welch|Welch's test]]).

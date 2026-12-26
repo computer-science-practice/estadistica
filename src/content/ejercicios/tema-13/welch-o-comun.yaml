@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-de-welch
+enunciado:
+  es: Con $n_1 = 10$, $s_1 = 2$, $n_2 = 40$ y $s_2 = 9$, ¿qué contraste de medias conviene?
+  en: With $n_1 = 10$, $s_1 = 2$, $n_2 = 40$ and $s_2 = 9$, which test for means is advisable?
+opciones:
+- texto:
+    es: El de varianza común, porque es más sencillo
+    en: The common variance one, because it is simpler
+  porque:
+    es: Supone varianzas iguales.
+    en: It assumes equal variances.
+- texto:
+    es: El de datos apareados, porque son dos grupos
+    en: The paired one, because there are two groups
+  porque:
+    es: 'No hay parejas: 10 y 40.'
+    en: 'There are no pairs: 10 and 40.'
+- texto:
+    es: El de Welch, porque las varianzas son muy distintas
+    en: Welch's, because the variances are very different
+  correcta: true
+  porque:
+    es: $\dfrac{81}{4} = 20{,}25$.
+    en: $\dfrac{81}{4} = 20{,}25$.
+- texto:
+    es: Ninguno, porque los tamaños son distintos
+    en: None, because the sizes are different
+  porque:
+    es: No hace falta que sean iguales.
+    en: They need not be equal.
+pistas:
+- es: Compara las varianzas.
+  en: Compare the variances.
+explicacion:
+  es: Con tamaños distintos, suponer varianzas iguales sin que lo sean engaña más ([[contraste-de-welch]]).
+  en: With different sizes, assuming equal variances when they are not is more misleading ([[contraste-de-welch|Welch's
+    test]]).

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- intervalo-para-la-diferencia
+enunciado:
+  es: De 400 usuarios de A, 100 renuevan; de 300 de B, 60. ¿Cuál es el intervalo del 95 % para $p_A -
+    p_B$? Usa 1,96.
+  en: Out of 400 users of A, 100 renew; out of 300 of B, 60. What is the 95 % interval for $p_A - p_B$?
+    Use 1,96.
+respuesta:
+  punto:
+  - -0,0120
+  - 0,1120
+etiqueta:
+  es: $IC =$
+  en: $IC =$
+decimales: 3
+pistas:
+- es: El margen usa cada proporción con su tamaño.
+  en: The margin uses each proportion with its size.
+explicacion:
+  es: '$1{,}96\sqrt{\dfrac{0{,}25 \cdot 0{,}75}{400} + \dfrac{0{,}2 \cdot 0{,}8}{300}} \approx 0{,}0620$,
+    alrededor de 0,05: el 0 está dentro ([[intervalo-para-la-diferencia]]).'
+  en: '$1{,}96\sqrt{\dfrac{0{,}25 \cdot 0{,}75}{400} + \dfrac{0{,}2 \cdot 0{,}8}{300}} \approx 0{,}0620$,
+    around 0,05: 0 is inside ([[intervalo-para-la-diferencia|interval for the difference]]).'

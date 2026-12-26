@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-de-dos-proporciones
+enunciado:
+  es: En el grupo A lo cumplen 3 de 40 y en el B, 12 de 45. ¿Vale el contraste con la normal?
+  en: In group A 3 out of 40 meet it and in B, 12 out of 45. Is the test with the normal valid?
+opciones:
+- texto:
+    es: 'No: los grupos tienen tamaños distintos'
+    en: 'No: the groups have different sizes'
+  porque:
+    es: Eso no importa.
+    en: That does not matter.
+- texto:
+    es: 'No: en A solo lo cumplen 3'
+    en: 'No: in A only 3 meet it'
+  correcta: true
+  porque:
+    es: Hacen falta al menos 5.
+    en: At least 5 are needed.
+- texto:
+    es: 'Sí: entre los dos lo cumplen 15'
+    en: 'Yes: between them 15 meet it'
+  porque:
+    es: La condición es en cada muestra.
+    en: The condition is for each sample.
+- texto:
+    es: 'Sí: hay más de 30 en cada grupo'
+    en: 'Yes: there are more than 30 in each group'
+  porque:
+    es: Esa es la condición de las medias.
+    en: That is the condition for means.
+pistas:
+- es: Cuenta los que lo cumplen y los que no en cada grupo.
+  en: Count those that meet it and those that do not in each group.
+explicacion:
+  es: Al menos 5 de cada clase en cada muestra ([[contraste-de-dos-proporciones]]).
+  en: At least 5 of each kind in each sample ([[contraste-de-dos-proporciones|test for two proportions]]).

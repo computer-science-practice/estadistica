@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-de-dos-medias
+enunciado:
+  es: 'Dos muestras de 13 datos cada una (varianzas iguales) dan $t = 1{,}9$. El contraste es $H_1: \mu_1
+    > \mu_2$ con $\alpha = 0{,}05$. Hay que buscar en la [tabla de la t](/estadistica/tablas/#t-de-student)
+    el valor crítico. ¿Cuál es?'
+  en: 'Two samples of 13 values each (equal variances) give $t = 1{,}9$. The test is $H_1: \mu_1 > \mu_2$
+    with $\alpha = 0{,}05$. The critical value must be looked up in the [t table](/estadistica/en/tablas/#students-t).
+    What is it?'
+respuesta:
+  valor: 1,7109
+decimales: 2
+pistas:
+- es: 24 grados de libertad y una sola cola de 0,05.
+  en: 24 degrees of freedom and a single tail of 0,05.
+explicacion:
+  es: '$t_{0,05} = 1{,}7109$, y $1{,}9$ lo supera: en un sentido se rechaza y en el bilateral, no ([[contraste-de-dos-medias]]).'
+  en: '$t_{0,05} = 1{,}7109$, and $1{,}9$ exceeds it: one-sided it is rejected and two-sided it is not
+    ([[contraste-de-dos-medias|test for two means]]).'

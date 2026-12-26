@@ -1,0 +1,49 @@
+tipo: test
+dificultad: media
+conceptos:
+- intervalo-para-la-diferencia
+enunciado:
+  es: ¿Qué dice el intervalo de esta salida, con $\hat{p}_1 = 0{,}4$ (abonados) y $\hat{p}_2 = 0{,}3333$
+    (ocasionales)?
+  en: What does the interval in this output say, with $\hat{p}_1 = 0{,}4$ (pass holders) and $\hat{p}_2
+    = 0{,}3333$ (casual users)?
+figura:
+  codigo:
+    es: '> round(prop.test(c(60, 30), c(150, 90), correct = FALSE)$conf.int[1:2], 4)
+
+      [1] -0.0584  0.1917'
+    en: '> round(prop.test(c(60, 30), c(150, 90), correct = FALSE)$conf.int[1:2], 4)
+
+      [1] -0.0584  0.1917'
+opciones:
+- texto:
+    es: La proporción de los abonados es mayor
+    en: The proportion of pass holders is larger
+  porque:
+    es: El 0 está dentro.
+    en: 0 is inside.
+- texto:
+    es: La diferencia puede ser negativa, 0 o positiva
+    en: The difference may be negative, 0 or positive
+  correcta: true
+  porque:
+    es: El intervalo va de un valor negativo a uno positivo.
+    en: The interval goes from a negative value to a positive one.
+- texto:
+    es: Las dos proporciones son iguales
+    en: Both proportions are equal
+  porque:
+    es: No hay pruebas de que sean distintas, que no es lo mismo.
+    en: There is no evidence that they differ, which is not the same.
+- texto:
+    es: La proporción está entre esos dos valores
+    en: The proportion is between those two values
+  porque:
+    es: Es el intervalo de la **diferencia**.
+    en: It is the interval of the **difference**.
+pistas:
+- es: ¿Está el 0 dentro?
+  en: Is 0 inside?
+explicacion:
+  es: 'Coincide con el contraste: p-valor de 0,3017 ([[intervalo-para-la-diferencia]]).'
+  en: 'It agrees with the test: p-value of 0,3017 ([[intervalo-para-la-diferencia|interval for the difference]]).'

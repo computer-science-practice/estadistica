@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- muestras-independientes-y-apareadas
+enunciado:
+  es: Se quiere comparar dos sillines con 12 voluntarios. ¿Qué diseño es **apareado**?
+  en: We want to compare two saddles with 12 volunteers. Which design is **paired**?
+opciones:
+- texto:
+    es: Cada voluntario prueba los dos sillines, en orden al azar
+    en: Each volunteer tries both saddles, in random order
+  correcta: true
+  porque:
+    es: Cada persona da dos datos.
+    en: Each person provides two values.
+- texto:
+    es: Se comparan con otros 12 de otra ciudad
+    en: They are compared with another 12 from another city
+  porque:
+    es: No hay parejas entre ciudades.
+    en: There are no pairs between cities.
+- texto:
+    es: Los seis más altos prueban uno y los demás, el otro
+    en: The six tallest try one and the rest, the other
+  porque:
+    es: Son grupos distintos, y además no comparables.
+    en: They are different groups, and not even comparable.
+- texto:
+    es: Se sortea quién prueba cada sillín, seis y seis
+    en: Who tries each saddle is drawn at random, six and six
+  porque:
+    es: Son dos grupos distintos.
+    en: They are two different groups.
+pistas:
+- es: Cada dato tiene que tener su pareja.
+  en: Each value must have its partner.
+explicacion:
+  es: El orden al azar evita que influya el cansancio ([[muestras-independientes-y-apareadas]]).
+  en: The random order keeps tiredness from having an influence ([[muestras-independientes-y-apareadas|paired
+    samples]]).

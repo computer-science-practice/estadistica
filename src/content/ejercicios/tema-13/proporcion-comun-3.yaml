@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- contraste-de-dos-proporciones
+enunciado:
+  es: En una muestra lo cumplen $45$ de $150$ y en otra, $15$ de $90$. ¿Cuánto vale la proporción **común**?
+  en: In one sample $45$ out of $150$ meet it and in another, $15$ out of $90$. What is the **pooled**
+    proportion?
+respuesta:
+  valor: 0,25
+etiqueta:
+  es: $\hat{p} =$
+  en: $\hat{p} =$
+pistas:
+- es: Junta las dos muestras.
+  en: Pool both samples.
+explicacion:
+  es: $\hat{p} = \dfrac{45 + 15}{150 + 90} = 0{,}25$ ([[contraste-de-dos-proporciones]]).
+  en: $\hat{p} = \dfrac{45 + 15}{150 + 90} = 0{,}25$ ([[contraste-de-dos-proporciones|test for two proportions]]).

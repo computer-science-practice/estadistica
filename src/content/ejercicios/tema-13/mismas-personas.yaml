@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- muestras-independientes-y-apareadas
+enunciado:
+  es: Se mide el pulso de 20 personas antes y después de una ruta. ¿Cómo son las muestras?
+  en: The pulse of 20 people is measured before and after a route. What are the samples like?
+opciones:
+- texto:
+    es: Independientes
+    en: Independent
+  porque:
+    es: Desordenar uno de los grupos perdería información.
+    en: Shuffling one of the groups would lose information.
+- texto:
+    es: Apareadas
+    en: Paired
+  correcta: true
+  porque:
+    es: Cada persona aporta los dos datos.
+    en: Each person provides both values.
+pistas:
+- es: ¿De quién es cada dato?
+  en: Whose is each value?
+explicacion:
+  es: Cada persona aporta los dos datos ([[muestras-independientes-y-apareadas]]).
+  en: Each person provides both values ([[muestras-independientes-y-apareadas|paired and independent samples]]).

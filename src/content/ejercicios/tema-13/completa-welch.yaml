@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-de-welch
+enunciado:
+  es: En una salida de `t.test(x, y)` se lee $t = 3$, `mean of x` = 27 y `mean of y` = 21. ¿Cuál es el
+    error estándar de la diferencia?
+  en: An output of `t.test(x, y)` reads $t = 3$, `mean of x` = 27 and `mean of y` = 21. What is the standard
+    error of the difference?
+respuesta:
+  valor: '2'
+pistas:
+- es: $t$ es la diferencia entre su error estándar.
+  en: $t$ is the difference over its standard error.
+explicacion:
+  es: $\dfrac{27 - 21}{3} = 2$ ([[contraste-de-welch]]).
+  en: $\dfrac{27 - 21}{3} = 2$ ([[contraste-de-welch|Welch's test]]).

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-de-dos-proporciones
+enunciado:
+  es: Dos versiones se prueban con $n$ personas cada una y las proporciones salen 0,10 y 0,12. ¿A partir
+    de qué $n$ sería significativo el contraste **bilateral** al 5 %? Usa 1,96.
+  en: Two versions are tested with $n$ people each and the proportions are 0,10 and 0,12. From which $n$
+    on would the **two-sided** test be significant at 5 %? Use 1,96.
+respuesta:
+  valor: '1881'
+etiqueta:
+  es: $n \ge$
+  en: $n \ge$
+pistas:
+- es: $\hat{p} = 0{,}11$ y $\dfrac{0{,}02}{\sqrt{\hat{p}(1 - \hat{p}) \cdot 2/n}} \ge 1{,}96$.
+  en: $\hat{p} = 0{,}11$ and $\dfrac{0{,}02}{\sqrt{\hat{p}(1 - \hat{p}) \cdot 2/n}} \ge 1{,}96$.
+explicacion:
+  es: '$n \ge \dfrac{1{,}96^2 \cdot 2 \cdot 0{,}11 \cdot 0{,}89}{0{,}02^2} \approx 1880{,}46$: las diferencias
+    pequeñas piden muchas personas ([[contraste-de-dos-proporciones]]).'
+  en: '$n \ge \dfrac{1{,}96^2 \cdot 2 \cdot 0{,}11 \cdot 0{,}89}{0{,}02^2} \approx 1880{,}46$: small differences
+    need many people ([[contraste-de-dos-proporciones|test for two proportions]]).'

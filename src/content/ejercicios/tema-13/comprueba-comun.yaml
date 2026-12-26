@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-de-dos-medias
+enunciado:
+  es: 'Dos muestras de 12 datos cada una: medias 34 y 30, y cuasivarianzas 10 y 14. ¿Cuánto vale $t$ con
+    la varianza común?'
+  en: 'Two samples of 12 values each: means 34 and 30, and sample variances 10 and 14. What is $t$ with
+    the common variance?'
+respuesta:
+  valor: 2,8284
+etiqueta:
+  es: $t =$
+  en: $t =$
+decimales: 3
+pistas:
+- es: Con tamaños iguales, la varianza común es la media de las dos.
+  en: With equal sizes, the common variance is the mean of both.
+explicacion:
+  es: $s_p^2 = \dfrac{10 + 14}{2} = 12$ y $t = \dfrac{34 - 30}{\sqrt{12\left(\dfrac{1}{12} + \dfrac{1}{12}\right)}}
+    = \dfrac{4}{\sqrt{2}} \approx 2{,}8284$ ([[contraste-de-dos-medias]]).
+  en: $s_p^2 = \dfrac{10 + 14}{2} = 12$ and $t = \dfrac{34 - 30}{\sqrt{12\left(\dfrac{1}{12} + \dfrac{1}{12}\right)}}
+    = \dfrac{4}{\sqrt{2}} \approx 2{,}8284$ ([[contraste-de-dos-medias|test for two means]]).

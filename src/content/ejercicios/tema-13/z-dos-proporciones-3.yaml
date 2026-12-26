@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-de-dos-proporciones
+enunciado:
+  es: 'Lo cumplen $24$ de $120$ en el grupo A y $26$ de $80$ en el B. ¿Cuánto vale el estadístico $z$
+    para $H_0: p_A = p_B$ (A − B)?'
+  en: '$24$ out of $120$ in group A and $26$ out of $80$ in B meet it. What is the statistic $z$ for $H_0:
+    p_A = p_B$ (A − B)?'
+respuesta:
+  valor: '-2'
+etiqueta:
+  es: $z =$
+  en: $z =$
+decimales: 3
+pistas:
+- es: Usa la proporción común en el error estándar.
+  en: Use the pooled proportion in the standard error.
+explicacion:
+  es: $\hat{p} = \dfrac{50}{200} = 0{,}25$ y $z = \dfrac{0{,}2 - 0{,}325}{\sqrt{0{,}25 \cdot 0{,}75\left(\dfrac{1}{120}
+    + \dfrac{1}{80}\right)}} \approx -2$ ([[contraste-de-dos-proporciones]]).
+  en: $\hat{p} = \dfrac{50}{200} = 0{,}25$ and $z = \dfrac{0{,}2 - 0{,}325}{\sqrt{0{,}25 \cdot 0{,}75\left(\dfrac{1}{120}
+    + \dfrac{1}{80}\right)}} \approx -2$ ([[contraste-de-dos-proporciones|test for two proportions]]).

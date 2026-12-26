@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-de-dos-proporciones
+enunciado:
+  es: En A lo cumplen 10 de 50 y en B, 90 de 150. Alguien calcula la proporción común como $\dfrac{0{,}2
+    + 0{,}6}{2} = 0{,}4$. ¿Cuál es la correcta?
+  en: In A 10 out of 50 meet it and in B, 90 out of 150. Someone computes the pooled proportion as $\dfrac{0{,}2
+    + 0{,}6}{2} = 0{,}4$. What is the correct one?
+respuesta:
+  valor: 0,5
+pistas:
+- es: Los dos grupos no pesan lo mismo.
+  en: The two groups do not weigh the same.
+explicacion:
+  es: '$\dfrac{10 + 90}{50 + 150} = 0{,}5$: el B tiene el triple de personas ([[contraste-de-dos-proporciones]]).'
+  en: '$\dfrac{10 + 90}{50 + 150} = 0{,}5$: B has three times as many people ([[contraste-de-dos-proporciones|test
+    for two proportions]]).'

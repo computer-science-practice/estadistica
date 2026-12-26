@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- contraste-de-datos-apareados
+enunciado:
+  es: Se mide a 14 personas dos veces (28 datos). ¿Cuántos grados de libertad tiene el contraste apareado?
+  en: 14 people are measured twice (28 values). How many degrees of freedom does the paired test have?
+respuesta:
+  valor: '13'
+pistas:
+- es: Cuenta las parejas.
+  en: Count the pairs.
+explicacion:
+  es: $n - 1 = 14 - 1 = 13$ ([[contraste-de-datos-apareados]]).
+  en: $n - 1 = 14 - 1 = 13$ ([[contraste-de-datos-apareados|paired test]]).

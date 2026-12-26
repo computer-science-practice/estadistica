@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- contraste-de-dos-varianzas
+enunciado:
+  es: Si dos poblaciones normales tienen la misma varianza, ¿cerca de qué valor estará $F$?
+  en: If two normal populations have the same variance, close to which value will $F$ be?
+respuesta:
+  valor: '1'
+pistas:
+- es: Es un cociente.
+  en: It is a quotient.
+explicacion:
+  es: $\dfrac{s_1^2}{s_2^2}$ ronda 1 si las dos estiman lo mismo ([[contraste-de-dos-varianzas]]).
+  en: $\dfrac{s_1^2}{s_2^2}$ is around 1 if both estimate the same thing ([[contraste-de-dos-varianzas|test
+    for two variances]]).

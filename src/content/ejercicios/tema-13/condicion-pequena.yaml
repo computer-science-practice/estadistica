@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-de-dos-medias
+enunciado:
+  es: Hay 8 datos en cada grupo, muy asimétricos, con valores atípicos. ¿Es de fiar el contraste con la
+    t?
+  en: There are 8 very skewed values in each group, with outliers. Is the test with the t reliable?
+opciones:
+- texto:
+    es: 'Sí: hay los mismos en cada grupo'
+    en: 'Yes: there are the same number in each group'
+  porque:
+    es: Eso no arregla la forma.
+    en: That does not fix the shape.
+- texto:
+    es: 'No: siempre hacen falta 30 en total'
+    en: 'No: 30 in total are always needed'
+  porque:
+    es: Con poblaciones normales valen pocos.
+    en: With normal populations a few are enough.
+- texto:
+    es: 'No: tienen que ser casi normales'
+    en: 'No: they must be almost normal'
+  correcta: true
+  porque:
+    es: El teorema del límite central no llega.
+    en: The central limit theorem does not help.
+- texto:
+    es: Sí, si se usa Welch
+    en: Yes, if Welch is used
+  porque:
+    es: Welch arregla las varianzas, no la forma.
+    en: Welch fixes the variances, not the shape.
+pistas:
+- es: Repasa las condiciones.
+  en: Go over the conditions.
+explicacion:
+  es: Normales, o al menos 30 en cada grupo ([[contraste-de-dos-medias]]).
+  en: Normal, or at least 30 in each group ([[contraste-de-dos-medias|test for two means]]).

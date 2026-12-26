@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- muestras-independientes-y-apareadas
+enunciado:
+  es: Se mide la espera de 40 usuarios de Ribanova y la de 35 de otra ciudad. ¿Cómo son las muestras?
+  en: The wait of 40 users in Ribanova and of 35 in another city is measured. What are the samples like?
+opciones:
+- texto:
+    es: Independientes
+    en: Independent
+  correcta: true
+  porque:
+    es: Son personas distintas, y ni siquiera hay las mismas en cada grupo.
+    en: They are different people, and there is not even the same number in each group.
+- texto:
+    es: Apareadas
+    en: Paired
+  porque:
+    es: No hay forma de unir cada dato con uno del otro grupo.
+    en: There is no way of linking each value to one in the other group.
+pistas:
+- es: ¿Hay parejas?
+  en: Are there pairs?
+explicacion:
+  es: Son personas distintas, y ni siquiera hay las mismas en cada grupo ([[muestras-independientes-y-apareadas]]).
+  en: They are different people, and there is not even the same number in each group ([[muestras-independientes-y-apareadas|paired
+    and independent samples]]).

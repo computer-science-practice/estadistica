@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contraste-de-datos-apareados
+enunciado:
+  es: ¿Qué instrucción da el **mismo** resultado que `t.test(x, y, paired = TRUE)`?
+  en: Which instruction gives the **same** result as `t.test(x, y, paired = TRUE)`?
+opciones:
+- texto:
+    es: '`t.test(mean(x) - mean(y))`'
+    en: '`t.test(mean(x) - mean(y))`'
+  porque:
+    es: Eso es un solo número.
+    en: That is a single number.
+- texto:
+    es: '`t.test(x, y, var.equal = TRUE)`'
+    en: '`t.test(x, y, var.equal = TRUE)`'
+  porque:
+    es: Son independientes con varianza común.
+    en: They are independent with common variance.
+- texto:
+    es: '`t.test(x - y)`'
+    en: '`t.test(x - y)`'
+  correcta: true
+  porque:
+    es: 'Es una muestra: la de las diferencias.'
+    en: 'It is a single sample: that of the differences.'
+- texto:
+    es: '`t.test(c(x, y))`'
+    en: '`t.test(c(x, y))`'
+  porque:
+    es: Mezcla las dos muestras en una.
+    en: It mixes both samples into one.
+pistas:
+- es: ¿Cuántas muestras quedan al restar?
+  en: How many samples are left after subtracting?
+explicacion:
+  es: '`x - y` resta pareja a pareja ([[contraste-de-datos-apareados]]).'
+  en: '`x - y` subtracts pair by pair ([[contraste-de-datos-apareados|paired test]]).'

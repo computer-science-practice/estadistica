@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contraste-de-welch
+enunciado:
+  es: Esta es la salida de un contraste de medias con 150 y 90 datos. ¿Qué delata que es el de **Welch**?
+  en: This is the output of a test for means with 150 and 90 values. What gives away that it is **Welch's**?
+figura:
+  codigo:
+    es: "> r <- t.test(duracion ~ abono, data = viajes)\n> round(c(r$statistic, r$parameter), 2)\n   \
+      \  t     df\n -6.76 189.73"
+    en: "> r <- t.test(duration ~ pass, data = trips)\n> round(c(r$statistic, r$parameter), 2)\n     t\
+      \     df\n -6.76 189.73"
+opciones:
+- texto:
+    es: Los grados de libertad, que no son 238
+    en: The degrees of freedom, which are not 238
+  correcta: true
+  porque:
+    es: Con varianza común serían $150 + 90 - 2$.
+    en: With common variance they would be $150 + 90 - 2$.
+- texto:
+    es: El signo negativo de `t`
+    en: The negative sign of `t`
+  porque:
+    es: Depende del orden de los grupos.
+    en: It depends on the order of the groups.
+- texto:
+    es: Que haya más de 30 datos en cada grupo
+    en: That there are more than 30 values in each group
+  porque:
+    es: Los dos contrastes valen.
+    en: Both tests are valid.
+- texto:
+    es: Que `t` pase de 2 en valor absoluto
+    en: That `t` exceeds 2 in absolute value
+  porque:
+    es: Puede pasar en los dos contrastes.
+    en: It can happen in both tests.
+pistas:
+- es: Mira `df`.
+  en: Look at `df`.
+explicacion:
+  es: Los de Welch suelen tener decimales ([[contraste-de-welch]]).
+  en: Welch's usually have decimals ([[contraste-de-welch|Welch's test]]).

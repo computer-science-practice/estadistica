@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-de-datos-apareados
+enunciado:
+  es: Se mide el tiempo de 15 rutas por la mañana y por la tarde, y se pregunta si por la tarde se tarda
+    **más**. ¿Qué instrucción se usa?
+  en: The time of 15 routes is measured in the morning and in the afternoon, and the question is whether
+    the afternoon takes **longer**. Which instruction is used?
+opciones:
+- texto:
+    es: '`t.test(tarde, manana, alternative = "greater")`'
+    en: '`t.test(tarde, manana, alternative = "greater")`'
+  porque:
+    es: 'Son las mismas rutas: van apareadas.'
+    en: 'They are the same routes: they are paired.'
+- texto:
+    es: '`t.test(tarde, manana, paired = TRUE)`'
+    en: '`t.test(tarde, manana, paired = TRUE)`'
+  porque:
+    es: Es bilateral.
+    en: It is two-sided.
+- texto:
+    es: '`t.test(manana, tarde, paired = TRUE, alternative = "greater")`'
+    en: '`t.test(manana, tarde, paired = TRUE, alternative = "greater")`'
+  porque:
+    es: Pregunta si por la mañana se tarda más.
+    en: It asks whether the morning takes longer.
+- texto:
+    es: '`t.test(tarde, manana, paired = TRUE, alternative = "greater")`'
+    en: '`t.test(tarde, manana, paired = TRUE, alternative = "greater")`'
+  correcta: true
+  porque:
+    es: 'Apareados, y $H_1$: tarde − mañana es positiva.'
+    en: 'Paired, and $H_1$: afternoon − morning is positive.'
+pistas:
+- es: Fíjate en el orden y en `alternative`.
+  en: Look at the order and at `alternative`.
+explicacion:
+  es: R resta el segundo del primero ([[contraste-de-datos-apareados]]).
+  en: R subtracts the second from the first ([[contraste-de-datos-apareados|paired test]]).

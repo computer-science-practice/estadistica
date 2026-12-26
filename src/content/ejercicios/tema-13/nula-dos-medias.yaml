@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contraste-de-dos-medias
+enunciado:
+  es: Se quiere saber si dos barrios tienen distinta espera media. ¿Cuál es $H_0$?
+  en: We want to know whether two districts have a different mean wait. What is $H_0$?
+opciones:
+- texto:
+    es: 'Las medias de las muestras son iguales: $\bar{x}_1 = \bar{x}_2$'
+    en: 'The sample means are equal: $\bar{x}_1 = \bar{x}_2$'
+  porque:
+    es: Las hipótesis hablan de la población.
+    en: Hypotheses are about the population.
+- texto:
+    es: 'Las dos medias son distintas: $\mu_1 \ne \mu_2$'
+    en: 'The means are different: $\mu_1 \ne \mu_2$'
+  porque:
+    es: Eso es $H_1$.
+    en: That is $H_1$.
+- texto:
+    es: Las dos medias son 0
+    en: Both means are 0
+  porque:
+    es: Lo que es 0 es su diferencia.
+    en: What is 0 is their difference.
+- texto:
+    es: 'Las dos medias son iguales: $\mu_1 = \mu_2$'
+    en: 'Both means are equal: $\mu_1 = \mu_2$'
+  correcta: true
+  porque:
+    es: El igual va en $H_0$.
+    en: The equals sign goes in $H_0$.
+pistas:
+- es: '"No hay diferencia".'
+  en: '"There is no difference".'
+explicacion:
+  es: Se escribe también $\mu_1 - \mu_2 = 0$ ([[contraste-de-dos-medias]]).
+  en: It is also written $\mu_1 - \mu_2 = 0$ ([[contraste-de-dos-medias|test for two means]]).

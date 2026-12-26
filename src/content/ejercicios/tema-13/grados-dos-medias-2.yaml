@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- contraste-de-dos-medias
+enunciado:
+  es: Se comparan dos medias con muestras independientes de $8$ y $8$ datos, suponiendo varianzas iguales.
+    ¿Cuántos grados de libertad tiene la t?
+  en: Two means are compared with independent samples of $8$ and $8$ data, assuming equal variances. How
+    many degrees of freedom does the t have?
+respuesta:
+  valor: '14'
+pistas:
+- es: Cada muestra pierde uno.
+  en: Each sample loses one.
+explicacion:
+  es: $n_1 + n_2 - 2 = 14$ ([[contraste-de-dos-medias]]).
+  en: $n_1 + n_2 - 2 = 14$ ([[contraste-de-dos-medias|test for two means]]).

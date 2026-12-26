@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- intervalo-para-la-diferencia
+enunciado:
+  es: Una app nueva carga entre 0,01 y 0,03 segundos antes (95 %). ¿Qué se concluye?
+  en: A new app loads between 0,01 and 0,03 seconds faster (95 %). What is the conclusion?
+opciones:
+- texto:
+    es: Es más rápida y merece la pena seguro
+    en: It is faster and certainly worth it
+  porque:
+    es: El intervalo dice que son centésimas.
+    en: The interval says it is hundredths.
+- texto:
+    es: 'No es más rápida: la diferencia es casi 0'
+    en: 'It is not faster: the difference is almost 0'
+  porque:
+    es: El 0 queda fuera del intervalo.
+    en: 0 is outside the interval.
+- texto:
+    es: Es más rápida, pero nadie lo va a notar
+    en: It is faster, but nobody will notice
+  correcta: true
+  porque:
+    es: Es significativo y no importa.
+    en: It is significant and does not matter.
+- texto:
+    es: Hacen falta más datos para saberlo
+    en: More data are needed to know it
+  porque:
+    es: El intervalo ya es muy estrecho.
+    en: The interval is already very narrow.
+pistas:
+- es: Mira si está el 0 y también el tamaño.
+  en: Look at whether 0 is inside and also at the size.
+explicacion:
+  es: El intervalo dice más que el p-valor ([[intervalo-para-la-diferencia]]).
+  en: The interval says more than the p-value ([[intervalo-para-la-diferencia|interval for the difference]]).

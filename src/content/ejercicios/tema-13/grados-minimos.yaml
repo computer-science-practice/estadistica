@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-de-datos-apareados
+enunciado:
+  es: En un contraste apareado de 9 personas sale $t = 2$. Con la salida, ¿cuál es el p-valor **bilateral**?
+  en: In a paired test with 9 people we get $t = 2$. With the output, what is the **two-sided** p-value?
+figura:
+  codigo:
+    es: '> round(1 - pt(2, df = c(8, 9, 16, 17)), 5)
+
+      [1] 0.04026 0.03828 0.03139 0.03087'
+    en: '> round(1 - pt(2, df = c(8, 9, 16, 17)), 5)
+
+      [1] 0.04026 0.03828 0.03139 0.03087'
+respuesta:
+  valor: 0,0805
+decimales: 3
+pistas:
+- es: 9 parejas y dos colas.
+  en: 9 pairs and two tails.
+explicacion:
+  es: 8 grados de libertad y el doble de la primera cola ([[contraste-de-datos-apareados]]).
+  en: 8 degrees of freedom and twice the first tail ([[contraste-de-datos-apareados|paired test]]).

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contraste-de-dos-proporciones
+enunciado:
+  es: Dos versiones de un botón se enseñan a 500 personas cada una, y se mira cuántas lo pulsan. ¿Qué
+    contraste se usa?
+  en: Two versions of a button are shown to 500 people each, and we look at how many click it. Which test
+    is used?
+opciones:
+- texto:
+    es: El de dos varianzas
+    en: The one for two variances
+  porque:
+    es: No interesa la dispersión.
+    en: The spread is of no interest.
+- texto:
+    es: El de datos apareados
+    en: The paired one
+  porque:
+    es: Son personas distintas.
+    en: They are different people.
+- texto:
+    es: El de dos medias
+    en: The one for two means
+  porque:
+    es: No se mide una cantidad.
+    en: No quantity is measured.
+- texto:
+    es: El de dos proporciones
+    en: The one for two proportions
+  correcta: true
+  porque:
+    es: Cada persona pulsa o no pulsa.
+    en: Each person clicks or does not.
+pistas:
+- es: ¿Se mide o se cuenta?
+  en: Is it measured or counted?
+explicacion:
+  es: Es una prueba A/B, muy usada en webs ([[contraste-de-dos-proporciones]]).
+  en: It is an A/B test, widely used on websites ([[contraste-de-dos-proporciones|test for two proportions]]).

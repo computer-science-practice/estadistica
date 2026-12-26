@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-de-dos-varianzas
+enunciado:
+  es: ¿Qué instrucción compara la **dispersión** de dos grupos?
+  en: Which instruction compares the **spread** of two groups?
+opciones:
+- texto:
+    es: '`t.test(x, y, var.equal = TRUE)`'
+    en: '`t.test(x, y, var.equal = TRUE)`'
+  porque:
+    es: Compara medias suponiendo varianzas iguales.
+    en: It compares means assuming equal variances.
+- texto:
+    es: '`var(x, y)`'
+    en: '`var(x, y)`'
+  porque:
+    es: No es un contraste.
+    en: It is not a test.
+- texto:
+    es: '`var.test(x, y)`'
+    en: '`var.test(x, y)`'
+  correcta: true
+  porque:
+    es: Divide las dos cuasivarianzas.
+    en: It divides the two sample variances.
+- texto:
+    es: '`prop.test(x, y)`'
+    en: '`prop.test(x, y)`'
+  porque:
+    es: Es para proporciones.
+    en: It is for proportions.
+pistas:
+- es: Es el contraste de la F.
+  en: It is the F test.
+explicacion:
+  es: $F = \dfrac{s_1^2}{s_2^2}$ ([[contraste-de-dos-varianzas]]).
+  en: $F = \dfrac{s_1^2}{s_2^2}$ ([[contraste-de-dos-varianzas|test for two variances]]).

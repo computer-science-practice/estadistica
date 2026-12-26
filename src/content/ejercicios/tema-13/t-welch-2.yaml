@@ -1,0 +1,34 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-de-welch
+enunciado:
+  es: Dos muestras independientes con varianzas distintas. ¿Cuánto vale el estadístico $t$ de Welch (A
+    − B)?
+  en: Two independent samples with different variances. What is Welch's statistic $t$ (A − B)?
+figura:
+  codigo:
+    es: '    n  media   s
+
+      A  36    102  12
+
+      B  49     96  21'
+    en: '    n  mean   s
+
+      A  36   102  12
+
+      B  49    96  21'
+respuesta:
+  valor: 1,664101
+etiqueta:
+  es: $t =$
+  en: $t =$
+decimales: 3
+pistas:
+- es: Cada muestra pone su propia varianza.
+  en: Each sample contributes its own variance.
+explicacion:
+  es: $\sqrt{\dfrac{12^2}{36} + \dfrac{21^2}{49}} \approx 3{,}6056$ y $t = \dfrac{6}{3{,}6056} \approx
+    1{,}664$ ([[contraste-de-welch]]).
+  en: $\sqrt{\dfrac{12^2}{36} + \dfrac{21^2}{49}} \approx 3{,}6056$ and $t = \dfrac{6}{3{,}6056} \approx
+    1{,}664$ ([[contraste-de-welch|Welch's test]]).

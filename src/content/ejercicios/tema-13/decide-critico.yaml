@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-de-dos-medias
+enunciado:
+  es: Con dos muestras de 13 y 13 datos (varianzas iguales) sale $t = 1{,}9$. El valor crítico bilateral
+    al 5 % es $t_{0,025} = 2{,}0639$. ¿Qué se decide?
+  en: With two samples of 13 and 13 values (equal variances) we get $t = 1{,}9$. The two-sided critical
+    value at 5 % is $t_{0,025} = 2{,}0639$. What is decided?
+opciones:
+- texto:
+    es: Se acepta que las medias son iguales, con el 95 % de confianza
+    en: We accept that the means are equal, with 95 % confidence
+  porque:
+    es: No rechazar no es demostrar.
+    en: Not rejecting is not proving.
+- texto:
+    es: Se rechaza que las medias sean iguales
+    en: Equality of the means is rejected
+  porque:
+    es: Haría falta pasar de 2,0639.
+    en: It would have to exceed 2,0639.
+- texto:
+    es: No se puede decidir sin el p-valor
+    en: It cannot be decided without the p-value
+  porque:
+    es: Basta el valor crítico.
+    en: The critical value is enough.
+- texto:
+    es: No se rechaza que las medias sean iguales
+    en: Equality of the means is not rejected
+  correcta: true
+  porque:
+    es: $1{,}9 < 2{,}0639$.
+    en: $1{,}9 < 2{,}0639$.
+pistas:
+- es: Compara $|t|$ con el valor crítico.
+  en: Compare $|t|$ with the critical value.
+explicacion:
+  es: Son $13 + 13 - 2 = 24$ grados de libertad y $t$ no llega ([[contraste-de-dos-medias]]).
+  en: There are $13 + 13 - 2 = 24$ degrees of freedom and $t$ falls short ([[contraste-de-dos-medias|test
+    for two means]]).

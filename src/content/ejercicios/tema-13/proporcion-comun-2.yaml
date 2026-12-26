@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- contraste-de-dos-proporciones
+enunciado:
+  es: En una muestra lo cumplen $24$ de $80$ y en otra, $36$ de $120$. ¿Cuánto vale la proporción **común**?
+  en: In one sample $24$ out of $80$ meet it and in another, $36$ out of $120$. What is the **pooled**
+    proportion?
+respuesta:
+  valor: 0,3
+etiqueta:
+  es: $\hat{p} =$
+  en: $\hat{p} =$
+pistas:
+- es: Junta las dos muestras.
+  en: Pool both samples.
+explicacion:
+  es: $\hat{p} = \dfrac{24 + 36}{80 + 120} = 0{,}3$ ([[contraste-de-dos-proporciones]]).
+  en: $\hat{p} = \dfrac{24 + 36}{80 + 120} = 0{,}3$ ([[contraste-de-dos-proporciones|test for two proportions]]).

@@ -1,0 +1,47 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-de-dos-varianzas
+enunciado:
+  es: ¿Qué dice esta salida, con $\alpha = 0{,}05$?
+  en: What does this output say, with $\alpha = 0{,}05$?
+figura:
+  codigo:
+    es: '> var.test(duracion ~ abono, data = viajes)$p.value
+
+      [1] 0.8881459'
+    en: '> var.test(duration ~ pass, data = trips)$p.value
+
+      [1] 0.8881459'
+opciones:
+- texto:
+    es: No hay pruebas de que la dispersión sea distinta
+    en: There is no evidence that the spread is different
+  correcta: true
+  porque:
+    es: El p-valor pasa de 0,05.
+    en: The p-value is over 0,05.
+- texto:
+    es: La dispersión es distinta en cada tipo de abono
+    en: The spread is different for each type of pass
+  porque:
+    es: El p-valor es muy alto.
+    en: The p-value is very high.
+- texto:
+    es: Las dos varianzas son exactamente iguales
+    en: Both variances are exactly equal
+  porque:
+    es: No rechazar no es demostrar.
+    en: Not rejecting is not proving.
+- texto:
+    es: No hay pruebas de que la duración media sea distinta
+    en: There is no evidence that the mean duration is different
+  porque:
+    es: '`var.test` compara varianzas, no medias.'
+    en: '`var.test` compares variances, not means.'
+pistas:
+- es: ¿Qué compara `var.test`?
+  en: What does `var.test` compare?
+explicacion:
+  es: Supone que las dos poblaciones son normales ([[contraste-de-dos-varianzas]]).
+  en: It assumes that both populations are normal ([[contraste-de-dos-varianzas|test for two variances]]).

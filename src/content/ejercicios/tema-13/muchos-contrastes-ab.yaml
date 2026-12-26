@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-de-dos-proporciones
+enunciado:
+  es: Se prueban 14 colores de botón contra el actual, con $\alpha = 0{,}05$ cada vez. Si ninguno cambia
+    nada y las pruebas son independientes, ¿cuál es la probabilidad de que **alguna** salga significativa?
+  en: 14 button colours are tested against the current one, with $\alpha = 0{,}05$ each time. If none
+    changes anything and the tests are independent, what is the probability that **some** test is significant?
+respuesta:
+  valor: 0,5123
+decimales: 4
+pistas:
+- es: Calcula la probabilidad de que no salga ninguna.
+  en: Compute the probability that none is.
+explicacion:
+  es: '$1 - 0{,}95^{14} \approx 0{,}5123$: probar muchas cosas da "éxitos" por azar ([[contraste-de-dos-proporciones]]).'
+  en: '$1 - 0{,}95^{14} \approx 0{,}5123$: testing many things gives "successes" by chance ([[contraste-de-dos-proporciones|test
+    for two proportions]]).'

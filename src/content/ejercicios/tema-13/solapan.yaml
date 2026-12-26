@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- intervalo-para-la-diferencia
+enunciado:
+  es: Las medias de dos grupos tienen intervalos del 95 % $20 \pm 1$ y $21{,}7 \pm 1$, que se solapan.
+    Con $n$ grande, ¿es significativa la diferencia al 5 %?
+  en: The means of two groups have 95 % intervals $20 \pm 1$ and $21{,}7 \pm 1$, which overlap. With large
+    $n$, is the difference significant at 5 %?
+opciones:
+- texto:
+    es: 'No: si se solapan, no hay diferencia'
+    en: 'No: if they overlap, there is no difference'
+  porque:
+    es: Que se solapen un poco no lo impide.
+    en: A slight overlap does not prevent it.
+- texto:
+    es: No se puede saber sin los datos
+    en: It cannot be known without the data
+  porque:
+    es: Bastan los márgenes.
+    en: The margins are enough.
+- texto:
+    es: 'No: el margen de la diferencia es 2, mayor que 1,7'
+    en: 'No: the margin of the difference is 2, larger than 1,7'
+  porque:
+    es: Los márgenes no se suman tal cual.
+    en: Margins are not simply added.
+- texto:
+    es: 'Sí: el margen de la diferencia es 1,41, menor que 1,7'
+    en: 'Yes: the margin of the difference is 1,41, less than 1,7'
+  correcta: true
+  porque:
+    es: 'Se suman los cuadrados: $\sqrt{1^2 + 1^2}$.'
+    en: 'The squares are added: $\sqrt{1^2 + 1^2}$.'
+pistas:
+- es: Calcula el margen de la **diferencia**.
+  en: Compute the margin of the **difference**.
+explicacion:
+  es: $1{,}7 \pm 1{,}41$ no contiene el 0 ([[intervalo-para-la-diferencia]]).
+  en: $1{,}7 \pm 1{,}41$ does not contain 0 ([[intervalo-para-la-diferencia|interval for the difference]]).

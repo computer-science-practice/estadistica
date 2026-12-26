@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-de-dos-proporciones
+enunciado:
+  es: '`prop.test` enseña `X-squared`, que es $z^2$. Con 150 de 500 y 180 de 500, ¿cuánto vale $z$ (A
+    − B)?'
+  en: '`prop.test` shows `X-squared`, which is $z^2$. With 150 out of 500 and 180 out of 500, what is
+    $z$ (A − B)?'
+figura:
+  codigo:
+    es: '> round(unname(prop.test(c(150, 180), c(500, 500), correct = FALSE)$statistic), 4)
+
+      [1] 4.0706'
+    en: '> round(unname(prop.test(c(150, 180), c(500, 500), correct = FALSE)$statistic), 4)
+
+      [1] 4.0706'
+respuesta:
+  valor: -2,0176
+etiqueta:
+  es: $z =$
+  en: $z =$
+decimales: 3
+pistas:
+- es: Haz la raíz y mira qué proporción es mayor.
+  en: Take the square root and see which proportion is larger.
+explicacion:
+  es: $\sqrt{4{,}0706} \approx 2{,}0176$, con signo negativo porque $0{,}3 < 0{,}36$ ([[contraste-de-dos-proporciones]]).
+  en: $\sqrt{4{,}0706} \approx 2{,}0176$, with a negative sign because $0{,}3 < 0{,}36$ ([[contraste-de-dos-proporciones|test
+    for two proportions]]).

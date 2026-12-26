@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- contraste-de-dos-proporciones
+enunciado:
+  es: En una muestra lo cumplen $30$ de $100$ y en otra, $50$ de $100$. ¿Cuánto vale la proporción **común**?
+  en: In one sample $30$ out of $100$ meet it and in another, $50$ out of $100$. What is the **pooled**
+    proportion?
+respuesta:
+  valor: 0,4
+etiqueta:
+  es: $\hat{p} =$
+  en: $\hat{p} =$
+pistas:
+- es: Junta las dos muestras.
+  en: Pool both samples.
+explicacion:
+  es: $\hat{p} = \dfrac{30 + 50}{100 + 100} = 0{,}4$ ([[contraste-de-dos-proporciones]]).
+  en: $\hat{p} = \dfrac{30 + 50}{100 + 100} = 0{,}4$ ([[contraste-de-dos-proporciones|test for two proportions]]).

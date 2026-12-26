@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- contraste-de-dos-varianzas
+enunciado:
+  es: La muestra A tiene 8 datos y $s = 3$; la B, 13 datos y $s = 5$. En $F$, con la varianza mayor arriba,
+    ¿cuáles son los grados de libertad (numerador; denominador)?
+  en: Sample A has 8 values and $s = 3$; B, 13 values and $s = 5$. In $F$, with the larger variance on
+    top, what are the degrees of freedom (numerator; denominator)?
+respuesta:
+  punto:
+  - '12'
+  - '7'
+pistas:
+- es: Arriba va la muestra B.
+  en: Sample B goes on top.
+explicacion:
+  es: $13 - 1 = 12$ y $8 - 1 = 7$, en ese orden ([[contraste-de-dos-varianzas]]).
+  en: $13 - 1 = 12$ and $8 - 1 = 7$, in that order ([[contraste-de-dos-varianzas|test for two variances]]).

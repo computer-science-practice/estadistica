@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-de-dos-medias
+enunciado:
+  es: '`t.test(x, y)` da $t = -2{,}8$ y p-valor 0,007. ¿Qué daría `t.test(y, x)`?'
+  en: '`t.test(x, y)` gives $t = -2{,}8$ and p-value 0,007. What would `t.test(y, x)` give?'
+opciones:
+- texto:
+    es: $t = 2{,}8$ y p-valor 0,0035
+    en: $t = 2{,}8$ and p-value 0,0035
+  porque:
+    es: Eso sería un unilateral.
+    en: That would be a one-sided test.
+- texto:
+    es: $t = 2{,}8$ y el mismo p-valor
+    en: $t = 2{,}8$ and the same p-value
+  correcta: true
+  porque:
+    es: Solo cambia el signo de la diferencia.
+    en: Only the sign of the difference changes.
+- texto:
+    es: $t = 2{,}8$ y p-valor 0,993
+    en: $t = 2{,}8$ and p-value 0,993
+  porque:
+    es: El bilateral cuenta las dos colas.
+    en: The two-sided test counts both tails.
+- texto:
+    es: $t = -2{,}8$ y el mismo p-valor
+    en: $t = -2{,}8$ and the same p-value
+  porque:
+    es: El orden cambia el signo.
+    en: The order changes the sign.
+pistas:
+- es: El contraste es bilateral.
+  en: The test is two-sided.
+explicacion:
+  es: La diferencia es la misma, con el signo contrario ([[contraste-de-dos-medias]]).
+  en: The difference is the same, with the opposite sign ([[contraste-de-dos-medias|test for two means]]).

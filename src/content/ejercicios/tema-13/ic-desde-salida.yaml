@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- intervalo-para-la-diferencia
+enunciado:
+  es: ¿Qué dice el intervalo de esta salida?
+  en: What does the interval in this output say?
+figura:
+  codigo:
+    es: "> round(t.test(duracion ~ electrica, data = viajes)$conf.int[1:2], 2)\n> tapply(viajes$duracion,\
+      \ viajes$electrica, mean)\n[1] 1.90 5.56\n      no       si\n18.60067 14.87333"
+    en: "> round(t.test(duration ~ electric, data = trips)$conf.int[1:2], 2)\n> tapply(trips$duration,\
+      \ trips$electric, mean)\n[1] 1.90 5.56\n      no      yes\n18.60067 14.87333"
+opciones:
+- texto:
+    es: Los viajes en eléctrica duran entre 1,9 y 5,56 minutos menos
+    en: Electric trips last between 1,9 and 5,56 minutes less
+  correcta: true
+  porque:
+    es: La diferencia de **medias** es "no" menos "sí", y es positiva.
+    en: The difference of **means** is "no" minus "yes", and it is positive.
+- texto:
+    es: Todos los viajes en eléctrica duran menos que los demás
+    en: All electric trips last less than the others
+  porque:
+    es: Habla de las medias.
+    en: It is about the means.
+- texto:
+    es: No hay pruebas de diferencia, porque el 0 está dentro
+    en: There is no evidence of a difference, because 0 is inside
+  porque:
+    es: Los dos extremos son positivos.
+    en: Both ends are positive.
+- texto:
+    es: Los viajes en eléctrica duran más de media
+    en: Electric trips last longer on average
+  porque:
+    es: 'Es al revés: mira las medias.'
+    en: 'It is the other way round: look at the means.'
+pistas:
+- es: ¿Qué grupo va primero?
+  en: Which group comes first?
+explicacion:
+  es: 'Los grupos van por orden alfabético: primero `no` ([[intervalo-para-la-diferencia]]).'
+  en: 'The groups go in alphabetical order: `no` first ([[intervalo-para-la-diferencia|interval for the
+    difference]]).'

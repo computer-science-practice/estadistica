@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- muestras-independientes-y-apareadas
+enunciado:
+  es: Con los mismos datos, un contraste apareado da un p-valor de 0,003 y el de independientes, 0,18.
+    Las parejas son reales. ¿Cuál se usa y por qué?
+  en: With the same data, a paired test gives a p-value of 0,003 and the independent one, 0,18. The pairs
+    are real. Which one is used and why?
+opciones:
+- texto:
+    es: El de independientes, porque es más prudente
+    en: The independent one, because it is more cautious
+  porque:
+    es: Supone algo falso.
+    en: It assumes something false.
+- texto:
+    es: El apareado, porque da el p-valor más bajo
+    en: The paired one, because it gives the lowest p-value
+  porque:
+    es: Elegir por el p-valor es hacer trampa.
+    en: Choosing by the p-value is cheating.
+- texto:
+    es: La media de los dos p-valores
+    en: The mean of both p-values
+  porque:
+    es: No significa nada.
+    en: It means nothing.
+- texto:
+    es: El apareado, porque es como se tomaron los datos
+    en: The paired one, because that is how the data were taken
+  correcta: true
+  porque:
+    es: El diseño decide el contraste, no el p-valor.
+    en: The design decides the test, not the p-value.
+pistas:
+- es: Se decide antes de ver los datos.
+  en: It is decided before seeing the data.
+explicacion:
+  es: El de independientes mezcla las diferencias entre personas con el efecto ([[muestras-independientes-y-apareadas]]).
+  en: The independent one mixes differences between people with the effect ([[muestras-independientes-y-apareadas|paired
+    samples]]).

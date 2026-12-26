@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-de-dos-proporciones
+enunciado:
+  es: 'En una prueba A/B sale $z = 2{,}2$ (B − A). $H_1$: la versión B es **mejor**. ¿Cuál es el p-valor?'
+  en: 'In an A/B test we get $z = 2{,}2$ (B − A). $H_1$: version B is **better**. What is the p-value?'
+respuesta:
+  valor: 0,0139
+decimales: 4
+pistas:
+- es: Es una sola cola.
+  en: It is a single tail.
+explicacion:
+  es: $P(Z > 2{,}2) = 1 - 0{,}9861 = 0{,}0139$ ([[contraste-de-dos-proporciones]]).
+  en: $P(Z > 2{,}2) = 1 - 0{,}9861 = 0{,}0139$ ([[contraste-de-dos-proporciones|test for two proportions]]).

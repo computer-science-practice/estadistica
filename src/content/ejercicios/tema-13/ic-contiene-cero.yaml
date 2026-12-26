@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- intervalo-para-la-diferencia
+enunciado:
+  es: El intervalo del 95 % para $\mu_1 - \mu_2$ es $(-1{,}2;\ 3{,}4)$. ¿Qué se concluye?
+  en: The 95 % interval for $\mu_1 - \mu_2$ is $(-1{,}2;\ 3{,}4)$. What is the conclusion?
+opciones:
+- texto:
+    es: La primera media es mayor
+    en: The first mean is larger
+  porque:
+    es: El intervalo también tiene valores negativos.
+    en: The interval also has negative values.
+- texto:
+    es: Hay un error, porque empieza en un número negativo
+    en: There is a mistake, because it starts at a negative number
+  porque:
+    es: Una diferencia puede ser negativa.
+    en: A difference can be negative.
+- texto:
+    es: Las dos medias son iguales
+    en: Both means are equal
+  porque:
+    es: No rechazar no es demostrar.
+    en: Not rejecting is not proving.
+- texto:
+    es: No hay pruebas de que las medias sean distintas
+    en: There is no evidence that the means are different
+  correcta: true
+  porque:
+    es: El 0 está dentro.
+    en: 0 is inside.
+pistas:
+- es: ¿Está el 0 dentro?
+  en: Is 0 inside?
+explicacion:
+  es: Una diferencia de 0 es compatible con los datos ([[intervalo-para-la-diferencia]]).
+  en: A difference of 0 is compatible with the data ([[intervalo-para-la-diferencia|interval for the difference]]).

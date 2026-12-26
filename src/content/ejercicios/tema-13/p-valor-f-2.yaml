@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-de-dos-varianzas
+enunciado:
+  es: 'Dos muestras de poblaciones normales: $n_1 = 21$ y $s_1 = 10$; $n_2 = 10$ y $s_2 = 6$. ¿Cuál es
+    el p-valor **bilateral** de $H_0: \sigma_1^2 = \sigma_2^2$?'
+  en: 'Two samples from normal populations: $n_1 = 21$ and $s_1 = 10$; $n_2 = 10$ and $s_2 = 6$. What
+    is the **two-sided** p-value of $H_0: \sigma_1^2 = \sigma_2^2$?'
+figura:
+  codigo:
+    es: '> round(1 - pf(2.7778, 20, 9), 4)
+
+      [1] 0.0589'
+    en: '> round(1 - pf(2.7778, 20, 9), 4)
+
+      [1] 0.0589'
+respuesta:
+  valor: 0,117832
+decimales: 3
+pistas:
+- es: La salida es solo una cola.
+  en: The output is only one tail.
+explicacion:
+  es: $F = \dfrac{100}{36} \approx 2{,}7778$, con $20$ y $9$ grados de libertad; el doble de $0{,}0589$
+    ([[contraste-de-dos-varianzas]]).
+  en: $F = \dfrac{100}{36} \approx 2{,}7778$, with $20$ and $9$ degrees of freedom; twice $0{,}0589$ ([[contraste-de-dos-varianzas|test
+    for two variances]]).

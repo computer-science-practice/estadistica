@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contraste-de-welch
+enunciado:
+  es: Alguien calcula el error estándar de $\bar{x}_1 - \bar{x}_2$ como $\sqrt{\dfrac{s_1^2}{n_1} - \dfrac{s_2^2}{n_2}}$,
+    "porque es una resta". ¿Qué falla?
+  en: Someone computes the standard error of $\bar{x}_1 - \bar{x}_2$ as $\sqrt{\dfrac{s_1^2}{n_1} - \dfrac{s_2^2}{n_2}}$,
+    "because it is a subtraction". What is wrong?
+opciones:
+- texto:
+    es: Hay que multiplicarlas, porque son independientes
+    en: They must be multiplied, because they are independent
+  porque:
+    es: Lo que se multiplica son probabilidades.
+    en: Probabilities are what is multiplied.
+- texto:
+    es: Las varianzas de variables independientes se suman, también al restar
+    en: The variances of independent variables are added, also when subtracting
+  correcta: true
+  porque:
+    es: La duda de las dos medias se acumula.
+    en: The uncertainty of both means accumulates.
+- texto:
+    es: Nada, si la primera varianza es mayor
+    en: Nothing, if the first variance is larger
+  porque:
+    es: Siempre se suman.
+    en: They are always added.
+- texto:
+    es: Hay que restar las desviaciones típicas, no las varianzas
+    en: The standard deviations must be subtracted, not the variances
+  porque:
+    es: Se suman varianzas.
+    en: Variances are added.
+pistas:
+- es: Recuerda la varianza de una suma de variables.
+  en: Remember the variance of a sum of variables.
+explicacion:
+  es: $Var(X - Y) = Var(X) + Var(Y)$ si son independientes ([[contraste-de-welch]]).
+  en: $Var(X - Y) = Var(X) + Var(Y)$ if they are independent ([[contraste-de-welch|Welch's test]]).

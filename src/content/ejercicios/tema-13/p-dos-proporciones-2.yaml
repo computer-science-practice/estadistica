@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-de-dos-proporciones
+enunciado:
+  es: 'En A lo cumplen $40$ de $200$ y en B, $66$ de $220$. ¿Cuál es el p-valor **bilateral** de $H_0:
+    p_A = p_B$?'
+  en: 'In A $40$ out of $200$ meet it and in B, $66$ out of $220$. What is the **two-sided** p-value of
+    $H_0: p_A = p_B$?'
+respuesta:
+  valor: 0,018457
+decimales: 3
+pistas:
+- es: Proporción común, $z$ y dos colas.
+  en: Pooled proportion, $z$ and two tails.
+explicacion:
+  es: $\hat{p} \approx 0{,}2524$, $z \approx -2{,}3563$ y $2 \cdot P(Z > 2{,}3563) \approx 0{,}0185$ ([[contraste-de-dos-proporciones]]).
+  en: $\hat{p} \approx 0{,}2524$, $z \approx -2{,}3563$ and $2 \cdot P(Z > 2{,}3563) \approx 0{,}0185$
+    ([[contraste-de-dos-proporciones|test for two proportions]]).

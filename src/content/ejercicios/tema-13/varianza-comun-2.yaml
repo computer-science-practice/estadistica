@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-de-dos-medias
+enunciado:
+  es: 'Dos muestras independientes: $n_1 = 16$ y $s_1 = 6$; $n_2 = 11$ y $s_2 = 4$. ¿Cuánto vale la varianza
+    común $s_p^2$?'
+  en: 'Two independent samples: $n_1 = 16$ and $s_1 = 6$; $n_2 = 11$ and $s_2 = 4$. What is the common
+    variance $s_p^2$?'
+respuesta:
+  valor: '28'
+etiqueta:
+  es: $s_p^2 =$
+  en: $s_p^2 =$
+decimales: 4
+pistas:
+- es: Cada varianza pesa según sus grados de libertad.
+  en: Each variance is weighted by its degrees of freedom.
+explicacion:
+  es: $s_p^2 = \dfrac{15 \cdot 6^2 + 10 \cdot 4^2}{25} \approx 28$ ([[contraste-de-dos-medias]]).
+  en: $s_p^2 = \dfrac{15 \cdot 6^2 + 10 \cdot 4^2}{25} \approx 28$ ([[contraste-de-dos-medias|test for
+    two means]]).

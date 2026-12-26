@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- contraste-de-welch
+enunciado:
+  es: Con $s_1 = 6$, $n_1 = 36$, $s_2 = 8$ y $n_2 = 64$, ¿cuál es el error estándar de $\bar{x}_1 - \bar{x}_2$
+    sin suponer varianzas iguales?
+  en: With $s_1 = 6$, $n_1 = 36$, $s_2 = 8$ and $n_2 = 64$, what is the standard error of $\bar{x}_1 -
+    \bar{x}_2$ without assuming equal variances?
+respuesta:
+  valor: 1,4142
+decimales: 4
+pistas:
+- es: $\sqrt{\dfrac{s_1^2}{n_1} + \dfrac{s_2^2}{n_2}}$.
+  en: $\sqrt{\dfrac{s_1^2}{n_1} + \dfrac{s_2^2}{n_2}}$.
+explicacion:
+  es: $\sqrt{\dfrac{36}{36} + \dfrac{64}{64}} = \sqrt{2} \approx 1{,}4142$ ([[contraste-de-welch]]).
+  en: $\sqrt{\dfrac{36}{36} + \dfrac{64}{64}} = \sqrt{2} \approx 1{,}4142$ ([[contraste-de-welch|Welch's
+    test]]).

@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- muestras-independientes-y-apareadas
+enunciado:
+  es: Se reparten al azar 60 personas en dos grupos y cada grupo prueba una app distinta. ¿Cómo son las
+    muestras?
+  en: 60 people are randomly split into two groups and each group tries a different app. What are the
+    samples like?
+opciones:
+- texto:
+    es: Independientes
+    en: Independent
+  correcta: true
+  porque:
+    es: Cada persona prueba solo una app.
+    en: Each person tries only one app.
+- texto:
+    es: Apareadas
+    en: Paired
+  porque:
+    es: No hay forma de unir cada dato con uno del otro grupo.
+    en: There is no way of linking each value to one in the other group.
+pistas:
+- es: ¿Alguien prueba las dos?
+  en: Does anyone try both?
+explicacion:
+  es: Cada persona prueba solo una app ([[muestras-independientes-y-apareadas]]).
+  en: Each person tries only one app ([[muestras-independientes-y-apareadas|paired and independent samples]]).

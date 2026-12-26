@@ -1,0 +1,36 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-de-dos-medias
+enunciado:
+  es: 'Dos muestras independientes de poblaciones normales con la misma varianza. ¿Cuánto vale el estadístico
+    $t$ para $H_0: \mu_A = \mu_B$ (A − B)?'
+  en: 'Two independent samples from normal populations with the same variance. What is the statistic $t$
+    for $H_0: \mu_A = \mu_B$ (A − B)?'
+figura:
+  codigo:
+    es: '   n  media  s
+
+      A  8     30  4
+
+      B  8     26  5'
+    en: '   n  mean  s
+
+      A  8    30  4
+
+      B  8    26  5'
+respuesta:
+  valor: 1,766904
+etiqueta:
+  es: $t =$
+  en: $t =$
+decimales: 3
+pistas:
+- es: Primero la varianza común.
+  en: First the common variance.
+explicacion:
+  es: $s_p^2 \approx 20{,}5$, el error estándar es $4{,}5277\sqrt{\dfrac{1}{8} + \dfrac{1}{8}} \approx
+    2{,}2638$ y $t = \dfrac{4}{2{,}2638} \approx 1{,}767$, con $14$ grados de libertad ([[contraste-de-dos-medias]]).
+  en: $s_p^2 \approx 20{,}5$, the standard error is $4{,}5277\sqrt{\dfrac{1}{8} + \dfrac{1}{8}} \approx
+    2{,}2638$ and $t = \dfrac{4}{2{,}2638} \approx 1{,}767$, with $14$ degrees of freedom ([[contraste-de-dos-medias|test
+    for two means]]).

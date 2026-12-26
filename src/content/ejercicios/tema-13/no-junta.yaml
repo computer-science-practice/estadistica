@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- intervalo-para-la-diferencia
+enunciado:
+  es: ¿Por qué en el intervalo para $p_1 - p_2$ no se usa la proporción común, y en el contraste sí?
+  en: Why is the pooled proportion not used in the interval for $p_1 - p_2$, while it is in the test?
+opciones:
+- texto:
+    es: Porque con la común el intervalo saldría siempre con el 0 dentro
+    en: Because with the pooled one 0 would always be inside the interval
+  porque:
+    es: El centro del intervalo no cambia.
+    en: The centre of the interval does not change.
+- texto:
+    es: Porque la común solo vale si $n_1 = n_2$
+    en: Because the pooled one only works if $n_1 = n_2$
+  porque:
+    es: Vale con cualquier tamaño.
+    en: It works with any size.
+- texto:
+    es: Porque el contraste supone que $p_1 = p_2$ y el intervalo no
+    en: Because the test assumes $p_1 = p_2$ and the interval does not
+  correcta: true
+  porque:
+    es: Solo tiene sentido juntar si las dos estiman lo mismo.
+    en: Pooling only makes sense if both estimate the same thing.
+- texto:
+    es: Porque el intervalo se usa con muestras más pequeñas
+    en: Because the interval is used with smaller samples
+  porque:
+    es: Las condiciones son las mismas.
+    en: The conditions are the same.
+pistas:
+- es: ¿Qué dice $H_0$?
+  en: What does $H_0$ say?
+explicacion:
+  es: El contraste se calcula "si $H_0$ fuera cierta" ([[intervalo-para-la-diferencia]]).
+  en: The test is computed "if $H_0$ were true" ([[intervalo-para-la-diferencia|interval for the difference]]).

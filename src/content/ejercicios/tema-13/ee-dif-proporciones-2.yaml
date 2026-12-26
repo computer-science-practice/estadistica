@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- intervalo-para-la-diferencia
+enunciado:
+  es: Lo cumplen $45$ de $90$ en un grupo y $30$ de $100$ en otro. ¿Cuál es el **margen de error** del
+    intervalo del 95 % para $p_1 - p_2$?
+  en: $45$ out of $90$ in one group and $30$ out of $100$ in another meet it. What is the **margin of
+    error** of the 95 % interval for $p_1 - p_2$?
+respuesta:
+  valor: 0,136889
+decimales: 4
+pistas:
+- es: En el intervalo no se juntan las proporciones.
+  en: In the interval the proportions are not pooled.
+explicacion:
+  es: $1{,}96\sqrt{\dfrac{0{,}5 \cdot 0{,}5}{90} + \dfrac{0{,}3 \cdot 0{,}7}{100}} \approx 0{,}1369$,
+    alrededor de $0{,}2$ ([[intervalo-para-la-diferencia]]).
+  en: $1{,}96\sqrt{\dfrac{0{,}5 \cdot 0{,}5}{90} + \dfrac{0{,}3 \cdot 0{,}7}{100}} \approx 0{,}1369$,
+    around $0{,}2$ ([[intervalo-para-la-diferencia|interval for the difference]]).

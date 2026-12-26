@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- intervalo-para-la-diferencia
+enunciado:
+  es: ¿Verdadero o falso? ¿Es significativa al 5 % una diferencia de medias cuyo intervalo del 95 % es
+    $(0{,}8;\ 2{,}6)$?
+  en: True or false? Is a difference of means significant at 5 % if its 95 % interval is $(0{,}8;\ 2{,}6)$?
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Está el 0 dentro?
+  en: Is 0 inside?
+explicacion:
+  es: El 0 queda fuera, así que se rechaza que las medias sean iguales ([[intervalo-para-la-diferencia]]).
+  en: 0 is outside, so equality of the means is rejected ([[intervalo-para-la-diferencia|interval for
+    the difference]]).

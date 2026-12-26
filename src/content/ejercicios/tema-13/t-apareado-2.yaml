@@ -1,0 +1,35 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-de-datos-apareados
+enunciado:
+  es: Tiempos de las mismas personas antes y después de un cambio. ¿Cuánto vale el estadístico $t$ de
+    las diferencias (antes − después)?
+  en: Times of the same people before and after a change. What is the statistic $t$ of the differences
+    (before − after)?
+figura:
+  codigo:
+    es: 'Persona   1   2   3   4
+
+      Antes    52  48  60  55
+
+      Después  50  47  53  52'
+    en: 'Person   1   2   3   4
+
+      Before  52  48  60  55
+
+      After   50  47  53  52'
+respuesta:
+  valor: 2,471525
+etiqueta:
+  es: $t =$
+  en: $t =$
+decimales: 4
+pistas:
+- es: Calcula $\bar{d}$ y $s_d$ con las diferencias.
+  en: Compute $\bar{d}$ and $s_d$ from the differences.
+explicacion:
+  es: 'Las diferencias son $2;\ 1;\ 7;\ 3$: $\bar{d} = 3{,}25$, $s_d^2 = 6{,}9167$ y $t = \dfrac{3{,}25}{\sqrt{6{,}9167/4}}
+    \approx 2{,}4715$ ([[contraste-de-datos-apareados]]).'
+  en: 'The differences are $2;\ 1;\ 7;\ 3$: $\bar{d} = 3{,}25$, $s_d^2 = 6{,}9167$ and $t = \dfrac{3{,}25}{\sqrt{6{,}9167/4}}
+    \approx 2{,}4715$ ([[contraste-de-datos-apareados|paired test]]).'

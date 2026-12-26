@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- contraste-de-dos-varianzas
+enunciado:
+  es: Dos muestras tienen desviaciones típicas $9$ y $6$. ¿Cuánto vale el estadístico $F$, con la mayor
+    arriba?
+  en: Two samples have standard deviations $9$ and $6$. What is the statistic $F$, with the larger one
+    on top?
+respuesta:
+  valor: 2,25
+etiqueta:
+  es: $F =$
+  en: $F =$
+pistas:
+- es: Se dividen las **varianzas**.
+  en: The **variances** are divided.
+explicacion:
+  es: $F = \dfrac{9^2}{6^2} = 2{,}25$ ([[contraste-de-dos-varianzas]]).
+  en: $F = \dfrac{9^2}{6^2} = 2{,}25$ ([[contraste-de-dos-varianzas|test for two variances]]).

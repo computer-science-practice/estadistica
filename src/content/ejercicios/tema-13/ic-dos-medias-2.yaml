@@ -1,0 +1,37 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- intervalo-para-la-diferencia
+enunciado:
+  es: Dos muestras independientes de poblaciones normales con la misma varianza. ¿Cuál es el intervalo
+    del $95$ % para $\mu_A - \mu_B$? Usa $t_{\alpha/2} = 2{,}086$.
+  en: Two independent samples from normal populations with the same variance. What is the $95$ % interval
+    for $\mu_A - \mu_B$? Use $t_{\alpha/2} = 2{,}086$.
+figura:
+  codigo:
+    es: '    n  media  s
+
+      A   8     20  3
+
+      B  14     23  4'
+    en: '    n  mean  s
+
+      A   8    20  3
+
+      B  14    23  4'
+respuesta:
+  punto:
+  - -6,403131
+  - 0,403131
+etiqueta:
+  es: $IC =$
+  en: $IC =$
+decimales: 2
+pistas:
+- es: Varianza común, error estándar y margen.
+  en: Common variance, standard error and margin.
+explicacion:
+  es: $s_p^2 \approx 13{,}55$, el error estándar es $1{,}6314$ y el margen, $2{,}086 \cdot 1{,}6314 \approx
+    3{,}403$, alrededor de $-3$ ([[intervalo-para-la-diferencia]]).
+  en: $s_p^2 \approx 13{,}55$, the standard error is $1{,}6314$ and the margin, $2{,}086 \cdot 1{,}6314
+    \approx 3{,}403$, around $-3$ ([[intervalo-para-la-diferencia|interval for the difference]]).

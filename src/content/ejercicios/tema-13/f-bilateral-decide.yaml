@@ -1,0 +1,52 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contraste-de-dos-varianzas
+enunciado:
+  es: 'Dos muestras de poblaciones normales: $n_1 = 10$ y $s_1^2 = 45$; $n_2 = 16$ y $s_2^2 = 15$. La
+    salida da valores críticos de la F con 9 y 15 grados de libertad para colas de 0,05 y 0,025. ¿Se rechaza
+    que las varianzas sean iguales, en un contraste **bilateral** con $\alpha = 0{,}05$?'
+  en: 'Two samples from normal populations: $n_1 = 10$ and $s_1^2 = 45$; $n_2 = 16$ and $s_2^2 = 15$.
+    The output gives critical values of F with 9 and 15 degrees of freedom for tails of 0,05 and 0,025.
+    Is equality of the variances rejected, in a **two-sided** test with $\alpha = 0{,}05$?'
+figura:
+  codigo:
+    es: '> round(qf(c(0.95, 0.975), 9, 15), 4)
+
+      [1] 2.5876 3.1227'
+    en: '> round(qf(c(0.95, 0.975), 9, 15), 4)
+
+      [1] 2.5876 3.1227'
+opciones:
+- texto:
+    es: 'Sí: $F = 9$ pasa de los dos valores'
+    en: 'Yes: $F = 9$ exceeds both values'
+  porque:
+    es: 'No se elevan al cuadrado: ya son varianzas.'
+    en: 'They are not squared: they are already variances.'
+- texto:
+    es: 'No: $F = 3$ no llega al segundo valor'
+    en: 'No: $F = 3$ does not reach the second value'
+  correcta: true
+  porque:
+    es: En el bilateral, cada cola es de 0,025.
+    en: In the two-sided test, each tail is 0,025.
+- texto:
+    es: 'No: $F = \dfrac{1}{3}$ es menor que los dos'
+    en: 'No: $F = \dfrac{1}{3}$ is less than both'
+  porque:
+    es: La mayor va arriba.
+    en: The larger one goes on top.
+- texto:
+    es: 'Sí: $F = 3$ pasa del primer valor'
+    en: 'Yes: $F = 3$ exceeds the first value'
+  porque:
+    es: Ese es el de un contraste unilateral.
+    en: That is the one for a one-sided test.
+pistas:
+- es: Reparte $\alpha$ en dos colas.
+  en: Split $\alpha$ into two tails.
+explicacion:
+  es: $F = \dfrac{45}{15} = 3$, entre los dos valores críticos ([[contraste-de-dos-varianzas]]).
+  en: $F = \dfrac{45}{15} = 3$, between the two critical values ([[contraste-de-dos-varianzas|test for
+    two variances]]).

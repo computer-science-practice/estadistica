@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- intervalo-para-la-diferencia
+enunciado:
+  es: En 25 parejas, $\bar{d} = 3$ y $s_d = 5$. ¿Cuál es el intervalo del 95 % para la diferencia media?
+    Usa $t_{0,025} = 2{,}0639$.
+  en: In 25 pairs, $\bar{d} = 3$ and $s_d = 5$. What is the 95 % interval for the mean difference? Use
+    $t_{0,025} = 2{,}0639$.
+respuesta:
+  punto:
+  - 0,9361
+  - 5,0639
+etiqueta:
+  es: $IC =$
+  en: $IC =$
+decimales: 3
+pistas:
+- es: El error estándar es $\dfrac{5}{\sqrt{25}}$.
+  en: The standard error is $\dfrac{5}{\sqrt{25}}$.
+explicacion:
+  es: '$3 \pm 2{,}0639 \cdot 1$: el 0 queda fuera ([[intervalo-para-la-diferencia]]).'
+  en: '$3 \pm 2{,}0639 \cdot 1$: 0 is outside ([[intervalo-para-la-diferencia|interval for the difference]]).'

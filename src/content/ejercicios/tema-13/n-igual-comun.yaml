@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contraste-de-dos-medias
+enunciado:
+  es: Si $n_1 = n_2 = n$, ¿qué pasa con los estadísticos de varianza común y de Welch?
+  en: If $n_1 = n_2 = n$, what happens to the common variance and Welch statistics?
+opciones:
+- texto:
+    es: El de Welch es siempre el doble
+    en: Welch's is always twice as large
+  porque:
+    es: Queda la misma raíz.
+    en: The same root remains.
+- texto:
+    es: Los dos valen lo mismo siempre
+    en: Both are always the same
+  correcta: true
+  porque:
+    es: 'Solo cambian los grados de libertad: $s_p^2$ es la media de las dos varianzas.'
+    en: 'Only the degrees of freedom change: $s_p^2$ is the mean of the two variances.'
+- texto:
+    es: El de Welch no se puede calcular
+    en: Welch's cannot be computed
+  porque:
+    es: Vale con cualquier tamaño.
+    en: It works with any size.
+- texto:
+    es: Son distintos, salvo que $s_1 = s_2$
+    en: They are different, unless $s_1 = s_2$
+  porque:
+    es: 'Haz la cuenta: queda $\dfrac{s_1^2 + s_2^2}{n}$ en los dos.'
+    en: 'Do the calculation: both give $\dfrac{s_1^2 + s_2^2}{n}$.'
+pistas:
+- es: Sustituye $n_1 = n_2 = n$ en las dos fórmulas.
+  en: Substitute $n_1 = n_2 = n$ in both formulas.
+explicacion:
+  es: $s_p^2 = \dfrac{s_1^2 + s_2^2}{2}$ y $s_p^2 \cdot \dfrac{2}{n} = \dfrac{s_1^2 + s_2^2}{n}$ ([[contraste-de-dos-medias]]).
+  en: $s_p^2 = \dfrac{s_1^2 + s_2^2}{2}$ and $s_p^2 \cdot \dfrac{2}{n} = \dfrac{s_1^2 + s_2^2}{n}$ ([[contraste-de-dos-medias|test
+    for two means]]).

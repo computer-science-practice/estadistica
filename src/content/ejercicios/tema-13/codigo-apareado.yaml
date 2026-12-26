@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contraste-de-datos-apareados
+enunciado:
+  es: ¿Cómo se contrastan en R dos medidas de las mismas personas, `antes` y `despues`?
+  en: How are two measurements of the same people, `antes` and `despues`, tested in R?
+opciones:
+- texto:
+    es: '`t.test(antes, despues, paired = TRUE)`'
+    en: '`t.test(antes, despues, paired = TRUE)`'
+  correcta: true
+  porque:
+    es: Resta pareja a pareja.
+    en: It subtracts pair by pair.
+- texto:
+    es: '`t.test(antes, mu = despues)`'
+    en: '`t.test(antes, mu = despues)`'
+  porque:
+    es: '`mu` es un número.'
+    en: '`mu` is a number.'
+- texto:
+    es: '`t.test(antes, despues, mu = 0)`'
+    en: '`t.test(antes, despues, mu = 0)`'
+  porque:
+    es: Las trata como independientes.
+    en: It treats them as independent.
+- texto:
+    es: '`prop.test(antes, despues)`'
+    en: '`prop.test(antes, despues)`'
+  porque:
+    es: Es para proporciones.
+    en: It is for proportions.
+pistas:
+- es: Hay que decirle a R que van por parejas.
+  en: R must be told that they go in pairs.
+explicacion:
+  es: También vale `t.test(antes - despues)` ([[contraste-de-datos-apareados]]).
+  en: '`t.test(antes - despues)` also works ([[contraste-de-datos-apareados|paired test]]).'
