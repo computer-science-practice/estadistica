@@ -1,0 +1,10 @@
+nombre: { es: "Contraste de hipótesis", en: "Hypothesis test" }
+tipo: metodo
+definicion:
+  es: "Regla para decidir, con una muestra, si una afirmación sobre la población es creíble."
+  en: "Rule to decide, from a sample, whether a claim about the population is credible."
+ejemplo:
+  es: "¿Duran las baterías 35 km de media, si en 25 la media es 33,6?"
+  en: "Do the batteries last 35 km on average, if the mean of 25 is 33,6?"
+alias: { es: ["test de hipótesis"], en: ["significance test"] }
+relacionados: [hipotesis-nula-y-alternativa, p-valor, nivel-de-significacion]

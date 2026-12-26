@@ -1,0 +1,226 @@
+---
+title: 'Tema 12. Contraste de hipótesis'
+description: 'Decidir con una muestra si una afirmación es creíble: hipótesis, estadístico, p-valor y nivel de significación, para una media y para una proporción.'
+sidebar:
+  label: '12. Contraste de hipótesis'
+  order: 12
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Un fabricante dice que sus baterías duran 35 km de media. Se prueban 25 y la media sale 33,6. ¿Miente, o ha sido mala suerte? Un **contraste de hipótesis** responde a esa pregunta con una regla: ¿cómo de raro sería este resultado si el fabricante dijera la verdad?
+
+## Las dos hipótesis
+
+<Explica concepto="hipotesis-nula-y-alternativa">
+
+Un contraste enfrenta dos afirmaciones sobre la **población**:
+
+- La **hipótesis nula**, $H_0$: lo que se da por cierto mientras no haya pruebas en contra. Lleva siempre el igual: $\mu = \mu_0$.
+- La **hipótesis alternativa**, $H_1$: lo que se quiere probar. Puede ser **bilateral** ($\mu \ne \mu_0$) o **unilateral** ($\mu < \mu_0$ o $\mu > \mu_0$).
+
+</Explica>
+
+Se parece a un juicio. La persona acusada es inocente ($H_0$) hasta que se demuestre lo contrario. Si las pruebas no bastan, se la absuelve, pero eso no demuestra que sea inocente.
+
+En el ejemplo, preocupa que duren menos: $H_0: \mu = 35$ y $H_1: \mu < 35$.
+
+La hipótesis alternativa se elige **antes** de ver los datos, según la pregunta: "¿ha cambiado?" es bilateral; "¿ha bajado?", unilateral. Las hipótesis hablan de $\mu$, nunca de $\bar{x}$: la media de la muestra ya se conoce.
+
+## El estadístico y el p-valor
+
+<Explica concepto="estadistico-de-contraste">
+
+El **estadístico de contraste** mide a cuántos errores estándar está la estimación de lo que dice $H_0$:
+
+$$
+\dfrac{\text{estimación} - \text{valor de } H_0}{\text{error estándar}}
+$$
+
+Si $H_0$ es cierta, sigue una distribución conocida (la normal, la t…).
+
+</Explica>
+
+En el ejemplo, con $s = 4$, es el del tema 10: $t = \dfrac{33{,}6 - 35}{4/\sqrt{25}} = -1{,}75$. La media ha salido 1,75 errores estándar por debajo.
+
+<Explica concepto="p-valor">
+
+El **p-valor** es la probabilidad de obtener un resultado como el de la muestra, o más extremo, **si $H_0$ es cierta**. "Más extremo" significa más a favor de $H_1$:
+
+- $H_1$ con $<$: la cola izquierda.
+- $H_1$ con $>$: la cola derecha.
+- $H_1$ con $\ne$: las dos colas, es decir, el doble de una.
+
+</Explica>
+
+Un p-valor pequeño quiere decir que los datos encajan mal con $H_0$. En el ejemplo es $P(T_{24} \le -1{,}75)$:
+
+```r
+pt(-1.75, df = 24)
+```
+
+```text
+[1] 0.04644754
+```
+
+Si las baterías duraran 35 km, solo un 4,6 % de las muestras saldría así de mal o peor.
+
+## Decidir
+
+<Explica concepto="nivel-de-significacion">
+
+El **nivel de significación** $\alpha$ es el límite para el p-valor. Se fija antes de ver los datos; casi siempre es 0,05, y a veces 0,01 o 0,1.
+
+- Si p-valor $\le \alpha$: se **rechaza** $H_0$. El resultado es **significativo**.
+- Si p-valor $> \alpha$: **no se rechaza** $H_0$. No hay pruebas suficientes.
+
+</Explica>
+
+Con $\alpha = 0{,}05$, como $0{,}0464 \le 0{,}05$, se rechaza $H_0$: hay pruebas de que las baterías duran menos de lo que se anuncia. Con $\alpha = 0{,}01$ no se rechazaría.
+
+<Explica concepto="contraste-de-hipotesis">
+
+Un **contraste de hipótesis** se hace en cinco pasos:
+
+1. Escribir $H_0$ y $H_1$.
+2. Fijar $\alpha$.
+3. Calcular el estadístico.
+4. Calcular el p-valor.
+5. Decidir y **explicar la conclusión** con las palabras del problema.
+
+</Explica>
+
+## Contraste para una media
+
+<Explica concepto="contraste-para-la-media">
+
+Para $H_0: \mu = \mu_0$, con población normal o $n \ge 30$:
+
+$$
+\begin{aligned}
+\sigma \text{ conocida:} &\quad z = \dfrac{\bar{x} - \mu_0}{\sigma/\sqrt{n}} \quad \text{normal estándar} \\
+\sigma \text{ desconocida:} &\quad t = \dfrac{\bar{x} - \mu_0}{s/\sqrt{n}} \quad \text{t con } n - 1 \text{ grados de libertad}
+\end{aligned}
+$$
+
+</Explica>
+
+**Ejemplo bilateral con σ conocida.** Una máquina corta ejes de 10 mm con $\sigma = 0{,}06$. En 36 ejes, la media es 10,018. ¿Está desajustada? Interesa tanto por arriba como por abajo:
+
+1. $H_0: \mu = 10$ y $H_1: \mu \ne 10$.
+2. $\alpha = 0{,}05$.
+3. $z = \dfrac{10{,}018 - 10}{0{,}06/6} = 1{,}8$.
+4. p-valor $= 2 \cdot P(Z > 1{,}8) = 2 \cdot 0{,}0359 = 0{,}0718$.
+5. No se rechaza $H_0$: no hay pruebas de que la máquina esté desajustada.
+
+<Grafica
+	x={[-3.6, 3.6]}
+	y={[0, 0.45]}
+	curvas={[{ f: 'exp(-x^2/2)/raiz(2pi)' }]}
+	areas={[{ f: 'exp(-x^2/2)/raiz(2pi)', desde: -3.6, hasta: -1.8 }, { f: 'exp(-x^2/2)/raiz(2pi)', desde: 1.8, hasta: 3.6 }]}
+	verticales={[-1.8, 1.8]}
+	paso={[1, 0.1]}
+	ejes={['z', '']}
+	descripcion="La normal estándar con las dos colas sombreadas, por debajo de −1,8 y por encima de 1,8."
+	pie="En un contraste bilateral, el p-valor son las dos colas: 0,0718."
+/>
+
+**Con R.** El año pasado los viajes duraban 16 minutos de media. ¿Ha cambiado, según los 240 de la muestra?
+
+```r
+t.test(viajes$duracion, mu = 16)
+```
+
+```text
+	One Sample t-test
+
+data:  viajes$duracion
+t = 2.5707, df = 239, p-value = 0.01076
+alternative hypothesis: true mean is not equal to 16
+95 percent confidence interval:
+ 16.28110 18.12473
+sample estimates:
+mean of x
+ 17.20292
+```
+
+El p-valor es 0,0108, menor que 0,05: la duración media ha cambiado. Para un contraste unilateral se añade `alternative = "less"` o `alternative = "greater"`.
+
+Si solo se tienen la media y la desviación típica, se usa `pt`: `2 * pt(-abs(t), df = n - 1)` para el bilateral.
+
+## Contraste para una proporción
+
+<Explica concepto="contraste-para-una-proporcion">
+
+Para $H_0: p = p_0$, con $np_0 \ge 5$ y $n(1 - p_0) \ge 5$:
+
+$$
+z = \dfrac{\hat{p} - p_0}{\sqrt{\dfrac{p_0(1 - p_0)}{n}}} \quad \text{normal estándar}
+$$
+
+</Explica>
+
+En el error estándar va $p_0$, y no $\hat{p}$ como en el intervalo, porque el p-valor se calcula suponiendo que $H_0$ es cierta.
+
+**Ejemplo.** El año pasado, el 30 % de los viajes era en eléctrica. Este año lo son 90 de 240, el 37,5 %. ¿Ha **aumentado**? $H_0: p = 0{,}3$ y $H_1: p > 0{,}3$:
+
+$$
+z = \dfrac{0{,}375 - 0{,}3}{\sqrt{\dfrac{0{,}3 \cdot 0{,}7}{240}}} \approx 2{,}5355
+$$
+
+El p-valor es $P(Z > 2{,}5355) \approx 0{,}0056$. Se rechaza $H_0$ incluso con $\alpha = 0{,}01$: el uso de eléctricas ha aumentado.
+
+```r
+prop.test(90, 240, p = 0.3, alternative = "greater", correct = FALSE)$p.value
+```
+
+```text
+[1] 0.005614943
+```
+
+`correct = FALSE` quita la corrección por continuidad, para que coincida con la fórmula.
+
+## Los dos errores posibles
+
+<Explica concepto="errores-tipo-i-y-ii">
+
+| | $H_0$ es cierta | $H_0$ es falsa |
+|---|---|---|
+| **Se rechaza** | error de **tipo I**, probabilidad $\alpha$ | acierto, probabilidad $1 - \beta$ (**potencia**) |
+| **No se rechaza** | acierto, probabilidad $1 - \alpha$ | error de **tipo II**, probabilidad $\beta$ |
+
+</Explica>
+
+Tipo I es una **falsa alarma**; tipo II, un problema que **se escapa**. Al bajar $\alpha$ hay menos falsas alarmas, pero se escapan más problemas. Lo único que mejora las dos cosas a la vez es tomar **más datos**.
+
+<Explica concepto="region-critica">
+
+La **región crítica** son los valores del estadístico con los que se rechaza $H_0$. Con la normal y $\alpha = 0{,}05$ es $|z| \ge 1{,}96$ en el bilateral y $z \ge 1{,}645$ (o $z \le -1{,}645$) en los unilaterales.
+
+</Explica>
+
+Comparar el estadístico con la región crítica y comparar el p-valor con $\alpha$ llevan siempre a la misma decisión. La región sirve además para calcular $\beta$.
+
+**Ejemplo.** Con $\sigma = 4$ conocida, $n = 25$ y $H_1: \mu < 35$, se rechaza si $\bar{x} \le 35 - 1{,}645 \cdot 0{,}8 = 33{,}684$. Si la media real fuera 33, el error de tipo II sería que saliera más de 33,684:
+
+$$
+\beta = P(\bar{X} > 33{,}684) = P\left(Z > \dfrac{33{,}684 - 33}{0{,}8}\right) \approx P(Z > 0{,}855) \approx 0{,}1963
+$$
+
+La potencia es $1 - 0{,}1963 = 0{,}8037$: si las baterías duran 33 km, se detecta el 80 % de las veces.
+
+## Lo que un contraste no dice
+
+<Explica concepto="contraste-e-intervalo">
+
+Un contraste **bilateral** con nivel $\alpha$ rechaza $\mu_0$ justo cuando $\mu_0$ queda **fuera** del intervalo de confianza de nivel $1 - \alpha$.
+
+</Explica>
+
+En la salida de antes, el intervalo del 95 % para la duración va de 16,28 a 18,12: el 16 queda fuera y el p-valor es menor que 0,05. El intervalo dice algo más, **cuánto** ha cambiado. Con las proporciones la regla es solo aproximada, porque los dos errores estándar no son iguales.
+
+- **El p-valor no es la probabilidad de que $H_0$ sea cierta.** Se calcula suponiendo que lo es.
+- **No rechazar no es demostrar $H_0$.** Con 5 datos casi nunca se rechaza nada.
+- **Significativo no es importante.** Con un millón de viajes, una diferencia de 2 segundos sale significativa, y no le importa a nadie.
+- **Hacer muchos contrastes da falsas alarmas.** De 20 con $\alpha = 0{,}05$ y todas las $H_0$ ciertas, se espera rechazar una.

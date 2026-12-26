@@ -52,7 +52,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 10. [Distribución de la media y teorema del límite central](temario/tema-10/) · [resumen](resumen/tema-10/) · [ejercicios](ejercicios/tema-10/) · [examen](ejercicios/tema-10/examen/)
 11. [Intervalos de confianza](temario/tema-11/) · [resumen](resumen/tema-11/) · [ejercicios](ejercicios/tema-11/) · [examen](ejercicios/tema-11/examen/)
-12. Contraste de hipótesis
+12. [Contraste de hipótesis](temario/tema-12/) · [resumen](resumen/tema-12/) · [ejercicios](ejercicios/tema-12/) · [examen](ejercicios/tema-12/examen/)
 13. Contrastes con dos muestras
 14. Tablas de contingencia y prueba chi-cuadrado
 15. Análisis de la varianza (ANOVA)

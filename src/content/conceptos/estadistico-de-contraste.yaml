@@ -1,0 +1,10 @@
+nombre: { es: "Estadístico de contraste", en: "Test statistic" }
+tipo: definicion
+definicion:
+  es: "A cuántos errores estándar está la estimación de lo que dice $H_0$."
+  en: "How many standard errors the estimate is away from what $H_0$ says."
+formula: "\\dfrac{\\bar{x} - \\mu_0}{s/\\sqrt{n}}"
+ejemplo:
+  es: "$t = \\dfrac{33{,}6 - 35}{4/5} = -1{,}75$."
+  en: "$t = \\dfrac{33{,}6 - 35}{4/5} = -1{,}75$."
+relacionados: [p-valor, error-estandar, region-critica]

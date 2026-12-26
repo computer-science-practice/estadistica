@@ -1,0 +1,13 @@
+nombre: { es: "Nivel de significación", en: "Significance level" }
+tipo: definicion
+definicion:
+  es: "Límite $\\alpha$ del p-valor: por debajo de él se rechaza $H_0$. Es la probabilidad de una falsa alarma."
+  en: "Limit $\\alpha$ for the p-value: below it $H_0$ is rejected. It is the probability of a false alarm."
+ejemplo:
+  es: "Con $\\alpha = 0{,}05$, un p-valor de 0,0464 lleva a rechazar."
+  en: "With $\\alpha = 0{,}05$, a p-value of 0,0464 leads to rejecting."
+alias: { es: ["alfa", "significativo"], en: ["alpha", "significant"] }
+relacionados: [p-valor, errores-tipo-i-y-ii]
+errores:
+  - es: "Elegirlo después de ver el p-valor."
+    en: "Choosing it after seeing the p-value."

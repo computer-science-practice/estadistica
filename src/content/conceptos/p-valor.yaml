@@ -1,0 +1,13 @@
+nombre: { es: "P-valor", en: "P-value" }
+tipo: definicion
+definicion:
+  es: "Probabilidad de un resultado como el de la muestra, o más extremo, si $H_0$ es cierta."
+  en: "Probability of a result like the one in the sample, or more extreme, if $H_0$ is true."
+ejemplo:
+  es: "Con $t = -1{,}75$ y 24 grados de libertad, la cola izquierda es 0,0464."
+  en: "With $t = -1{,}75$ and 24 degrees of freedom, the left tail is 0,0464."
+alias: { es: ["valor p", "p.value"], en: ["p.value"] }
+relacionados: [nivel-de-significacion, estadistico-de-contraste]
+errores:
+  - es: "Creer que es la probabilidad de que $H_0$ sea cierta."
+    en: "Believing that it is the probability that $H_0$ is true."

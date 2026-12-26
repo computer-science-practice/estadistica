@@ -1,0 +1,226 @@
+---
+title: 'Topic 12. Hypothesis testing'
+description: 'Deciding from a sample whether a claim is credible: hypotheses, statistic, p-value and significance level, for a mean and for a proportion.'
+sidebar:
+  label: '12. Hypothesis testing'
+  order: 12
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+A manufacturer says that its batteries last 35 km on average. 25 are tested and the mean is 33,6. Are they lying, or was it bad luck? A **hypothesis test** answers that question with a rule: how rare would this result be if the manufacturer were telling the truth?
+
+## The two hypotheses
+
+<Explica concepto="hipotesis-nula-y-alternativa">
+
+A test sets two claims about the **population** against each other:
+
+- The **null hypothesis**, $H_0$: what is taken as true as long as there is no evidence against it. It always has the equals sign: $\mu = \mu_0$.
+- The **alternative hypothesis**, $H_1$: what we want to prove. It can be **two-sided** ($\mu \ne \mu_0$) or **one-sided** ($\mu < \mu_0$ or $\mu > \mu_0$).
+
+</Explica>
+
+It is like a trial. The accused person is innocent ($H_0$) until proven guilty. If the evidence is not enough, they are acquitted, but that does not prove that they are innocent.
+
+In the example, the worry is that they last less: $H_0: \mu = 35$ and $H_1: \mu < 35$.
+
+The alternative hypothesis is chosen **before** seeing the data, according to the question: "has it changed?" is two-sided; "has it fallen?", one-sided. Hypotheses are about $\mu$, never about $\bar{x}$: the sample mean is already known.
+
+## The statistic and the p-value
+
+<Explica concepto="estadistico-de-contraste">
+
+The **test statistic** measures how many standard errors the estimate is away from what $H_0$ says:
+
+$$
+\dfrac{\text{estimate} - \text{value in } H_0}{\text{standard error}}
+$$
+
+If $H_0$ is true, it follows a known distribution (the normal, the t…).
+
+</Explica>
+
+In the example, with $s = 4$, it is the one in topic 10: $t = \dfrac{33{,}6 - 35}{4/\sqrt{25}} = -1{,}75$. The mean came out 1,75 standard errors below.
+
+<Explica concepto="p-valor">
+
+The **p-value** is the probability of getting a result like the one in the sample, or a more extreme one, **if $H_0$ is true**. "More extreme" means more in favour of $H_1$:
+
+- $H_1$ with $<$: the left tail.
+- $H_1$ with $>$: the right tail.
+- $H_1$ with $\ne$: both tails, that is, twice one of them.
+
+</Explica>
+
+A small p-value means that the data do not fit $H_0$ well. In the example it is $P(T_{24} \le -1{,}75)$:
+
+```r
+pt(-1.75, df = 24)
+```
+
+```text
+[1] 0.04644754
+```
+
+If the batteries lasted 35 km, only 4,6 % of the samples would come out this bad or worse.
+
+## Deciding
+
+<Explica concepto="nivel-de-significacion">
+
+The **significance level** $\alpha$ is the limit for the p-value. It is set before seeing the data; it is almost always 0,05, and sometimes 0,01 or 0,1.
+
+- If p-value $\le \alpha$: $H_0$ is **rejected**. The result is **significant**.
+- If p-value $> \alpha$: $H_0$ is **not rejected**. There is not enough evidence.
+
+</Explica>
+
+With $\alpha = 0{,}05$, since $0{,}0464 \le 0{,}05$, $H_0$ is rejected: there is evidence that the batteries last less than advertised. With $\alpha = 0{,}01$ it would not be rejected.
+
+<Explica concepto="contraste-de-hipotesis">
+
+A **hypothesis test** has five steps:
+
+1. Write $H_0$ and $H_1$.
+2. Set $\alpha$.
+3. Compute the statistic.
+4. Compute the p-value.
+5. Decide and **explain the conclusion** in the words of the problem.
+
+</Explica>
+
+## Test for a mean
+
+<Explica concepto="contraste-para-la-media">
+
+For $H_0: \mu = \mu_0$, with a normal population or $n \ge 30$:
+
+$$
+\begin{aligned}
+\text{known } \sigma: &\quad z = \dfrac{\bar{x} - \mu_0}{\sigma/\sqrt{n}} \quad \text{standard normal} \\
+\text{unknown } \sigma: &\quad t = \dfrac{\bar{x} - \mu_0}{s/\sqrt{n}} \quad \text{t with } n - 1 \text{ degrees of freedom}
+\end{aligned}
+$$
+
+</Explica>
+
+**Two-sided example with known σ.** A machine cuts axles of 10 mm with $\sigma = 0{,}06$. In 36 axles, the mean is 10,018. Is it out of adjustment? Both above and below matter:
+
+1. $H_0: \mu = 10$ and $H_1: \mu \ne 10$.
+2. $\alpha = 0{,}05$.
+3. $z = \dfrac{10{,}018 - 10}{0{,}06/6} = 1{,}8$.
+4. p-value $= 2 \cdot P(Z > 1{,}8) = 2 \cdot 0{,}0359 = 0{,}0718$.
+5. $H_0$ is not rejected: there is no evidence that the machine is out of adjustment.
+
+<Grafica
+	x={[-3.6, 3.6]}
+	y={[0, 0.45]}
+	curvas={[{ f: 'exp(-x^2/2)/raiz(2pi)' }]}
+	areas={[{ f: 'exp(-x^2/2)/raiz(2pi)', desde: -3.6, hasta: -1.8 }, { f: 'exp(-x^2/2)/raiz(2pi)', desde: 1.8, hasta: 3.6 }]}
+	verticales={[-1.8, 1.8]}
+	paso={[1, 0.1]}
+	ejes={['z', '']}
+	descripcion="The standard normal with both tails shaded, below −1,8 and above 1,8."
+	pie="In a two-sided test, the p-value is both tails: 0,0718."
+/>
+
+**With R.** Last year trips lasted 16 minutes on average. Has it changed, according to the 240 in the sample?
+
+```r
+t.test(trips$duration, mu = 16)
+```
+
+```text
+	One Sample t-test
+
+data:  trips$duration
+t = 2.5707, df = 239, p-value = 0.01076
+alternative hypothesis: true mean is not equal to 16
+95 percent confidence interval:
+ 16.28110 18.12473
+sample estimates:
+mean of x
+ 17.20292
+```
+
+The p-value is 0,0108, less than 0,05: the mean duration has changed. For a one-sided test we add `alternative = "less"` or `alternative = "greater"`.
+
+If we only have the mean and the standard deviation, we use `pt`: `2 * pt(-abs(t), df = n - 1)` for the two-sided one.
+
+## Test for a proportion
+
+<Explica concepto="contraste-para-una-proporcion">
+
+For $H_0: p = p_0$, with $np_0 \ge 5$ and $n(1 - p_0) \ge 5$:
+
+$$
+z = \dfrac{\hat{p} - p_0}{\sqrt{\dfrac{p_0(1 - p_0)}{n}}} \quad \text{standard normal}
+$$
+
+</Explica>
+
+The standard error uses $p_0$, and not $\hat{p}$ as in the interval, because the p-value is computed assuming that $H_0$ is true.
+
+**Example.** Last year, 30 % of the trips were on electric bikes. This year 90 out of 240 are, 37,5 %. Has it **increased**? $H_0: p = 0{,}3$ and $H_1: p > 0{,}3$:
+
+$$
+z = \dfrac{0{,}375 - 0{,}3}{\sqrt{\dfrac{0{,}3 \cdot 0{,}7}{240}}} \approx 2{,}5355
+$$
+
+The p-value is $P(Z > 2{,}5355) \approx 0{,}0056$. $H_0$ is rejected even with $\alpha = 0{,}01$: the use of electric bikes has increased.
+
+```r
+prop.test(90, 240, p = 0.3, alternative = "greater", correct = FALSE)$p.value
+```
+
+```text
+[1] 0.005614943
+```
+
+`correct = FALSE` removes the continuity correction, so that it matches the formula.
+
+## The two possible errors
+
+<Explica concepto="errores-tipo-i-y-ii">
+
+| | $H_0$ is true | $H_0$ is false |
+|---|---|---|
+| **Rejected** | **type I** error, probability $\alpha$ | right, probability $1 - \beta$ (**power**) |
+| **Not rejected** | right, probability $1 - \alpha$ | **type II** error, probability $\beta$ |
+
+</Explica>
+
+Type I is a **false alarm**; type II, a problem that **goes unnoticed**. Lowering $\alpha$ gives fewer false alarms, but more problems go unnoticed. The only thing that improves both at once is taking **more data**.
+
+<Explica concepto="region-critica">
+
+The **critical region** is the set of values of the statistic with which $H_0$ is rejected. With the normal and $\alpha = 0{,}05$ it is $|z| \ge 1{,}96$ in the two-sided test and $z \ge 1{,}645$ (or $z \le -1{,}645$) in the one-sided ones.
+
+</Explica>
+
+Comparing the statistic with the critical region and comparing the p-value with $\alpha$ always lead to the same decision. The region is also used to compute $\beta$.
+
+**Example.** With known $\sigma = 4$, $n = 25$ and $H_1: \mu < 35$, we reject if $\bar{x} \le 35 - 1{,}645 \cdot 0{,}8 = 33{,}684$. If the real mean were 33, the type II error would be getting more than 33,684:
+
+$$
+\beta = P(\bar{X} > 33{,}684) = P\left(Z > \dfrac{33{,}684 - 33}{0{,}8}\right) \approx P(Z > 0{,}855) \approx 0{,}1963
+$$
+
+The power is $1 - 0{,}1963 = 0{,}8037$: if the batteries last 33 km, it is detected 80 % of the time.
+
+## What a test does not say
+
+<Explica concepto="contraste-e-intervalo">
+
+A **two-sided** test with level $\alpha$ rejects $\mu_0$ exactly when $\mu_0$ is **outside** the confidence interval of level $1 - \alpha$.
+
+</Explica>
+
+In the output above, the 95 % interval for the duration goes from 16,28 to 18,12: 16 is outside and the p-value is less than 0,05. The interval says something more, **how much** it has changed. With proportions the rule is only approximate, because the two standard errors are not equal.
+
+- **The p-value is not the probability that $H_0$ is true.** It is computed assuming that it is.
+- **Not rejecting is not proving $H_0$.** With 5 data hardly anything is ever rejected.
+- **Significant is not important.** With a million trips, a difference of 2 seconds is significant, and nobody cares about it.
+- **Doing many tests gives false alarms.** Out of 20 with $\alpha = 0{,}05$ and all the $H_0$ true, we expect to reject one.

@@ -27,7 +27,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 10. [Distribución de la media y teorema del límite central](tema-10/)
 11. [Intervalos de confianza](tema-11/)
-12. Contraste de hipótesis
+12. [Contraste de hipótesis](tema-12/)
 13. Contrastes con dos muestras
 14. Tablas de contingencia y prueba chi-cuadrado
 15. Análisis de la varianza (ANOVA)

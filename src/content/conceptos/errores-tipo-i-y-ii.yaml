@@ -1,0 +1,13 @@
+nombre: { es: "Errores de tipo I y II", en: "Type I and II errors" }
+tipo: definicion
+definicion:
+  es: "Tipo I: rechazar $H_0$ siendo cierta. Tipo II: no rechazarla siendo falsa."
+  en: "Type I: rejecting $H_0$ when it is true. Type II: not rejecting it when it is false."
+ejemplo:
+  es: "Parar una máquina que va bien es de tipo I; no parar una estropeada, de tipo II."
+  en: "Stopping a machine that works is type I; not stopping a broken one, type II."
+alias: { es: ["alfa y beta", "potencia", "falsa alarma"], en: ["alpha and beta", "power", "false alarm"] }
+relacionados: [nivel-de-significacion, region-critica]
+errores:
+  - es: "Pensar que $\\alpha + \\beta = 1$."
+    en: "Thinking that $\\alpha + \\beta = 1$."

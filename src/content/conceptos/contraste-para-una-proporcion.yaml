@@ -1,0 +1,14 @@
+nombre: { es: "Contraste para una proporción", en: "Test for a proportion" }
+tipo: metodo
+definicion:
+  es: "Usa la normal, con $p_0$ en el error estándar."
+  en: "It uses the normal, with $p_0$ in the standard error."
+formula: "z = \\dfrac{\\hat{p} - p_0}{\\sqrt{p_0(1 - p_0)/n}}"
+ejemplo:
+  es: "Con 90 de 240 y $p_0 = 0{,}3$, $z \\approx 2{,}5355$."
+  en: "With 90 out of 240 and $p_0 = 0{,}3$, $z \\approx 2{,}5355$."
+alias: { es: ["prop.test"], en: ["prop.test"] }
+relacionados: [contraste-de-hipotesis, proporcion-muestral, intervalo-para-una-proporcion]
+errores:
+  - es: "Poner $\\hat{p}$ en el error estándar: eso es para el intervalo."
+    en: "Putting $\\hat{p}$ in the standard error: that is for the interval."

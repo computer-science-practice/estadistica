@@ -1,0 +1,13 @@
+nombre: { es: "Hipótesis nula y alternativa", en: "Null and alternative hypotheses" }
+tipo: definicion
+definicion:
+  es: "$H_0$ es lo que se da por cierto mientras no haya pruebas en contra; $H_1$, lo que se quiere probar."
+  en: "$H_0$ is what is taken as true as long as there is no evidence against it; $H_1$, what we want to prove."
+ejemplo:
+  es: "$H_0: \\mu = 35$ y $H_1: \\mu < 35$."
+  en: "$H_0: \\mu = 35$ and $H_1: \\mu < 35$."
+alias: { es: ["H0", "H1", "bilateral", "unilateral"], en: ["H0", "H1", "two-sided", "one-sided"] }
+relacionados: [contraste-de-hipotesis, p-valor]
+errores:
+  - es: "Escribirlas con $\\bar{x}$ en lugar de $\\mu$."
+    en: "Writing them with $\\bar{x}$ instead of $\\mu$."

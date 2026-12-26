@@ -1,0 +1,12 @@
+nombre: { es: "Contraste e intervalo de confianza", en: "Test and confidence interval" }
+tipo: regla
+definicion:
+  es: "El contraste bilateral rechaza $\\mu_0$ cuando queda fuera del intervalo de confianza de nivel $1 - \\alpha$."
+  en: "The two-sided test rejects $\\mu_0$ when it is outside the confidence interval of level $1 - \\alpha$."
+ejemplo:
+  es: "16 queda fuera de $(16{,}28;\\ 18{,}12)$: se rechaza con $\\alpha = 0{,}05$."
+  en: "16 is outside $(16{,}28;\\ 18{,}12)$: it is rejected with $\\alpha = 0{,}05$."
+relacionados: [contraste-de-hipotesis, intervalo-de-confianza, nivel-de-confianza]
+errores:
+  - es: "Aplicarlo a un contraste unilateral."
+    en: "Applying it to a one-sided test."

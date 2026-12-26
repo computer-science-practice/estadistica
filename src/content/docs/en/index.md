@@ -52,7 +52,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 10. [Distribution of the mean and the central limit theorem](temario/tema-10/) · [summary](resumen/tema-10/) · [exercises](ejercicios/tema-10/) · [exam](ejercicios/tema-10/examen/)
 11. [Confidence intervals](temario/tema-11/) · [summary](resumen/tema-11/) · [exercises](ejercicios/tema-11/) · [exam](ejercicios/tema-11/examen/)
-12. Hypothesis testing
+12. [Hypothesis testing](temario/tema-12/) · [summary](resumen/tema-12/) · [exercises](ejercicios/tema-12/) · [exam](ejercicios/tema-12/examen/)
 13. Two-sample tests
 14. Contingency tables and the chi-squared test
 15. Analysis of variance (ANOVA)

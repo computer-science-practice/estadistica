@@ -1,0 +1,10 @@
+nombre: { es: "Región crítica", en: "Critical region" }
+tipo: definicion
+definicion:
+  es: "Valores del estadístico con los que se rechaza $H_0$."
+  en: "Values of the statistic with which $H_0$ is rejected."
+ejemplo:
+  es: "Con la normal, bilateral y $\\alpha = 0{,}05$: $|z| \\ge 1{,}96$."
+  en: "With the normal, two-sided and $\\alpha = 0{,}05$: $|z| \\ge 1{,}96$."
+alias: { es: ["región de rechazo"], en: ["rejection region"] }
+relacionados: [valor-critico, estadistico-de-contraste, errores-tipo-i-y-ii]

@@ -1,0 +1,11 @@
+nombre: { es: "Contraste para la media", en: "Test for the mean" }
+tipo: metodo
+definicion:
+  es: "Con $\\sigma$ conocida se usa la normal; con $s$, la t con $n - 1$ grados de libertad."
+  en: "With known $\\sigma$ the normal is used; with $s$, the t with $n - 1$ degrees of freedom."
+formula: "t = \\dfrac{\\bar{x} - \\mu_0}{s/\\sqrt{n}}"
+ejemplo:
+  es: "`t.test(viajes$duracion, mu = 16)`"
+  en: "`t.test(trips$duration, mu = 16)`"
+alias: { es: ["t.test", "alternative"], en: ["t.test", "alternative"] }
+relacionados: [contraste-de-hipotesis, distribucion-t-de-student, intervalo-para-la-media]
