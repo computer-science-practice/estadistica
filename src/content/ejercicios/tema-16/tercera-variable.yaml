@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- correlacion-y-causa
+enunciado:
+  es: Los usuarios que llevan casco tienen más accidentes por año. ¿Qué tercera variable lo puede explicar?
+  en: Users who wear a helmet have more accidents per year. Which third variable may explain it?
+opciones:
+- texto:
+    es: El tamaño de la muestra
+    en: The sample size
+  porque:
+    es: No es una característica de los usuarios.
+    en: It is not a characteristic of the users.
+- texto:
+    es: El número de accidentes
+    en: The number of accidents
+  porque:
+    es: Es una de las dos variables.
+    en: It is one of the two variables.
+- texto:
+    es: Los kilómetros que hacen al año
+    en: The kilometres they ride per year
+  correcta: true
+  porque:
+    es: Quien más pedalea se protege más y está más expuesto.
+    en: Those who ride more protect themselves more and are more exposed.
+- texto:
+    es: El color del casco
+    en: The colour of the helmet
+  porque:
+    es: No influye en las dos cosas.
+    en: It does not influence both.
+pistas:
+- es: Tiene que mover las dos variables.
+  en: It must move both variables.
+explicacion:
+  es: Con la misma distancia recorrida, el casco puede ser hasta bueno ([[correlacion-y-causa]]).
+  en: With the same distance ridden, the helmet may even be good ([[correlacion-y-causa|correlation and
+    causation]]).

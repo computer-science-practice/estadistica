@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- covarianza
+enunciado:
+  es: Si la distancia se pasa de kilómetros a metros, ¿qué le pasa a la covarianza con la duración?
+  en: If the distance is changed from kilometres to metres, what happens to the covariance with the duration?
+opciones:
+- texto:
+    es: Se multiplica por 1000
+    en: It is multiplied by 1000
+  correcta: true
+  porque:
+    es: Depende de las unidades.
+    en: It depends on the units.
+- texto:
+    es: Se multiplica por $1000^2$
+    en: It is multiplied by $1000^2$
+  porque:
+    es: Eso le pasa a la varianza de la distancia.
+    en: That is what happens to the variance of the distance.
+- texto:
+    es: No cambia
+    en: It does not change
+  porque:
+    es: Eso le pasa a la correlación.
+    en: That is what happens to the correlation.
+- texto:
+    es: Se divide entre 1000
+    en: It is divided by 1000
+  porque:
+    es: Los números de la distancia crecen.
+    en: The distance numbers grow.
+pistas:
+- es: Todas las $x$ se multiplican por 1000.
+  en: All the $x$ are multiplied by 1000.
+explicacion:
+  es: Por eso su tamaño no dice si la relación es fuerte ([[covarianza]]).
+  en: That is why its size does not say whether the relation is strong ([[covarianza|covariance]]).

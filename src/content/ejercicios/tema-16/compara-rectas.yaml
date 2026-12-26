@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- residuo-de-regresion
+enunciado:
+  es: Para tres puntos, la recta A da residuos 1, −2 y 1, y la recta B, 0, −3 y 0. ¿Cuál es mejor según
+    los mínimos cuadrados?
+  en: For three points, line A gives residuals 1, −2 and 1, and line B, 0, −3 and 0. Which one is better
+    according to least squares?
+opciones:
+- texto:
+    es: Son igual de buenas
+    en: They are equally good
+  porque:
+    es: 6 y 9 no son iguales.
+    en: 6 and 9 are not equal.
+- texto:
+    es: 'La B: sus residuos suman 3 en valor absoluto'
+    en: 'B: its residuals add up to 3 in absolute value'
+  porque:
+    es: Se suman los cuadrados.
+    en: The squares are added.
+- texto:
+    es: 'La B: pasa por dos de los puntos'
+    en: 'B: it goes through two of the points'
+  porque:
+    es: No se cuentan los aciertos.
+    en: Hits are not counted.
+- texto:
+    es: 'La A: sus cuadrados suman 6'
+    en: 'A: its squares add up to 6'
+  correcta: true
+  porque:
+    es: Los de B suman 9.
+    en: Those of B add up to 9.
+pistas:
+- es: Suma los cuadrados.
+  en: Add up the squares.
+explicacion:
+  es: $1 + 4 + 1 = 6$ y $0 + 9 + 0 = 9$ ([[residuo-de-regresion]]).
+  en: $1 + 4 + 1 = 6$ and $0 + 9 + 0 = 9$ ([[residuo-de-regresion|residual]]).

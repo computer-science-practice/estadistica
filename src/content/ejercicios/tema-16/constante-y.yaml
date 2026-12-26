@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- coeficiente-de-determinacion
+enunciado:
+  es: Una recta tiene $R^2 = 0$. ¿Qué predice para cualquier $x$?
+  en: A line has $R^2 = 0$. What does it predict for any $x$?
+opciones:
+- texto:
+    es: Un valor al azar
+    en: A random value
+  porque:
+    es: Una recta siempre predice lo mismo para la misma $x$.
+    en: A line always predicts the same for the same $x$.
+- texto:
+    es: La media de $y$
+    en: The mean of $y$
+  correcta: true
+  porque:
+    es: Con $b = 0$, $a = \bar{y}$.
+    en: With $b = 0$, $a = \bar{y}$.
+- texto:
+    es: La propia $x$
+    en: The $x$ itself
+  porque:
+    es: Sería la recta $\hat{y} = x$.
+    en: That would be the line $\hat{y} = x$.
+- texto:
+    es: Siempre 0
+    en: Always 0
+  porque:
+    es: Lo que vale 0 es la pendiente.
+    en: What is 0 is the slope.
+pistas:
+- es: Si $r = 0$, ¿cuánto vale $b$?
+  en: If $r = 0$, what is $b$?
+explicacion:
+  es: Conocer $x$ no ayuda, así que lo mejor es la media ([[coeficiente-de-determinacion]]).
+  en: Knowing $x$ does not help, so the mean is the best ([[coeficiente-de-determinacion|coefficient of
+    determination]]).

@@ -1,0 +1,69 @@
+tipo: test
+dificultad: media
+conceptos:
+- diagrama-de-dispersion
+enunciado:
+  es: Estos puntos dan $r \approx 0{,}96$. ¿Es buena idea usar una recta?
+  en: These points give $r \approx 0{,}96$. Is it a good idea to use a line?
+figura:
+  grafica:
+    descripcion:
+      es: Siete puntos que siguen una curva que sube cada vez más deprisa, de (0, 1) a (6, 37).
+      en: Seven points following a curve that rises faster and faster, from (0, 1) to (6, 37).
+    x:
+    - 0
+    - 7
+    y:
+    - 0
+    - 40
+    puntos:
+    - x: 0
+      y: 1
+    - x: 1
+      y: 2
+    - x: 2
+      y: 5
+    - x: 3
+      y: 10
+    - x: 4
+      y: 17
+    - x: 5
+      y: 26
+    - x: 6
+      y: 37
+    paso:
+    - 1
+    - 10
+opciones:
+- texto:
+    es: 'No: hay muy pocos puntos'
+    en: 'No: there are too few points'
+  porque:
+    es: El problema es la forma.
+    en: The problem is the shape.
+- texto:
+    es: 'Sí: todos los puntos suben'
+    en: 'Yes: all the points go up'
+  porque:
+    es: Suben, pero no en línea recta.
+    en: They go up, but not in a straight line.
+- texto:
+    es: 'Sí: con $r$ mayor que 0,9 la relación es una recta'
+    en: 'Yes: with $r$ over 0,9 the relation is a line'
+  porque:
+    es: Una curva que sube también da $r$ alta.
+    en: A rising curve also gives a high $r$.
+- texto:
+    es: 'No: siguen una curva, aunque $r$ sea alta'
+    en: 'No: they follow a curve, although $r$ is high'
+  correcta: true
+  porque:
+    es: El dibujo dice lo que $r$ no dice.
+    en: The plot says what $r$ does not.
+pistas:
+- es: Mira la forma, no solo el número.
+  en: Look at the shape, not only at the number.
+explicacion:
+  es: La recta se quedaría corta en los extremos y larga en el centro ([[diagrama-de-dispersion]]).
+  en: The line would be too low at the ends and too high in the middle ([[diagrama-de-dispersion|scatter
+    plot]]).

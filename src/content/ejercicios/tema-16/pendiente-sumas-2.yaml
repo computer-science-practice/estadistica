@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: Con $S_{xy} = -15$ y $S_{xx} = 6$, ¿cuánto vale la pendiente de la recta de regresión?
+  en: With $S_{xy} = -15$ and $S_{xx} = 6$, what is the slope of the regression line?
+respuesta:
+  valor: -2,5
+etiqueta:
+  es: $b =$
+  en: $b =$
+pistas:
+- es: $b = \dfrac{S_{xy}}{S_{xx}}$.
+  en: $b = \dfrac{S_{xy}}{S_{xx}}$.
+explicacion:
+  es: $b = \dfrac{-15}{6} = -2{,}5$ ([[recta-de-regresion]]).
+  en: $b = \dfrac{-15}{6} = -2{,}5$ ([[recta-de-regresion|regression line]]).

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: Con $S_{xy} = 48$, $S_{xx} = 10$ y $S_{yy} = 236$, la recta de $y$ sobre $x$ tiene pendiente 4,8.
+    ¿Cuál es la pendiente de la recta que predice $x$ a partir de $y$?
+  en: With $S_{xy} = 48$, $S_{xx} = 10$ and $S_{yy} = 236$, the line of $y$ on $x$ has slope 4,8. What
+    is the slope of the line that predicts $x$ from $y$?
+respuesta:
+  valor: 0,2034
+decimales: 4
+pistas:
+- es: Ahora la variable explicativa es $y$.
+  en: Now the explanatory variable is $y$.
+explicacion:
+  es: $\dfrac{48}{236} \approx 0{,}2034$, y no $\dfrac{1}{4{,}8} \approx 0{,}2083$ ([[recta-de-regresion]]).
+  en: $\dfrac{48}{236} \approx 0{,}2034$, and not $\dfrac{1}{4{,}8} \approx 0{,}2083$ ([[recta-de-regresion|regression
+    line]]).

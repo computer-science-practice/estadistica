@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: Con $\hat{y} = 0{,}6 + 4{,}8x$, ¿para qué distancia se **predicen** 20 minutos?
+  en: With $\hat{y} = 0{,}6 + 4{,}8x$, for which distance are 20 minutes **predicted**?
+respuesta:
+  valor: 4,0417
+etiqueta:
+  es: $x =$
+  en: $x =$
+decimales: 3
+pistas:
+- es: Despeja la $x$.
+  en: Solve for $x$.
+explicacion:
+  es: '$x = \dfrac{20 - 0{,}6}{4{,}8} \approx 4{,}0417$ km. Es lo que se pregunta, pero no es la mejor
+    predicción de $x$ sabiendo $y$: para eso está la otra recta ([[recta-de-regresion]]).'
+  en: '$x = \dfrac{20 - 0{,}6}{4{,}8} \approx 4{,}0417$ km. It is what is asked, but it is not the best
+    prediction of $x$ knowing $y$: that is what the other line is for ([[recta-de-regresion|regression
+    line]]).'

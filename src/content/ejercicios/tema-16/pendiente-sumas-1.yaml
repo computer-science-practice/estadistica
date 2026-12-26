@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: Con $S_{xy} = 36$ y $S_{xx} = 12$, ¿cuánto vale la pendiente de la recta de regresión?
+  en: With $S_{xy} = 36$ and $S_{xx} = 12$, what is the slope of the regression line?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $b =$
+  en: $b =$
+pistas:
+- es: $b = \dfrac{S_{xy}}{S_{xx}}$.
+  en: $b = \dfrac{S_{xy}}{S_{xx}}$.
+explicacion:
+  es: $b = \dfrac{36}{12} = 3$ ([[recta-de-regresion]]).
+  en: $b = \dfrac{36}{12} = 3$ ([[recta-de-regresion|regression line]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: La recta de la duración (minutos) según la distancia (km) es $\hat{y} = 2 + 5x$. Si la duración
+    se mide en **segundos**, ¿cuál es la pendiente?
+  en: The line of the duration (minutes) by the distance (km) is $\hat{y} = 2 + 5x$. If the duration is
+    measured in **seconds**, what is the slope?
+respuesta:
+  valor: '300'
+pistas:
+- es: Todas las $y$ se multiplican por 60.
+  en: All the $y$ are multiplied by 60.
+explicacion:
+  es: $5 \cdot 60 = 300$ segundos por kilómetro. La correlación, en cambio, no se mueve ([[recta-de-regresion]]).
+  en: $5 \cdot 60 = 300$ seconds per kilometre. The correlation, however, does not move ([[recta-de-regresion|regression
+    line]]).

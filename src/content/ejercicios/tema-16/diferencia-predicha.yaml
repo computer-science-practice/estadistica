@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: Con $\hat{y} = 2{,}1 + 4{,}9x$, ¿cuántos minutos más se predicen para un viaje de 6 km que para
+    uno de 4?
+  en: With $\hat{y} = 2{,}1 + 4{,}9x$, how many more minutes are predicted for a 6 km trip than for a
+    4 km one?
+respuesta:
+  valor: 9,8
+pistas:
+- es: La ordenada en el origen se cancela.
+  en: The intercept cancels out.
+explicacion:
+  es: $4{,}9 \cdot 2 = 9{,}8$ ([[recta-de-regresion]]).
+  en: $4{,}9 \cdot 2 = 9{,}8$ ([[recta-de-regresion|regression line]]).

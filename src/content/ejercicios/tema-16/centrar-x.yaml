@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: La recta es $\hat{y} = 0{,}6 + 4{,}8x$ con $\bar{x} = 3$. Si en lugar de $x$ se usa $x - 3$ (km
+    de más respecto de la media), ¿cuáles son la ordenada en el origen y la pendiente?
+  en: The line is $\hat{y} = 0{,}6 + 4{,}8x$ with $\bar{x} = 3$. If $x - 3$ (km above the mean) is used
+    instead of $x$, what are the intercept and the slope?
+respuesta:
+  punto:
+  - '15'
+  - 4,8
+etiqueta:
+  es: $(a; b) =$
+  en: $(a; b) =$
+pistas:
+- es: $0{,}6 + 4{,}8(u + 3)$.
+  en: $0{,}6 + 4{,}8(u + 3)$.
+explicacion:
+  es: '$0{,}6 + 4{,}8 \cdot 3 = 15 = \bar{y}$, con la misma pendiente: ahora la ordenada en el origen
+    sí significa algo ([[recta-de-regresion]]).'
+  en: '$0{,}6 + 4{,}8 \cdot 3 = 15 = \bar{y}$, with the same slope: now the intercept does mean something
+    ([[recta-de-regresion|regression line]]).'

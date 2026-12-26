@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- residuo-de-regresion
+enunciado:
+  es: La recta de regresión es $\hat{y} = 2 + 5x$. ¿Cuánto vale el residuo del punto $(3;\ 19)$?
+  en: The regression line is $\hat{y} = 2 + 5x$. What is the residual of the point $(3;\ 19)$?
+respuesta:
+  valor: '2'
+pistas:
+- es: Calcula antes $\hat{y}$.
+  en: Compute $\hat{y}$ first.
+explicacion:
+  es: '$\hat{y} = 17$ y el residuo es $19 - 17 = 2$: el punto está por encima ([[residuo-de-regresion]]).'
+  en: '$\hat{y} = 17$ and the residual is $19 - 17 = 2$: the point is above the line ([[residuo-de-regresion|residual]]).'

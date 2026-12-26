@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- correlacion-y-causa
+enunciado:
+  es: Se riñe a los repartidores que tuvieron el **peor** día, y al día siguiente casi todos mejoran.
+    ¿Demuestra que la bronca funciona?
+  en: The delivery riders who had the **worst** day are told off, and the next day almost all improve.
+    Does it prove that telling them off works?
+opciones:
+- texto:
+    es: Sí, si mejoran más de la mitad
+    en: Yes, if more than half improve
+  porque:
+    es: Sin bronca también mejorarían.
+    en: Without it they would improve too.
+- texto:
+    es: 'No: con un solo día no se puede calcular $r$'
+    en: 'No: with a single day $r$ cannot be computed'
+  porque:
+    es: No es ese el motivo.
+    en: That is not the reason.
+- texto:
+    es: 'Sí: la mejora vino después de la bronca'
+    en: 'Yes: the improvement came after the telling-off'
+  porque:
+    es: Después no quiere decir a causa de.
+    en: After does not mean because of.
+- texto:
+    es: 'No: tras un día muy malo, lo normal es mejorar solo'
+    en: 'No: after a very bad day, improving is usual anyway'
+  correcta: true
+  porque:
+    es: 'Es regresión a la media: parte del mal día era azar.'
+    en: 'It is regression to the mean: part of the bad day was chance.'
+pistas:
+- es: ¿Qué pasaría con los mismos repartidores sin decirles nada?
+  en: What would happen to the same riders if nothing were said?
+explicacion:
+  es: Haría falta un grupo de control elegido al azar ([[correlacion-y-causa]]).
+  en: A control group chosen at random would be needed ([[correlacion-y-causa|correlation and causation]]).

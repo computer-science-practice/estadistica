@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: ¿Cuál es la **pendiente** de la recta que da esta salida, con dos decimales?
+  en: What is the **slope** of the line given by this output, with two decimals?
+figura:
+  codigo:
+    es: "> coef(lm(viajes ~ temperatura, data = dias))\n(Intercept) temperatura\n  260.56194    14.13439"
+    en: "> coef(lm(trips ~ temperature, data = days))\n(Intercept) temperature\n  260.56194    14.13439"
+respuesta:
+  valor: 14,13
+etiqueta:
+  es: $b =$
+  en: $b =$
+decimales: 2
+pistas:
+- es: '`(Intercept)` es la ordenada en el origen.'
+  en: '`(Intercept)` is the intercept.'
+explicacion:
+  es: 'Va debajo del nombre de la $x$: cada grado más son unos 14 viajes más al día ([[recta-de-regresion]]).'
+  en: 'It is below the name of the $x$: each extra degree means about 14 more trips a day ([[recta-de-regresion|regression
+    line]]).'

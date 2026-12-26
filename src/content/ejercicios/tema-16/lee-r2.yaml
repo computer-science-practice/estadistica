@@ -1,0 +1,48 @@
+tipo: test
+dificultad: media
+conceptos:
+- coeficiente-de-determinacion
+enunciado:
+  es: ¿Qué quiere decir esta salida?
+  en: What does this output mean?
+figura:
+  codigo:
+    es: '> round(summary(lm(viajes ~ temperatura, data = dias))$r.squared, 3)
+
+      [1] 0.274'
+    en: '> round(summary(lm(trips ~ temperature, data = days))$r.squared, 3)
+
+      [1] 0.274'
+opciones:
+- texto:
+    es: La correlación entre temperatura y viajes es 0,274
+    en: The correlation between temperature and trips is 0,274
+  porque:
+    es: La correlación es su raíz, 0,52.
+    en: The correlation is its square root, 0,52.
+- texto:
+    es: La temperatura explica el 27 % de la variación de los viajes
+    en: Temperature explains 27 % of the variation of the trips
+  correcta: true
+  porque:
+    es: Es $R^2$ en tanto por ciento.
+    en: It is $R^2$ as a percentage.
+- texto:
+    es: La recta acierta el 27 % de los días
+    en: The line is right on 27 % of the days
+  porque:
+    es: $R^2$ no cuenta aciertos.
+    en: $R^2$ does not count hits.
+- texto:
+    es: Cada grado más son 0,274 viajes más
+    en: Each extra degree means 0,274 more trips
+  porque:
+    es: Eso sería la pendiente.
+    en: That would be the slope.
+pistas:
+- es: $R^2$ es una proporción de variación.
+  en: $R^2$ is a proportion of variation.
+explicacion:
+  es: 'El 73 % restante es de otras cosas: lluvia, festivos... ([[coeficiente-de-determinacion]]).'
+  en: 'The remaining 73 % comes from other things: rain, holidays... ([[coeficiente-de-determinacion|coefficient
+    of determination]]).'

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: Con esta salida, ¿cuántos minutos se predicen para un viaje de **5 km**?
+  en: With this output, how many minutes are predicted for a **5 km** trip?
+figura:
+  codigo:
+    es: "> round(coef(lm(duracion ~ distancia, data = viajes)), 4)\n(Intercept)   distancia\n     2.0833\
+      \      4.9223"
+    en: "> round(coef(lm(duration ~ distance, data = trips)), 4)\n(Intercept)    distance\n     2.0833\
+      \      4.9223"
+respuesta:
+  valor: 26,6948
+etiqueta:
+  es: $\hat{y} =$
+  en: $\hat{y} =$
+decimales: 2
+pistas:
+- es: $a + 5b$.
+  en: $a + 5b$.
+explicacion:
+  es: $2{,}0833 + 4{,}9223 \cdot 5 = 26{,}6948$ ([[recta-de-regresion]]).
+  en: $2{,}0833 + 4{,}9223 \cdot 5 = 26{,}6948$ ([[recta-de-regresion|regression line]]).

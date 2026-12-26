@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- coeficiente-de-determinacion
+enunciado:
+  es: En una regresión simple, $r = 0{,}9$. ¿Cuánto vale $R^2$?
+  en: In a simple regression, $r = 0{,}9$. What is $R^2$?
+respuesta:
+  valor: 0,81
+etiqueta:
+  es: $R^2 =$
+  en: $R^2 =$
+pistas:
+- es: Es el cuadrado de la correlación.
+  en: It is the square of the correlation.
+explicacion:
+  es: '$(0{,}9)^2 = 0{,}81$: la recta explica el 81 % de la variación ([[coeficiente-de-determinacion]]).'
+  en: '$(0{,}9)^2 = 0{,}81$: the line explains 81 % of the variation ([[coeficiente-de-determinacion|coefficient
+    of determination]]).'

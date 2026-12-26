@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- coeficiente-de-determinacion
+enunciado:
+  es: $R^2 = 0{,}49$ y la pendiente de la recta es −3. ¿Cuánto vale $r$?
+  en: $R^2 = 0{,}49$ and the slope of the line is −3. What is $r$?
+respuesta:
+  valor: -0,7
+etiqueta:
+  es: $r =$
+  en: $r =$
+pistas:
+- es: $r$ tiene el signo de la pendiente.
+  en: $r$ has the sign of the slope.
+explicacion:
+  es: $-\sqrt{0{,}49} = -0{,}7$ ([[coeficiente-de-determinacion]]).
+  en: $-\sqrt{0{,}49} = -0{,}7$ ([[coeficiente-de-determinacion|coefficient of determination]]).

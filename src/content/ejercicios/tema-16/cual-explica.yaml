@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diagrama-de-dispersion
+enunciado:
+  es: Se quiere predecir la duración de un viaje a partir de su distancia. ¿Cuál es la variable **respuesta**?
+  en: We want to predict the duration of a trip from its distance. Which is the **response** variable?
+opciones:
+- texto:
+    es: La distancia
+    en: The distance
+  porque:
+    es: Es la explicativa, la $x$.
+    en: It is the explanatory one, the $x$.
+- texto:
+    es: La duración
+    en: The duration
+  correcta: true
+  porque:
+    es: Es lo que se predice, la $y$.
+    en: It is what is predicted, the $y$.
+- texto:
+    es: La correlación
+    en: The correlation
+  porque:
+    es: No es una variable de los datos.
+    en: It is not a variable in the data.
+- texto:
+    es: Las dos
+    en: Both
+  porque:
+    es: Cada una tiene su papel.
+    en: Each one has its role.
+pistas:
+- es: La que se quiere predecir.
+  en: The one to be predicted.
+explicacion:
+  es: En R, va a la izquierda de `~` ([[diagrama-de-dispersion]]).
+  en: In R, it goes to the left of `~` ([[diagrama-de-dispersion|scatter plot]]).

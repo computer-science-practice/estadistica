@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: La recta de regresión pasa siempre por un punto. ¿Cuál?
+  en: The regression line always goes through one point. Which one?
+opciones:
+- texto:
+    es: El primero de los datos
+    en: The first of the data
+  porque:
+    es: Puede no pasar por ninguno.
+    en: It may not go through any of them.
+- texto:
+    es: El origen, $(0, 0)$
+    en: The origin, $(0, 0)$
+  porque:
+    es: Solo si $a = 0$.
+    en: Only if $a = 0$.
+- texto:
+    es: El de las dos medianas
+    en: That of the two medians
+  porque:
+    es: Son las medias.
+    en: It is the means.
+- texto:
+    es: El de las dos medias, $(\bar{x}, \bar{y})$
+    en: That of the two means, $(\bar{x}, \bar{y})$
+  correcta: true
+  porque:
+    es: Sale de $a = \bar{y} - b\bar{x}$.
+    en: It comes from $a = \bar{y} - b\bar{x}$.
+pistas:
+- es: Mira la fórmula de $a$.
+  en: Look at the formula for $a$.
+explicacion:
+  es: Con $x = \bar{x}$, la recta da $\bar{y}$ ([[recta-de-regresion]]).
+  en: With $x = \bar{x}$, the line gives $\bar{y}$ ([[recta-de-regresion|regression line]]).

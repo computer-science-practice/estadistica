@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: La recta es $\hat{y} = 2 + 5x$, con $x$ en km e $y$ en minutos. ¿Qué quiere decir el 5?
+  en: The line is $\hat{y} = 2 + 5x$, with $x$ in km and $y$ in minutes. What does the 5 mean?
+opciones:
+- texto:
+    es: En cada minuto se recorren 5 km
+    en: 5 km are covered in each minute
+  porque:
+    es: 'Está al revés: son minutos por km.'
+    en: 'It is the wrong way round: they are minutes per km.'
+- texto:
+    es: Todos los viajes duran al menos 5 minutos
+    en: All the trips last at least 5 minutes
+  porque:
+    es: La recta habla de medias.
+    en: The line is about averages.
+- texto:
+    es: Un viaje de 0 km dura 5 minutos
+    en: A 0 km trip lasts 5 minutes
+  porque:
+    es: Eso lo dice el 2.
+    en: The 2 says that.
+- texto:
+    es: Cada kilómetro más son, de media, 5 minutos más
+    en: Each extra kilometre means, on average, 5 more minutes
+  correcta: true
+  porque:
+    es: Es la pendiente.
+    en: It is the slope.
+pistas:
+- es: Es lo que cambia $y$ cuando $x$ sube 1.
+  en: It is how much $y$ changes when $x$ goes up by 1.
+explicacion:
+  es: Las unidades de $b$ son las de $y$ entre las de $x$ ([[recta-de-regresion]]).
+  en: The units of $b$ are those of $y$ over those of $x$ ([[recta-de-regresion|regression line]]).

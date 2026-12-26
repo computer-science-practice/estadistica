@@ -1,0 +1,70 @@
+tipo: test
+dificultad: media
+conceptos:
+- residuo-de-regresion
+enunciado:
+  es: ¿Qué punto tiene el residuo más grande en valor absoluto?
+  en: Which point has the largest residual in absolute value?
+figura:
+  grafica:
+    descripcion:
+      es: Cuatro puntos y la recta y = 1 + x. A está en (1, 2,5); B, en (2, 3); C, en (3, 2), y D, en
+        (4, 6).
+      en: Four points and the line y = 1 + x. A is at (1, 2,5); B, at (2, 3); C, at (3, 2), and D, at
+        (4, 6).
+    x:
+    - 0
+    - 5
+    y:
+    - 0
+    - 7
+    curvas:
+    - f: 1+x
+    puntos:
+    - x: 1
+      y: 2.5
+      etiqueta: A
+    - x: 2
+      y: 3
+      etiqueta: B
+    - x: 3
+      y: 2
+      etiqueta: C
+    - x: 4
+      y: 6
+      etiqueta: D
+    paso:
+    - 1
+    - 1
+opciones:
+- texto:
+    es: El punto D
+    en: Point D
+  porque:
+    es: $6 - 5 = 1$.
+    en: $6 - 5 = 1$, not the furthest.
+- texto:
+    es: El punto B
+    en: Point B
+  porque:
+    es: Está en la recta.
+    en: It is on the line.
+- texto:
+    es: El punto C
+    en: Point C
+  correcta: true
+  porque:
+    es: $2 - 4 = -2$.
+    en: $2 - 4 = -2$, the furthest one.
+- texto:
+    es: El punto A
+    en: Point A
+  porque:
+    es: $2{,}5 - 2 = 0{,}5$.
+    en: $2{,}5 - 2 = 0{,}5$, quite close.
+pistas:
+- es: Mide en vertical hasta la recta.
+  en: Measure vertically to the line.
+explicacion:
+  es: Su residuo es negativo, porque está por debajo ([[residuo-de-regresion]]).
+  en: Its residual is negative, because it is below ([[residuo-de-regresion|residual]]).

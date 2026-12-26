@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: '$r = -0{,}5$, $s_x = 4$ y $s_y = 10$. ¿Cuánto vale la pendiente? Pista: $b = r \cdot \dfrac{s_y}{s_x}$.'
+  en: '$r = -0{,}5$, $s_x = 4$ and $s_y = 10$. What is the slope? Hint: $b = r \cdot \dfrac{s_y}{s_x}$.'
+respuesta:
+  valor: -1,25
+etiqueta:
+  es: $b =$
+  en: $b =$
+pistas:
+- es: La $s$ de la $y$ va arriba.
+  en: The $s$ of $y$ goes on top.
+explicacion:
+  es: $-0{,}5 \cdot \dfrac{10}{4} = -1{,}25$. La fórmula sale de dividir $S_{xy} = r\sqrt{S_{xx} \cdot
+    S_{yy}}$ entre $S_{xx}$ ([[recta-de-regresion]]).
+  en: $-0{,}5 \cdot \dfrac{10}{4} = -1{,}25$. The formula comes from dividing $S_{xy} = r\sqrt{S_{xx}
+    \cdot S_{yy}}$ by $S_{xx}$ ([[recta-de-regresion|regression line]]).

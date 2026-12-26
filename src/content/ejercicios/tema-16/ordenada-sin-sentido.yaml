@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: La recta del peso (kg) de unos adultos según su altura (cm) tiene $a = -90$. ¿Qué quiere decir?
+  en: The line of the weight (kg) of some adults by their height (cm) has $a = -90$. What does it mean?
+opciones:
+- texto:
+    es: Que cada centímetro son 90 kg menos
+    en: That each centimetre means 90 kg less
+  porque:
+    es: Eso sería la pendiente.
+    en: That would be the slope.
+- texto:
+    es: 'Nada útil: no hay adultos de 0 cm'
+    en: 'Nothing useful: there are no adults of 0 cm'
+  correcta: true
+  porque:
+    es: Es la predicción para $x = 0$, muy lejos de los datos.
+    en: It is the prediction for $x = 0$, far from the data.
+- texto:
+    es: Que el adulto más ligero pesa 90 kg
+    en: That the lightest adult weighs 90 kg
+  porque:
+    es: $a$ no es un dato.
+    en: $a$ is not a value of the data.
+- texto:
+    es: 'Que hay un error: un peso no puede ser negativo'
+    en: 'That there is a mistake: a weight cannot be negative'
+  porque:
+    es: La recta puede ser buena entre 150 y 200 cm.
+    en: The line may be good between 150 and 200 cm.
+pistas:
+- es: ¿Para qué $x$ predice eso?
+  en: For which $x$ does it predict that?
+explicacion:
+  es: Solo sirve para colocar la recta a la altura correcta ([[recta-de-regresion]]).
+  en: It is only there to place the line at the right height ([[recta-de-regresion|regression line]]).

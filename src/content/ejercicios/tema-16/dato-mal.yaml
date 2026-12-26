@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: En 10 datos, $\sum x = 40$, $\sum y = 100$, $\sum x^2 = 200$ y $\sum xy = 460$. Se descubre que
+    un punto apuntado como (4, 10) era en realidad (4, 20). ¿Cuál es la pendiente **correcta**?
+  en: In 10 data, $\sum x = 40$, $\sum y = 100$, $\sum x^2 = 200$ and $\sum xy = 460$. It turns out that
+    a point recorded as (4, 10) was actually (4, 20). What is the **correct** slope?
+respuesta:
+  valor: 1,5
+etiqueta:
+  es: $b =$
+  en: $b =$
+pistas:
+- es: Cambian $\sum y$ y $\sum xy$.
+  en: $\sum y$ and $\sum xy$ change.
+explicacion:
+  es: '$\sum y = 110$ y $\sum xy = 500$: $b = \dfrac{500 - 10 \cdot 4 \cdot 11}{200 - 10 \cdot 4^2} =
+    \dfrac{60}{40} = 1{,}5$. Es igual que antes, porque $x = 4$ es la media: el punto solo sube la recta
+    ([[recta-de-regresion]]).'
+  en: '$\sum y = 110$ and $\sum xy = 500$: $b = \dfrac{500 - 10 \cdot 4 \cdot 11}{200 - 10 \cdot 4^2}
+    = \dfrac{60}{40} = 1{,}5$. It is the same as before, because $x = 4$ is the mean: the point only raises
+    the line ([[recta-de-regresion|regression line]]).'

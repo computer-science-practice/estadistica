@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- residuo-de-regresion
+enunciado:
+  es: Los residuos de una recta de mínimos cuadrados con 5 puntos son 2, −1, 0,5, −3 y otro. ¿Cuál es
+    el que falta?
+  en: The residuals of a least squares line with 5 points are 2, −1, 0,5, −3 and another one. Which one
+    is missing?
+respuesta:
+  valor: 1,5
+pistas:
+- es: Los residuos suman 0.
+  en: The residuals add up to 0.
+explicacion:
+  es: $2 - 1 + 0{,}5 - 3 = -1{,}5$, y falta 1,5 para llegar a 0 ([[residuo-de-regresion]]).
+  en: $2 - 1 + 0{,}5 - 3 = -1{,}5$, and 1,5 is missing to reach 0 ([[residuo-de-regresion|residual]]).

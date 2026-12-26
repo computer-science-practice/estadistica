@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- coeficiente-de-correlacion
+enunciado:
+  es: La covarianza de dos variables es −18, con $s_x = 6$ y $s_y = 5$. ¿Cuánto vale la correlación?
+  en: The covariance of two variables is −18, with $s_x = 6$ and $s_y = 5$. What is the correlation?
+respuesta:
+  valor: -0,6
+etiqueta:
+  es: $r =$
+  en: $r =$
+pistas:
+- es: Divide la covarianza entre las dos desviaciones típicas.
+  en: Divide the covariance by both standard deviations.
+explicacion:
+  es: '$\dfrac{-18}{6 \cdot 5} = -0{,}6$: los $n - 1$ se cancelan ([[coeficiente-de-correlacion]]).'
+  en: '$\dfrac{-18}{6 \cdot 5} = -0{,}6$: the $n - 1$ cancel out ([[coeficiente-de-correlacion|correlation
+    coefficient]]).'

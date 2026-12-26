@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- coeficiente-de-correlacion
+enunciado:
+  es: ¿Cuánto vale la correlación entre $x$ e $y = x^2$ para $x = -2, -1, 0, 1, 2$?
+  en: What is the correlation between $x$ and $y = x^2$ for $x = -2, -1, 0, 1, 2$?
+respuesta:
+  valor: '0'
+etiqueta:
+  es: $r =$
+  en: $r =$
+pistas:
+- es: Calcula $\sum xy = \sum x^3$.
+  en: Compute $\sum xy = \sum x^3$.
+explicacion:
+  es: $\bar{x} = 0$ y $\sum x^3 = 0$, así que $S_{xy} = 0$, aunque $x$ decide del todo el valor de $y$
+    ([[coeficiente-de-correlacion]]).
+  en: $\bar{x} = 0$ and $\sum x^3 = 0$, so $S_{xy} = 0$, although $x$ fully determines $y$ ([[coeficiente-de-correlacion|correlation
+    coefficient]]).

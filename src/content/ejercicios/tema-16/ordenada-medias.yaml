@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: $\bar{x} = 4$, $\bar{y} = 30$ y la pendiente es 6. ¿Cuánto vale la ordenada en el origen?
+  en: $\bar{x} = 4$, $\bar{y} = 30$ and the slope is 6. What is the intercept?
+respuesta:
+  valor: '6'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: $a = \bar{y} - b\bar{x}$.
+  en: $a = \bar{y} - b\bar{x}$.
+explicacion:
+  es: $a = 30 - 6 \cdot 4 = 6$ ([[recta-de-regresion]]).
+  en: $a = 30 - 6 \cdot 4 = 6$ ([[recta-de-regresion|regression line]]).

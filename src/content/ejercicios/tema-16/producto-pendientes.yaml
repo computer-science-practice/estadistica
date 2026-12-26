@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- coeficiente-de-determinacion
+enunciado:
+  es: La recta de $y$ sobre $x$ tiene pendiente 1,8 y la de $x$ sobre $y$, 0,45. ¿Cuánto vale $R^2$?
+  en: The line of $y$ on $x$ has slope 1,8 and that of $x$ on $y$, 0,45. What is $R^2$?
+respuesta:
+  valor: 0,81
+etiqueta:
+  es: $R^2 =$
+  en: $R^2 =$
+pistas:
+- es: Multiplica $\dfrac{S_{xy}}{S_{xx}}$ por $\dfrac{S_{xy}}{S_{yy}}$.
+  en: Multiply $\dfrac{S_{xy}}{S_{xx}}$ by $\dfrac{S_{xy}}{S_{yy}}$.
+explicacion:
+  es: $\dfrac{S_{xy}^2}{S_{xx} \cdot S_{yy}} = r^2 = 1{,}8 \cdot 0{,}45 = 0{,}81$ ([[coeficiente-de-determinacion]]).
+  en: $\dfrac{S_{xy}^2}{S_{xx} \cdot S_{yy}} = r^2 = 1{,}8 \cdot 0{,}45 = 0{,}81$ ([[coeficiente-de-determinacion|coefficient
+    of determination]]).

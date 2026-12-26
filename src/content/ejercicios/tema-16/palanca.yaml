@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: Hay 20 puntos con $x$ entre 1 y 5 y uno con $x = 50$ que no sigue a los demás. ¿Por qué ese punto
+    cambia tanto la recta?
+  en: There are 20 points with $x$ between 1 and 5 and one with $x = 50$ that does not follow the others.
+    Why does that point change the line so much?
+opciones:
+- texto:
+    es: Porque la recta tiene que pasar por todos los puntos
+    en: Because the line must go through all the points
+  porque:
+    es: No tiene que pasar por ninguno.
+    en: It need not go through any.
+- texto:
+    es: Porque está muy lejos en $x$ y su error al cuadrado manda
+    en: Because it is far away in $x$ and its squared error rules
+  correcta: true
+  porque:
+    es: 'Hace de palanca: la recta gira hacia él.'
+    en: 'It acts as a lever: the line turns towards it.'
+- texto:
+    es: Porque la recta pasa siempre por el punto más alejado
+    en: Because the line always goes through the furthest point
+  porque:
+    es: Se acerca a él, pero no siempre pasa.
+    en: It gets close to it, but does not always go through.
+- texto:
+    es: Porque cambia el número de datos
+    en: Because it changes the number of data
+  porque:
+    es: Un dato más, cerca de los otros, casi no la cambiaría.
+    en: One more value near the others would hardly change it.
+pistas:
+- es: Piensa en girar una barra desde lejos o desde cerca.
+  en: Think of turning a bar from far away or from nearby.
+explicacion:
+  es: 'Un punto así hay que revisarlo: puede ser un error ([[recta-de-regresion]]).'
+  en: 'Such a point must be checked: it may be a mistake ([[recta-de-regresion|regression line]]).'

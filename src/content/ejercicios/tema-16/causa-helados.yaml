@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- correlacion-y-causa
+enunciado:
+  es: En los barrios con más bomberos hay más incendios. ¿Provocan incendios los bomberos?
+  en: In districts with more firefighters there are more fires. Do firefighters cause fires?
+opciones:
+- texto:
+    es: Sí, si $r$ es mayor que 0,9
+    en: Yes, if $r$ is over 0,9
+  porque:
+    es: Ni con $r = 1$ se demuestra una causa.
+    en: Not even $r = 1$ proves a cause.
+- texto:
+    es: 'No: la correlación está mal calculada'
+    en: 'No: the correlation is miscalculated'
+  porque:
+    es: Puede estar bien y no ser causa.
+    en: It may be right and not be a cause.
+- texto:
+    es: 'No: es por el tamaño del barrio'
+    en: 'No: it is the size of the district'
+  correcta: true
+  porque:
+    es: Los grandes tienen más de las dos cosas. El tamaño del barrio es la tercera variable.
+    en: Large ones have more of both. The size is the third variable.
+- texto:
+    es: 'Sí: la correlación es positiva'
+    en: 'Yes: the correlation is positive'
+  porque:
+    es: Correlación no es causa.
+    en: Correlation is not causation.
+pistas:
+- es: Busca algo que mueva las dos variables.
+  en: Look for something that moves both variables.
+explicacion:
+  es: Una tercera variable explica la correlación ([[correlacion-y-causa]]).
+  en: A third variable explains the correlation ([[correlacion-y-causa|correlation and causation]]).

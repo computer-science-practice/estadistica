@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- coeficiente-de-correlacion
+enunciado:
+  es: La correlación entre temperatura (°C) y viajes es 0,52. ¿Cuánto vale si la temperatura se pasa a
+    grados Fahrenheit, $F = 1{,}8C + 32$?
+  en: The correlation between temperature (°C) and trips is 0,52. What is it if the temperature is changed
+    to degrees Fahrenheit, $F = 1{,}8C + 32$?
+respuesta:
+  valor: 0,52
+etiqueta:
+  es: $r =$
+  en: $r =$
+pistas:
+- es: Es un cambio de unidades.
+  en: It is a change of units.
+explicacion:
+  es: Multiplicar por un número positivo y sumar otro no cambia $r$ ([[coeficiente-de-correlacion]]).
+  en: Multiplying by a positive number and adding another does not change $r$ ([[coeficiente-de-correlacion|correlation
+    coefficient]]).

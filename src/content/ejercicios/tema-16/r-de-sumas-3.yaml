@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- coeficiente-de-correlacion
+enunciado:
+  es: $S_{xy} = 30$, $S_{xx} = 50$ y $S_{yy} = 32$. ¿Cuánto vale la correlación?
+  en: $S_{xy} = 30$, $S_{xx} = 50$ and $S_{yy} = 32$. What is the correlation?
+respuesta:
+  valor: 0,75
+etiqueta:
+  es: $r =$
+  en: $r =$
+decimales: 3
+pistas:
+- es: $r = \dfrac{S_{xy}}{\sqrt{S_{xx} \cdot S_{yy}}}$.
+  en: $r = \dfrac{S_{xy}}{\sqrt{S_{xx} \cdot S_{yy}}}$.
+explicacion:
+  es: $\dfrac{30}{\sqrt{50 \cdot 32}} \approx 0{,}75$ ([[coeficiente-de-correlacion]]).
+  en: $\dfrac{30}{\sqrt{50 \cdot 32}} \approx 0{,}75$ ([[coeficiente-de-correlacion|correlation coefficient]]).

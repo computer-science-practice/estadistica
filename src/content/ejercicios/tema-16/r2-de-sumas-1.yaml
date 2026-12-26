@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- coeficiente-de-determinacion
+enunciado:
+  es: De $10$ datos se sabe que $\sum x = 50$, $\sum y = 200$, $\sum x^2 = 330$, $\sum y^2 = 4500$ y $\sum
+    xy = 1160$. ¿Qué proporción de la variación de $y$ explica la recta?
+  en: For $10$ data we know that $\sum x = 50$, $\sum y = 200$, $\sum x^2 = 330$, $\sum y^2 = 4500$ and
+    $\sum xy = 1160$. What proportion of the variation of $y$ does the line explain?
+respuesta:
+  valor: 0,64
+etiqueta:
+  es: $R^2 =$
+  en: $R^2 =$
+decimales: 3
+pistas:
+- es: $R^2 = r^2 = \dfrac{S_{xy}^2}{S_{xx} \cdot S_{yy}}$.
+  en: $R^2 = r^2 = \dfrac{S_{xy}^2}{S_{xx} \cdot S_{yy}}$.
+explicacion:
+  es: '$S_{xy} = 160$, $S_{xx} = 80$ y $S_{yy} = 500$: $R^2 = \dfrac{(160)^2}{80 \cdot 500} \approx 0{,}64$
+    ([[coeficiente-de-determinacion]]).'
+  en: '$S_{xy} = 160$, $S_{xx} = 80$ and $S_{yy} = 500$: $R^2 = \dfrac{(160)^2}{80 \cdot 500} \approx
+    0{,}64$ ([[coeficiente-de-determinacion|coefficient of determination]]).'

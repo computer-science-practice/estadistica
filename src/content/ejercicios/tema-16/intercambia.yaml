@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- coeficiente-de-correlacion
+enunciado:
+  es: ¿Qué cambia si se intercambian los papeles de $x$ e $y$?
+  en: What changes if the roles of $x$ and $y$ are swapped?
+opciones:
+- texto:
+    es: La correlación, pero no la recta
+    en: The correlation, but not the line
+  porque:
+    es: $S_{xy}$ y el producto son los mismos.
+    en: $S_{xy}$ and the product are the same.
+- texto:
+    es: Las dos cosas
+    en: Both things
+  porque:
+    es: $r$ no cambia.
+    en: $r$ does not change.
+- texto:
+    es: La recta, pero no la correlación
+    en: The line, but not the correlation
+  correcta: true
+  porque:
+    es: La recta minimiza los errores de la que se predice.
+    en: The line minimises the errors of the one predicted.
+- texto:
+    es: Ninguna
+    en: Neither
+  porque:
+    es: $\dfrac{S_{xy}}{S_{xx}}$ pasa a ser $\dfrac{S_{xy}}{S_{yy}}$.
+    en: $\dfrac{S_{xy}}{S_{xx}}$ becomes $\dfrac{S_{xy}}{S_{yy}}$.
+pistas:
+- es: Mira qué fórmula es simétrica.
+  en: Look at which formula is symmetric.
+explicacion:
+  es: Por eso hay que decidir antes qué se predice ([[coeficiente-de-correlacion]]).
+  en: That is why what is predicted must be decided beforehand ([[coeficiente-de-correlacion|correlation
+    coefficient]]).

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- coeficiente-de-correlacion
+enunciado:
+  es: $S_{xy} = -12$, $S_{xx} = 9$ y $S_{yy} = 64$. ¿Cuánto vale la correlación?
+  en: $S_{xy} = -12$, $S_{xx} = 9$ and $S_{yy} = 64$. What is the correlation?
+respuesta:
+  valor: -0,5
+etiqueta:
+  es: $r =$
+  en: $r =$
+decimales: 3
+pistas:
+- es: $r = \dfrac{S_{xy}}{\sqrt{S_{xx} \cdot S_{yy}}}$.
+  en: $r = \dfrac{S_{xy}}{\sqrt{S_{xx} \cdot S_{yy}}}$.
+explicacion:
+  es: $\dfrac{-12}{\sqrt{9 \cdot 64}} \approx -0{,}5$ ([[coeficiente-de-correlacion]]).
+  en: $\dfrac{-12}{\sqrt{9 \cdot 64}} \approx -0{,}5$ ([[coeficiente-de-correlacion|correlation coefficient]]).

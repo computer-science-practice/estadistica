@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- extrapolacion
+enunciado:
+  es: La recta de unos viajes de entre 1 y 6 km es $\hat{y} = 3 + 4{,}5x$. ¿Cuál de estas predicciones
+    es de fiar?
+  en: The line for some trips between 1 and 6 km is $\hat{y} = 3 + 4{,}5x$. Which of these predictions
+    is reliable?
+opciones:
+- texto:
+    es: 3 minutos para 0 km
+    en: 3 minutes for 0 km
+  porque:
+    es: No hay viajes de 0 km.
+    en: There are no 0 km trips.
+- texto:
+    es: 93 minutos para 20 km
+    en: 93 minutes for 20 km
+  porque:
+    es: La cuenta está bien, pero es extrapolar.
+    en: The calculation is right, but it is extrapolating.
+- texto:
+    es: 18 minutos para 4 km
+    en: 18 minutes for 4 km
+  porque:
+    es: Falta sumar los 3 de la ordenada en el origen.
+    en: The 3 of the intercept is missing.
+- texto:
+    es: 21 minutos para 4 km
+    en: 21 minutes for 4 km
+  correcta: true
+  porque:
+    es: Está dentro del intervalo.
+    en: It is inside the interval.
+pistas:
+- es: Mira la $x$ y también la cuenta.
+  en: Look at the $x$ and also at the calculation.
+explicacion:
+  es: $3 + 4{,}5 \cdot 4 = 21$ ([[extrapolacion]]).
+  en: $3 + 4{,}5 \cdot 4 = 21$ ([[extrapolacion|extrapolation]]).

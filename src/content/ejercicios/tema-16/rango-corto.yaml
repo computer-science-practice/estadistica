@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coeficiente-de-correlacion
+enunciado:
+  es: La correlación entre distancia y duración es 0,85 con todos los viajes. Si se miran solo los de
+    entre 3 y 3,5 km, ¿qué se espera?
+  en: The correlation between distance and duration is 0,85 with all the trips. If only those between
+    3 and 3,5 km are looked at, what is expected?
+opciones:
+- texto:
+    es: Una correlación bastante más baja
+    en: A considerably lower correlation
+  correcta: true
+  porque:
+    es: La distancia casi no cambia, y manda el resto de la variación.
+    en: The distance hardly changes, and the rest of the variation dominates.
+- texto:
+    es: Una correlación negativa
+    en: A negative correlation
+  porque:
+    es: No hay motivo para que cambie el sentido.
+    en: There is no reason for the direction to change.
+- texto:
+    es: La misma correlación, 0,85
+    en: The same correlation, 0,85
+  porque:
+    es: $r$ depende de lo que se mueva $x$.
+    en: $r$ depends on how much $x$ moves.
+- texto:
+    es: Una correlación más alta, porque son viajes parecidos
+    en: A higher correlation, because they are similar trips
+  porque:
+    es: Al parecerse en $x$, $x$ explica menos.
+    en: Being alike in $x$, $x$ explains less.
+pistas:
+- es: ¿Cuánto cambia la duración por la distancia en ese tramo?
+  en: How much does the duration change because of the distance in that stretch?
+explicacion:
+  es: Recortar el intervalo de $x$ baja la correlación, aunque la recta sea la misma ([[coeficiente-de-correlacion]]).
+  en: Narrowing the interval of $x$ lowers the correlation, even if the line is the same ([[coeficiente-de-correlacion|correlation
+    coefficient]]).

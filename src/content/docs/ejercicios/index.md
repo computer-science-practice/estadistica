@@ -33,3 +33,7 @@ página y las [tablas](../tablas/).
 13. [Contrastes con dos muestras](tema-13/) · [examen](tema-13/examen/)
 14. [Tablas de contingencia y prueba chi-cuadrado](tema-14/) · [examen](tema-14/examen/)
 15. [Análisis de la varianza (ANOVA)](tema-15/) · [examen](tema-15/examen/)
+
+## Regresión
+
+16. [Correlación y regresión lineal simple](tema-16/) · [examen](tema-16/examen/)

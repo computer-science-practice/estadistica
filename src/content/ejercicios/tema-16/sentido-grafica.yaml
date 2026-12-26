@@ -1,0 +1,70 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diagrama-de-dispersion
+enunciado:
+  es: ¿Qué describe mejor esta nube de puntos?
+  en: What best describes this cloud of points?
+figura:
+  grafica:
+    descripcion:
+      es: Ocho puntos que bajan casi en línea recta, de (1, 9) a (8, 2).
+      en: Eight points going down almost in a straight line, from (1, 9) to (8, 2).
+    x:
+    - 0
+    - 9
+    y:
+    - 0
+    - 10
+    puntos:
+    - x: 1
+      y: 9
+    - x: 2
+      y: 8.2
+    - x: 3
+      y: 6.8
+    - x: 4
+      y: 6.3
+    - x: 5
+      y: 4.9
+    - x: 6
+      y: 4.2
+    - x: 7
+      y: 2.8
+    - x: 8
+      y: 2
+    paso:
+    - 1
+    - 2
+opciones:
+- texto:
+    es: Ninguna relación
+    en: No relation
+  porque:
+    es: Saber $x$ dice mucho de $y$.
+    en: Knowing $x$ says a lot about $y$.
+- texto:
+    es: Relación lineal negativa y fuerte
+    en: A strong negative linear relation
+  correcta: true
+  porque:
+    es: Bajan y casi forman una recta.
+    en: They go down and almost form a line.
+- texto:
+    es: Relación en forma de curva
+    en: A curved relation
+  porque:
+    es: Siguen una recta.
+    en: They follow a line.
+- texto:
+    es: Relación lineal positiva y fuerte
+    en: A strong positive linear relation
+  porque:
+    es: Los puntos bajan.
+    en: The points go down.
+pistas:
+- es: Mira el sentido, la forma y la fuerza.
+  en: Look at the direction, the form and the strength.
+explicacion:
+  es: $r$ estaría muy cerca de −1 ([[diagrama-de-dispersion]]).
+  en: $r$ would be very close to −1 ([[diagrama-de-dispersion|scatter plot]]).

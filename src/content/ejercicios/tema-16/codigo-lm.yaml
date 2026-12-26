@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: ¿Cómo se calcula en R la recta que predice los viajes del día según la temperatura?
+  en: How is the line that predicts the day's trips from the temperature computed in R?
+opciones:
+- texto:
+    es: '`lm(viajes ~ temperatura, data = dias)`'
+    en: '`lm(trips ~ temperature, data = days)`'
+  correcta: true
+  porque:
+    es: La respuesta va a la izquierda.
+    en: The response goes on the left.
+- texto:
+    es: '`lm(temperatura ~ viajes, data = dias)`'
+    en: '`lm(temperature ~ trips, data = days)`'
+  porque:
+    es: Predice la temperatura.
+    en: It predicts the temperature.
+- texto:
+    es: '`cor(dias$viajes, dias$temperatura)`'
+    en: '`cor(days$trips, days$temperature)`'
+  porque:
+    es: Solo da la correlación.
+    en: It only gives the correlation.
+- texto:
+    es: '`aov(temperatura ~ viajes, data = dias)`'
+    en: '`aov(temperature ~ trips, data = days)`'
+  porque:
+    es: No es la función, y están al revés.
+    en: It is not the function, and they are the wrong way round.
+pistas:
+- es: Respuesta `~` explicativa.
+  en: Response `~` explanatory.
+explicacion:
+  es: Los coeficientes se ven con `coef(...)` ([[recta-de-regresion]]).
+  en: The coefficients are shown with `coef(...)` ([[recta-de-regresion|regression line]]).

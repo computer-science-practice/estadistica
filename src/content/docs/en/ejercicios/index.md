@@ -33,3 +33,7 @@ the page and the [tables](../tablas/).
 13. [Two-sample tests](tema-13/) · [exam](tema-13/examen/)
 14. [Contingency tables and the chi-squared test](tema-14/) · [exam](tema-14/examen/)
 15. [Analysis of variance (ANOVA)](tema-15/) · [exam](tema-15/examen/)
+
+## Regression
+
+16. [Correlation and simple linear regression](tema-16/) · [exam](tema-16/examen/)

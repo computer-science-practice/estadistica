@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- coeficiente-de-correlacion
+enunciado:
+  es: ¿Cuánto vale la correlación entre $x$ e $y = x^2$ para $x = 0, 1, 2$?
+  en: What is the correlation between $x$ and $y = x^2$ for $x = 0, 1, 2$?
+respuesta:
+  valor: 0,9608
+etiqueta:
+  es: $r =$
+  en: $r =$
+decimales: 3
+pistas:
+- es: $S_{xy} = 9 - 3 \cdot 1 \cdot \dfrac{5}{3}$.
+  en: $S_{xy} = 9 - 3 \cdot 1 \cdot \dfrac{5}{3}$.
+explicacion:
+  es: '$S_{xy} = 4$, $S_{xx} = 2$ y $S_{yy} = 17 - \dfrac{25}{3} = \dfrac{26}{3}$: $r = \dfrac{4}{\sqrt{52/3}}
+    \approx 0{,}9608$. Una $r$ alta tampoco asegura que sea una recta ([[coeficiente-de-correlacion]]).'
+  en: '$S_{xy} = 4$, $S_{xx} = 2$ and $S_{yy} = 17 - \dfrac{25}{3} = \dfrac{26}{3}$: $r = \dfrac{4}{\sqrt{52/3}}
+    \approx 0{,}9608$. A high $r$ does not guarantee a line either ([[coeficiente-de-correlacion|correlation
+    coefficient]]).'

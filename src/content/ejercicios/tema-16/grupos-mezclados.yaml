@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- correlacion-y-causa
+enunciado:
+  es: Dentro de cada barrio, la duración y la valoración no tienen relación. Con todos los barrios juntos,
+    $r = -0{,}6$. ¿Cómo puede ser?
+  en: Within each district, duration and rating are not related. With all the districts together, $r =
+    -0{,}6$. How can that be?
+opciones:
+- texto:
+    es: Los barrios con viajes largos tienen peor valoración en general
+    en: Districts with long trips have worse ratings overall
+  correcta: true
+  porque:
+    es: El barrio mueve las dos variables.
+    en: The district moves both variables.
+- texto:
+    es: Los viajes largos cansan más, y eso baja la nota
+    en: Long trips are more tiring, and that lowers the rating
+  porque:
+    es: Entonces se vería dentro de cada barrio.
+    en: Then it would show within each district.
+- texto:
+    es: La correlación no se puede calcular con varios barrios
+    en: The correlation cannot be computed with several districts
+  porque:
+    es: Se puede, pero engaña.
+    en: It can, but it is misleading.
+- texto:
+    es: 'Es imposible: si no hay relación dentro, no la hay fuera'
+    en: 'It is impossible: with no relation inside, there is none outside'
+  porque:
+    es: Al mezclar grupos puede aparecer.
+    en: It can appear when groups are mixed.
+pistas:
+- es: ¿Qué distingue a los grupos?
+  en: What sets the groups apart?
+explicacion:
+  es: Conviene mirar cada grupo por separado ([[correlacion-y-causa]]).
+  en: It is a good idea to look at each group separately ([[correlacion-y-causa|correlation and causation]]).

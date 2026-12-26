@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- coeficiente-de-determinacion
+enunciado:
+  es: Una recta con 12 datos tiene $\sum e^2 = 90$ y $s_y^2 = 40$ (cuasivarianza). ¿Cuánto vale $R^2$?
+  en: A line with 12 data has $\sum e^2 = 90$ and $s_y^2 = 40$ (sample variance). What is $R^2$?
+respuesta:
+  valor: 0,7955
+etiqueta:
+  es: $R^2 =$
+  en: $R^2 =$
+decimales: 3
+pistas:
+- es: $S_{yy} = (n - 1)s_y^2$.
+  en: $S_{yy} = (n - 1)s_y^2$.
+explicacion:
+  es: $S_{yy} = 11 \cdot 40 = 440$ y $R^2 = 1 - \dfrac{90}{440} \approx 0{,}7955$ ([[coeficiente-de-determinacion]]).
+  en: $S_{yy} = 11 \cdot 40 = 440$ and $R^2 = 1 - \dfrac{90}{440} \approx 0{,}7955$ ([[coeficiente-de-determinacion|coefficient
+    of determination]]).

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- coeficiente-de-correlacion
+enunciado:
+  es: $S_{xy} = -45$, $S_{xx} = 25$ y $S_{yy} = 100$. ¿Cuánto vale la correlación?
+  en: $S_{xy} = -45$, $S_{xx} = 25$ and $S_{yy} = 100$. What is the correlation?
+respuesta:
+  valor: -0,9
+etiqueta:
+  es: $r =$
+  en: $r =$
+decimales: 3
+pistas:
+- es: $r = \dfrac{S_{xy}}{\sqrt{S_{xx} \cdot S_{yy}}}$.
+  en: $r = \dfrac{S_{xy}}{\sqrt{S_{xx} \cdot S_{yy}}}$.
+explicacion:
+  es: $\dfrac{-45}{\sqrt{25 \cdot 100}} \approx -0{,}9$ ([[coeficiente-de-correlacion]]).
+  en: $\dfrac{-45}{\sqrt{25 \cdot 100}} \approx -0{,}9$ ([[coeficiente-de-correlacion|correlation coefficient]]).

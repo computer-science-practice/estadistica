@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- coeficiente-de-determinacion
+enunciado:
+  es: La suma de los cuadrados de los residuos es $18$ y $S_{yy} = 45$. ¿Cuánto vale $R^2$?
+  en: The sum of the squares of the residuals is $18$ and $S_{yy} = 45$. What is $R^2$?
+respuesta:
+  valor: 0,6
+etiqueta:
+  es: $R^2 =$
+  en: $R^2 =$
+pistas:
+- es: $\dfrac{SC_R}{S_{yy}}$ es lo que **no** explica.
+  en: $\dfrac{SC_R}{S_{yy}}$ is what it does **not** explain.
+explicacion:
+  es: $1 - \dfrac{18}{45} = 0{,}6$ ([[coeficiente-de-determinacion]]).
+  en: $1 - \dfrac{18}{45} = 0{,}6$ ([[coeficiente-de-determinacion|coefficient of determination]]).

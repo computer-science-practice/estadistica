@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- covarianza
+enunciado:
+  es: Con 11 datos, $S_{xy} = 35$. ¿Cuánto vale la covarianza, como la da R?
+  en: With 11 data, $S_{xy} = 35$. What is the covariance, as given by R?
+respuesta:
+  valor: 3,5
+pistas:
+- es: Se divide entre $n - 1$.
+  en: It is divided by $n - 1$.
+explicacion:
+  es: $\dfrac{35}{11 - 1} = 3{,}5$ ([[covarianza]]).
+  en: $\dfrac{35}{11 - 1} = 3{,}5$ ([[covarianza|covariance]]).

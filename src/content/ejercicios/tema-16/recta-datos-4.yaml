@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: ¿Cuáles son la ordenada en el origen y la pendiente de la recta de regresión?
+  en: What are the intercept and the slope of the regression line?
+figura:
+  codigo:
+    es: 'x   1   2   4   5
+
+      y  10  12  11  15'
+    en: 'x   1   2   4   5
+
+      y  10  12  11  15'
+respuesta:
+  punto:
+  - 9,3
+  - 0,9
+etiqueta:
+  es: $(a; b) =$
+  en: $(a; b) =$
+decimales: 3
+pistas:
+- es: Primero $b = \dfrac{S_{xy}}{S_{xx}}$ y luego $a$.
+  en: First $b = \dfrac{S_{xy}}{S_{xx}}$ and then $a$.
+explicacion:
+  es: $b = \dfrac{9}{10} \approx 0{,}9$ y $a = \bar{y} - b\bar{x} \approx 9{,}3$, con $\bar{x} = 3$ y
+    $\bar{y} = 12$ ([[recta-de-regresion]]).
+  en: $b = \dfrac{9}{10} \approx 0{,}9$ and $a = \bar{y} - b\bar{x} \approx 9{,}3$, with $\bar{x} = 3$
+    and $\bar{y} = 12$ ([[recta-de-regresion|regression line]]).

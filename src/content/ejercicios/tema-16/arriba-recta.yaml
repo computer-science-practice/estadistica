@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- residuo-de-regresion
+enunciado:
+  es: Un punto tiene un residuo de −3. ¿Dónde está?
+  en: A point has a residual of −3. Where is it?
+opciones:
+- texto:
+    es: En la recta
+    en: On the line
+  porque:
+    es: Sería 0.
+    en: It would be 0.
+- texto:
+    es: A la izquierda del origen
+    en: To the left of the origin
+  porque:
+    es: El residuo se mide en vertical.
+    en: The residual is measured vertically.
+- texto:
+    es: Por debajo de la recta
+    en: Below the line
+  correcta: true
+  porque:
+    es: El dato es menor que la predicción.
+    en: The value is less than the prediction.
+- texto:
+    es: Por encima de la recta
+    en: Above the line
+  porque:
+    es: Sería positivo.
+    en: It would be positive.
+pistas:
+- es: $y - \hat{y} = -3$.
+  en: $y - \hat{y} = -3$.
+explicacion:
+  es: La recta predecía 3 más ([[residuo-de-regresion]]).
+  en: The line predicted 3 more ([[residuo-de-regresion|residual]]).

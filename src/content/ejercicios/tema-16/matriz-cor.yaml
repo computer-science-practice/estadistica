@@ -1,0 +1,48 @@
+tipo: test
+dificultad: media
+conceptos:
+- coeficiente-de-correlacion
+enunciado:
+  es: ¿Qué par de variables **distintas** tiene la relación lineal más fuerte?
+  en: Which pair of **different** variables has the strongest linear relation?
+figura:
+  codigo:
+    es: "> round(cor(viajes[, c(\"distancia\", \"duracion\", \"valoracion\")]), 2)\n           distancia\
+      \ duracion valoracion\ndistancia       1.00     0.85      -0.28\nduracion        0.85     1.00 \
+      \     -0.33\nvaloracion     -0.28    -0.33       1.00"
+    en: "> round(cor(trips[, c(\"distance\", \"duration\", \"rating\")]), 2)\n         distance duration\
+      \ rating\ndistance     1.00     0.85  -0.28\nduration     0.85     1.00  -0.33\nrating      -0.28\
+      \    -0.33   1.00"
+opciones:
+- texto:
+    es: Todas igual, porque hay unos en la diagonal
+    en: All the same, because there are ones on the diagonal
+  porque:
+    es: La diagonal es cada variable consigo misma.
+    en: The diagonal is each variable with itself.
+- texto:
+    es: Distancia y duración
+    en: Distance and duration
+  correcta: true
+  porque:
+    es: 0,85 es la más cercana a 1 o a −1.
+    en: 0,85 is the closest to 1 or −1.
+- texto:
+    es: Duración y valoración
+    en: Duration and rating
+  porque:
+    es: −0,33 es débil.
+    en: −0,33 is weak.
+- texto:
+    es: Distancia y valoración
+    en: Distance and rating
+  porque:
+    es: −0,28 es la más débil.
+    en: −0,28 is the weakest.
+pistas:
+- es: La diagonal no cuenta.
+  en: The diagonal does not count.
+explicacion:
+  es: 'La tabla es simétrica: $r$ no cambia al intercambiarlas ([[coeficiente-de-correlacion]]).'
+  en: 'The table is symmetric: $r$ does not change when they are swapped ([[coeficiente-de-correlacion|correlation
+    coefficient]]).'

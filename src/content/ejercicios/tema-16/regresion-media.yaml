@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: Las notas de dos exámenes tienen la misma media, 6, la misma $s$ y $r = 0{,}5$. Alguien saca un
+    9 en el primero. ¿Qué predice la recta para el segundo?
+  en: The marks of two exams have the same mean, 6, the same $s$ and $r = 0{,}5$. Someone gets a 9 in
+    the first one. What does the line predict for the second?
+respuesta:
+  valor: 7,5
+pistas:
+- es: Con la misma $s$, $b = r$.
+  en: With the same $s$, $b = r$.
+explicacion:
+  es: '$6 + 0{,}5 \cdot (9 - 6) = 7{,}5$. Se llama regresión a la media: tras algo muy alto se espera
+    algo más normal ([[recta-de-regresion]]).'
+  en: '$6 + 0{,}5 \cdot (9 - 6) = 7{,}5$. It is called regression to the mean: after something very high,
+    something more ordinary is expected ([[recta-de-regresion|regression line]]).'

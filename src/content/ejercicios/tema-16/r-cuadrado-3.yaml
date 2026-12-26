@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- coeficiente-de-determinacion
+enunciado:
+  es: En una regresión simple, $r = 0{,}35$. ¿Cuánto vale $R^2$?
+  en: In a simple regression, $r = 0{,}35$. What is $R^2$?
+respuesta:
+  valor: 0,1225
+etiqueta:
+  es: $R^2 =$
+  en: $R^2 =$
+pistas:
+- es: Es el cuadrado de la correlación.
+  en: It is the square of the correlation.
+explicacion:
+  es: '$(0{,}35)^2 = 0{,}1225$: la recta explica el 12,25 % de la variación ([[coeficiente-de-determinacion]]).'
+  en: '$(0{,}35)^2 = 0{,}1225$: the line explains 12,25 % of the variation ([[coeficiente-de-determinacion|coefficient
+    of determination]]).'

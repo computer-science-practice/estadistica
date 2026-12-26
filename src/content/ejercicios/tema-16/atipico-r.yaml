@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- coeficiente-de-correlacion
+enunciado:
+  es: Nueve puntos sin ninguna relación y uno muy alejado, arriba a la derecha, dan $r = 0{,}8$. ¿Qué
+    pasa si se quita ese punto?
+  en: Nine points with no relation and one very far away, at the top right, give $r = 0{,}8$. What happens
+    if that point is removed?
+opciones:
+- texto:
+    es: $r$ no cambia
+    en: $r$ does not change
+  porque:
+    es: $r$ es muy sensible a los atípicos.
+    en: $r$ is very sensitive to outliers.
+- texto:
+    es: $r$ pasa a ser −0,8
+    en: $r$ becomes −0,8
+  porque:
+    es: No hay motivo para que cambie de signo.
+    en: There is no reason for it to change sign.
+- texto:
+    es: $r$ baja casi a 0
+    en: $r$ drops to almost 0
+  correcta: true
+  porque:
+    es: Un solo punto creaba la correlación.
+    en: A single point created the correlation.
+- texto:
+    es: $r$ sube casi a 1
+    en: $r$ rises to almost 1
+  porque:
+    es: Los otros no tienen relación.
+    en: The others are not related.
+pistas:
+- es: ¿Qué relación tienen los otros nueve?
+  en: What relation do the other nine have?
+explicacion:
+  es: Por eso hay que dibujar siempre los datos ([[coeficiente-de-correlacion]]).
+  en: That is why the data must always be drawn ([[coeficiente-de-correlacion|correlation coefficient]]).

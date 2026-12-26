@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- residuo-de-regresion
+enunciado:
+  es: En una recta de mínimos cuadrados, además de $\sum e = 0$ se cumple $\sum xe = 0$. Con $x = 1, 2,
+    3$ y residuos $1, e_2, e_3$, ¿cuánto valen $e_2$ y $e_3$?
+  en: In a least squares line, besides $\sum e = 0$ we also have $\sum xe = 0$. With $x = 1, 2, 3$ and
+    residuals $1, e_2, e_3$, what are $e_2$ and $e_3$?
+respuesta:
+  punto:
+  - '-2'
+  - '1'
+etiqueta:
+  es: $(e_2; e_3) =$
+  en: $(e_2; e_3) =$
+pistas:
+- es: $1 + e_2 + e_3 = 0$ y $1 + 2e_2 + 3e_3 = 0$.
+  en: $1 + e_2 + e_3 = 0$ and $1 + 2e_2 + 3e_3 = 0$.
+explicacion:
+  es: De la primera, $e_2 = -1 - e_3$; en la segunda, $-1 + e_3 = 0$, así que $e_3 = 1$ y $e_2 = -2$ ([[residuo-de-regresion]]).
+  en: From the first, $e_2 = -1 - e_3$; in the second, $-1 + e_3 = 0$, so $e_3 = 1$ and $e_2 = -2$ ([[residuo-de-regresion|residual]]).

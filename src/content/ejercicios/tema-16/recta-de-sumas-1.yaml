@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: De $10$ datos se sabe que $\sum x = 50$, $\sum y = 200$, $\sum x^2 = 330$, $\sum y^2 = 4500$ y $\sum
+    xy = 1160$. ¿Cuáles son la ordenada en el origen y la pendiente de la recta de $y$ sobre $x$?
+  en: For $10$ data we know that $\sum x = 50$, $\sum y = 200$, $\sum x^2 = 330$, $\sum y^2 = 4500$ and
+    $\sum xy = 1160$. What are the intercept and the slope of the line of $y$ on $x$?
+respuesta:
+  punto:
+  - '10'
+  - '2'
+etiqueta:
+  es: $(a; b) =$
+  en: $(a; b) =$
+decimales: 3
+pistas:
+- es: Medias, $S_{xy}$ y $S_{xx}$.
+  en: Means, $S_{xy}$ and $S_{xx}$.
+explicacion:
+  es: $\bar{x} = 5$, $\bar{y} = 20$, $S_{xy} = 1160 - 10 \cdot 5 \cdot 20 = 160$ y $S_{xx} = 330 - 10
+    \cdot 5^2 = 80$. Queda $\hat{y} = 10 + 2x$ ([[recta-de-regresion]]).
+  en: $\bar{x} = 5$, $\bar{y} = 20$, $S_{xy} = 1160 - 10 \cdot 5 \cdot 20 = 160$ and $S_{xx} = 330 - 10
+    \cdot 5^2 = 80$. The line is $\hat{y} = 10 + 2x$ ([[recta-de-regresion|regression line]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- coeficiente-de-determinacion
+enunciado:
+  es: La duración tiene $s_y = 10$ minutos y la recta explica el 64 % de su variación, con muchos datos.
+    ¿Cuál es, más o menos, la desviación típica de los **residuos**?
+  en: The duration has $s_y = 10$ minutes and the line explains 64 % of its variation, with many data.
+    What is, roughly, the standard deviation of the **residuals**?
+respuesta:
+  valor: '6'
+pistas:
+- es: $SC_R = (1 - R^2) \cdot S_{yy}$.
+  en: $SC_R = (1 - R^2) \cdot S_{yy}$.
+explicacion:
+  es: $10 \cdot \sqrt{1 - 0{,}64} = 10 \cdot 0{,}6 = 6$ ([[coeficiente-de-determinacion]]).
+  en: $10 \cdot \sqrt{1 - 0{,}64} = 10 \cdot 0{,}6 = 6$ ([[coeficiente-de-determinacion|coefficient of
+    determination]]).

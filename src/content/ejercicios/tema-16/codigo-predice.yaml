@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: Con `modelo <- lm(duracion ~ distancia, data = viajes)`, ¿cómo se predice la duración de un viaje
+    de 3 km?
+  en: With `model <- lm(duration ~ distance, data = trips)`, how is the duration of a 3 km trip predicted?
+opciones:
+- texto:
+    es: '`predict(modelo, 3)`'
+    en: '`predict(model, 3)`'
+  porque:
+    es: Hace falta un data frame con la columna.
+    en: A data frame with the column is needed.
+- texto:
+    es: '`predict(modelo, data.frame(duracion = 3))`'
+    en: '`predict(model, data.frame(duration = 3))`'
+  porque:
+    es: El 3 es la distancia, no la duración.
+    en: The 3 is the distance, not the duration.
+- texto:
+    es: '`predict(modelo, data.frame(distancia = 3))`'
+    en: '`predict(model, data.frame(distance = 3))`'
+  correcta: true
+  porque:
+    es: El data frame lleva el nombre de la $x$.
+    en: The data frame has the name of the $x$.
+- texto:
+    es: '`modelo(3)`'
+    en: '`model(3)`'
+  porque:
+    es: El modelo no es una función.
+    en: The model is not a function.
+pistas:
+- es: Los datos nuevos llevan el mismo nombre de columna.
+  en: The new data have the same column name.
+explicacion:
+  es: También se puede hacer a mano con `coef(modelo)` ([[recta-de-regresion]]).
+  en: It can also be done by hand with `coef(model)` ([[recta-de-regresion|regression line]]).

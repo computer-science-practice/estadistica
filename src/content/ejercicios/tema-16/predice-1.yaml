@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: La recta de regresión es $\hat{y} = 3 + 5x$. ¿Qué predice para $x = 4$?
+  en: The regression line is $\hat{y} = 3 + 5x$. What does it predict for $x = 4$?
+respuesta:
+  valor: '23'
+etiqueta:
+  es: $\hat{y} =$
+  en: $\hat{y} =$
+pistas:
+- es: Sustituye la $x$.
+  en: Substitute the $x$.
+explicacion:
+  es: $3 + 5 \cdot 4 = 23$ ([[recta-de-regresion]]).
+  en: $3 + 5 \cdot 4 = 23$ ([[recta-de-regresion|regression line]]).

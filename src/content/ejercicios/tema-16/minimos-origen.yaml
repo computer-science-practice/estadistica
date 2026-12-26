@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: Se busca la recta $\hat{y} = bx$, que pasa por el **origen**, para los puntos (1, 2), (2, 3) y (3,
+    7). ¿Qué $b$ hace mínima la suma de los cuadrados de los residuos?
+  en: We look for the line $\hat{y} = bx$, through the **origin**, for the points (1, 2), (2, 3) and (3,
+    7). Which $b$ makes the sum of the squares of the residuals smallest?
+respuesta:
+  valor: 2,0714
+etiqueta:
+  es: $b =$
+  en: $b =$
+decimales: 3
+pistas:
+- es: '$f(b) = (2 - b)^2 + (3 - 2b)^2 + (7 - 3b)^2$: deriva e iguala a 0.'
+  en: '$f(b) = (2 - b)^2 + (3 - 2b)^2 + (7 - 3b)^2$: differentiate and set to 0.'
+explicacion:
+  es: $f'(b) = 28b - 58 = 0$ da $b = \dfrac{29}{14} \approx 2{,}0714$, que es $\dfrac{\sum xy}{\sum x^2}$
+    ([[recta-de-regresion]]).
+  en: $f'(b) = 28b - 58 = 0$ gives $b = \dfrac{29}{14} \approx 2{,}0714$, which is $\dfrac{\sum xy}{\sum
+    x^2}$ ([[recta-de-regresion|regression line]]).

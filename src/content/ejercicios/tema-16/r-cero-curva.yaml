@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coeficiente-de-correlacion
+enunciado:
+  es: ¿Verdadero o falso? Si $r = 0$, no hay ninguna relación entre las dos variables.
+  en: True or false? If $r = 0$, there is no relation at all between the two variables.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Piensa en una parábola.
+  en: Think of a parabola.
+explicacion:
+  es: 'Puede haber una relación que no sea lineal: hay que dibujar los datos ([[coeficiente-de-correlacion]]).'
+  en: 'There may be a non-linear relation: the data must be drawn ([[coeficiente-de-correlacion|correlation
+    coefficient]]).'

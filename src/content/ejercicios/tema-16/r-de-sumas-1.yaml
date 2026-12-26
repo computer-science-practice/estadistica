@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- coeficiente-de-correlacion
+enunciado:
+  es: $S_{xy} = 24$, $S_{xx} = 16$ y $S_{yy} = 49$. ¿Cuánto vale la correlación?
+  en: $S_{xy} = 24$, $S_{xx} = 16$ and $S_{yy} = 49$. What is the correlation?
+respuesta:
+  valor: 0,857143
+etiqueta:
+  es: $r =$
+  en: $r =$
+decimales: 3
+pistas:
+- es: $r = \dfrac{S_{xy}}{\sqrt{S_{xx} \cdot S_{yy}}}$.
+  en: $r = \dfrac{S_{xy}}{\sqrt{S_{xx} \cdot S_{yy}}}$.
+explicacion:
+  es: $\dfrac{24}{\sqrt{16 \cdot 49}} \approx 0{,}8571$ ([[coeficiente-de-correlacion]]).
+  en: $\dfrac{24}{\sqrt{16 \cdot 49}} \approx 0{,}8571$ ([[coeficiente-de-correlacion|correlation coefficient]]).

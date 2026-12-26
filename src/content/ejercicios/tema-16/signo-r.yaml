@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coeficiente-de-correlacion
+enunciado:
+  es: Cuanto más llueve, menos viajes se hacen. ¿Cómo es la correlación entre lluvia y viajes?
+  en: The more it rains, the fewer trips are made. What is the correlation between rain and trips like?
+opciones:
+- texto:
+    es: Negativa
+    en: Negative
+  correcta: true
+  porque:
+    es: Una sube cuando la otra baja.
+    en: One goes up when the other goes down.
+- texto:
+    es: Cero
+    en: Zero
+  porque:
+    es: Sí hay relación.
+    en: There is a relation.
+- texto:
+    es: Positiva
+    en: Positive
+  porque:
+    es: Tendrían que subir juntas.
+    en: They should go up together.
+- texto:
+    es: Mayor que 1
+    en: Greater than 1
+  porque:
+    es: $r$ nunca pasa de 1.
+    en: $r$ is never over 1.
+pistas:
+- es: ¿Suben juntas?
+  en: Do they go up together?
+explicacion:
+  es: $r$ y la pendiente tienen siempre el mismo signo ([[coeficiente-de-correlacion]]).
+  en: $r$ and the slope always have the same sign ([[coeficiente-de-correlacion|correlation coefficient]]).

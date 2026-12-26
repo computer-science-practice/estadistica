@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- residuo-de-regresion
+enunciado:
+  es: ¿Cuánto vale la suma de los cuadrados de los residuos de la recta de regresión?
+  en: What is the sum of the squares of the residuals of the regression line?
+figura:
+  codigo:
+    es: 'x  1  2   3   6
+
+      y  5  6  10  15'
+    en: 'x  1  2   3   6
+
+      y  5  6  10  15'
+respuesta:
+  valor: 1,928571
+etiqueta:
+  es: $SC_R =$
+  en: $SC_R =$
+decimales: 2
+pistas:
+- es: Calcula la recta y los residuos, o usa $SC_R = S_{yy} - \dfrac{S_{xy}^2}{S_{xx}}$.
+  en: Compute the line and the residuals, or use $SC_R = S_{yy} - \dfrac{S_{xy}^2}{S_{xx}}$.
+explicacion:
+  es: $62 - \dfrac{(29)^2}{14} \approx 1{,}9286$ ([[residuo-de-regresion]]).
+  en: $62 - \dfrac{(29)^2}{14} \approx 1{,}9286$ ([[residuo-de-regresion|residual]]).

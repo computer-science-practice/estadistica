@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- covarianza
+enunciado:
+  es: ¿Cuánto vale $S_{xy}$ con estos datos?
+  en: What is $S_{xy}$ with these data?
+figura:
+  codigo:
+    es: 'x   2  4  6  8
+
+      y  10  9  6  3'
+    en: 'x   2  4  6  8
+
+      y  10  9  6  3'
+respuesta:
+  valor: '-24'
+etiqueta:
+  es: $S_{xy} =$
+  en: $S_{xy} =$
+pistas:
+- es: $\sum xy - n\bar{x}\bar{y}$.
+  en: $\sum xy - n\bar{x}\bar{y}$.
+explicacion:
+  es: '$\sum xy = 116$, $\bar{x} = 5$ y $\bar{y} = 7$: $116 - 4 \cdot 5 \cdot 7 = -24$ ([[covarianza]]).'
+  en: '$\sum xy = 116$, $\bar{x} = 5$ and $\bar{y} = 7$: $116 - 4 \cdot 5 \cdot 7 = -24$ ([[covarianza|covariance]]).'

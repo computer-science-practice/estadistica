@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- coeficiente-de-determinacion
+enunciado:
+  es: De $12$ datos se sabe que $\sum x = 60$, $\sum y = 300$, $\sum x^2 = 380$, $\sum y^2 = 8300$ y $\sum
+    xy = 1300$. ¿Qué proporción de la variación de $y$ explica la recta?
+  en: For $12$ data we know that $\sum x = 60$, $\sum y = 300$, $\sum x^2 = 380$, $\sum y^2 = 8300$ and
+    $\sum xy = 1300$. What proportion of the variation of $y$ does the line explain?
+respuesta:
+  valor: 0,625
+etiqueta:
+  es: $R^2 =$
+  en: $R^2 =$
+decimales: 3
+pistas:
+- es: $R^2 = r^2 = \dfrac{S_{xy}^2}{S_{xx} \cdot S_{yy}}$.
+  en: $R^2 = r^2 = \dfrac{S_{xy}^2}{S_{xx} \cdot S_{yy}}$.
+explicacion:
+  es: '$S_{xy} = -200$, $S_{xx} = 80$ y $S_{yy} = 800$: $R^2 = \dfrac{(-200)^2}{80 \cdot 800} \approx
+    0{,}625$ ([[coeficiente-de-determinacion]]).'
+  en: '$S_{xy} = -200$, $S_{xx} = 80$ and $S_{yy} = 800$: $R^2 = \dfrac{(-200)^2}{80 \cdot 800} \approx
+    0{,}625$ ([[coeficiente-de-determinacion|coefficient of determination]]).'

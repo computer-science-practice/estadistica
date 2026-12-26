@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- extrapolacion
+enunciado:
+  es: Una recta se ha hecho con días de entre 5 y 30 °C. ¿Con qué temperatura sería **extrapolar**?
+  en: A line was made with days between 5 and 30 °C. Which temperature would mean **extrapolating**?
+opciones:
+- texto:
+    es: Con 42 °C
+    en: With 42 °C
+  correcta: true
+  porque:
+    es: Está fuera del intervalo de los datos.
+    en: It is outside the interval of the data.
+- texto:
+    es: Con 17,5 °C
+    en: With 17,5 °C
+  porque:
+    es: Está en el centro.
+    en: It is in the centre.
+- texto:
+    es: Con 29 °C
+    en: With 29 °C
+  porque:
+    es: Está cerca del borde, pero dentro.
+    en: It is near the edge, but inside.
+- texto:
+    es: Con 6 °C
+    en: With 6 °C
+  porque:
+    es: Está dentro del intervalo.
+    en: It is inside the interval.
+pistas:
+- es: ¿Cuál no está entre las $x$ de los datos?
+  en: Which one is not among the $x$ of the data?
+explicacion:
+  es: A 42 °C puede que nadie coja la bici, diga lo que diga la recta ([[extrapolacion]]).
+  en: At 42 °C perhaps nobody takes a bike, whatever the line says ([[extrapolacion|extrapolation]]).

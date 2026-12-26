@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: Con $S_{xy} = 21$ y $S_{xx} = 28$, ¿cuánto vale la pendiente de la recta de regresión?
+  en: With $S_{xy} = 21$ and $S_{xx} = 28$, what is the slope of the regression line?
+respuesta:
+  valor: 0,75
+etiqueta:
+  es: $b =$
+  en: $b =$
+pistas:
+- es: $b = \dfrac{S_{xy}}{S_{xx}}$.
+  en: $b = \dfrac{S_{xy}}{S_{xx}}$.
+explicacion:
+  es: $b = \dfrac{21}{28} = 0{,}75$ ([[recta-de-regresion]]).
+  en: $b = \dfrac{21}{28} = 0{,}75$ ([[recta-de-regresion|regression line]]).

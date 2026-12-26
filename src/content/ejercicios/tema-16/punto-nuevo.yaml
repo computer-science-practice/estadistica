@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: La recta de unos datos es $\hat{y} = 2 + 3x$. Se añade un dato que está **justo en la recta**, el
+    $(10, 32)$. ¿Qué cambia?
+  en: The line of some data is $\hat{y} = 2 + 3x$. A value lying **exactly on the line**, $(10, 32)$,
+    is added. What changes?
+opciones:
+- texto:
+    es: La recta pasa a ser $\hat{y} = 32$
+    en: The line becomes $\hat{y} = 32$
+  porque:
+    es: Los demás puntos siguen contando.
+    en: The other points still count.
+- texto:
+    es: La recta no cambia, y $R^2$ no baja
+    en: The line does not change, and $R^2$ does not go down
+  correcta: true
+  porque:
+    es: $SC_R$ es la misma y $S_{yy}$ no puede bajar.
+    en: $SC_R$ is the same and $S_{yy}$ cannot go down.
+- texto:
+    es: La recta no cambia, y $R^2$ baja
+    en: The line does not change, and $R^2$ goes down
+  porque:
+    es: Hay más variación explicada, no menos.
+    en: There is more explained variation, not less.
+- texto:
+    es: La recta se hace más inclinada
+    en: The line becomes steeper
+  porque:
+    es: 'El punto ya la cumple: su residuo es 0.'
+    en: 'The point already satisfies it: its residual is 0.'
+pistas:
+- es: ¿Cuánto añade a la suma de cuadrados?
+  en: How much does it add to the sum of squares?
+explicacion:
+  es: La recta que ya era la mejor sigue siéndolo, porque el punto nuevo no añade error ([[recta-de-regresion]]).
+  en: The line that was already the best still is, because the new point adds no error ([[recta-de-regresion|regression
+    line]]).

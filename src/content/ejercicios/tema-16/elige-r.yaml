@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coeficiente-de-correlacion
+enunciado:
+  es: ¿Cuál de estas correlaciones indica la relación lineal más **fuerte**?
+  en: Which of these correlations shows the **strongest** linear relation?
+opciones:
+- texto:
+    es: La de −0,3
+    en: That of −0,3
+  porque:
+    es: Es una relación débil.
+    en: It is a weak relation.
+- texto:
+    es: La de 0,1
+    en: That of 0,1
+  porque:
+    es: Casi no hay relación lineal.
+    en: There is hardly any linear relation.
+- texto:
+    es: La de −0,92
+    en: That of −0,92
+  correcta: true
+  porque:
+    es: El signo solo dice el sentido.
+    en: The sign only gives the direction.
+- texto:
+    es: La de 0,85
+    en: That of 0,85
+  porque:
+    es: En valor absoluto es menor que 0,92.
+    en: Its absolute value is less than 0,92.
+pistas:
+- es: Mira el valor absoluto.
+  en: Look at the absolute value.
+explicacion:
+  es: La fuerza la da lo cerca que está de 1 o de −1 ([[coeficiente-de-correlacion]]).
+  en: The strength is how close it is to 1 or −1 ([[coeficiente-de-correlacion|correlation coefficient]]).

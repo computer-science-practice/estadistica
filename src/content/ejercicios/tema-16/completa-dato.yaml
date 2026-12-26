@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- residuo-de-regresion
+enunciado:
+  es: La recta $\hat{y} = 1 + 2x$ es la de mínimos cuadrados de los puntos (1, 4), (2, 4), (3, 6) y (4,
+    $k$). ¿Cuánto vale $k$?
+  en: The line $\hat{y} = 1 + 2x$ is the least squares line of the points (1, 4), (2, 4), (3, 6) and (4,
+    $k$). What is $k$?
+respuesta:
+  valor: '10'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Los residuos suman 0.
+  en: The residuals add up to 0.
+explicacion:
+  es: Los residuos son 1, −1, −1 y $k - 9$; para que sumen 0, $k = 10$ ([[residuo-de-regresion]]).
+  en: The residuals are 1, −1, −1 and $k - 9$; for them to add up to 0, $k = 10$ ([[residuo-de-regresion|residual]]).

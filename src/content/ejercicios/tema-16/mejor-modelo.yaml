@@ -1,0 +1,60 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coeficiente-de-determinacion
+enunciado:
+  es: ¿Qué variable predice mejor, ella sola, los viajes del día?
+  en: Which variable predicts the day's trips best on its own?
+figura:
+  codigo:
+    es: '> round(c(
+
+      >   summary(lm(viajes ~ temperatura, data = dias))$r.squared,
+
+      >   summary(lm(viajes ~ lluvia, data = dias))$r.squared
+
+      > ), 3)
+
+      [1] 0.274 0.382'
+    en: '> round(c(
+
+      >   summary(lm(trips ~ temperature, data = days))$r.squared,
+
+      >   summary(lm(trips ~ rain, data = days))$r.squared
+
+      > ), 3)
+
+      [1] 0.274 0.382'
+opciones:
+- texto:
+    es: La lluvia
+    en: The rain
+  correcta: true
+  porque:
+    es: Su $R^2$ es el más alto.
+    en: Its $R^2$ is the highest.
+- texto:
+    es: Las dos por igual
+    en: Both equally
+  porque:
+    es: Los dos $R^2$ son distintos.
+    en: The two $R^2$ are different.
+- texto:
+    es: No se puede saber sin las pendientes
+    en: It cannot be known without the slopes
+  porque:
+    es: Las pendientes dependen de las unidades.
+    en: Slopes depend on the units.
+- texto:
+    es: La temperatura
+    en: The temperature
+  porque:
+    es: Su $R^2$ es más bajo.
+    en: Its $R^2$ is lower.
+pistas:
+- es: Compara cuánto explica cada una.
+  en: Compare how much each one explains.
+explicacion:
+  es: 'Con las dos a la vez se explicaría más: es el tema 18 ([[coeficiente-de-determinacion]]).'
+  en: 'With both at once more would be explained: that is topic 18 ([[coeficiente-de-determinacion|coefficient
+    of determination]]).'

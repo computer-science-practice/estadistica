@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- recta-de-regresion
+enunciado:
+  es: La recta de regresión es $\hat{y} = 40 - 2{,}5x$. ¿Qué predice para $x = 6$?
+  en: The regression line is $\hat{y} = 40 - 2{,}5x$. What does it predict for $x = 6$?
+respuesta:
+  valor: '25'
+etiqueta:
+  es: $\hat{y} =$
+  en: $\hat{y} =$
+pistas:
+- es: Sustituye la $x$.
+  en: Substitute the $x$.
+explicacion:
+  es: $40 - 2{,}5 \cdot 6 = 25$ ([[recta-de-regresion]]).
+  en: $40 - 2{,}5 \cdot 6 = 25$ ([[recta-de-regresion|regression line]]).

@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- residuo-de-regresion
+enunciado:
+  es: Un viaje duró $7$ minutos y la recta predecía $9{,}5$. ¿Cuánto vale el residuo?
+  en: A trip lasted $7$ minutes and the line predicted $9{,}5$. What is the residual?
+respuesta:
+  valor: -2,5
+pistas:
+- es: Dato menos predicción.
+  en: Value minus prediction.
+explicacion:
+  es: $7 - 9{,}5 = -2{,}5$ ([[residuo-de-regresion]]).
+  en: $7 - 9{,}5 = -2{,}5$ ([[residuo-de-regresion|residual]]).
