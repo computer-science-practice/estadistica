@@ -25,7 +25,7 @@ A full explanation of each topic in the subject.
 
 ## Inference
 
-10. Distribution of the mean and the central limit theorem
+10. [Distribution of the mean and the central limit theorem](tema-10/)
 11. Confidence intervals
 12. Hypothesis testing
 13. Two-sample tests

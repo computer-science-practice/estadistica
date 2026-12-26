@@ -1,0 +1,11 @@
+nombre: { es: "Proporción muestral", en: "Sample proportion" }
+tipo: definicion
+definicion:
+  es: "Parte de la muestra que cumple algo. Estima la proporción de la población."
+  en: "Part of the sample that meets a condition. It estimates the proportion of the population."
+formula: "\\hat{p} \\approx N\\left(p,\\ \\sqrt{\\dfrac{p(1 - p)}{n}}\\right)"
+ejemplo:
+  es: "Con $p = 0{,}3$ y $n = 200$, el error estándar es 0,0324."
+  en: "With $p = 0{,}3$ and $n = 200$, the standard error is 0,0324."
+alias: { es: ["p gorro"], en: ["p hat"] }
+relacionados: [teorema-del-limite-central, aproximacion-normal-de-la-binomial, distribucion-binomial]

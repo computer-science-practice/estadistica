@@ -1,0 +1,187 @@
+---
+title: 'Tema 10. Distribución de la media y teorema del límite central'
+description: 'Qué pasa con la media de una muestra al cambiar de muestra: error estándar, teorema del límite central, t de Student y proporción muestral.'
+sidebar:
+  label: '10. Distribución de la media y teorema del límite central'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Datos from '@computer-science-practice/toolkit/components/Datos.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Una muestra de 40 viajes da una media de 17,3 minutos. Otra muestra daría otra: 16,8 o 18,1. ¿Cuánto cambia de una a otra? Si cambia poco, una sola muestra dice mucho de la población. Este tema mide ese **error del azar**, y con él se construye el resto de la asignatura.
+
+## La media de la muestra también es una variable
+
+<Explica concepto="distribucion-muestral">
+
+La **distribución muestral** de un estadístico (la media, una proporción…) es la distribución de los valores que toma en **todas las muestras posibles** de un mismo tamaño $n$.
+
+</Explica>
+
+Hay que separar tres distribuciones distintas:
+
+- La de la **población**: lo que dura cada viaje de Ribabici.
+- La de **una muestra**: lo que duran los 40 viajes elegidos. Se parece a la población.
+- La **muestral** de la media: las medias de todas las muestras de 40 viajes. Es mucho más estrecha.
+
+En la realidad solo se tiene una muestra. Con R se puede jugar a tener miles: aquí la población son esperas exponenciales de media 10 minutos, y se calculan las medias de 6 muestras de 40 esperas.
+
+```r
+set.seed(3)
+replicate(6, round(mean(rexp(40, rate = 0.1)), 1))
+```
+
+```text
+[1] 10.5 10.9  9.6  8.2 11.0  8.9
+```
+
+Una espera suelta puede ser de 1 o de 40 minutos, pero las medias se quedan cerca de 10.
+
+## Error estándar
+
+<Explica concepto="error-estandar">
+
+Si una población tiene media $\mu$ y desviación típica $\sigma$, la media $\bar{X}$ de una muestra aleatoria de tamaño $n$ cumple
+
+$$
+E(\bar{X}) = \mu \qquad \sigma_{\bar{X}} = \dfrac{\sigma}{\sqrt{n}}
+$$
+
+La desviación típica de la media, $\dfrac{\sigma}{\sqrt{n}}$, se llama **error estándar**.
+
+</Explica>
+
+Sale de lo que ya se sabe: la varianza de la suma de $n$ valores independientes es $n\sigma^2$, y al dividir la suma entre $n$ la varianza se divide entre $n^2$. Queda $\dfrac{\sigma^2}{n}$.
+
+En el ejemplo, $\sigma = 10$ y el error estándar es $\dfrac{10}{\sqrt{40}} \approx 1{,}5811$ minutos.
+
+El tamaño va dentro de una **raíz**: para reducir el error a la mitad hace falta una muestra **cuatro** veces mayor. Por eso las encuestas no pasan de unos miles de personas: el doble de precisión costaría cuatro veces más.
+
+<Explica concepto="ley-de-los-grandes-numeros">
+
+Al aumentar $n$, el error estándar tiende a 0 y la media de la muestra se acerca a la media de la población: es la **ley de los grandes números**.
+
+</Explica>
+
+No dice que las rachas se compensen. Después de perder diez veces, la siguiente jugada es igual de difícil; lo que pasa es que diez derrotas cuentan muy poco entre diez mil jugadas.
+
+## Teorema del límite central
+
+Ya se sabe la media y la desviación típica de $\bar{X}$. Falta su forma. Si la población es normal, $\bar{X}$ también lo es, porque es una suma de normales. Lo sorprendente es que da igual que no lo sea:
+
+<Explica concepto="teorema-del-limite-central">
+
+**Teorema del límite central.** Si $n$ es grande, la media de una muestra aleatoria sigue aproximadamente una **normal**, sea cual sea la forma de la población (con desviación típica finita):
+
+$$
+\bar{X} \approx N\left(\mu,\ \dfrac{\sigma}{\sqrt{n}}\right) \qquad Z = \dfrac{\bar{X} - \mu}{\sigma/\sqrt{n}} \approx N(0, 1)
+$$
+
+Como guía, basta con $n \ge 30$. Si la población ya es normal, vale para cualquier $n$ y de forma exacta.
+
+</Explica>
+
+La exponencial es muy asimétrica, pero las medias de 5000 muestras de 40 esperas ya dibujan una campana:
+
+<Datos
+	tipo="histograma"
+	limites={[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]}
+	alturas={[0.0002, 0.0012, 0.0184, 0.0742, 0.1856, 0.2472, 0.2222, 0.1406, 0.071, 0.0258, 0.0104, 0.0022]}
+	ejeX="min"
+	ejeY="Densidad"
+	descripcion="Histograma de las medias de 5000 muestras: forma de campana centrada en 10, con casi todas las medias entre 7 y 14."
+	pie="Medias de 5000 muestras de 40 esperas exponenciales de media 10."
+/>
+
+**Ejemplo.** ¿Cuál es la probabilidad de que la media de 40 esperas pase de 12 minutos?
+
+$$
+P(\bar{X} > 12) = P\left(Z > \dfrac{12 - 10}{1{,}5811}\right) \approx P(Z > 1{,}26) = 1 - 0{,}8962 = 0{,}1038
+$$
+
+Con R, sin redondear $z$:
+
+```r
+1 - pnorm(12, mean = 10, sd = 10 / sqrt(40))
+```
+
+```text
+[1] 0.1029516
+```
+
+No hay que confundirla con la probabilidad de que **una** espera pase de 12 minutos, que es $e^{-1{,}2} \approx 0{,}3012$. Para una espera se usa $\sigma$; para la media, $\dfrac{\sigma}{\sqrt{n}}$.
+
+El teorema también vale para la **suma**, que es $n$ veces la media: $\sum X_i \approx N(n\mu,\ \sigma\sqrt{n})$.
+
+## Cuando no se conoce σ: la t de Student
+
+Casi nunca se conoce $\sigma$. Se estima con la desviación típica de la muestra, $s$, la que divide entre $n - 1$, y el error estándar **estimado** es $\dfrac{s}{\sqrt{n}}$. Pero $s$ también cambia de una muestra a otra, y eso añade incertidumbre.
+
+<Explica concepto="distribucion-t-de-student">
+
+Si la población es normal y se usa $s$ en lugar de $\sigma$,
+
+$$
+T = \dfrac{\bar{X} - \mu}{s/\sqrt{n}}
+$$
+
+sigue una distribución **t de Student** con $n - 1$ [[grados-de-libertad]]. Es una campana como la normal, pero con las colas más gruesas.
+
+</Explica>
+
+<Explica concepto="grados-de-libertad">
+
+Los **grados de libertad** son los datos que quedan libres después de calcular lo que hace falta. Las $n$ desviaciones a la media suman 0, así que con $n - 1$ de ellas ya se sabe la última: $s$ tiene $n - 1$ grados de libertad.
+
+</Explica>
+
+<Grafica
+	x={[-4, 4]}
+	y={[0, 0.45]}
+	curvas={[{ f: 'exp(-x^2/2)/raiz(2pi)', etiqueta: 'Z' }, { f: '0.375*(1+x^2/4)^(-2.5)', discontinua: true }]}
+	paso={[1, 0.1]}
+	descripcion="La normal estándar y, discontinua, la t de Student con 4 grados de libertad: más baja en el centro y más alta en las colas."
+	pie="La normal (línea continua) y la t con 4 grados de libertad (discontinua)."
+/>
+
+Con pocos datos la diferencia importa; con muchos, desaparece. El valor que deja un 2,5 % a la derecha es 1,96 en la normal, y en la t depende de los grados de libertad:
+
+```r
+round(qt(0.975, df = c(5, 10, 30, 100)), 4)
+```
+
+```text
+[1] 2.5706 2.2281 2.0423 1.9840
+```
+
+La [tabla de la t](/estadistica/tablas/#t-de-student) da esos valores. Si la población no es normal, la t también se usa con $n \ge 30$, gracias al teorema del límite central.
+
+**Ejemplo.** Un fabricante dice que sus baterías duran de media 35 km. En 25 baterías se mide una media de 33,6 y $s = 4$. Si fuera cierto, el estadístico sería $t = \dfrac{33{,}6 - 35}{4/\sqrt{25}} = -1{,}75$, y la probabilidad de una media así o menor sale de la t con 24 grados de libertad:
+
+```r
+pt(-1.75, df = 24)
+```
+
+```text
+[1] 0.04644754
+```
+
+Es menos del 5 %: o ha habido mala suerte, o las baterías no duran 35 km. Ese razonamiento es un contraste de hipótesis, en el tema 12.
+
+## Proporciones
+
+<Explica concepto="proporcion-muestral">
+
+La **proporción muestral** $\hat{p}$ es la parte de la muestra que cumple algo. Es una media de ceros y unos, así que, si $np \ge 5$ y $n(1 - p) \ge 5$,
+
+$$
+\hat{p} \approx N\left(p,\ \sqrt{\dfrac{p(1 - p)}{n}}\right)
+$$
+
+</Explica>
+
+**Ejemplo.** El 30 % de los viajes son en eléctrica. En una muestra de 200, el error estándar es $\sqrt{\dfrac{0{,}3 \cdot 0{,}7}{200}} \approx 0{,}0324$. La probabilidad de que en la muestra haya más del 35 % es $P\left(Z > \dfrac{0{,}35 - 0{,}3}{0{,}0324}\right) \approx P(Z > 1{,}54) = 1 - 0{,}9382 = 0{,}0618$.
+
+Es la misma aproximación de la binomial del tema 9, dividida entre $n$. Con proporciones se suele prescindir de la corrección por continuidad.

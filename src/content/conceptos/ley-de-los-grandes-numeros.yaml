@@ -1,0 +1,12 @@
+nombre: { es: "Ley de los grandes números", en: "Law of large numbers" }
+tipo: teorema
+definicion:
+  es: "Al aumentar el tamaño de la muestra, su media se acerca a la media de la población."
+  en: "As the sample size increases, its mean approaches the population mean."
+ejemplo:
+  es: "Con miles de lanzamientos, la parte de caras se acerca a 0,5."
+  en: "With thousands of tosses, the part of heads approaches 0,5."
+relacionados: [error-estandar, esperanza]
+errores:
+  - es: "Creer que tras una racha de derrotas toca ganar."
+    en: "Believing that after a losing streak it is our turn to win."

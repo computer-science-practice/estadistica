@@ -1,0 +1,187 @@
+---
+title: 'Topic 10. Distribution of the mean and the central limit theorem'
+description: 'What happens to the mean of a sample when the sample changes: standard error, central limit theorem, Student''s t and sample proportion.'
+sidebar:
+  label: '10. Distribution of the mean and the central limit theorem'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Datos from '@computer-science-practice/toolkit/components/Datos.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+A sample of 40 trips gives a mean of 17,3 minutes. Another sample would give another one: 16,8 or 18,1. How much does it change from one to the next? If it changes little, a single sample says a lot about the population. This topic measures that **error due to chance**, and the rest of the subject is built with it.
+
+## The sample mean is also a variable
+
+<Explica concepto="distribucion-muestral">
+
+The **sampling distribution** of a statistic (the mean, a proportion…) is the distribution of the values it takes in **all the possible samples** of the same size $n$.
+
+</Explica>
+
+Three different distributions must be told apart:
+
+- That of the **population**: how long each Ribabici trip lasts.
+- That of **one sample**: how long the 40 chosen trips last. It is similar to the population.
+- The **sampling** distribution of the mean: the means of all the samples of 40 trips. It is much narrower.
+
+In reality we only have one sample. With R we can pretend to have thousands: here the population are exponential waits with mean 10 minutes, and the means of 6 samples of 40 waits are computed.
+
+```r
+set.seed(3)
+replicate(6, round(mean(rexp(40, rate = 0.1)), 1))
+```
+
+```text
+[1] 10.5 10.9  9.6  8.2 11.0  8.9
+```
+
+A single wait can be 1 or 40 minutes, but the means stay close to 10.
+
+## Standard error
+
+<Explica concepto="error-estandar">
+
+If a population has mean $\mu$ and standard deviation $\sigma$, the mean $\bar{X}$ of a random sample of size $n$ satisfies
+
+$$
+E(\bar{X}) = \mu \qquad \sigma_{\bar{X}} = \dfrac{\sigma}{\sqrt{n}}
+$$
+
+The standard deviation of the mean, $\dfrac{\sigma}{\sqrt{n}}$, is called the **standard error**.
+
+</Explica>
+
+It comes from what we already know: the variance of the sum of $n$ independent values is $n\sigma^2$, and when the sum is divided by $n$ the variance is divided by $n^2$. That leaves $\dfrac{\sigma^2}{n}$.
+
+In the example, $\sigma = 10$ and the standard error is $\dfrac{10}{\sqrt{40}} \approx 1{,}5811$ minutes.
+
+The size is inside a **root**: to halve the error we need a sample **four** times larger. That is why surveys do not go beyond a few thousand people: twice the precision would cost four times as much.
+
+<Explica concepto="ley-de-los-grandes-numeros">
+
+As $n$ increases, the standard error tends to 0 and the sample mean approaches the population mean: it is the **law of large numbers**.
+
+</Explica>
+
+It does not say that streaks are compensated. After losing ten times, the next game is just as hard; what happens is that ten losses count very little among ten thousand games.
+
+## Central limit theorem
+
+We already know the mean and the standard deviation of $\bar{X}$. Its shape is missing. If the population is normal, so is $\bar{X}$, because it is a sum of normals. The surprising thing is that it does not matter if it is not:
+
+<Explica concepto="teorema-del-limite-central">
+
+**Central limit theorem.** If $n$ is large, the mean of a random sample approximately follows a **normal**, whatever the shape of the population (with finite standard deviation):
+
+$$
+\bar{X} \approx N\left(\mu,\ \dfrac{\sigma}{\sqrt{n}}\right) \qquad Z = \dfrac{\bar{X} - \mu}{\sigma/\sqrt{n}} \approx N(0, 1)
+$$
+
+As a guide, $n \ge 30$ is enough. If the population is already normal, it works for any $n$ and exactly.
+
+</Explica>
+
+The exponential is very skewed, but the means of 5000 samples of 40 waits already draw a bell:
+
+<Datos
+	tipo="histograma"
+	limites={[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]}
+	alturas={[0.0002, 0.0012, 0.0184, 0.0742, 0.1856, 0.2472, 0.2222, 0.1406, 0.071, 0.0258, 0.0104, 0.0022]}
+	ejeX="min"
+	ejeY="Density"
+	descripcion="Histogram of the means of 5000 samples: bell shape centred at 10, with almost all the means between 7 and 14."
+	pie="Means of 5000 samples of 40 exponential waits with mean 10."
+/>
+
+**Example.** What is the probability that the mean of 40 waits is over 12 minutes?
+
+$$
+P(\bar{X} > 12) = P\left(Z > \dfrac{12 - 10}{1{,}5811}\right) \approx P(Z > 1{,}26) = 1 - 0{,}8962 = 0{,}1038
+$$
+
+With R, without rounding $z$:
+
+```r
+1 - pnorm(12, mean = 10, sd = 10 / sqrt(40))
+```
+
+```text
+[1] 0.1029516
+```
+
+It must not be confused with the probability that **one** wait is over 12 minutes, which is $e^{-1{,}2} \approx 0{,}3012$. For one wait we use $\sigma$; for the mean, $\dfrac{\sigma}{\sqrt{n}}$.
+
+The theorem also works for the **sum**, which is $n$ times the mean: $\sum X_i \approx N(n\mu,\ \sigma\sqrt{n})$.
+
+## When σ is unknown: Student's t
+
+We hardly ever know $\sigma$. It is estimated with the standard deviation of the sample, $s$, the one that divides by $n - 1$, and the **estimated** standard error is $\dfrac{s}{\sqrt{n}}$. But $s$ also changes from one sample to another, and that adds uncertainty.
+
+<Explica concepto="distribucion-t-de-student">
+
+If the population is normal and $s$ is used instead of $\sigma$,
+
+$$
+T = \dfrac{\bar{X} - \mu}{s/\sqrt{n}}
+$$
+
+follows a **Student's t** distribution with $n - 1$ [[grados-de-libertad|degrees of freedom]]. It is a bell like the normal, but with thicker tails.
+
+</Explica>
+
+<Explica concepto="grados-de-libertad">
+
+The **degrees of freedom** are the data that remain free after computing what is needed. The $n$ deviations from the mean add up to 0, so with $n - 1$ of them we already know the last one: $s$ has $n - 1$ degrees of freedom.
+
+</Explica>
+
+<Grafica
+	x={[-4, 4]}
+	y={[0, 0.45]}
+	curvas={[{ f: 'exp(-x^2/2)/raiz(2pi)', etiqueta: 'Z' }, { f: '0.375*(1+x^2/4)^(-2.5)', discontinua: true }]}
+	paso={[1, 0.1]}
+	descripcion="The standard normal and, dashed, Student's t with 4 degrees of freedom: lower at the centre and higher in the tails."
+	pie="The normal (solid line) and the t with 4 degrees of freedom (dashed)."
+/>
+
+With few data the difference matters; with many, it disappears. The value that leaves 2,5 % on the right is 1,96 in the normal, and in the t it depends on the degrees of freedom:
+
+```r
+round(qt(0.975, df = c(5, 10, 30, 100)), 4)
+```
+
+```text
+[1] 2.5706 2.2281 2.0423 1.9840
+```
+
+The [t table](/estadistica/en/tablas/#students-t) gives those values. If the population is not normal, the t is also used with $n \ge 30$, thanks to the central limit theorem.
+
+**Example.** A manufacturer says that its batteries last 35 km on average. In 25 batteries a mean of 33,6 and $s = 4$ are measured. If it were true, the statistic would be $t = \dfrac{33{,}6 - 35}{4/\sqrt{25}} = -1{,}75$, and the probability of a mean like that or lower comes from the t with 24 degrees of freedom:
+
+```r
+pt(-1.75, df = 24)
+```
+
+```text
+[1] 0.04644754
+```
+
+It is less than 5 %: either it was bad luck, or the batteries do not last 35 km. That reasoning is a hypothesis test, in topic 12.
+
+## Proportions
+
+<Explica concepto="proporcion-muestral">
+
+The **sample proportion** $\hat{p}$ is the part of the sample that meets a condition. It is a mean of zeros and ones, so, if $np \ge 5$ and $n(1 - p) \ge 5$,
+
+$$
+\hat{p} \approx N\left(p,\ \sqrt{\dfrac{p(1 - p)}{n}}\right)
+$$
+
+</Explica>
+
+**Example.** 30 % of the trips are on electric bikes. In a sample of 200, the standard error is $\sqrt{\dfrac{0{,}3 \cdot 0{,}7}{200}} \approx 0{,}0324$. The probability that the sample has more than 35 % is $P\left(Z > \dfrac{0{,}35 - 0{,}3}{0{,}0324}\right) \approx P(Z > 1{,}54) = 1 - 0{,}9382 = 0{,}0618$.
+
+It is the same approximation to the binomial of topic 9, divided by $n$. With proportions the continuity correction is usually left out.

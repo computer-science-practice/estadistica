@@ -1,0 +1,14 @@
+nombre: { es: "Distribución t de Student", en: "Student's t distribution" }
+tipo: definicion
+definicion:
+  es: "Distribución de la media tipificada con la desviación típica de la muestra en lugar de la de la población."
+  en: "Distribution of the mean standardised with the standard deviation of the sample instead of that of the population."
+formula: "T = \\dfrac{\\bar{X} - \\mu}{s/\\sqrt{n}}"
+ejemplo:
+  es: "Con 10 grados de libertad, deja un 2,5 % a la derecha de 2,2281; la normal, de 1,96."
+  en: "With 10 degrees of freedom, it leaves 2,5 % to the right of 2,2281; the normal, of 1,96."
+alias: { es: ["t", "pt", "qt"], en: ["t", "pt", "qt"] }
+relacionados: [grados-de-libertad, normal-estandar, cuasivarianza]
+errores:
+  - es: "Usar la normal con pocos datos y $\\sigma$ desconocida."
+    en: "Using the normal with few data and unknown $\\sigma$."

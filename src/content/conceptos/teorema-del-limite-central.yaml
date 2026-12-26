@@ -1,0 +1,14 @@
+nombre: { es: "Teorema del límite central", en: "Central limit theorem" }
+tipo: teorema
+definicion:
+  es: "La media de una muestra grande sigue aproximadamente una normal, tenga la forma que tenga la población."
+  en: "The mean of a large sample approximately follows a normal, whatever the shape of the population."
+formula: "\\bar{X} \\approx N\\left(\\mu,\\ \\dfrac{\\sigma}{\\sqrt{n}}\\right)"
+ejemplo:
+  es: "La media de 40 esperas exponenciales de media 10 es casi $N(10,\\ 1{,}5811)$."
+  en: "The mean of 40 exponential waits with mean 10 is almost $N(10,\\ 1{,}5811)$."
+alias: { es: ["TLC", "TCL"], en: ["CLT"] }
+relacionados: [distribucion-normal, error-estandar, suma-de-normales]
+errores:
+  - es: "Decir que los datos se vuelven normales con $n$ grande: es la media."
+    en: "Saying that the data become normal with large $n$: it is the mean."

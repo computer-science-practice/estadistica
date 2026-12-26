@@ -1,0 +1,14 @@
+nombre: { es: "Error estándar", en: "Standard error" }
+tipo: definicion
+definicion:
+  es: "Desviación típica de un estadístico: cuánto cambia de una muestra a otra."
+  en: "Standard deviation of a statistic: how much it changes from one sample to another."
+formula: "\\sigma_{\\bar{X}} = \\dfrac{\\sigma}{\\sqrt{n}}"
+ejemplo:
+  es: "Con $\\sigma = 10$ y $n = 40$, $\\dfrac{10}{\\sqrt{40}} \\approx 1{,}5811$."
+  en: "With $\\sigma = 10$ and $n = 40$, $\\dfrac{10}{\\sqrt{40}} \\approx 1{,}5811$."
+alias: { es: ["error típico", "desviación típica de la media"], en: ["standard deviation of the mean"] }
+relacionados: [distribucion-muestral, teorema-del-limite-central, varianza-y-desviacion-tipica]
+errores:
+  - es: "Dividir entre $n$ en lugar de entre $\\sqrt{n}$."
+    en: "Dividing by $n$ instead of by $\\sqrt{n}$."

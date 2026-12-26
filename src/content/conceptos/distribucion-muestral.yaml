@@ -1,0 +1,12 @@
+nombre: { es: "Distribución muestral", en: "Sampling distribution" }
+tipo: definicion
+definicion:
+  es: "Distribución de los valores que toma un estadístico en todas las muestras posibles de un mismo tamaño."
+  en: "Distribution of the values that a statistic takes in all the possible samples of the same size."
+ejemplo:
+  es: "Las medias de todas las muestras de 40 viajes."
+  en: "The means of all the samples of 40 trips."
+relacionados: [error-estandar, teorema-del-limite-central, parametro-y-estadistico]
+errores:
+  - es: "Confundirla con la distribución de los datos de una muestra."
+    en: "Confusing it with the distribution of the data in one sample."

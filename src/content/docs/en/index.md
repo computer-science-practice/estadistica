@@ -50,7 +50,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 ### Inference
 
-10. Distribution of the mean and the central limit theorem
+10. [Distribution of the mean and the central limit theorem](temario/tema-10/) · [summary](resumen/tema-10/) · [exercises](ejercicios/tema-10/) · [exam](ejercicios/tema-10/examen/)
 11. Confidence intervals
 12. Hypothesis testing
 13. Two-sample tests

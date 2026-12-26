@@ -1,0 +1,10 @@
+nombre: { es: "Grados de libertad", en: "Degrees of freedom" }
+tipo: definicion
+definicion:
+  es: "Cuántos datos quedan libres después de calcular lo que hace falta."
+  en: "How many data remain free after computing what is needed."
+ejemplo:
+  es: "La desviación típica de 25 datos tiene 24."
+  en: "The standard deviation of 25 data has 24."
+alias: { es: ["g. l.", "df"], en: ["d. f.", "df"] }
+relacionados: [distribucion-t-de-student, cuasivarianza]
