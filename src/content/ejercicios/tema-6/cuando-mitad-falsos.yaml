@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- falsos-positivos
+- teorema-de-bayes
+enunciado:
+  es: Una prueba tiene sensibilidad 0,9 y especificidad 0,9. ¿Qué parte de la población tiene que tener
+    el problema para que un positivo acierte **la mitad** de las veces?
+  en: A test has sensitivity 0,9 and specificity 0,9. What part of the population must have the problem
+    for a positive to be right **half** of the times?
+respuesta:
+  valor: 0,1
+decimales: 4
+pistas:
+- es: Los positivos buenos y los falsos tienen que ser los mismos.
+  en: True and false positives must be equal in number.
+explicacion:
+  es: $0{,}9p = 0{,}1(1 - p)$, de donde $p = 0{,}1$. Si el problema es más raro, la mayoría de los positivos
+    son falsos ([[falsos-positivos]]).
+  en: $0{,}9p = 0{,}1(1 - p)$, which gives $p = 0{,}1$. If the problem is rarer, most positives are false
+    ([[falsos-positivos|false positives]]).

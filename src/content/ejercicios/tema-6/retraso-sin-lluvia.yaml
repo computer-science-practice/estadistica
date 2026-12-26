@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-de-bayes
+enunciado:
+  es: Llueve el 30 % de los días. Con lluvia hay retraso el 40 % de las veces y sin lluvia, el 10 %. Hoy
+    **no** ha habido retraso. ¿Cuál es la probabilidad de que haya llovido?
+  en: It rains 30 % of the days. With rain there is a delay 40 % of the times and without rain, 10 %.
+    Today there was **no** delay. What is the probability that it rained?
+respuesta:
+  valor: 0,2222
+decimales: 4
+pistas:
+- es: 'Usa las ramas de "sin retraso": 0,6 y 0,9.'
+  en: 'Use the "no delay" branches: 0,6 and 0,9.'
+explicacion:
+  es: $\dfrac{0{,}3 \cdot 0{,}6}{0{,}3 \cdot 0{,}6 + 0{,}7 \cdot 0{,}9} = \dfrac{0{,}18}{0{,}81} \approx
+    0{,}2222$ ([[teorema-de-bayes|Bayes]]).
+  en: $\dfrac{0{,}3 \cdot 0{,}6}{0{,}3 \cdot 0{,}6 + 0{,}7 \cdot 0{,}9} = \dfrac{0{,}18}{0{,}81} \approx
+    0{,}2222$ ([[teorema-de-bayes|Bayes]]).

@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sucesos-independientes
+enunciado:
+  es: ¿Cuál es la probabilidad de sacar tres caras seguidas con una moneda?
+  en: What is the probability of getting three heads in a row with a coin?
+respuesta:
+  valor: 0,125
+decimales: 4
+pistas:
+- es: Multiplica la de cada lanzamiento.
+  en: Multiply that of each toss.
+explicacion:
+  es: $0{,}5^3 = 0{,}125$ ([[sucesos-independientes|independencia]]).
+  en: $0{,}5^3 = 0{,}125$ ([[sucesos-independientes|independence]]).

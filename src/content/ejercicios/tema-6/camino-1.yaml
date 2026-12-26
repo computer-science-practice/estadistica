@@ -1,0 +1,49 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- diagrama-de-arbol
+enunciado:
+  es: Según el árbol, ¿cuál es la probabilidad de que haya lluvia **y** retraso?
+  en: According to the tree, what is the probability of rain **and** a delay?
+figura:
+  datos:
+    tipo: arbol
+    descripcion:
+      es: 'Árbol. lluvia 0,3: retraso 0,4, a tiempo 0,6. seco 0,7: retraso 0,1, a tiempo 0,9.'
+      en: 'Tree. rain 0,3: delay 0,4, on time 0,6. dry 0,7: delay 0,1, on time 0,9.'
+    ramas:
+    - nombre:
+        es: lluvia
+        en: rain
+      p: 0,3
+      ramas:
+      - nombre:
+          es: retraso
+          en: delay
+        p: 0,4
+      - nombre:
+          es: a tiempo
+          en: on time
+        p: 0,6
+    - nombre:
+        es: seco
+        en: dry
+      p: 0,7
+      ramas:
+      - nombre:
+          es: retraso
+          en: delay
+        p: 0,1
+      - nombre:
+          es: a tiempo
+          en: on time
+        p: 0,9
+respuesta:
+  valor: 0,12
+decimales: 4
+pistas:
+- es: Multiplica las ramas del camino.
+  en: Multiply the branches of the path.
+explicacion:
+  es: $0{,}3 \cdot 0{,}4 = 0{,}12$ ([[diagrama-de-arbol|árbol]]).
+  en: $0{,}3 \cdot 0{,}4 = 0{,}12$ ([[diagrama-de-arbol|tree]]).

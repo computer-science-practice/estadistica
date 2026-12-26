@@ -1,0 +1,49 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- probabilidad-total
+enunciado:
+  es: Según el árbol, ¿cuál es la probabilidad de que haya retraso?
+  en: According to the tree, what is the probability of a delay?
+figura:
+  datos:
+    tipo: arbol
+    descripcion:
+      es: 'Árbol. lluvia 0,6: retraso 0,15, a tiempo 0,85. seco 0,4: retraso 0,35, a tiempo 0,65.'
+      en: 'Tree. rain 0,6: delay 0,15, on time 0,85. dry 0,4: delay 0,35, on time 0,65.'
+    ramas:
+    - nombre:
+        es: lluvia
+        en: rain
+      p: 0,6
+      ramas:
+      - nombre:
+          es: retraso
+          en: delay
+        p: 0,15
+      - nombre:
+          es: a tiempo
+          en: on time
+        p: 0,85
+    - nombre:
+        es: seco
+        en: dry
+      p: 0,4
+      ramas:
+      - nombre:
+          es: retraso
+          en: delay
+        p: 0,35
+      - nombre:
+          es: a tiempo
+          en: on time
+        p: 0,65
+respuesta:
+  valor: 0,23
+decimales: 4
+pistas:
+- es: Suma los dos caminos que acaban en retraso.
+  en: Add the two paths that end in a delay.
+explicacion:
+  es: $0{,}6 \cdot 0{,}15 + 0{,}4 \cdot 0{,}35 = 0{,}23$ ([[probabilidad-total]]).
+  en: $0{,}6 \cdot 0{,}15 + 0{,}4 \cdot 0{,}35 = 0{,}23$ ([[probabilidad-total|total probability]]).

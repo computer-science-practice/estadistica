@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-del-producto
+enunciado:
+  es: $P(A) = 0{,}25$ y $P(B \mid A) = 0{,}8$. ¿Cuánto vale $P(A \cap B)$?
+  en: $P(A) = 0{,}25$ and $P(B \mid A) = 0{,}8$. What is $P(A \cap B)$?
+respuesta:
+  valor: 0,2
+decimales: 4
+pistas:
+- es: Multiplica la del primero por la condicionada.
+  en: Multiply that of the first by the conditional one.
+explicacion:
+  es: $0{,}25 \cdot 0{,}8 = 0{,}2$ ([[regla-del-producto]]).
+  en: $0{,}25 \cdot 0{,}8 = 0{,}2$ ([[regla-del-producto|product rule]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sucesos-independientes
+enunciado:
+  es: Tres sensores independientes aciertan con probabilidad 0,9 cada uno, y se hace caso a la mayoría.
+    ¿Cuál es la probabilidad de que la mayoría acierte?
+  en: Three independent sensors are right with probability 0,9 each, and the majority is followed. What
+    is the probability that the majority is right?
+respuesta:
+  valor: 0,972
+decimales: 4
+pistas:
+- es: Aciertan los tres, o justo dos, que pueden ser tres parejas.
+  en: All three are right, or exactly two, which can be three pairs.
+explicacion:
+  es: $0{,}9^3 + 3 \cdot 0{,}9^2 \cdot 0{,}1 = 0{,}729 + 0{,}243 = 0{,}972$ ([[sucesos-independientes|independencia]]).
+  en: $0{,}9^3 + 3 \cdot 0{,}9^2 \cdot 0{,}1 = 0{,}729 + 0{,}243 = 0{,}972$ ([[sucesos-independientes|independence]]).

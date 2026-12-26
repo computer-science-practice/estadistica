@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sucesos-independientes
+enunciado:
+  es: 'Se lanzan dos monedas. $A$: "la 1.ª es cara"; $B$: "la 2.ª es cara"; $C$: "salen iguales". ¿Son
+    independientes?'
+  en: 'Two coins are tossed. $A$: "the 1st is heads"; $B$: "the 2nd is heads"; $C$: "they are equal".
+    Are they independent?'
+opciones:
+- texto:
+    es: Los tres son independientes entre sí
+    en: All three are independent of each other
+  porque:
+    es: $P(A \cap B \cap C) = \dfrac{1}{4}$, no $\dfrac{1}{8}$.
+    en: $P(A \cap B \cap C) = \dfrac{1}{4}$, not $\dfrac{1}{8}$.
+- texto:
+    es: $A$ y $C$ no son independientes entre sí
+    en: $A$ and $C$ are not independent of each other
+  porque:
+    es: $P(A \cap C) = \dfrac{1}{4} = \dfrac{1}{2} \cdot \dfrac{1}{2}$.
+    en: $P(A \cap C) = \dfrac{1}{4} = \dfrac{1}{2} \cdot \dfrac{1}{2}$.
+- texto:
+    es: Lo son dos a dos, pero no los tres juntos
+    en: They are in pairs, but not all three together
+  correcta: true
+  porque:
+    es: Si ocurren $A$ y $B$, $C$ ocurre seguro.
+    en: If $A$ and $B$ happen, $C$ happens for certain.
+- texto:
+    es: $A$ y $B$ son sucesos incompatibles
+    en: $A$ and $B$ are mutually exclusive events
+  porque:
+    es: Pueden salir dos caras.
+    en: Two heads can come out.
+pistas:
+- es: Comprueba cada pareja y después los tres.
+  en: Check each pair and then all three.
+explicacion:
+  es: 'Cada pareja tiene probabilidad $\dfrac{1}{4}$, pero los tres también: tendría que ser $\dfrac{1}{8}$
+    ([[sucesos-independientes|independencia]]).'
+  en: 'Each pair has probability $\dfrac{1}{4}$, but so do all three: it should be $\dfrac{1}{8}$ ([[sucesos-independientes|independence]]).'

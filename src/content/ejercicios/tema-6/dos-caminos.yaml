@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- probabilidad-total
+enunciado:
+  es: En un árbol, los caminos que acaban en "retraso" valen 0,12 y 0,07. ¿Cuál es la probabilidad de
+    retraso?
+  en: In a tree, the paths ending in "delay" are 0,12 and 0,07. What is the probability of a delay?
+respuesta:
+  valor: 0,19
+pistas:
+- es: Los caminos son casos separados.
+  en: The paths are separate cases.
+explicacion:
+  es: $0{,}12 + 0{,}07 = 0{,}19$ ([[probabilidad-total]]).
+  en: $0{,}12 + 0{,}07 = 0{,}19$ ([[probabilidad-total|total probability]]).

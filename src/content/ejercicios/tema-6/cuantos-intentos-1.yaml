@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sucesos-independientes
+enunciado:
+  es: En cada viaje hay una probabilidad $0{,}05$ de incidencia, y los viajes son independientes. ¿Cuántos
+    viajes hacen falta, como mínimo, para que la probabilidad de alguna incidencia sea **al menos** $0{,}95$?
+  en: In each trip there is a probability $0{,}05$ of an incident, and the trips are independent. What
+    is the minimum number of trips needed for the probability of some incident to be **at least** $0{,}95$?
+respuesta:
+  valor: '59'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: Plantea $1 - 0{,}95^n \ge 0{,}95$ y usa logaritmos.
+  en: Set up $1 - 0{,}95^n \ge 0{,}95$ and use logarithms.
+explicacion:
+  es: '$0{,}95^n \le 0{,}05$, así que $n \ge \dfrac{\ln 0{,}05}{\ln 0{,}95} \approx 58{,}4$: hacen falta
+    $59$ viajes ([[sucesos-independientes|al menos una vez]]).'
+  en: '$0{,}95^n \le 0{,}05$, so $n \ge \dfrac{\ln 0{,}05}{\ln 0{,}95} \approx 58{,}4$: $59$ trips are
+    needed ([[sucesos-independientes|at least once]]).'

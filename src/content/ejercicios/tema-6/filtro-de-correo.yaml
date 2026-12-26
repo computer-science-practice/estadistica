@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-de-bayes
+enunciado:
+  es: El 40 % de los correos es basura. La palabra "gratis" sale en el 25 % de la basura y en el 1 % del
+    resto; "oferta", en el 30 % y en el 5 %. Dentro de cada tipo, las dos son independientes. Un correo
+    tiene **las dos**. ¿Cuál es la probabilidad de que sea basura?
+  en: 40 % of emails are spam. The word "free" appears in 25 % of the spam and in 1 % of the rest; "offer",
+    in 30 % and in 5 %. Within each type, the two are independent. An email has **both**. What is the
+    probability that it is spam?
+respuesta:
+  valor: 0,9901
+decimales: 4
+pistas:
+- es: En cada tipo, multiplica las dos palabras.
+  en: For each type, multiply the two words.
+explicacion:
+  es: $\dfrac{0{,}4 \cdot 0{,}25 \cdot 0{,}3}{0{,}4 \cdot 0{,}25 \cdot 0{,}3 + 0{,}6 \cdot 0{,}01 \cdot
+    0{,}05} = \dfrac{0{,}03}{0{,}0303} \approx 0{,}9901$ ([[teorema-de-bayes|Bayes]]).
+  en: $\dfrac{0{,}4 \cdot 0{,}25 \cdot 0{,}3}{0{,}4 \cdot 0{,}25 \cdot 0{,}3 + 0{,}6 \cdot 0{,}01 \cdot
+    0{,}05} = \dfrac{0{,}03}{0{,}0303} \approx 0{,}9901$ ([[teorema-de-bayes|Bayes]]).

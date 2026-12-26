@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sucesos-independientes
+- probabilidad-de-la-union
+enunciado:
+  es: $A$ y $B$ son independientes, con $P(A) = 0{,}3$ y $P(B) = 0{,}2$. ¿Cuánto vale $P(A \cup B)$?
+  en: $A$ and $B$ are independent, with $P(A) = 0{,}3$ and $P(B) = 0{,}2$. What is $P(A \cup B)$?
+respuesta:
+  valor: 0,44
+decimales: 4
+pistas:
+- es: La intersección es el producto.
+  en: The intersection is the product.
+explicacion:
+  es: $0{,}3 + 0{,}2 - 0{,}3 \cdot 0{,}2 = 0{,}44$ ([[sucesos-independientes|independencia]]).
+  en: $0{,}3 + 0{,}2 - 0{,}3 \cdot 0{,}2 = 0{,}44$ ([[sucesos-independientes|independence]]).

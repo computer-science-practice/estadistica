@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- probabilidad-total
+enunciado:
+  es: Si hoy llueve, mañana llueve con probabilidad 0,6; si hoy no, con 0,2. Hoy llueve. ¿Cuál es la probabilidad
+    de que llueva **pasado mañana**?
+  en: If it rains today, it rains tomorrow with probability 0,6; if not, with 0,2. Today it rains. What
+    is the probability that it rains **the day after tomorrow**?
+respuesta:
+  valor: 0,44
+decimales: 4
+pistas:
+- es: 'Mañana puede llover o no: son dos caminos.'
+  en: 'Tomorrow it may rain or not: there are two paths.'
+explicacion:
+  es: $0{,}6 \cdot 0{,}6 + 0{,}4 \cdot 0{,}2 = 0{,}36 + 0{,}08 = 0{,}44$ ([[probabilidad-total]]).
+  en: $0{,}6 \cdot 0{,}6 + 0{,}4 \cdot 0{,}2 = 0{,}36 + 0{,}08 = 0{,}44$ ([[probabilidad-total|total probability]]).

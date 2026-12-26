@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-de-bayes
+enunciado:
+  es: El 62,5 % de los usuarios tiene abono anual. Usan casco el 48 % de los anuales y el 20 % de los
+    ocasionales. De los que llevan casco, ¿qué parte tiene abono anual?
+  en: 62,5 % of users have an annual pass. 48 % of the annual users and 20 % of the casual ones wear a
+    helmet. Of those with a helmet, what part has an annual pass?
+respuesta:
+  valor: 0,8
+decimales: 4
+pistas:
+- es: Piensa en 1000 usuarios.
+  en: Think of 1000 users.
+explicacion:
+  es: $\dfrac{0{,}625 \cdot 0{,}48}{0{,}625 \cdot 0{,}48 + 0{,}375 \cdot 0{,}2} = \dfrac{0{,}3}{0{,}375}
+    = 0{,}8$ ([[teorema-de-bayes|Bayes]]).
+  en: $\dfrac{0{,}625 \cdot 0{,}48}{0{,}625 \cdot 0{,}48 + 0{,}375 \cdot 0{,}2} = \dfrac{0{,}3}{0{,}375}
+    = 0{,}8$ ([[teorema-de-bayes|Bayes]]).

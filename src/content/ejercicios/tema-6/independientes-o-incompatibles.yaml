@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sucesos-independientes
+enunciado:
+  es: ¿Verdadero o falso? Si $A$ y $B$ son incompatibles y los dos tienen probabilidad positiva, entonces
+    son independientes.
+  en: True or false? If $A$ and $B$ are mutually exclusive and both have positive probability, then they
+    are independent.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Si ocurre $A$, ¿qué pasa con $B$?
+  en: If $A$ happens, what about $B$?
+explicacion:
+  es: 'Si ocurre uno, el otro ya no puede: $P(B \mid A) = 0 \ne P(B)$ ([[sucesos-independientes|independencia]]).'
+  en: 'If one happens, the other no longer can: $P(B \mid A) = 0 \ne P(B)$ ([[sucesos-independientes|independence]]).'

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sucesos-independientes
+- probabilidad-de-la-union
+enunciado:
+  es: $A$ y $B$ son independientes, con $P(A) = 0{,}85$ y $P(B) = 0{,}4$. ¿Cuánto vale $P(A \cup B)$?
+  en: $A$ and $B$ are independent, with $P(A) = 0{,}85$ and $P(B) = 0{,}4$. What is $P(A \cup B)$?
+respuesta:
+  valor: 0,91
+decimales: 4
+pistas:
+- es: La intersección es el producto.
+  en: The intersection is the product.
+explicacion:
+  es: $0{,}85 + 0{,}4 - 0{,}85 \cdot 0{,}4 = 0{,}91$ ([[sucesos-independientes|independencia]]).
+  en: $0{,}85 + 0{,}4 - 0{,}85 \cdot 0{,}4 = 0{,}91$ ([[sucesos-independientes|independence]]).

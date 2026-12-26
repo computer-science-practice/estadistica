@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- probabilidad-total
+enunciado:
+  es: El taller A repara el 50 % de las bicis, el B el 30 % y el C el 20 %. Vuelven a fallar el 2 %, el
+    4 % y el 7 %. ¿Qué parte de las reparadas vuelve a fallar?
+  en: Workshop A repairs 50 % of the bikes, B 30 % and C 20 %. 2 %, 4 % and 7 % of them fail again. What
+    part of the repaired bikes fails again?
+respuesta:
+  valor: 0,036
+decimales: 4
+pistas:
+- es: Haz la media con los pesos de cada taller.
+  en: Average with the weights of each workshop.
+explicacion:
+  es: $0{,}5 \cdot 0{,}02 + 0{,}3 \cdot 0{,}04 + 0{,}2 \cdot 0{,}07 = 0{,}01 + 0{,}012 + 0{,}014 = 0{,}036$
+    ([[probabilidad-total]]).
+  en: $0{,}5 \cdot 0{,}02 + 0{,}3 \cdot 0{,}04 + 0{,}2 \cdot 0{,}07 = 0{,}01 + 0{,}012 + 0{,}014 = 0{,}036$
+    ([[probabilidad-total|total probability]]).

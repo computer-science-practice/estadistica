@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-de-bayes
+- regla-del-producto
+enunciado:
+  es: De $8$ bicis, $3$ son eléctricas. Se cogen dos seguidas sin devolver, y la **segunda** es eléctrica.
+    ¿Cuál es la probabilidad de que la primera también lo fuera?
+  en: Of $8$ bikes, $3$ are electric. Two are taken one after the other without replacement, and the **second**
+    is electric. What is the probability that the first was electric too?
+respuesta:
+  valor: 0,2857
+decimales: 4
+pistas:
+- es: Divide el camino "las dos eléctricas" entre todos los que acaban en eléctrica.
+  en: Divide the path "both electric" by all those that end in electric.
+explicacion:
+  es: 'La segunda es eléctrica con probabilidad $\dfrac{3 \cdot 2 + 5 \cdot 3}{8 \cdot 7} = \dfrac{3}{8}$,
+    y $\dfrac{3 \cdot 2}{8 \cdot 7} : \dfrac{3}{8} = \dfrac{2}{7} \approx 0{,}2857$ ([[teorema-de-bayes|Bayes]]).'
+  en: 'The second is electric with probability $\dfrac{3 \cdot 2 + 5 \cdot 3}{8 \cdot 7} = \dfrac{3}{8}$,
+    and $\dfrac{3 \cdot 2}{8 \cdot 7} : \dfrac{3}{8} = \dfrac{2}{7} \approx 0{,}2857$ ([[teorema-de-bayes|Bayes]]).'

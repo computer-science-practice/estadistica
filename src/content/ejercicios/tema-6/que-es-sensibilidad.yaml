@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- falsos-positivos
+enunciado:
+  es: ¿Qué es la **sensibilidad** de una prueba?
+  en: What is the **sensitivity** of a test?
+opciones:
+- texto:
+    es: La parte de los positivos que tiene el problema
+    en: The part of the positives that have the problem
+  porque:
+    es: Esa se calcula con Bayes.
+    en: That one is computed with Bayes.
+- texto:
+    es: La parte de todos los que da positivo
+    en: The part of everyone that tests positive
+  porque:
+    es: Esa es la probabilidad total.
+    en: That is the total probability.
+- texto:
+    es: La parte de los que tienen el problema que da positivo
+    en: The part of those with the problem that test positive
+  correcta: true
+  porque:
+    es: Es $P(\text{positivo} \mid \text{lo tiene})$.
+    en: It is $P(\text{positive} \mid \text{has it})$.
+- texto:
+    es: La parte de los sanos que da negativo
+    en: The part of the healthy ones that test negative
+  porque:
+    es: Esa es la especificidad.
+    en: That is the specificity.
+pistas:
+- es: Mide si detecta el problema cuando lo hay.
+  en: It measures whether it detects the problem when it is there.
+explicacion:
+  es: Sensibilidad mira a los que lo tienen y especificidad, a los que no ([[falsos-positivos|sensibilidad]]).
+  en: Sensitivity looks at those who have it and specificity, at those who do not ([[falsos-positivos|sensitivity]]).

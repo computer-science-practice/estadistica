@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- probabilidad-condicionada
+- probabilidad-total
+enunciado:
+  es: En cada barrio, las bicis nuevas tienen **menos** averías que las viejas; en total, tienen **más**.
+    ¿Cómo es posible?
+  en: In every district, new bikes have **fewer** faults than old ones; overall, they have **more**. How
+    is that possible?
+opciones:
+- texto:
+    es: Las nuevas están sobre todo en los barrios con más averías
+    en: New ones are mostly in the districts with more faults
+  correcta: true
+  porque:
+    es: El total es una media con pesos distintos.
+    en: The total is an average with different weights.
+- texto:
+    es: 'Es imposible: el total tiene que ir igual que los barrios'
+    en: 'It is impossible: the total must follow the districts'
+  porque:
+    es: Solo si los pesos fueran los mismos.
+    en: Only if the weights were the same.
+- texto:
+    es: Hay que haber contado mal las averías de algún barrio
+    en: The faults of some district must have been miscounted
+  porque:
+    es: No hace falta ningún error.
+    en: No error is needed.
+- texto:
+    es: Las averías son independientes del tipo de bici
+    en: Faults are independent of the type of bike
+  porque:
+    es: Entonces no habría diferencias en cada barrio.
+    en: Then there would be no differences within a district.
+pistas:
+- es: Escribe el total como probabilidad total por barrios.
+  en: Write the total as a total probability over districts.
+explicacion:
+  es: Cada grupo reparte sus bicis de otra forma, y los pesos de la [[probabilidad-total]] cambian. Se
+    llama paradoja de Simpson.
+  en: Each group spreads its bikes differently, and the weights in the [[probabilidad-total|total probability]]
+    change. It is called Simpson's paradox.

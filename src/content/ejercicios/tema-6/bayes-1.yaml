@@ -1,0 +1,49 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-de-bayes
+enunciado:
+  es: Ha habido un retraso. ¿Cuál es la probabilidad de que lloviera?
+  en: There has been a delay. What is the probability that it was raining?
+figura:
+  datos:
+    tipo: arbol
+    descripcion:
+      es: 'Árbol. lluvia 0,3: retraso 0,4, a tiempo 0,6. seco 0,7: retraso 0,1, a tiempo 0,9.'
+      en: 'Tree. rain 0,3: delay 0,4, on time 0,6. dry 0,7: delay 0,1, on time 0,9.'
+    ramas:
+    - nombre:
+        es: lluvia
+        en: rain
+      p: 0,3
+      ramas:
+      - nombre:
+          es: retraso
+          en: delay
+        p: 0,4
+      - nombre:
+          es: a tiempo
+          en: on time
+        p: 0,6
+    - nombre:
+        es: seco
+        en: dry
+      p: 0,7
+      ramas:
+      - nombre:
+          es: retraso
+          en: delay
+        p: 0,1
+      - nombre:
+          es: a tiempo
+          en: on time
+        p: 0,9
+respuesta:
+  valor: 0,6316
+decimales: 4
+pistas:
+- es: El camino "lluvia y retraso" entre todos los que acaban en retraso.
+  en: The path "rain and delay" over all those that end in a delay.
+explicacion:
+  es: $\dfrac{0{,}12}{0{,}12 + 0{,}07} \approx 0{,}6316$ ([[teorema-de-bayes|Bayes]]).
+  en: $\dfrac{0{,}12}{0{,}12 + 0{,}07} \approx 0{,}6316$ ([[teorema-de-bayes|Bayes]]).

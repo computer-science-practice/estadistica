@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sucesos-independientes
+enunciado:
+  es: $A$ y $B$ son independientes, con $P(A) = 0{,}5$ y $P(B) = 0{,}2$. ¿Cuál es la probabilidad de que
+    ocurran los dos?
+  en: $A$ and $B$ are independent, with $P(A) = 0{,}5$ and $P(B) = 0{,}2$. What is the probability that
+    both happen?
+respuesta:
+  valor: 0,1
+decimales: 4
+pistas:
+- es: Como son independientes, se multiplican.
+  en: As they are independent, multiply.
+explicacion:
+  es: $0{,}5 \cdot 0{,}2 = 0{,}1$ ([[sucesos-independientes|independencia]]).
+  en: $0{,}5 \cdot 0{,}2 = 0{,}1$ ([[sucesos-independientes|independence]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sucesos-independientes
+enunciado:
+  es: $P(A) = 0{,}4$, $P(B) = 0{,}5$ y $P(A \cap B) = 0{,}25$. ¿Son independientes?
+  en: $P(A) = 0{,}4$, $P(B) = 0{,}5$ and $P(A \cap B) = 0{,}25$. Are they independent?
+opciones:
+- texto:
+    es: 'Sí: las dos son menores que 1'
+    en: 'Yes: both are less than 1'
+  porque:
+    es: Eso pasa siempre.
+    en: That is always so.
+- texto:
+    es: 'No: el producto vale 0,2, no 0,25'
+    en: 'No: the product is 0,2, not 0,25'
+  correcta: true
+  porque:
+    es: $0{,}4 \cdot 0{,}5 = 0{,}2$.
+    en: $0{,}4 \cdot 0{,}5 = 0{,}2$.
+- texto:
+    es: No se puede saber con estos datos
+    en: It cannot be known from these data
+  porque:
+    es: Basta con multiplicar.
+    en: Multiplying is enough.
+- texto:
+    es: 'Sí: la intersección no es 0'
+    en: 'Yes: the intersection is not 0'
+  porque:
+    es: Eso solo dice que no son incompatibles.
+    en: That only says they are not mutually exclusive.
+pistas:
+- es: Compara la intersección con el producto.
+  en: Compare the intersection with the product.
+explicacion:
+  es: Son independientes si $P(A \cap B) = P(A) \cdot P(B)$ ([[sucesos-independientes|independencia]]).
+  en: They are independent if $P(A \cap B) = P(A) \cdot P(B)$ ([[sucesos-independientes|independence]]).

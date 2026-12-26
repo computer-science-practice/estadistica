@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sucesos-independientes
+enunciado:
+  es: Dos estaciones independientes están vacías con probabilidad 0,3 y 0,2. ¿Cuál es la probabilidad
+    de que esté vacía **justo una**?
+  en: Two independent stations are empty with probability 0,3 and 0,2. What is the probability that **exactly
+    one** is empty?
+respuesta:
+  valor: 0,38
+decimales: 4
+pistas:
+- es: 'Son dos casos: la primera y no la segunda, o al revés.'
+  en: 'There are two cases: the first and not the second, or the other way round.'
+explicacion:
+  es: $0{,}3 \cdot 0{,}8 + 0{,}7 \cdot 0{,}2 = 0{,}24 + 0{,}14 = 0{,}38$ ([[sucesos-independientes|independencia]]).
+  en: $0{,}3 \cdot 0{,}8 + 0{,}7 \cdot 0{,}2 = 0{,}24 + 0{,}14 = 0{,}38$ ([[sucesos-independientes|independence]]).

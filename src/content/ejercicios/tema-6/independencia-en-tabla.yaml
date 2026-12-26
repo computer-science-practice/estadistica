@@ -1,0 +1,51 @@
+tipo: test
+dificultad: media
+conceptos:
+- sucesos-independientes
+enunciado:
+  es: ¿Son independientes el abono y el casco en esta tabla?
+  en: Are the pass and the helmet independent in this table?
+figura:
+  codigo:
+    es: '           casco  sin casco
+
+      anual         60         90
+
+      ocasional     40         60'
+    en: '        helmet  no helmet
+
+      annual      60         90
+
+      casual      40         60'
+opciones:
+- texto:
+    es: 'No: las cuatro celdas son distintas de 0'
+    en: 'No: the four cells are not 0'
+  porque:
+    es: Eso solo dice que no son incompatibles.
+    en: That only says that they are not mutually exclusive.
+- texto:
+    es: 'No: hay más cascos con abono anual'
+    en: 'No: there are more helmets with an annual pass'
+  porque:
+    es: También hay más usuarios anuales.
+    en: There are also more annual users.
+- texto:
+    es: 'Sí: las dos filas suman 250'
+    en: 'Yes: the two rows add up to 250'
+  porque:
+    es: El total no dice nada de eso.
+    en: The total says nothing about it.
+- texto:
+    es: 'Sí: lleva casco el 40 % en las dos filas'
+    en: 'Yes: 40 % wear a helmet in both rows'
+  correcta: true
+  porque:
+    es: Saber el abono no cambia la probabilidad.
+    en: Knowing the pass does not change the probability.
+pistas:
+- es: Compara la parte con casco de cada fila.
+  en: Compare the helmet part of each row.
+explicacion:
+  es: $\dfrac{60}{150} = \dfrac{40}{100} = 0{,}4$ ([[sucesos-independientes|independencia]]).
+  en: $\dfrac{60}{150} = \dfrac{40}{100} = 0{,}4$ ([[sucesos-independientes|independence]]).

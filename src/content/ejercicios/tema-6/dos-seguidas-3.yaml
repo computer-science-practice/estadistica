@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-del-producto
+enunciado:
+  es: De $8$ bicis, $5$ son eléctricas. Se cogen dos seguidas sin devolver. ¿Cuál es la probabilidad de
+    que las dos sean eléctricas?
+  en: Of $8$ bikes, $5$ are electric. Two are taken one after the other without replacement. What is the
+    probability that both are electric?
+respuesta:
+  valor: 0,3571
+decimales: 4
+pistas:
+- es: Para la segunda queda una eléctrica menos y una bici menos.
+  en: For the second there is one electric fewer and one bike fewer.
+explicacion:
+  es: $\dfrac{5}{8} \cdot \dfrac{4}{7} \approx 0{,}3571$ ([[regla-del-producto]]).
+  en: $\dfrac{5}{8} \cdot \dfrac{4}{7} \approx 0{,}3571$ ([[regla-del-producto|product rule]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- probabilidad-condicionada
+- probabilidad-de-la-union
+enunciado:
+  es: $P(A) = 0{,}3$, $P(B) = 0{,}6$ y $P(A \cup B) = 0{,}65$. ¿Cuánto vale $P(A \mid B)$?
+  en: $P(A) = 0{,}3$, $P(B) = 0{,}6$ and $P(A \cup B) = 0{,}65$. What is $P(A \mid B)$?
+respuesta:
+  valor: 0,4167
+decimales: 4
+pistas:
+- es: Saca primero la intersección.
+  en: Find the intersection first.
+explicacion:
+  es: $P(A \cap B) = 0{,}3 + 0{,}6 - 0{,}65 = 0{,}25$ y $\dfrac{0{,}25}{0{,}6} \approx 0{,}4167$ ([[probabilidad-condicionada|condicionada]]).
+  en: $P(A \cap B) = 0{,}3 + 0{,}6 - 0{,}65 = 0{,}25$ and $\dfrac{0{,}25}{0{,}6} \approx 0{,}4167$ ([[probabilidad-condicionada|conditional]]).

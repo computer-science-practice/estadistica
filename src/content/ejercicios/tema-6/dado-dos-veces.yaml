@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sucesos-independientes
+enunciado:
+  es: Se lanza un dado dos veces y la primera sale un 6. ¿Cuál es la probabilidad de que la segunda salga
+    otro 6?
+  en: A die is rolled twice and the first gives a 6. What is the probability that the second gives another
+    6?
+respuesta:
+  valor: 0,1667
+decimales: 4
+pistas:
+- es: El dado no recuerda lo que ha salido.
+  en: The die does not remember what came out.
+explicacion:
+  es: Los lanzamientos son independientes ([[sucesos-independientes|independencia]]); $\dfrac{1}{36}$
+    es la de los dos seises antes de empezar.
+  en: The rolls are independent ([[sucesos-independientes|independence]]); $\dfrac{1}{36}$ is that of
+    two sixes before starting.

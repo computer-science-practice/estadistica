@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- probabilidad-condicionada
+enunciado:
+  es: $P(A \cap B) = 0{,}06$ y $P(B) = 0{,}24$. ¿Cuánto vale $P(A \mid B)$?
+  en: $P(A \cap B) = 0{,}06$ and $P(B) = 0{,}24$. What is $P(A \mid B)$?
+respuesta:
+  valor: 0,25
+decimales: 4
+pistas:
+- es: Divide la intersección entre la condición.
+  en: Divide the intersection by the condition.
+explicacion:
+  es: $\dfrac{0{,}06}{0{,}24} = 0{,}25$ ([[probabilidad-condicionada|condicionada]]).
+  en: $\dfrac{0{,}06}{0{,}24} = 0{,}25$ ([[probabilidad-condicionada|conditional]]).

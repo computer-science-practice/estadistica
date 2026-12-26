@@ -1,0 +1,48 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- diagrama-de-arbol
+enunciado:
+  es: ¿Qué probabilidad va en la rama con "?"?
+  en: What probability goes on the branch marked "?"?
+figura:
+  datos:
+    tipo: arbol
+    descripcion:
+      es: 'Árbol. lluvia 0,25: retraso 0,35, a tiempo ?. seco 0,75: retraso 0,1, a tiempo 0,9.'
+      en: 'Tree. rain 0,25: delay 0,35, on time ?. dry 0,75: delay 0,1, on time 0,9.'
+    ramas:
+    - nombre:
+        es: lluvia
+        en: rain
+      p: 0,25
+      ramas:
+      - nombre:
+          es: retraso
+          en: delay
+        p: 0,35
+      - nombre:
+          es: a tiempo
+          en: on time
+        p: '?'
+    - nombre:
+        es: seco
+        en: dry
+      p: 0,75
+      ramas:
+      - nombre:
+          es: retraso
+          en: delay
+        p: 0,1
+      - nombre:
+          es: a tiempo
+          en: on time
+        p: 0,9
+respuesta:
+  valor: 0,65
+pistas:
+- es: Las ramas de un mismo punto suman 1.
+  en: The branches from the same point add up to 1.
+explicacion:
+  es: $1 - 0{,}35 = 0{,}65$ ([[diagrama-de-arbol|árbol]]).
+  en: $1 - 0{,}35 = 0{,}65$ ([[diagrama-de-arbol|tree]]).

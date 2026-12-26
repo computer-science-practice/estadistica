@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- probabilidad-condicionada
+enunciado:
+  es: Se elige un viaje al azar **en festivo**. ¿Cuál es la probabilidad de que sea de un usuario **anual**?
+  en: A trip is chosen at random **on a holiday**. What is the probability that it belongs to an **annual**
+    user?
+figura:
+  codigo:
+    es: "> table(viajes$abono, viajes$jornada)\n            festivo laborable\n  anual          26   \
+      \    124\n  ocasional      50        40"
+    en: "> table(trips$pass, trips$daytype)\n         holiday weekday\n  annual      26     124\n  casual\
+      \      50      40"
+respuesta:
+  valor: 0,3421
+decimales: 4
+pistas:
+- es: Quédate con la columna de los festivos.
+  en: Keep the holiday column.
+explicacion:
+  es: $\dfrac{26}{26 + 50} \approx 0{,}3421$ ([[probabilidad-condicionada|condicionada]]).
+  en: $\dfrac{26}{26 + 50} \approx 0{,}3421$ ([[probabilidad-condicionada|conditional]]).

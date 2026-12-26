@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-de-bayes
+- sucesos-independientes
+enunciado:
+  es: El $1$ % de las bicis falla. Un sensor avisa en el $95$ % de las que fallan y en el $10$ % de las
+    buenas. Se pasa **dos veces**, con resultados independientes en cada bici, y avisa las dos. ¿Cuál
+    es la probabilidad de que falle?
+  en: $1$ % of the bikes are faulty. A sensor raises the alarm in $95$ % of the faulty ones and in $10$ %
+    of the good ones. It is used **twice**, with independent results on each bike, and it raises the alarm
+    both times. What is the probability that the bike is faulty?
+respuesta:
+  valor: 0,4769
+decimales: 4
+pistas:
+- es: En cada tipo de bici, la probabilidad de dos avisos es un cuadrado.
+  en: For each type of bike, the probability of two alarms is a square.
+explicacion:
+  es: $\dfrac{0{,}01 \cdot 0{,}95^2}{0{,}01 \cdot 0{,}95^2 + 0{,}99 \cdot 0{,}1^2} \approx 0{,}4769$.
+    Sale lo mismo si el resultado del primero se usa como nueva probabilidad a priori ([[teorema-de-bayes|Bayes]]).
+  en: $\dfrac{0{,}01 \cdot 0{,}95^2}{0{,}01 \cdot 0{,}95^2 + 0{,}99 \cdot 0{,}1^2} \approx 0{,}4769$.
+    The same comes out if the result of the first is used as a new prior probability ([[teorema-de-bayes|Bayes]]).

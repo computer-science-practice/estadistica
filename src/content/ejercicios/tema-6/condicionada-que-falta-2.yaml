@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- probabilidad-total
+enunciado:
+  es: El $60$ % de los días llueve. Con lluvia hay retraso con probabilidad $0{,}2$, y en total lo hay
+    con probabilidad $0{,}16$. ¿Cuál es la probabilidad de retraso **si no llueve**?
+  en: It rains on $60$ % of the days. With rain there is a delay with probability $0{,}2$, and overall
+    with probability $0{,}16$. What is the probability of a delay **if it does not rain**?
+respuesta:
+  valor: 0,1
+decimales: 4
+pistas:
+- es: Escribe la probabilidad total con una incógnita.
+  en: Write the total probability with an unknown.
+explicacion:
+  es: $0{,}6 \cdot 0{,}2 + 0{,}4x = 0{,}16$, así que $x = \dfrac{0{,}16 - 0{,}12}{0{,}4} \approx 0{,}1$
+    ([[probabilidad-total]]).
+  en: $0{,}6 \cdot 0{,}2 + 0{,}4x = 0{,}16$, so $x = \dfrac{0{,}16 - 0{,}12}{0{,}4} \approx 0{,}1$ ([[probabilidad-total|total
+    probability]]).

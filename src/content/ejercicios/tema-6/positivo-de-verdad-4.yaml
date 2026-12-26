@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-de-bayes
+- falsos-positivos
+enunciado:
+  es: Un sensor de frenos tiene sensibilidad $0{,}9$ y especificidad $0{,}7$. El $25$ % de las bicis tiene
+    los frenos mal. Si el sensor da positivo, ¿cuál es la probabilidad de que estén mal?
+  en: A brake sensor has sensitivity $0{,}9$ and specificity $0{,}7$. $25$ % of the bikes have bad brakes.
+    If the sensor gives a positive, what is the probability that they are bad?
+respuesta:
+  valor: 0,5
+decimales: 4
+pistas:
+- es: De las que están bien, da positivo por error el $30$ %.
+  en: Of those that are fine, $30$ % give a positive by mistake.
+explicacion:
+  es: $\dfrac{0{,}25 \cdot 0{,}9}{0{,}25 \cdot 0{,}9 + 0{,}75 \cdot 0{,}3} \approx 0{,}5$ ([[teorema-de-bayes|Bayes]]).
+  en: $\dfrac{0{,}25 \cdot 0{,}9}{0{,}25 \cdot 0{,}9 + 0{,}75 \cdot 0{,}3} \approx 0{,}5$ ([[teorema-de-bayes|Bayes]]).

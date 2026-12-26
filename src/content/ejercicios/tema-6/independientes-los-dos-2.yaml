@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sucesos-independientes
+enunciado:
+  es: $A$ y $B$ son independientes, con $P(A) = 0{,}7$ y $P(B) = 0{,}6$. ¿Cuál es la probabilidad de que
+    ocurran los dos?
+  en: $A$ and $B$ are independent, with $P(A) = 0{,}7$ and $P(B) = 0{,}6$. What is the probability that
+    both happen?
+respuesta:
+  valor: 0,42
+decimales: 4
+pistas:
+- es: Como son independientes, se multiplican.
+  en: As they are independent, multiply.
+explicacion:
+  es: $0{,}7 \cdot 0{,}6 = 0{,}42$ ([[sucesos-independientes|independencia]]).
+  en: $0{,}7 \cdot 0{,}6 = 0{,}42$ ([[sucesos-independientes|independence]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sucesos-independientes
+- probabilidad-de-la-union
+enunciado:
+  es: $A$ y $B$ son independientes, con $P(A) = 0{,}6$ y $P(B) = 0{,}5$. ¿Cuánto vale $P(A \cup B)$?
+  en: $A$ and $B$ are independent, with $P(A) = 0{,}6$ and $P(B) = 0{,}5$. What is $P(A \cup B)$?
+respuesta:
+  valor: 0,8
+decimales: 4
+pistas:
+- es: La intersección es el producto.
+  en: The intersection is the product.
+explicacion:
+  es: $0{,}6 + 0{,}5 - 0{,}6 \cdot 0{,}5 = 0{,}8$ ([[sucesos-independientes|independencia]]).
+  en: $0{,}6 + 0{,}5 - 0{,}6 \cdot 0{,}5 = 0{,}8$ ([[sucesos-independientes|independence]]).

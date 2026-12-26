@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sucesos-independientes
+enunciado:
+  es: Una luz funciona si va bien la batería (probabilidad 0,95) y va bien al menos una de sus dos bombillas
+    (0,9 cada una). Todo es independiente. ¿Cuál es la probabilidad de que funcione?
+  en: A light works if the battery is fine (probability 0,95) and at least one of its two bulbs is fine
+    (0,9 each). Everything is independent. What is the probability that it works?
+respuesta:
+  valor: 0,9405
+decimales: 4
+pistas:
+- es: Calcula primero la de las bombillas, con el contrario.
+  en: Compute the bulbs first, with the complement.
+explicacion:
+  es: 'Bombillas: $1 - 0{,}1^2 = 0{,}99$. Con la batería, $0{,}95 \cdot 0{,}99 = 0{,}9405$ ([[sucesos-independientes|independencia]]).'
+  en: 'Bulbs: $1 - 0{,}1^2 = 0{,}99$. With the battery, $0{,}95 \cdot 0{,}99 = 0{,}9405$ ([[sucesos-independientes|independence]]).'

@@ -1,0 +1,51 @@
+tipo: test
+dificultad: media
+conceptos:
+- teorema-de-bayes
+enunciado:
+  es: ¿Qué calcula la última línea?
+  en: What does the last line compute?
+figura:
+  codigo:
+    es: '> priori <- c(0.7, 0.3)      # sin lluvia, con lluvia
+
+      > retraso <- c(0.1, 0.4)     # probabilidad de retraso en cada caso
+
+      > priori[2] * retraso[2] / sum(priori * retraso)'
+    en: '> prior <- c(0.7, 0.3)      # no rain, rain
+
+      > delay <- c(0.1, 0.4)     # probability of a delay in each case
+
+      > prior[2] * delay[2] / sum(prior * delay)'
+opciones:
+- texto:
+    es: La probabilidad de retraso, si llueve
+    en: The probability of a delay, if it rains
+  porque:
+    es: 'Eso ya se sabe: 0,4.'
+    en: 'That is already known: 0,4.'
+- texto:
+    es: La probabilidad de que llueva y haya retraso
+    en: The probability that it rains and there is a delay
+  porque:
+    es: Eso es solo el numerador.
+    en: That is only the numerator.
+- texto:
+    es: La probabilidad de que lloviera, si hubo retraso
+    en: The probability that it rained, if there was a delay
+  correcta: true
+  porque:
+    es: Es el camino de la lluvia entre todos los de retraso.
+    en: It is the rain path over all the delay ones.
+- texto:
+    es: La probabilidad de que haya retraso
+    en: The probability of a delay
+  porque:
+    es: Eso es solo el denominador.
+    en: That is only the denominator.
+pistas:
+- es: El denominador es la probabilidad total de retraso.
+  en: The denominator is the total probability of a delay.
+explicacion:
+  es: Es el [[teorema-de-bayes]].
+  en: It is [[teorema-de-bayes|Bayes' theorem]].

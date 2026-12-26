@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-del-producto
+enunciado:
+  es: Se cogen dos bicis sin devolver la primera. ¿Por qué no son independientes "la 1.ª es roja" y "la
+    2.ª es roja"?
+  en: Two bikes are taken without putting back the first. Why are "the 1st is red" and "the 2nd is red"
+    not independent?
+opciones:
+- texto:
+    es: No pueden ser rojas las dos a la vez
+    en: Both cannot be red at once
+  porque:
+    es: Sí pueden, si hay al menos dos rojas.
+    en: They can, if there are at least two red ones.
+- texto:
+    es: Solo se pueden multiplicar dos dados
+    en: Only two dice can be multiplied
+  porque:
+    es: La regla vale para cualquier experimento.
+    en: The rule works for any experiment.
+- texto:
+    es: Cambian las bicis que quedan
+    en: The bikes that are left change
+  correcta: true
+  porque:
+    es: Queda una roja menos, o una de las otras.
+    en: One fewer red one is left, or one fewer of the others.
+- texto:
+    es: Las dos bicis se cogen el mismo día
+    en: Both bikes are taken on the same day
+  porque:
+    es: El día no importa.
+    en: The day does not matter.
+pistas:
+- es: ¿Cuántas rojas quedan después de la primera?
+  en: How many red ones are left after the first?
+explicacion:
+  es: 'Hay que usar la condicionada: $P(A) \cdot P(B \mid A)$ ([[regla-del-producto]]).'
+  en: 'We must use the conditional probability: $P(A) \cdot P(B \mid A)$ ([[regla-del-producto|product
+    rule]]).'

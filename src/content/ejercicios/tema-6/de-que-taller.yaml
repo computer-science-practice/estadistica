@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-de-bayes
+enunciado:
+  es: El taller A repara el 50 % de las bicis, el B el 30 % y el C el 20 %. Vuelven a fallar el 2 %, el
+    4 % y el 7 %. Una reparada vuelve a fallar. ¿Cuál es la probabilidad de que viniera del C?
+  en: Workshop A repairs 50 % of the bikes, B 30 % and C 20 %. 2 %, 4 % and 7 % of them fail again. A
+    repaired bike fails again. What is the probability that it came from C?
+respuesta:
+  valor: 0,3889
+decimales: 4
+pistas:
+- es: El camino de C entre la suma de los tres.
+  en: The path of C over the sum of the three.
+explicacion:
+  es: $\dfrac{0{,}2 \cdot 0{,}07}{0{,}036} = \dfrac{0{,}014}{0{,}036} \approx 0{,}3889$ ([[teorema-de-bayes|Bayes]]).
+  en: $\dfrac{0{,}2 \cdot 0{,}07}{0{,}036} = \dfrac{0{,}014}{0{,}036} \approx 0{,}3889$ ([[teorema-de-bayes|Bayes]]).

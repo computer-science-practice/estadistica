@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- falsos-positivos
+- teorema-de-bayes
+enunciado:
+  es: El 5 % de las bicis falla. Un sensor avisa en el 90 % de las que fallan y en el 8 % de las buenas.
+    Si **no** avisa, ¿cuál es la probabilidad de que la bici falle?
+  en: 5 % of the bikes are faulty. A sensor raises the alarm in 90 % of the faulty ones and in 8 % of
+    the good ones. If it does **not** raise the alarm, what is the probability that the bike is faulty?
+respuesta:
+  valor: 0,0057
+decimales: 4
+pistas:
+- es: Usa los caminos que acaban en "no avisa".
+  en: Use the paths that end in "no alarm".
+explicacion:
+  es: $\dfrac{0{,}05 \cdot 0{,}1}{0{,}05 \cdot 0{,}1 + 0{,}95 \cdot 0{,}92} = \dfrac{0{,}005}{0{,}879}
+    \approx 0{,}0057$ ([[teorema-de-bayes|Bayes]]).
+  en: $\dfrac{0{,}05 \cdot 0{,}1}{0{,}05 \cdot 0{,}1 + 0{,}95 \cdot 0{,}92} = \dfrac{0{,}005}{0{,}879}
+    \approx 0{,}0057$ ([[teorema-de-bayes|Bayes]]).

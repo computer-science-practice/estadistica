@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sucesos-independientes
+enunciado:
+  es: $A$ y $B$ son independientes, con $P(A) = 0{,}9$ y $P(B) = 0{,}95$. ¿Cuál es la probabilidad de
+    que ocurran los dos?
+  en: $A$ and $B$ are independent, with $P(A) = 0{,}9$ and $P(B) = 0{,}95$. What is the probability that
+    both happen?
+respuesta:
+  valor: 0,855
+decimales: 4
+pistas:
+- es: Como son independientes, se multiplican.
+  en: As they are independent, multiply.
+explicacion:
+  es: $0{,}9 \cdot 0{,}95 = 0{,}855$ ([[sucesos-independientes|independencia]]).
+  en: $0{,}9 \cdot 0{,}95 = 0{,}855$ ([[sucesos-independientes|independence]]).

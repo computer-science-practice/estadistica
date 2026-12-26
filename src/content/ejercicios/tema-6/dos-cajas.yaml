@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-de-bayes
+enunciado:
+  es: La caja A tiene 3 luces buenas y 1 mala; la B, 2 buenas y 3 malas. Se elige una caja al azar y de
+    ella, **dos** luces; las dos son buenas. ¿Cuál es la probabilidad de que la caja sea la A?
+  en: Box A has 3 good lights and 1 bad one; B, 2 good and 3 bad. A box is chosen at random and, from
+    it, **two** lights; both are good. What is the probability that the box is A?
+respuesta:
+  valor: 0,8333
+decimales: 4
+pistas:
+- es: En cada caja, calcula la probabilidad de dos buenas sin devolver.
+  en: In each box, compute the probability of two good ones without replacement.
+explicacion:
+  es: 'En A, $\dfrac{3}{4} \cdot \dfrac{2}{3} = 0{,}5$; en B, $\dfrac{2}{5} \cdot \dfrac{1}{4} = 0{,}1$.
+    Las cajas pesan lo mismo: $\dfrac{0{,}5}{0{,}5 + 0{,}1} \approx 0{,}8333$ ([[teorema-de-bayes|Bayes]]).'
+  en: 'In A, $\dfrac{3}{4} \cdot \dfrac{2}{3} = 0{,}5$; in B, $\dfrac{2}{5} \cdot \dfrac{1}{4} = 0{,}1$.
+    The boxes weigh the same: $\dfrac{0{,}5}{0{,}5 + 0{,}1} \approx 0{,}8333$ ([[teorema-de-bayes|Bayes]]).'

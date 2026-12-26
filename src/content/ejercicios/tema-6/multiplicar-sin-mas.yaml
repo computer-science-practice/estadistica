@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- regla-del-producto
+- sucesos-independientes
+enunciado:
+  es: El 30 % de los días llueve y el 25 % hay retrasos. Alguien dice que llueve y hay retraso el $0{,}3
+    \cdot 0{,}25 = 7{,}5$ % de los días. ¿Qué falla?
+  en: It rains 30 % of the days and there are delays on 25 %. Someone says that it rains and there is
+    a delay on $0{,}3 \cdot 0{,}25 = 7{,}5$ % of the days. What is wrong?
+opciones:
+- texto:
+    es: Ha supuesto que la lluvia no influye en el retraso
+    en: They assumed that rain does not affect delays
+  correcta: true
+  porque:
+    es: Multiplicar así solo vale si son independientes.
+    en: Multiplying like that only works if they are independent.
+- texto:
+    es: Tendría que haber sumado las dos probabilidades
+    en: They should have added the two probabilities
+  porque:
+    es: Sumar daría la unión de incompatibles.
+    en: Adding would give the union of exclusive events.
+- texto:
+    es: Tendría que haber dividido 0,25 entre 0,3
+    en: They should have divided 0,25 by 0,3
+  porque:
+    es: Ese cociente no es ninguna probabilidad útil.
+    en: That quotient is no useful probability.
+- texto:
+    es: 'Nada: la probabilidad de los dos es el producto'
+    en: 'Nothing: the probability of both is the product'
+  porque:
+    es: Hace falta la condicionada.
+    en: The conditional probability is needed.
+pistas:
+- es: ¿Hay más retrasos cuando llueve?
+  en: Are there more delays when it rains?
+explicacion:
+  es: Hay que usar $P(\text{lluvia}) \cdot P(\text{retraso} \mid \text{lluvia})$ ([[regla-del-producto]]).
+  en: We must use $P(\text{rain}) \cdot P(\text{delay} \mid \text{rain})$ ([[regla-del-producto|product
+    rule]]).

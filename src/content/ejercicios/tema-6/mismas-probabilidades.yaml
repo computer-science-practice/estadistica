@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- probabilidad-condicionada
+enunciado:
+  es: ¿Verdadero o falso? $P(A \mid B)$ y $P(B \mid A)$ son siempre iguales, porque la intersección es
+    la misma.
+  en: True or false? $P(A \mid B)$ and $P(B \mid A)$ are always equal, because the intersection is the
+    same.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Entre qué se divide en cada una?
+  en: What do we divide by in each one?
+explicacion:
+  es: La intersección es la misma, pero una se divide entre $P(B)$ y la otra entre $P(A)$ ([[probabilidad-condicionada|condicionada]]).
+  en: The intersection is the same, but one is divided by $P(B)$ and the other by $P(A)$ ([[probabilidad-condicionada|conditional]]).

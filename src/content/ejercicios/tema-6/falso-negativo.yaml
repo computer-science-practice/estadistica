@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- falsos-positivos
+enunciado:
+  es: Un filtro deja pasar un correo que **sí** es basura. ¿Qué ha sido?
+  en: A filter lets through an email that **is** spam. What was it?
+opciones:
+- texto:
+    es: Un acierto de la prueba
+    en: A correct result
+  porque:
+    es: Tenía que haberlo marcado.
+    en: It should have marked it.
+- texto:
+    es: La especificidad
+    en: The specificity
+  porque:
+    es: Eso es una probabilidad, no un caso.
+    en: That is a probability, not a case.
+- texto:
+    es: Un falso negativo
+    en: A false negative
+  correcta: true
+  porque:
+    es: Dice que no y sí lo era.
+    en: It says no and it was.
+- texto:
+    es: Un falso positivo
+    en: A false positive
+  porque:
+    es: Sería marcar como basura uno bueno.
+    en: That would be marking a good one as spam.
+pistas:
+- es: '"Positivo" es "marcado como basura".'
+  en: '"Positive" is "marked as spam".'
+explicacion:
+  es: Negativo, porque no lo marca; falso, porque se equivoca ([[falsos-positivos]]).
+  en: Negative, because it does not mark it; false, because it is wrong ([[falsos-positivos|false positives]]).

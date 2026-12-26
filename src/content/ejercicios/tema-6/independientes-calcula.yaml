@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sucesos-independientes
+- probabilidad-de-la-union
+enunciado:
+  es: $A$ y $B$ son independientes, $P(A) = 0{,}4$ y $P(A \cup B) = 0{,}7$. ¿Cuánto vale $P(B)$?
+  en: $A$ and $B$ are independent, $P(A) = 0{,}4$ and $P(A \cup B) = 0{,}7$. What is $P(B)$?
+respuesta:
+  valor: 0,5
+decimales: 4
+pistas:
+- es: $P(A \cap B) = 0{,}4 \cdot P(B)$.
+  en: $P(A \cap B) = 0{,}4 \cdot P(B)$.
+explicacion:
+  es: $0{,}4 + q - 0{,}4q = 0{,}7$, así que $0{,}6q = 0{,}3$ y $q = 0{,}5$ ([[sucesos-independientes|independencia]]).
+  en: $0{,}4 + q - 0{,}4q = 0{,}7$, so $0{,}6q = 0{,}3$ and $q = 0{,}5$ ([[sucesos-independientes|independence]]).

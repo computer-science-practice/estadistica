@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-de-bayes
+- falsos-positivos
+enunciado:
+  es: Un sensor de frenos tiene sensibilidad $0{,}8$ y especificidad $0{,}95$. El $10$ % de las bicis
+    tiene los frenos mal. Si el sensor da positivo, ¿cuál es la probabilidad de que estén mal?
+  en: A brake sensor has sensitivity $0{,}8$ and specificity $0{,}95$. $10$ % of the bikes have bad brakes.
+    If the sensor gives a positive, what is the probability that they are bad?
+respuesta:
+  valor: 0,64
+decimales: 4
+pistas:
+- es: De las que están bien, da positivo por error el $5$ %.
+  en: Of those that are fine, $5$ % give a positive by mistake.
+explicacion:
+  es: $\dfrac{0{,}1 \cdot 0{,}8}{0{,}1 \cdot 0{,}8 + 0{,}9 \cdot 0{,}05} \approx 0{,}64$ ([[teorema-de-bayes|Bayes]]).
+  en: $\dfrac{0{,}1 \cdot 0{,}8}{0{,}1 \cdot 0{,}8 + 0{,}9 \cdot 0{,}05} \approx 0{,}64$ ([[teorema-de-bayes|Bayes]]).

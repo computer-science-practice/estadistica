@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-de-bayes
+enunciado:
+  es: En un sorteo hay 3 cajas y una tiene premio. Eliges una. El presentador, que sabe dónde está, abre
+    **otra que está vacía** y te deja cambiar. ¿Cuál es la probabilidad de ganar si cambias?
+  en: In a draw there are 3 boxes and one has a prize. You choose one. The host, who knows where it is,
+    opens **another one that is empty** and lets you switch. What is the probability of winning if you
+    switch?
+respuesta:
+  valor: 0,6667
+decimales: 4
+pistas:
+- es: Al cambiar ganas justo cuando la primera elección era mala.
+  en: By switching you win exactly when the first choice was wrong.
+explicacion:
+  es: Al principio aciertas con probabilidad $\dfrac{1}{3}$. Si fallaste, que pasa con $\dfrac{2}{3}$,
+    el premio está en la que queda ([[teorema-de-bayes|Bayes]]).
+  en: At first you are right with probability $\dfrac{1}{3}$. If you were wrong, which happens with $\dfrac{2}{3}$,
+    the prize is in the one left ([[teorema-de-bayes|Bayes]]).

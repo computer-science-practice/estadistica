@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sucesos-independientes
+enunciado:
+  es: Ana y Leo lanzan por turnos una moneda, y gana quien saque la primera cara. Empieza Ana. ¿Cuál es
+    la probabilidad de que gane Ana?
+  en: Ana and Leo take turns tossing a coin, and whoever gets the first head wins. Ana starts. What is
+    the probability that Ana wins?
+respuesta:
+  valor: 0,6667
+decimales: 4
+pistas:
+- es: Si los dos sacan cruz, se vuelve a empezar.
+  en: If both get tails, it all starts again.
+explicacion:
+  es: '$p = 0{,}5 + 0{,}25p$: gana a la primera, o fallan los dos y todo vuelve a empezar. De ahí $0{,}75p
+    = 0{,}5$ y $p = \dfrac{2}{3}$ ([[sucesos-independientes|independencia]]).'
+  en: '$p = 0{,}5 + 0{,}25p$: Ana wins at once, or both fail and it all starts again. Hence $0{,}75p =
+    0{,}5$ and $p = \dfrac{2}{3}$ ([[sucesos-independientes|independence]]).'

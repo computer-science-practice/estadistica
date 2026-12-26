@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- teorema-de-bayes
+enunciado:
+  es: En Bayes, ¿qué es la probabilidad **a priori**?
+  en: In Bayes, what is the **prior** probability?
+opciones:
+- texto:
+    es: La que se tenía antes de ver el dato nuevo
+    en: The one we had before seeing the new information
+  correcta: true
+  porque:
+    es: Por ejemplo, el 5 % de bicis con fallo.
+    en: For example, 5 % of faulty bikes.
+- texto:
+    es: La que queda después de ver el dato nuevo
+    en: The one left after seeing the new information
+  porque:
+    es: Esa es la probabilidad a posteriori.
+    en: That is the posterior probability.
+- texto:
+    es: La suma de todos los caminos del árbol
+    en: The sum of all the paths in the tree
+  porque:
+    es: Esa suma vale siempre 1.
+    en: That sum is always 1.
+- texto:
+    es: La del dato nuevo si la causa es cierta
+    en: That of the new information if the cause is true
+  porque:
+    es: Esa es la condicionada $P(B \mid A)$.
+    en: That is the conditional $P(B \mid A)$.
+pistas:
+- es: '"A priori" es "de antes".'
+  en: '"Prior" means "from before".'
+explicacion:
+  es: Bayes la actualiza con lo que se ha visto ([[teorema-de-bayes|Bayes]]).
+  en: Bayes updates it with what has been seen ([[teorema-de-bayes|Bayes]]).

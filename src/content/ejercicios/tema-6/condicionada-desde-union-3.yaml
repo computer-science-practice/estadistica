@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- probabilidad-condicionada
+- probabilidad-de-la-union
+enunciado:
+  es: $P(A) = 0{,}45$, $P(B) = 0{,}2$ y $P(A \cup B) = 0{,}55$. ¿Cuánto vale $P(A \mid B)$?
+  en: $P(A) = 0{,}45$, $P(B) = 0{,}2$ and $P(A \cup B) = 0{,}55$. What is $P(A \mid B)$?
+respuesta:
+  valor: 0,5
+decimales: 4
+pistas:
+- es: Saca primero la intersección.
+  en: Find the intersection first.
+explicacion:
+  es: $P(A \cap B) = 0{,}45 + 0{,}2 - 0{,}55 = 0{,}1$ y $\dfrac{0{,}1}{0{,}2} \approx 0{,}5$ ([[probabilidad-condicionada|condicionada]]).
+  en: $P(A \cap B) = 0{,}45 + 0{,}2 - 0{,}55 = 0{,}1$ and $\dfrac{0{,}1}{0{,}2} \approx 0{,}5$ ([[probabilidad-condicionada|conditional]]).

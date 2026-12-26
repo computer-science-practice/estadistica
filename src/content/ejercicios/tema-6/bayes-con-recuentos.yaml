@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- teorema-de-bayes
+enunciado:
+  es: De 80 avisos de un sensor, 20 eran fallos de verdad. Si salta un aviso al azar de esos, ¿cuál es
+    la probabilidad de que sea un fallo?
+  en: Of 80 alarms from a sensor, 20 were real faults. If one of those alarms is picked at random, what
+    is the probability that it is a fault?
+respuesta:
+  valor: 0,25
+pistas:
+- es: Divide entre todos los avisos.
+  en: Divide by all the alarms.
+explicacion:
+  es: '$\dfrac{20}{80} = 0{,}25$: los de verdad entre todos los avisos ([[teorema-de-bayes|Bayes]]).'
+  en: '$\dfrac{20}{80} = 0{,}25$: the real ones over all the alarms ([[teorema-de-bayes|Bayes]]).'

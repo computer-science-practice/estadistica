@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- probabilidad-condicionada
+enunciado:
+  es: '"De los usuarios con abono anual, el 40 % usa la bici a diario." ¿Qué probabilidad es ese 40 %?'
+  en: '"Of the users with an annual pass, 40 % ride every day." Which probability is that 40 %?'
+opciones:
+- texto:
+    es: $P(\text{diario})$, sin condición
+    en: $P(\text{daily})$, without a condition
+  porque:
+    es: No se habla de todos los usuarios.
+    en: It is not about all the users.
+- texto:
+    es: $P(\text{anual} \mid \text{diario})$, con el uso de condición
+    en: $P(\text{annual} \mid \text{daily})$, with the use as condition
+  porque:
+    es: Eso sería "de los que la usan a diario".
+    en: That would be "of those who ride every day".
+- texto:
+    es: $P(\text{diario} \mid \text{anual})$, con el abono de condición
+    en: $P(\text{daily} \mid \text{annual})$, with the pass as condition
+  correcta: true
+  porque:
+    es: '"De los usuarios con abono anual" es lo que se sabe.'
+    en: '"Of the users with an annual pass" is what is known.'
+- texto:
+    es: $P(\text{anual} \cap \text{diario})$, las dos cosas
+    en: $P(\text{annual} \cap \text{daily})$, both things
+  porque:
+    es: Eso sería "de todos los usuarios".
+    en: That would be "of all the users".
+pistas:
+- es: Lo que va con "de los…" es la condición.
+  en: What follows "of the…" is the condition.
+explicacion:
+  es: La condición va detrás de la barra ([[probabilidad-condicionada|condicionada]]).
+  en: The condition goes after the bar ([[probabilidad-condicionada|conditional]]).

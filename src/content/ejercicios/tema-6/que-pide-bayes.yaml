@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- teorema-de-bayes
+enunciado:
+  es: ¿Para qué sirve el teorema de Bayes?
+  en: What is Bayes' theorem for?
+opciones:
+- texto:
+    es: Para saber si dos sucesos son incompatibles
+    en: To know whether two events are mutually exclusive
+  porque:
+    es: Eso se ve en la intersección.
+    en: That is seen in the intersection.
+- texto:
+    es: Para contar los casos favorables
+    en: To count the favourable cases
+  porque:
+    es: Eso se hace con combinatoria.
+    en: That is done with combinatorics.
+- texto:
+    es: Para sumar las probabilidades de dos sucesos
+    en: To add the probabilities of two events
+  porque:
+    es: Eso es la fórmula de la unión.
+    en: That is the union formula.
+- texto:
+    es: Para saber qué causa es probable, visto el efecto
+    en: To know which cause is likely, given the effect
+  correcta: true
+  porque:
+    es: Da la vuelta a la condición.
+    en: It turns the condition round.
+pistas:
+- es: Va del aviso al fallo, no del fallo al aviso.
+  en: It goes from the alarm to the fault, not from the fault to the alarm.
+explicacion:
+  es: De $P(B \mid A_i)$ se pasa a $P(A_i \mid B)$ ([[teorema-de-bayes|Bayes]]).
+  en: From $P(B \mid A_i)$ we get to $P(A_i \mid B)$ ([[teorema-de-bayes|Bayes]]).

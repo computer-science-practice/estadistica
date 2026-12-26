@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sucesos-independientes
+enunciado:
+  es: Un anclaje falla con probabilidad $0{,}02$ en cada uso, y los usos son independientes. ¿Cuál es
+    la probabilidad de que falle al menos una vez en $30$ usos?
+  en: A dock fails with probability $0{,}02$ in each use, and the uses are independent. What is the probability
+    that it fails at least once in $30$ uses?
+respuesta:
+  valor: 0,4545
+decimales: 4
+pistas:
+- es: Calcula la probabilidad de que no falle ninguna.
+  en: Compute the probability that it never fails.
+explicacion:
+  es: $1 - 0{,}98^{30} \approx 0{,}4545$ ([[sucesos-independientes|al menos una vez]]).
+  en: $1 - 0{,}98^{30} \approx 0{,}4545$ ([[sucesos-independientes|at least once]]).

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- falsos-positivos
+- teorema-de-bayes
+enunciado:
+  es: El 2 % de las bicis falla y un sensor tiene sensibilidad 0,98. ¿Qué especificidad necesita para
+    que un aviso acierte el 80 % de las veces?
+  en: 2 % of the bikes are faulty and a sensor has sensitivity 0,98. What specificity does it need for
+    an alarm to be right 80 % of the times?
+respuesta:
+  valor: 0,995
+decimales: 4
+pistas:
+- es: Si aciertan 4 de cada 5, los falsos son la cuarta parte de los buenos.
+  en: If 4 out of 5 are right, false alarms are a quarter of the true ones.
+explicacion:
+  es: 'Los avisos buenos son $0{,}02 \cdot 0{,}98 = 0{,}0196$ y los falsos tienen que ser $\dfrac{0{,}0196}{4}
+    = 0{,}0049$. De las buenas, avisa en $\dfrac{0{,}0049}{0{,}98} = 0{,}005$: especificidad $1 - 0{,}005
+    = 0{,}995$ ([[falsos-positivos|especificidad]]).'
+  en: 'True alarms are $0{,}02 \cdot 0{,}98 = 0{,}0196$ and false ones must be $\dfrac{0{,}0196}{4} =
+    0{,}0049$. Of the good bikes, the alarm goes off in $\dfrac{0{,}0049}{0{,}98} = 0{,}005$: specificity
+    $1 - 0{,}005 = 0{,}995$ ([[falsos-positivos|specificity]]).'

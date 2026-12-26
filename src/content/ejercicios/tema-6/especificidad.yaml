@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- falsos-positivos
+enunciado:
+  es: De 400 bicis buenas, un sensor avisa por error en 28. ¿Cuál es su especificidad?
+  en: Of 400 good bikes, a sensor raises a false alarm in 28. What is its specificity?
+respuesta:
+  valor: 0,93
+decimales: 4
+pistas:
+- es: Es la parte de las buenas en las que **no** avisa.
+  en: It is the part of the good ones in which it does **not** raise the alarm.
+explicacion:
+  es: $\dfrac{400 - 28}{400} = 0{,}93$ ([[falsos-positivos|especificidad]]).
+  en: $\dfrac{400 - 28}{400} = 0{,}93$ ([[falsos-positivos|specificity]]).

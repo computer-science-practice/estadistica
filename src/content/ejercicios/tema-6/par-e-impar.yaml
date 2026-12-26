@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sucesos-independientes
+enunciado:
+  es: 'Se lanza un dado. $A$: "sale par"; $B$: "sale 1, 2, 3 o 4". ¿Son independientes?'
+  en: 'A die is rolled. $A$: "an even number"; $B$: "1, 2, 3 or 4". Are they independent?'
+opciones:
+- texto:
+    es: 'Sí: la mitad de $B$ es par'
+    en: 'Yes: half of $B$ is even'
+  correcta: true
+  porque:
+    es: $P(A \mid B) = \dfrac{2}{4} = P(A)$.
+    en: $P(A \mid B) = \dfrac{2}{4} = P(A)$.
+- texto:
+    es: 'No: los dos salen del mismo dado'
+    en: 'No: both come from the same die'
+  porque:
+    es: Eso no impide que sean independientes.
+    en: That does not prevent independence.
+- texto:
+    es: 'Sí: no pueden ocurrir a la vez'
+    en: 'Yes: they cannot happen at once'
+  porque:
+    es: Sí pueden, con un 2 o un 4.
+    en: They can, with a 2 or a 4.
+- texto:
+    es: 'No: comparten los números 2 y 4'
+    en: 'No: they share the numbers 2 and 4'
+  porque:
+    es: Compartir no los hace dependientes.
+    en: Sharing does not make them dependent.
+pistas:
+- es: Compara $P(A \mid B)$ con $P(A)$.
+  en: Compare $P(A \mid B)$ with $P(A)$.
+explicacion:
+  es: $P(A \cap B) = \dfrac{2}{6} = \dfrac{1}{2} \cdot \dfrac{4}{6}$ ([[sucesos-independientes|independencia]]).
+  en: $P(A \cap B) = \dfrac{2}{6} = \dfrac{1}{2} \cdot \dfrac{4}{6}$ ([[sucesos-independientes|independence]]).

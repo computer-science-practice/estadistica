@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- probabilidad-condicionada
+enunciado:
+  es: ¿Qué instrucción da la proporción de viajes en festivo **entre los ocasionales**?
+  en: Which instruction gives the proportion of holiday trips **among the casual ones**?
+opciones:
+- texto:
+    es: '`mean(viajes$abono[viajes$jornada == "festivo"] == "ocasional")`'
+    en: '`mean(trips$pass[trips$daytype == "holiday"] == "casual")`'
+  porque:
+    es: Es la condición al revés.
+    en: That is the condition the other way round.
+- texto:
+    es: '`sum(viajes$jornada == "festivo") / sum(viajes$abono == "ocasional")`'
+    en: '`sum(trips$daytype == "holiday") / sum(trips$pass == "casual")`'
+  porque:
+    es: Arriba cuenta también los anuales.
+    en: The top also counts the annual ones.
+- texto:
+    es: '`mean(viajes$jornada == "festivo" & viajes$abono == "ocasional")`'
+    en: '`mean(trips$daytype == "holiday" & trips$pass == "casual")`'
+  porque:
+    es: Divide entre todos los viajes.
+    en: It divides by all the trips.
+- texto:
+    es: '`mean(viajes$jornada[viajes$abono == "ocasional"] == "festivo")`'
+    en: '`mean(trips$daytype[trips$pass == "casual"] == "holiday")`'
+  correcta: true
+  porque:
+    es: Primero se queda con los ocasionales.
+    en: It first keeps the casual ones.
+pistas:
+- es: Los corchetes ponen la condición.
+  en: The brackets set the condition.
+explicacion:
+  es: La condición reduce los casos a los ocasionales ([[probabilidad-condicionada|condicionada]]).
+  en: The condition shrinks the cases to the casual ones ([[probabilidad-condicionada|conditional]]).

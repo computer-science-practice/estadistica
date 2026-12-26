@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- probabilidad-condicionada
+enunciado:
+  es: '"Solo el 1 % de los usuarios inocentes tiene este tipo de barro en la rueda. El acusado lo tiene,
+    así que es culpable con un 99 %." ¿Cuál es el error?'
+  en: '"Only 1 % of innocent users have this type of mud on the wheel. The accused has it, so they are
+    guilty with 99 % probability." What is the mistake?'
+opciones:
+- texto:
+    es: Confunde $P(\text{barro} \mid \text{inocente})$ con $P(\text{inocente} \mid \text{barro})$
+    en: It mixes up $P(\text{mud} \mid \text{innocent})$ and $P(\text{innocent} \mid \text{mud})$
+  correcta: true
+  porque:
+    es: Entre miles de inocentes puede haber muchos con ese barro.
+    en: Among thousands of innocent users there may be many with that mud.
+- texto:
+    es: Tendría que sumar $P(\text{barro})$ y $P(\text{inocente})$
+    en: It should add $P(\text{mud})$ and $P(\text{innocent})$
+  porque:
+    es: Sumar no da la vuelta a la condición.
+    en: Adding does not turn the condition round.
+- texto:
+    es: El barro y la culpa son sucesos incompatibles
+    en: Mud and guilt are mutually exclusive events
+  porque:
+    es: Pueden darse a la vez.
+    en: They can happen at once.
+- texto:
+    es: El 1 % tendría que ser del 100 %
+    en: The 1 % should be 100 %
+  porque:
+    es: No hay ningún motivo.
+    en: There is no reason for that.
+pistas:
+- es: Mira cuál es la condición en la primera frase.
+  en: Look at what the condition is in the first sentence.
+explicacion:
+  es: Para dar la vuelta a la condición hace falta Bayes ([[probabilidad-condicionada|condicionada]]).
+  en: To turn the condition round we need Bayes ([[probabilidad-condicionada|conditional]]).

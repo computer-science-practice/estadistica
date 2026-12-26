@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- probabilidad-condicionada
+enunciado:
+  es: Se elige un usuario al azar. Si se sabe que es ocasional, ¿cuál es la probabilidad de que lleve
+    casco?
+  en: A user is chosen at random. If we know that they are casual, what is the probability that they wear
+    a helmet?
+figura:
+  codigo:
+    es: '           casco  sin casco
+
+      ocasional     45         15
+
+      anual         60         80'
+    en: '        helmet  no helmet
+
+      casual      45         15
+
+      annual      60         80'
+respuesta:
+  valor: 0,75
+decimales: 4
+pistas:
+- es: Quédate solo con la fila de los ocasionales.
+  en: Keep only the row of casual users.
+explicacion:
+  es: $\dfrac{45}{60} \approx 0{,}75$ ([[probabilidad-condicionada|condicionada]]).
+  en: $\dfrac{45}{60} \approx 0{,}75$ ([[probabilidad-condicionada|conditional]]).

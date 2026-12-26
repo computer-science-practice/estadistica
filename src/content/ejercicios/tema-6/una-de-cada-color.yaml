@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-del-producto
+enunciado:
+  es: De 9 bicis, 4 son rojas y 5 azules. Se cogen dos seguidas sin devolver. ¿Cuál es la probabilidad
+    de que sean **de distinto color**?
+  en: Of 9 bikes, 4 are red and 5 blue. Two are taken one after the other without replacement. What is
+    the probability that they are **of different colours**?
+respuesta:
+  valor: 0,5556
+decimales: 4
+pistas:
+- es: 'Hay dos caminos: roja y azul, o azul y roja.'
+  en: 'There are two paths: red and blue, or blue and red.'
+explicacion:
+  es: $\dfrac{4}{9} \cdot \dfrac{5}{8} + \dfrac{5}{9} \cdot \dfrac{4}{8} = \dfrac{40}{72} \approx 0{,}5556$
+    ([[regla-del-producto]]).
+  en: $\dfrac{4}{9} \cdot \dfrac{5}{8} + \dfrac{5}{9} \cdot \dfrac{4}{8} = \dfrac{40}{72} \approx 0{,}5556$
+    ([[regla-del-producto|product rule]]).

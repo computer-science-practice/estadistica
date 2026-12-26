@@ -20,3 +20,4 @@ the page and the [tables](../tablas/).
 ## Probability
 
 5. [Events, counting and probability](tema-5/) · [exam](tema-5/examen/)
+6. [Conditional probability and Bayes' theorem](tema-6/) · [exam](tema-6/examen/)

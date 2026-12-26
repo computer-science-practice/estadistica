@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- teorema-de-bayes
+enunciado:
+  es: Un aviso sale igual de a menudo en las bicis malas que en las buenas. ¿Qué aporta que salte?
+  en: An alarm goes off just as often on bad bikes as on good ones. What does it tell us when it goes
+    off?
+opciones:
+- texto:
+    es: Que hay que sumar las dos probabilidades
+    en: That the two probabilities must be added
+  porque:
+    es: Eso no significa nada aquí.
+    en: That means nothing here.
+- texto:
+    es: 'Nada: la probabilidad de fallo se queda igual'
+    en: 'Nothing: the probability of a fault stays the same'
+  correcta: true
+  porque:
+    es: El aviso y el fallo son independientes.
+    en: The alarm and the fault are independent.
+- texto:
+    es: Que la bici está mal con probabilidad 0,5
+    en: That the bike is bad with probability 0,5
+  porque:
+    es: Se queda en la que había a priori.
+    en: It stays at the prior one.
+- texto:
+    es: Que la bici está bien seguro
+    en: That the bike is certainly fine
+  porque:
+    es: No descarta ningún caso.
+    en: It rules out no case.
+pistas:
+- es: Escribe Bayes con las dos condicionadas iguales.
+  en: Write Bayes with both conditional probabilities equal.
+explicacion:
+  es: Si $P(B \mid A) = P(B \mid \overline{A})$, al dividir se va, y $P(A \mid B) = P(A)$ ([[teorema-de-bayes|Bayes]]).
+  en: If $P(B \mid A) = P(B \mid \overline{A})$, it cancels when dividing, and $P(A \mid B) = P(A)$ ([[teorema-de-bayes|Bayes]]).

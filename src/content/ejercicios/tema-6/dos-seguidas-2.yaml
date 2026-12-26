@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-del-producto
+enunciado:
+  es: De $15$ bicis, $6$ son eléctricas. Se cogen dos seguidas sin devolver. ¿Cuál es la probabilidad
+    de que las dos sean eléctricas?
+  en: Of $15$ bikes, $6$ are electric. Two are taken one after the other without replacement. What is
+    the probability that both are electric?
+respuesta:
+  valor: 0,1429
+decimales: 4
+pistas:
+- es: Para la segunda queda una eléctrica menos y una bici menos.
+  en: For the second there is one electric fewer and one bike fewer.
+explicacion:
+  es: $\dfrac{6}{15} \cdot \dfrac{5}{14} \approx 0{,}1429$ ([[regla-del-producto]]).
+  en: $\dfrac{6}{15} \cdot \dfrac{5}{14} \approx 0{,}1429$ ([[regla-del-producto|product rule]]).

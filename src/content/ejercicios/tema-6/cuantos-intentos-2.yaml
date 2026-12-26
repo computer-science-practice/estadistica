@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sucesos-independientes
+enunciado:
+  es: En cada viaje hay una probabilidad $0{,}2$ de incidencia, y los viajes son independientes. ¿Cuántos
+    viajes hacen falta, como mínimo, para que la probabilidad de alguna incidencia sea **al menos** $0{,}99$?
+  en: In each trip there is a probability $0{,}2$ of an incident, and the trips are independent. What
+    is the minimum number of trips needed for the probability of some incident to be **at least** $0{,}99$?
+respuesta:
+  valor: '21'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: Plantea $1 - 0{,}8^n \ge 0{,}99$ y usa logaritmos.
+  en: Set up $1 - 0{,}8^n \ge 0{,}99$ and use logarithms.
+explicacion:
+  es: '$0{,}8^n \le 0{,}01$, así que $n \ge \dfrac{\ln 0{,}01}{\ln 0{,}8} \approx 20{,}64$: hacen falta
+    $21$ viajes ([[sucesos-independientes|al menos una vez]]).'
+  en: '$0{,}8^n \le 0{,}01$, so $n \ge \dfrac{\ln 0{,}01}{\ln 0{,}8} \approx 20{,}64$: $21$ trips are
+    needed ([[sucesos-independientes|at least once]]).'

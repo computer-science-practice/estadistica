@@ -20,3 +20,4 @@ página y las [tablas](../tablas/).
 ## Probabilidad
 
 5. [Sucesos, recuento y probabilidad](tema-5/) · [examen](tema-5/examen/)
+6. [Probabilidad condicionada y teorema de Bayes](tema-6/) · [examen](tema-6/examen/)

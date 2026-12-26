@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- regla-del-producto
+enunciado:
+  es: De 12 bicis, 5 tienen luz. Se cogen 3 seguidas sin devolver. ¿Cuál es la probabilidad de que la
+    **primera con luz sea la tercera**?
+  en: Of 12 bikes, 5 have a light. 3 are taken one after the other without replacement. What is the probability
+    that the **first with a light is the third**?
+respuesta:
+  valor: 0,1591
+decimales: 4
+pistas:
+- es: Las dos primeras no tienen luz y la tercera sí.
+  en: The first two have no light and the third does.
+explicacion:
+  es: $\dfrac{7}{12} \cdot \dfrac{6}{11} \cdot \dfrac{5}{10} = \dfrac{210}{1320} \approx 0{,}1591$ ([[regla-del-producto]]).
+  en: $\dfrac{7}{12} \cdot \dfrac{6}{11} \cdot \dfrac{5}{10} = \dfrac{210}{1320} \approx 0{,}1591$ ([[regla-del-producto|product
+    rule]]).
