@@ -4,9 +4,9 @@ conceptos:
 - desigualdad-de-chebyshev
 enunciado:
   es: Unos datos tienen media $100$ y desviación típica $8$. ¿Cuál es el extremo **superior** del intervalo
-    centrado en la media que, según Chebyshev, contiene al menos el $96$ % de los datos?
+    centrado en la media que, según Chebyshev, contiene al menos el $96$ % de los datos?
   en: Some data have mean $100$ and standard deviation $8$. What is the **upper** end of the interval
-    centred at the mean that, by Chebyshev, contains at least $96$ % of the data?
+    centred at the mean that, by Chebyshev, contains at least $96$ % of the data?
 respuesta:
   valor: '140'
 pistas:

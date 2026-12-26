@@ -41,5 +41,5 @@ pistas:
 - es: '`3rd Qu.` es $Q_3$.'
   en: '`3rd Qu.` is $Q_3$.'
 explicacion:
-  es: Por encima de $Q_3$ queda el 25 % de los datos ([[cuartiles-y-percentiles|cuartiles]]).
-  en: 25 % of the data lie above $Q_3$ ([[cuartiles-y-percentiles|quartiles]]).
+  es: Por encima de $Q_3$ queda el 25 % de los datos ([[cuartiles-y-percentiles|cuartiles]]).
+  en: 25 % of the data lie above $Q_3$ ([[cuartiles-y-percentiles|quartiles]]).

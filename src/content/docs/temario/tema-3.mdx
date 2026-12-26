@@ -47,7 +47,7 @@ La **frecuencia acumulada** de un valor cuenta los datos **menores o iguales** q
 | 5 | 2 | 0,10 | 20 | 1 |
 | **Total** | **20** | **1** | | |
 
-De la tabla se lee, por ejemplo, que el 75 % hizo tres viajes o menos y que $20 - 8 = 12$ usuarios hicieron más de dos.
+De la tabla se lee, por ejemplo, que el 75 % hizo tres viajes o menos y que $20 - 8 = 12$ usuarios hicieron más de dos.
 
 En R, `table` cuenta, `prop.table` pasa a frecuencias relativas y `cumsum` acumula:
 
@@ -222,7 +222,7 @@ Se puede dividir entre tres cosas distintas, y cada una contesta a una pregunta:
 | **Ocasional** | 50 | 40 | 90 |
 | **Total** | 76 | 164 | 240 |
 
-De los viajes con abono anual, son en festivo $\dfrac{26}{150} \approx 0{,}173$: el 17,3 %. De los ocasionales, $\dfrac{50}{90} \approx 0{,}556$: el 55,6 %. Los ocasionales usan la bici sobre todo en festivo. Comparar 26 con 50 no bastaba, porque los grupos no son del mismo tamaño.
+De los viajes con abono anual, son en festivo $\dfrac{26}{150} \approx 0{,}173$: el 17,3 %. De los ocasionales, $\dfrac{50}{90} \approx 0{,}556$: el 55,6 %. Los ocasionales usan la bici sobre todo en festivo. Comparar 26 con 50 no bastaba, porque los grupos no son del mismo tamaño.
 
 ```r
 cruce <- table(viajes$abono, viajes$jornada)
@@ -248,7 +248,7 @@ Se dibuja con **barras agrupadas**, mejor con porcentajes:
 	categorias={['Anual', 'Ocasional']}
 	series={[{ nombre: 'festivo', valores: [17.3, 55.6] }, { nombre: 'laborable', valores: [82.7, 44.4] }]}
 	ejeY="%"
-	descripcion="Barras agrupadas. Con abono anual, 17,3 % de los viajes en festivo y 82,7 % en laborable; ocasionales, 55,6 % y 44,4 %."
+	descripcion="Barras agrupadas. Con abono anual, 17,3 % de los viajes en festivo y 82,7 % en laborable; ocasionales, 55,6 % y 44,4 %."
 	pie="Porcentaje de viajes en festivo y en laborable con cada abono."
 />
 
@@ -266,6 +266,6 @@ Un gráfico puede tener todos los números bien y **engañar**. Los trucos más 
 
 </Explica>
 
-Un ejemplo: las reclamaciones pasan de 200 a 210. Si el eje empieza en 195, la segunda barra mide $15$ y la primera, $5$: el triple. La subida real es del $\dfrac{10}{200} \cdot 100 = 5$ %.
+Un ejemplo: las reclamaciones pasan de 200 a 210. Si el eje empieza en 195, la segunda barra mide $15$ y la primera, $5$: el triple. La subida real es del $\dfrac{10}{200} \cdot 100 = 5$ %.
 
 En un gráfico de líneas, en cambio, sí puede tener sentido no empezar en 0, porque se mira la pendiente y no la altura. Hay que avisarlo.

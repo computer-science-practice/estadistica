@@ -3,9 +3,9 @@ dificultad: alta
 conceptos:
 - tabla-de-doble-entrada
 enunciado:
-  es: De $400$ usuarios, el $35$ % tiene abono anual y, **de esos**, el $40$ % usa la bici a diario. ¿Cuántos
+  es: De $400$ usuarios, el $35$ % tiene abono anual y, **de esos**, el $40$ % usa la bici a diario. ¿Cuántos
     usuarios tienen abono anual y la usan a diario?
-  en: Of $400$ users, $35$ % have an annual pass and, **of those**, $40$ % ride every day. How many users
+  en: Of $400$ users, $35$ % have an annual pass and, **of those**, $40$ % ride every day. How many users
     have an annual pass and ride every day?
 respuesta:
   valor: '56'

@@ -47,7 +47,7 @@ The **cumulative frequency** of a value counts the data **less than or equal to*
 | 5 | 2 | 0,10 | 20 | 1 |
 | **Total** | **20** | **1** | | |
 
-The table tells us, for example, that 75 % made three trips or fewer and that $20 - 8 = 12$ users made more than two.
+The table tells us, for example, that 75 % made three trips or fewer and that $20 - 8 = 12$ users made more than two.
 
 In R, `table` counts, `prop.table` turns counts into relative frequencies and `cumsum` accumulates:
 
@@ -222,7 +222,7 @@ We can divide by three different things, and each one answers a question:
 | **Casual** | 50 | 40 | 90 |
 | **Total** | 76 | 164 | 240 |
 
-Of the trips with an annual pass, $\dfrac{26}{150} \approx 0{,}173$ are on holidays: 17,3 %. Of the casual ones, $\dfrac{50}{90} \approx 0{,}556$: 55,6 %. Casual users ride mostly on holidays. Comparing 26 with 50 was not enough, because the groups are not the same size.
+Of the trips with an annual pass, $\dfrac{26}{150} \approx 0{,}173$ are on holidays: 17,3 %. Of the casual ones, $\dfrac{50}{90} \approx 0{,}556$: 55,6 %. Casual users ride mostly on holidays. Comparing 26 with 50 was not enough, because the groups are not the same size.
 
 ```r
 cross <- table(trips$pass, trips$daytype)
@@ -248,7 +248,7 @@ It is drawn with **grouped bars**, preferably with percentages:
 	categorias={['Annual', 'Casual']}
 	series={[{ nombre: 'holiday', valores: [17.3, 55.6] }, { nombre: 'weekday', valores: [82.7, 44.4] }]}
 	ejeY="%"
-	descripcion="Grouped bars. With an annual pass, 17,3 % of the trips on holidays and 82,7 % on weekdays; casual, 55,6 % and 44,4 %."
+	descripcion="Grouped bars. With an annual pass, 17,3 % of the trips on holidays and 82,7 % on weekdays; casual, 55,6 % and 44,4 %."
 	pie="Percentage of holiday and weekday trips with each pass."
 />
 
@@ -266,6 +266,6 @@ A chart can have all its numbers right and still **mislead**. The most common tr
 
 </Explica>
 
-An example: complaints go from 200 to 210. If the axis starts at 195, the second bar measures $15$ and the first, $5$: three times as much. The real rise is $\dfrac{10}{200} \cdot 100 = 5$ %.
+An example: complaints go from 200 to 210. If the axis starts at 195, the second bar measures $15$ and the first, $5$: three times as much. The real rise is $\dfrac{10}{200} \cdot 100 = 5$ %.
 
 In a line chart, on the other hand, it can make sense not to start at 0, because we look at the slope and not at the height. The reader must be warned.

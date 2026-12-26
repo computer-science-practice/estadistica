@@ -4,9 +4,9 @@ conceptos:
 - desigualdad-de-chebyshev
 enunciado:
   es: Unos datos tienen media $50$ y desviación típica $5$. ¿Cuál es el extremo **superior** del intervalo
-    centrado en la media que, según Chebyshev, contiene al menos el $84$ % de los datos?
+    centrado en la media que, según Chebyshev, contiene al menos el $84$ % de los datos?
   en: Some data have mean $50$ and standard deviation $5$. What is the **upper** end of the interval centred
-    at the mean that, by Chebyshev, contains at least $84$ % of the data?
+    at the mean that, by Chebyshev, contains at least $84$ % of the data?
 respuesta:
   valor: 62,5
 pistas:

@@ -3,9 +3,9 @@ dificultad: media
 conceptos:
 - histograma
 enunciado:
-  es: En un histograma con intervalos desiguales, el $24$ % de los datos está en $[10, 30)$. ¿Qué altura
+  es: En un histograma con intervalos desiguales, el $24$ % de los datos está en $[10, 30)$. ¿Qué altura
     tiene que tener ese rectángulo para que el área total sea 1?
-  en: In a histogram with unequal intervals, $24$ % of the data lie in $[10, 30)$. How tall must that
+  en: In a histogram with unequal intervals, $24$ % of the data lie in $[10, 30)$. How tall must that
     rectangle be for the total area to be 1?
 respuesta:
   valor: 0,012

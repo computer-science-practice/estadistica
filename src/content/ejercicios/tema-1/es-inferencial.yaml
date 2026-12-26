@@ -13,8 +13,8 @@ opciones:
     es: Es un dato de la muestra.
     en: It is a fact about the sample.
 - texto:
-    es: '"Estimamos que el 40 % de todos los viajes es en eléctrica"'
-    en: '"We estimate that 40 % of all trips are electric"'
+    es: '"Estimamos que el 40 % de todos los viajes es en eléctrica"'
+    en: '"We estimate that 40 % of all trips are electric"'
   correcta: true
   porque:
     es: Pasa de la muestra a la población.

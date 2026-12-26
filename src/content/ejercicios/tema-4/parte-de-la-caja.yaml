@@ -17,8 +17,8 @@ opciones:
     en: About a half
   correcta: true
   porque:
-    es: Va del 25 % al 75 %.
-    en: It goes from 25 % to 75 %.
+    es: Va del 25 % al 75 %.
+    en: It goes from 25 % to 75 %.
 - texto:
     es: Tres cuartas partes
     en: Three quarters
@@ -35,5 +35,5 @@ pistas:
 - es: La caja va de $Q_1$ a $Q_3$.
   en: The box goes from $Q_1$ to $Q_3$.
 explicacion:
-  es: $75 - 25 = 50$ % ([[diagrama-de-caja|diagrama de caja]]).
-  en: $75 - 25 = 50$ % ([[diagrama-de-caja|box plot]]).
+  es: $75 - 25 = 50$ % ([[diagrama-de-caja|diagrama de caja]]).
+  en: $75 - 25 = 50$ % ([[diagrama-de-caja|box plot]]).

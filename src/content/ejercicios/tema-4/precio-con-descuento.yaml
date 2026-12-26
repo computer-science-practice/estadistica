@@ -3,9 +3,9 @@ dificultad: alta
 conceptos:
 - cambio-de-escala
 enunciado:
-  es: A todos los precios se les aplica un 20 % de descuento y después se les suman 3 € de envío. Si la
+  es: A todos los precios se les aplica un 20 % de descuento y después se les suman 3 € de envío. Si la
     varianza era 25, ¿cuál es ahora?
-  en: All the prices get a 20 % discount and then 3 € of delivery are added. If the variance was 25, what
+  en: All the prices get a 20 % discount and then 3 € of delivery are added. If the variance was 25, what
     is it now?
 respuesta:
   valor: '16'

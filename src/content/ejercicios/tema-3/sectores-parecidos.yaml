@@ -3,9 +3,9 @@ dificultad: alta
 conceptos:
 - diagrama-de-barras
 enunciado:
-  es: Cinco barrios tienen el 22 %, 21 %, 20 %, 19 % y 18 % de los viajes. ¿Por qué son mejores las barras
+  es: Cinco barrios tienen el 22 %, 21 %, 20 %, 19 % y 18 % de los viajes. ¿Por qué son mejores las barras
     que los sectores?
-  en: Five districts have 22 %, 21 %, 20 %, 19 % and 18 % of the trips. Why are bars better than a pie
+  en: Five districts have 22 %, 21 %, 20 %, 19 % and 18 % of the trips. Why are bars better than a pie
     chart?
 opciones:
 - texto:
@@ -28,14 +28,14 @@ opciones:
     es: No hay ese límite.
     en: There is no such limit.
 - texto:
-    es: Los sectores no pueden sumar el 100 %
-    en: Slices cannot add up to 100 %
+    es: Los sectores no pueden sumar el 100 %
+    en: Slices cannot add up to 100 %
   porque:
     es: Justo eso es lo que hacen.
     en: That is exactly what they do.
 pistas:
-- es: ¿Cuántos grados separan un 20 % de un 21 %?
-  en: How many degrees separate 20 % from 21 %?
+- es: ¿Cuántos grados separan un 20 % de un 21 %?
+  en: How many degrees separate 20 % from 21 %?
 explicacion:
   es: Un punto de porcentaje son $3{,}6$ grados, que no se ven ([[diagrama-de-barras|barras o sectores]]).
   en: One percentage point is $3{,}6$ degrees, which cannot be seen ([[diagrama-de-barras|bars or slices]]).

@@ -3,9 +3,9 @@ dificultad: media
 conceptos:
 - propiedades-de-la-probabilidad
 enunciado:
-  es: El $60$ % de los usuarios lleva casco y el $20$ % lleva casco y luces. ¿Cuál es la probabilidad
+  es: El $60$ % de los usuarios lleva casco y el $20$ % lleva casco y luces. ¿Cuál es la probabilidad
     de que un usuario al azar lleve casco, pero no luces?
-  en: $60$ % of users wear a helmet and $20$ % have a helmet and lights. What is the probability that
+  en: $60$ % of users wear a helmet and $20$ % have a helmet and lights. What is the probability that
     a random user has a helmet, but no lights?
 respuesta:
   valor: 0,4

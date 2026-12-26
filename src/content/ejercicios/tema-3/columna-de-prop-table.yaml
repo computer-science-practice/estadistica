@@ -25,8 +25,8 @@ opciones:
     es: La tabla no dice cuántos viajes tiene cada columna.
     en: The table does not say how many trips each column has.
 - texto:
-    es: El 65,8 % de todos los viajes es ocasional y en festivo
-    en: 65,8 % of all the trips are casual and on holidays
+    es: El 65,8 % de todos los viajes es ocasional y en festivo
+    en: 65,8 % of all the trips are casual and on holidays
   porque:
     es: La tabla entera no suma 1.
     en: The whole table does not add up to 1.

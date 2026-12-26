@@ -3,9 +3,9 @@ dificultad: alta
 conceptos:
 - tabla-de-doble-entrada
 enunciado:
-  es: De los usuarios con casco, 36 son el 45 % y tienen luces. Los que no llevan casco son 120. ¿Cuántos
+  es: De los usuarios con casco, 36 son el 45 % y tienen luces. Los que no llevan casco son 120. ¿Cuántos
     usuarios hay en la tabla?
-  en: Of the users with a helmet, 36 are 45 % and have lights. Those without a helmet are 120. How many
+  en: Of the users with a helmet, 36 are 45 % and have lights. Those without a helmet are 120. How many
     users are there in the table?
 respuesta:
   valor: '200'

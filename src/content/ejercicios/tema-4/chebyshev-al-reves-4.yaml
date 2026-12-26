@@ -4,9 +4,9 @@ conceptos:
 - desigualdad-de-chebyshev
 enunciado:
   es: Unos datos tienen media $15$ y desviación típica $2$. ¿Cuál es el extremo **superior** del intervalo
-    centrado en la media que, según Chebyshev, contiene al menos el $93{,}75$ % de los datos?
+    centrado en la media que, según Chebyshev, contiene al menos el $93{,}75$ % de los datos?
   en: Some data have mean $15$ and standard deviation $2$. What is the **upper** end of the interval centred
-    at the mean that, by Chebyshev, contains at least $93{,}75$ % of the data?
+    at the mean that, by Chebyshev, contains at least $93{,}75$ % of the data?
 respuesta:
   valor: '23'
 pistas:

@@ -3,10 +3,10 @@ dificultad: alta
 conceptos:
 - tabla-de-doble-entrada
 enunciado:
-  es: Con eléctricas, el 30 % de los viajes de festivo son largos y el 20 % de los de laborable; con mecánicas,
-    el 15 % y el 10 %. ¿Qué se puede asegurar?
-  en: With electric bikes, 30 % of the holiday trips and 20 % of the weekday trips are long; with mechanical
-    ones, 15 % and 10 %. What can be guaranteed?
+  es: Con eléctricas, el 30 % de los viajes de festivo son largos y el 20 % de los de laborable; con mecánicas,
+    el 15 % y el 10 %. ¿Qué se puede asegurar?
+  en: With electric bikes, 30 % of the holiday trips and 20 % of the weekday trips are long; with mechanical
+    ones, 15 % and 10 %. What can be guaranteed?
 opciones:
 - texto:
     es: Hay más viajes en eléctrica que en mecánica
@@ -15,8 +15,8 @@ opciones:
     es: Los porcentajes no dicen el tamaño de los grupos.
     en: Percentages do not tell the size of the groups.
 - texto:
-    es: El 25 % de los viajes en eléctrica son largos
-    en: 25 % of the electric trips are long
+    es: El 25 % de los viajes en eléctrica son largos
+    en: 25 % of the electric trips are long
   porque:
     es: Depende de cuántos haya de cada día.
     en: It depends on how many there are of each day.

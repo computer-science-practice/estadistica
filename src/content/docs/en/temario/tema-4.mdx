@@ -135,7 +135,7 @@ It has no units, so it can be used to compare different variables. It only makes
 
 </Explica>
 
-The trips vary by $\dfrac{3{,}8914}{13} \approx 0{,}2993$, 30 % of their mean. If the bikes weigh 20 kg on average with standard deviation 2, their coefficient is $0{,}1$: the weights are much more alike than the durations.
+The trips vary by $\dfrac{3{,}8914}{13} \approx 0{,}2993$, 30 % of their mean. If the bikes weigh 20 kg on average with standard deviation 2, their coefficient is $0{,}1$: the weights are much more alike than the durations.
 
 ## What happens when units change
 
@@ -157,7 +157,7 @@ If each trip costs 0,50 € plus 0,10 € per minute, the mean price of the seve
 
 <Explica concepto="cuartiles-y-percentiles">
 
-The **quartiles** split the sorted data into four equal parts: 25 % lie below $Q_1$; 50 % below $Q_2$, which is the median, and 75 % below $Q_3$. The $k$-th **percentile** leaves $k$ % below it.
+The **quartiles** split the sorted data into four equal parts: 25 % lie below $Q_1$; 50 % below $Q_2$, which is the median, and 75 % below $Q_3$. The $k$-th **percentile** leaves $k$ % below it.
 
 To compute them by hand: $Q_1$ is the median of the lower half and $Q_3$, that of the upper half. If $n$ is odd, the central value belongs to neither half.
 
@@ -225,7 +225,7 @@ Casual trips are longer: their median is above the third quartile of the annual 
 boxplot(duration ~ pass, data = trips)
 ```
 
-Each part of the box has **the same number of data**, 25 %. A longer part does not have more data, it has them more spread out.
+Each part of the box has **the same number of data**, 25 %. A longer part does not have more data, it has them more spread out.
 
 ## Is this value unusual?
 
@@ -251,8 +251,8 @@ $$
 1 - \dfrac{1}{k^2} \qquad (k > 1)
 $$
 
-That is, at least 75 % within 2 standard deviations and 88,9 % within 3.
+That is, at least 75 % within 2 standard deviations and 88,9 % within 3.
 
 </Explica>
 
-It is a guarantee, not an estimate: the real part is usually much larger. If delivery times have mean 30 and standard deviation 4, between 20 and 40 minutes ($k = \dfrac{10}{4} = 2{,}5$) lies at least $1 - \dfrac{1}{2{,}5^2} = 0{,}84$: 84 %.
+It is a guarantee, not an estimate: the real part is usually much larger. If delivery times have mean 30 and standard deviation 4, between 20 and 40 minutes ($k = \dfrac{10}{4} = 2{,}5$) lies at least $1 - \dfrac{1}{2{,}5^2} = 0{,}84$: 84 %.

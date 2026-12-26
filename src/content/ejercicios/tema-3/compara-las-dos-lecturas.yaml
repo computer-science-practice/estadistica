@@ -13,8 +13,8 @@ opciones:
     es: Para eso sirven los porcentajes.
     en: That is what percentages are for.
 - texto:
-    es: 'La multa es más frecuente de noche: 20 % frente a 10 %'
-    en: 'Fines are more frequent at night: 20 % against 10 %'
+    es: 'La multa es más frecuente de noche: 20 % frente a 10 %'
+    en: 'Fines are more frequent at night: 20 % against 10 %'
   correcta: true
   porque:
     es: Cada recuento se divide entre su grupo.

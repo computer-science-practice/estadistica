@@ -7,12 +7,12 @@ enunciado:
   en: The 90th percentile of the waiting time is 12 minutes. What does it mean?
 opciones:
 - texto:
-    es: Que el 90 % espera 12 minutos o menos
-    en: That 90 % wait 12 minutes or less
+    es: Que el 90 % espera 12 minutos o menos
+    en: That 90 % wait 12 minutes or less
   correcta: true
   porque:
-    es: Deja por debajo el 90 % de los datos.
-    en: It leaves 90 % of the data below.
+    es: Deja por debajo el 90 % de los datos.
+    en: It leaves 90 % of the data below.
 - texto:
     es: Que la espera media es de 12 minutos
     en: That the mean wait is 12 minutes
@@ -20,20 +20,20 @@ opciones:
     es: Un percentil no es una media.
     en: A percentile is not a mean.
 - texto:
-    es: Que 12 es el 90 % de la espera máxima
-    en: That 12 is 90 % of the longest wait
+    es: Que 12 es el 90 % de la espera máxima
+    en: That 12 is 90 % of the longest wait
   porque:
     es: Cuenta datos, no una parte del máximo.
     en: It counts data, not a part of the maximum.
 - texto:
-    es: Que el 90 % espera 12 minutos o más
-    en: That 90 % wait 12 minutes or more
+    es: Que el 90 % espera 12 minutos o más
+    en: That 90 % wait 12 minutes or more
   porque:
-    es: 'Es al revés: eso lo hace el 10 %.'
-    en: 'It is the other way round: 10 % do that.'
+    es: 'Es al revés: eso lo hace el 10 %.'
+    en: 'It is the other way round: 10 % do that.'
 pistas:
 - es: ¿Qué queda por debajo de un percentil?
   en: What lies below a percentile?
 explicacion:
-  es: El [[cuartiles-y-percentiles|percentil]] $k$ deja por debajo el $k$ % de los datos.
-  en: The $k$-th [[cuartiles-y-percentiles|percentile]] leaves $k$ % of the data below.
+  es: El [[cuartiles-y-percentiles|percentil]] $k$ deja por debajo el $k$ % de los datos.
+  en: The $k$-th [[cuartiles-y-percentiles|percentile]] leaves $k$ % of the data below.

@@ -38,8 +38,8 @@ opciones:
     es: La mitad de los viajes de mañana dura más de 13 minutos
     en: Half of the morning trips last more than 13 minutes
   porque:
-    es: '13 es el tercer cuartil: solo un 25 % lo pasa.'
-    en: '13 is the third quartile: only 25 % exceed it.'
+    es: '13 es el tercer cuartil: solo un 25 % lo pasa.'
+    en: '13 is the third quartile: only 25 % exceed it.'
 - texto:
     es: Los viajes de mañana varían más que los de tarde
     en: Morning trips vary more than afternoon ones

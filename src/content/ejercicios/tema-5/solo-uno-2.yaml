@@ -3,9 +3,9 @@ dificultad: media
 conceptos:
 - propiedades-de-la-probabilidad
 enunciado:
-  es: El $35$ % de los usuarios lleva casco y el $10$ % lleva casco y luces. ¿Cuál es la probabilidad
+  es: El $35$ % de los usuarios lleva casco y el $10$ % lleva casco y luces. ¿Cuál es la probabilidad
     de que un usuario al azar lleve casco, pero no luces?
-  en: $35$ % of users wear a helmet and $10$ % have a helmet and lights. What is the probability that
+  en: $35$ % of users wear a helmet and $10$ % have a helmet and lights. What is the probability that
     a random user has a helmet, but no lights?
 respuesta:
   valor: 0,25
