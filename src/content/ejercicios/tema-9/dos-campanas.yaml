@@ -18,9 +18,9 @@ figura:
     - 0.25
     curvas:
     - f: 1/(2raiz(2pi))*exp(-(x-10)^2/8)
-      nombre: A
+      etiqueta: A
     - f: 1/(4raiz(2pi))*exp(-(x-10)^2/32)
-      nombre: B
+      etiqueta: B
     paso:
     - 2
     - 0.05

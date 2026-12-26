@@ -127,10 +127,10 @@ Es el límite de un histograma de densidades (tema 3) con muchísimos datos e in
 <Grafica
 	x={[-0.5, 4.5]}
 	y={[-0.05, 0.6]}
-	curvas={['x/8']}
+	curvas={[{ f: 'x/8', desde: 0, hasta: 4 }]}
 	areas={[{ f: 'x/8', desde: 1, hasta: 3 }]}
 	paso={[1, 0.1]}
-	puntos={[[4, 0.5]]}
+	puntos={[{ x: 4, y: 0.5 }]}
 	descripcion="Recta f(x) = x/8 entre 0 y 4, con el área entre 1 y 3 sombreada."
 	pie="Densidad x/8 en el intervalo de 0 a 4. El área sombreada es P(1 ≤ X ≤ 3) = 0,5."
 />

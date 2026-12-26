@@ -127,10 +127,10 @@ It is the limit of a density histogram (topic 3) with a huge number of data and 
 <Grafica
 	x={[-0.5, 4.5]}
 	y={[-0.05, 0.6]}
-	curvas={['x/8']}
+	curvas={[{ f: 'x/8', desde: 0, hasta: 4 }]}
 	areas={[{ f: 'x/8', desde: 1, hasta: 3 }]}
 	paso={[1, 0.1]}
-	puntos={[[4, 0.5]]}
+	puntos={[{ x: 4, y: 0.5 }]}
 	descripcion="Line f(x) = x/8 between 0 and 4, with the area between 1 and 3 shaded."
 	pie="Density x/8 on the interval from 0 to 4. The shaded area is P(1 ≤ X ≤ 3) = 0,5."
 />
