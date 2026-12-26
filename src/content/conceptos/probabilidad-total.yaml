@@ -1,0 +1,14 @@
+nombre: { es: "Teorema de la probabilidad total", en: "Law of total probability" }
+tipo: teorema
+definicion:
+  es: "La probabilidad de un suceso es la suma, por todos los casos posibles, de la probabilidad del caso por la del suceso dentro de él."
+  en: "The probability of an event is the sum, over all the possible cases, of the probability of the case times that of the event within it."
+formula: "P(B) = \\sum_{i=1}^{k} P(A_i)\\,P(B \\mid A_i)"
+ejemplo:
+  es: "$0{,}05 \\cdot 0{,}9 + 0{,}95 \\cdot 0{,}08 = 0{,}121$."
+  en: "$0{,}05 \\cdot 0{,}9 + 0{,}95 \\cdot 0{,}08 = 0{,}121$."
+alias: { es: ["partición"], en: ["partition"] }
+relacionados: [diagrama-de-arbol, teorema-de-bayes]
+errores:
+  - es: "Hacer la media de las condicionadas sin los pesos."
+    en: "Averaging the conditional probabilities without the weights."

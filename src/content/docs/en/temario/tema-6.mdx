@@ -1,0 +1,174 @@
+---
+title: 'Topic 6. Conditional probability and Bayes'' theorem'
+description: 'How a probability changes when we know something more: conditional probability, independence, trees, total probability and Bayes'' theorem.'
+sidebar:
+  label: '6. Conditional probability and Bayes'' theorem'
+  order: 6
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Datos from '@computer-science-practice/toolkit/components/Datos.astro';
+
+The probability of rain today is not the same if you have already seen black clouds. A probability depends on **what is known**, and this topic teaches how to update it when new information arrives.
+
+## Conditional probability
+
+Of the 240 trips in the Ribabici sample (topic 3):
+
+| | Holiday | Weekday | Total |
+|---|---:|---:|---:|
+| **Annual** | 26 | 124 | 150 |
+| **Casual** | 50 | 40 | 90 |
+| **Total** | 76 | 164 | 240 |
+
+One is chosen at random. The probability that it is on a holiday is $\dfrac{76}{240} \approx 0{,}3167$. But if we know that it belongs to a casual user, only the 90 in their row count: $\dfrac{50}{90} \approx 0{,}5556$.
+
+<Explica concepto="probabilidad-condicionada">
+
+The **probability of $A$ given $B$** is the probability of $A$ when we know that $B$ has happened:
+
+$$
+P(A \mid B) = \dfrac{P(A \cap B)}{P(B)} \qquad (P(B) > 0)
+$$
+
+The sample space shrinks to $B$, and from there we look at what part also belongs to $A$. The complement is computed as usual, without touching the condition: $P(\overline{A} \mid B) = 1 - P(A \mid B)$.
+
+</Explica>
+
+The condition goes **after** the bar, and it is usually hidden in phrases such as "of the…", "if…", "among those who…", "knowing that…".
+
+$P(A \mid B)$ and $P(B \mid A)$ **are not the same**. 55,6 % of the casual trips are on holidays; however, $\dfrac{50}{76} \approx 0{,}6579$ of the holiday trips are casual. Mixing them up is the most frequent and most dangerous mistake of this topic.
+
+<Explica concepto="regla-del-producto">
+
+Solving for the intersection:
+
+$$
+P(A \cap B) = P(B) \cdot P(A \mid B) = P(A) \cdot P(B \mid A)
+$$
+
+With more events it goes on the same way: $P(A \cap B \cap C) = P(A) \cdot P(B \mid A) \cdot P(C \mid A \cap B)$.
+
+</Explica>
+
+**Example.** Of 10 bikes, 3 are bad, and two are taken one after the other without putting back the first. The probability that both are bad is $\dfrac{3}{10} \cdot \dfrac{2}{9} = \dfrac{6}{90} \approx 0{,}0667$. The second depends on what happened with the first.
+
+## Independence
+
+<Explica concepto="sucesos-independientes">
+
+Two events are **independent** if knowing that one has happened does not change the probability of the other: $P(A \mid B) = P(A)$. This is the same as
+
+$$
+P(A \cap B) = P(A) \cdot P(B)
+$$
+
+If $A$ and $B$ are independent, so are $A$ and $\overline{B}$, $\overline{A}$ and $B$, and $\overline{A}$ and $\overline{B}$.
+
+</Explica>
+
+Sometimes it is known from the experiment itself (two rolls of a die) and sometimes it must be checked. In the table, $P(\text{holiday} \mid \text{casual}) = 0{,}5556$ and $P(\text{holiday}) = 0{,}3167$: in these trips, the pass and the type of day are not independent.
+
+**Independent does not mean mutually exclusive.** If two events with positive probability are mutually exclusive, knowing that one has happened guarantees that the other has not: they could not be more dependent.
+
+**At least once.** If something happens with probability $p$ in each attempt and the attempts are independent, the probability that it happens at least once in $n$ attempts is
+
+$$
+1 - (1 - p)^n
+$$
+
+With a puncture probability of 0,02 per trip, in 50 trips it is $1 - 0{,}98^{50} \approx 0{,}6358$: the unusual thing is not to have a puncture.
+
+## Tree diagrams
+
+<Explica concepto="diagrama-de-arbol">
+
+When something happens in **stages**, we draw a tree. Each branch carries its probability, conditional on what comes before.
+
+- The branches leaving the same point **add up to 1**.
+- The probability of a path is the **product** of its branches.
+- That of an event is the **sum** of the paths that lead to it.
+
+</Explica>
+
+**Example.** 5 % of the bikes have a brake fault. A sensor raises the alarm in 90 % of those that have it and, by mistake, in 8 % of those that are fine.
+
+<Datos
+	tipo="arbol"
+	ramas={[
+		{ nombre: 'fault', p: '0,05', ramas: [{ nombre: 'alarm', p: '0,9', final: '0,045' }, { nombre: 'no alarm', p: '0,1', final: '0,005' }] },
+		{ nombre: 'fine', p: '0,95', ramas: [{ nombre: 'alarm', p: '0,08', final: '0,076' }, { nombre: 'no alarm', p: '0,92', final: '0,874' }] },
+	]}
+	descripcion="Two-stage tree. Fault, 0,05: alarm 0,9 and no alarm 0,1. Fine, 0,95: alarm 0,08 and no alarm 0,92. Paths: 0,045; 0,005; 0,076 and 0,874."
+	pie="The four paths add up to 1."
+/>
+
+## Total probability
+
+<Explica concepto="probabilidad-total">
+
+If $A_1, A_2, \dots, A_k$ are mutually exclusive and cover all the cases, the probability of $B$ is the sum over all of them:
+
+$$
+P(B) = P(A_1)\,P(B \mid A_1) + P(A_2)\,P(B \mid A_2) + \dots + P(A_k)\,P(B \mid A_k)
+$$
+
+</Explica>
+
+In the example, the sensor raises the alarm with probability $0{,}05 \cdot 0{,}9 + 0{,}95 \cdot 0{,}08 = 0{,}045 + 0{,}076 = 0{,}121$. It is an average of $0{,}9$ and $0{,}08$, but a weighted one: there are many more bikes that are fine.
+
+## Bayes' theorem
+
+The sensor raises the alarm. What is the probability that the bike really has a fault? The tree goes from cause to effect, and the question goes the other way.
+
+<Explica concepto="teorema-de-bayes">
+
+With the same events,
+
+$$
+P(A_i \mid B) = \dfrac{P(A_i)\,P(B \mid A_i)}{P(B)}
+$$
+
+In the tree: the path we are interested in, divided by the sum of all the paths that end in $B$.
+
+$P(A_i)$ is the **prior** probability, before knowing anything, and $P(A_i \mid B)$, the **posterior** probability, after knowing that $B$ has happened.
+
+</Explica>
+
+$$
+P(\text{fault} \mid \text{alarm}) = \dfrac{0{,}045}{0{,}121} \approx 0{,}3719
+$$
+
+Although the sensor catches 90 % of the faults, when it raises the alarm there is only a 37 % probability that there is one. It is not a trick: faults are so rare that the 8 % of false alarms, over a great many good bikes, weighs more. Even so, the alarm is very informative, because the probability has gone from 5 % to 37 %.
+
+It helps to think in **counts**. Of 1000 bikes, 50 have a fault and it raises the alarm in 45; of the 950 good ones, in 76. In total there are 121 alarms and 45 are real.
+
+<Explica concepto="falsos-positivos">
+
+In a test that says yes or no (a sensor, a medical test, a mail filter):
+
+- **Sensitivity:** $P(\text{positive} \mid \text{has it})$.
+- **Specificity:** $P(\text{negative} \mid \text{does not have it})$.
+- **False positive:** it is positive and does not have it. **False negative:** it is negative and has it.
+
+What someone who gets a positive wants to know is something else, $P(\text{has it} \mid \text{positive})$. It is computed with Bayes and depends a lot on how common the problem is.
+
+</Explica>
+
+Here the sensitivity is $0{,}9$ and the specificity, $0{,}92$.
+
+In R it is enough to use it as a calculator, and with vectors all the cases are done at once:
+
+```r
+prior <- c(fault = 0.05, good = 0.95)
+alarm <- c(0.90, 0.08)
+total <- sum(prior * alarm)
+total
+prior * alarm / total      # posterior
+```
+
+```text
+[1] 0.121
+    fault      good
+0.3719008 0.6280992
+```

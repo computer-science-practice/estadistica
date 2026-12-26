@@ -1,0 +1,11 @@
+nombre: { es: "Teorema de Bayes", en: "Bayes' theorem" }
+tipo: teorema
+definicion:
+  es: "Da la probabilidad de una causa cuando ya se ha visto el efecto."
+  en: "It gives the probability of a cause once the effect has been seen."
+formula: "P(A_i \\mid B) = \\dfrac{P(A_i)\\,P(B \\mid A_i)}{P(B)}"
+ejemplo:
+  es: "$P(\\text{fallo} \\mid \\text{avisa}) = \\dfrac{0{,}045}{0{,}121} \\approx 0{,}3719$."
+  en: "$P(\\text{fault} \\mid \\text{alarm}) = \\dfrac{0{,}045}{0{,}121} \\approx 0{,}3719$."
+alias: { es: ["probabilidad a priori", "probabilidad a posteriori"], en: ["prior probability", "posterior probability"] }
+relacionados: [probabilidad-total, probabilidad-condicionada, falsos-positivos]

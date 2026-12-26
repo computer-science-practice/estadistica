@@ -1,0 +1,14 @@
+nombre: { es: "Sucesos independientes", en: "Independent events" }
+tipo: definicion
+definicion:
+  es: "Saber que ha ocurrido uno no cambia la probabilidad del otro."
+  en: "Knowing that one has happened does not change the probability of the other."
+formula: "P(A \\cap B) = P(A) \\cdot P(B)"
+ejemplo:
+  es: "Dos lanzamientos de un dado: dos seises, $\\dfrac{1}{6} \\cdot \\dfrac{1}{6} = \\dfrac{1}{36}$."
+  en: "Two rolls of a die: two sixes, $\\dfrac{1}{6} \\cdot \\dfrac{1}{6} = \\dfrac{1}{36}$."
+alias: { es: ["independencia", "al menos una vez"], en: ["independence", "at least once"] }
+relacionados: [probabilidad-condicionada, sucesos-incompatibles]
+errores:
+  - es: "Confundirlos con los incompatibles."
+    en: "Confusing them with mutually exclusive events."

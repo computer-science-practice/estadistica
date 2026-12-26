@@ -1,0 +1,14 @@
+nombre: { es: "Probabilidad condicionada", en: "Conditional probability" }
+tipo: definicion
+definicion:
+  es: "La probabilidad de $A$ cuando se sabe que ha ocurrido $B$."
+  en: "The probability of $A$ when we know that $B$ has happened."
+formula: "P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)}"
+ejemplo:
+  es: "De 90 viajes ocasionales, 50 en festivo: $P(\\text{festivo} \\mid \\text{ocasional}) = \\dfrac{50}{90}$."
+  en: "Of 90 casual trips, 50 on holidays: $P(\\text{holiday} \\mid \\text{casual}) = \\dfrac{50}{90}$."
+alias: { es: ["condición", "sabiendo que"], en: ["condition", "given that"] }
+relacionados: [regla-del-producto, sucesos-independientes, tabla-de-doble-entrada]
+errores:
+  - es: "Confundir $P(A \\mid B)$ con $P(B \\mid A)$."
+    en: "Mixing up $P(A \\mid B)$ and $P(B \\mid A)$."

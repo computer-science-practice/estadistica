@@ -18,7 +18,7 @@ Versión condensada de cada tema, pensada para repasar.
 ## Probabilidad
 
 5. [Sucesos, recuento y probabilidad](tema-5/)
-6. Probabilidad condicionada y teorema de Bayes
+6. [Probabilidad condicionada y teorema de Bayes](tema-6/)
 7. Variables aleatorias: esperanza y varianza
 8. Modelos discretos: binomial, geométrica y Poisson
 9. Modelos continuos: uniforme, exponencial y normal

@@ -1,0 +1,13 @@
+nombre: { es: "Sensibilidad, especificidad y falsos positivos", en: "Sensitivity, specificity and false positives" }
+tipo: definicion
+definicion:
+  es: "Sensibilidad: parte de los que tienen algo que dan positivo. Especificidad: parte de los que no lo tienen que dan negativo."
+  en: "Sensitivity: part of those who have something that test positive. Specificity: part of those who do not have it that test negative."
+ejemplo:
+  es: "Con especificidad 0,92, el 8 % de los sanos da un falso positivo."
+  en: "With specificity 0,92, 8 % of the healthy ones give a false positive."
+alias: { es: ["falso negativo", "prueba diagnóstica"], en: ["false negative", "diagnostic test"] }
+relacionados: [teorema-de-bayes]
+errores:
+  - es: "Creer que una sensibilidad del 90 % significa acertar en el 90 % de los positivos."
+    en: "Believing that a sensitivity of 90 % means being right in 90 % of the positives."

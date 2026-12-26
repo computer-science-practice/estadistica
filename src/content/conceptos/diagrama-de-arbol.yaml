@@ -1,0 +1,10 @@
+nombre: { es: "Diagrama de árbol", en: "Tree diagram" }
+tipo: metodo
+definicion:
+  es: "Dibujo de un experimento por etapas: se multiplica a lo largo de cada camino y se suman los caminos de un suceso."
+  en: "Drawing of an experiment in stages: multiply along each path and add the paths of an event."
+ejemplo:
+  es: "Fallo y avisa: $0{,}05 \\cdot 0{,}9 = 0{,}045$."
+  en: "Fault and alarm: $0{,}05 \\cdot 0{,}9 = 0{,}045$."
+alias: { es: ["árbol de probabilidades"], en: ["probability tree"] }
+relacionados: [regla-del-producto, probabilidad-total, teorema-de-bayes]

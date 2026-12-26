@@ -1,0 +1,174 @@
+---
+title: 'Tema 6. Probabilidad condicionada y teorema de Bayes'
+description: 'Cómo cambia una probabilidad cuando se sabe algo más: probabilidad condicionada, independencia, árboles, probabilidad total y teorema de Bayes.'
+sidebar:
+  label: '6. Probabilidad condicionada y teorema de Bayes'
+  order: 6
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Datos from '@computer-science-practice/toolkit/components/Datos.astro';
+
+La probabilidad de que llueva hoy no es la misma si ya has visto nubes negras. Una probabilidad depende de **lo que se sabe**, y este tema enseña a actualizarla cuando llega información nueva.
+
+## Probabilidad condicionada
+
+De los 240 viajes de la muestra de Ribabici (tema 3):
+
+| | Festivo | Laborable | Total |
+|---|---:|---:|---:|
+| **Anual** | 26 | 124 | 150 |
+| **Ocasional** | 50 | 40 | 90 |
+| **Total** | 76 | 164 | 240 |
+
+Se elige uno al azar. La probabilidad de que sea en festivo es $\dfrac{76}{240} \approx 0{,}3167$. Pero si se sabe que es de un usuario ocasional, ya solo cuentan los 90 de su fila: $\dfrac{50}{90} \approx 0{,}5556$.
+
+<Explica concepto="probabilidad-condicionada">
+
+La **probabilidad de $A$ condicionada a $B$** es la probabilidad de $A$ cuando se sabe que ha ocurrido $B$:
+
+$$
+P(A \mid B) = \dfrac{P(A \cap B)}{P(B)} \qquad (P(B) > 0)
+$$
+
+El espacio muestral se reduce a $B$, y de ahí se mira qué parte es también de $A$. El contrario se calcula igual que siempre, sin tocar la condición: $P(\overline{A} \mid B) = 1 - P(A \mid B)$.
+
+</Explica>
+
+La condición va **detrás** de la barra, y suele esconderse en frases como "de los…", "si…", "entre los que…", "sabiendo que…".
+
+$P(A \mid B)$ y $P(B \mid A)$ **no son lo mismo**. En festivo es el 55,6 % de los viajes ocasionales; en cambio, son ocasionales el $\dfrac{50}{76} \approx 0{,}6579$ de los viajes en festivo. Confundirlas es el error más frecuente y más peligroso de este tema.
+
+<Explica concepto="regla-del-producto">
+
+Al despejar la intersección:
+
+$$
+P(A \cap B) = P(B) \cdot P(A \mid B) = P(A) \cdot P(B \mid A)
+$$
+
+Con más sucesos se sigue igual: $P(A \cap B \cap C) = P(A) \cdot P(B \mid A) \cdot P(C \mid A \cap B)$.
+
+</Explica>
+
+**Ejemplo.** De 10 bicis, 3 están mal, y se cogen dos seguidas sin devolver la primera. La probabilidad de que las dos estén mal es $\dfrac{3}{10} \cdot \dfrac{2}{9} = \dfrac{6}{90} \approx 0{,}0667$. La segunda depende de lo que pasó con la primera.
+
+## Independencia
+
+<Explica concepto="sucesos-independientes">
+
+Dos sucesos son **independientes** si saber que ha ocurrido uno no cambia la probabilidad del otro: $P(A \mid B) = P(A)$. Es lo mismo que
+
+$$
+P(A \cap B) = P(A) \cdot P(B)
+$$
+
+Si $A$ y $B$ son independientes, también lo son $A$ y $\overline{B}$, $\overline{A}$ y $B$, y $\overline{A}$ y $\overline{B}$.
+
+</Explica>
+
+A veces se sabe por cómo es el experimento (dos lanzamientos de un dado) y a veces hay que comprobarlo. En la tabla, $P(\text{festivo} \mid \text{ocasional}) = 0{,}5556$ y $P(\text{festivo}) = 0{,}3167$: en estos viajes, el abono y la jornada no son independientes.
+
+**Independientes no es incompatibles.** Si dos sucesos con probabilidad positiva son incompatibles, saber que ha ocurrido uno asegura que el otro no: no pueden ser más dependientes.
+
+**Al menos una vez.** Si algo ocurre con probabilidad $p$ en cada intento y los intentos son independientes, la probabilidad de que ocurra al menos una vez en $n$ intentos es
+
+$$
+1 - (1 - p)^n
+$$
+
+Con una probabilidad de pinchazo de 0,02 en cada viaje, en 50 viajes es $1 - 0{,}98^{50} \approx 0{,}6358$: lo raro es no pinchar.
+
+## Diagramas de árbol
+
+<Explica concepto="diagrama-de-arbol">
+
+Cuando algo pasa en **etapas**, se dibuja un árbol. Cada rama lleva su probabilidad, condicionada a lo que hay antes.
+
+- Las ramas que salen de un mismo punto **suman 1**.
+- La probabilidad de un camino es el **producto** de sus ramas.
+- La de un suceso es la **suma** de los caminos que llevan a él.
+
+</Explica>
+
+**Ejemplo.** El 5 % de las bicis tiene un fallo en los frenos. Un sensor avisa en el 90 % de las que lo tienen y, por error, en el 8 % de las que están bien.
+
+<Datos
+	tipo="arbol"
+	ramas={[
+		{ nombre: 'fallo', p: '0,05', ramas: [{ nombre: 'avisa', p: '0,9', final: '0,045' }, { nombre: 'no avisa', p: '0,1', final: '0,005' }] },
+		{ nombre: 'bien', p: '0,95', ramas: [{ nombre: 'avisa', p: '0,08', final: '0,076' }, { nombre: 'no avisa', p: '0,92', final: '0,874' }] },
+	]}
+	descripcion="Árbol de dos etapas. Fallo, 0,05: avisa 0,9 y no avisa 0,1. Bien, 0,95: avisa 0,08 y no avisa 0,92. Caminos: 0,045; 0,005; 0,076 y 0,874."
+	pie="Los cuatro caminos suman 1."
+/>
+
+## Probabilidad total
+
+<Explica concepto="probabilidad-total">
+
+Si $A_1, A_2, \dots, A_k$ son incompatibles y cubren todos los casos, la probabilidad de $B$ es la suma por todos ellos:
+
+$$
+P(B) = P(A_1)\,P(B \mid A_1) + P(A_2)\,P(B \mid A_2) + \dots + P(A_k)\,P(B \mid A_k)
+$$
+
+</Explica>
+
+En el ejemplo, el sensor avisa con probabilidad $0{,}05 \cdot 0{,}9 + 0{,}95 \cdot 0{,}08 = 0{,}045 + 0{,}076 = 0{,}121$. Es una media de $0{,}9$ y $0{,}08$, pero con pesos: hay muchas más bicis que están bien.
+
+## Teorema de Bayes
+
+El sensor avisa. ¿Qué probabilidad hay de que la bici tenga de verdad un fallo? El árbol va de la causa al efecto, y la pregunta va al revés.
+
+<Explica concepto="teorema-de-bayes">
+
+Con los mismos sucesos,
+
+$$
+P(A_i \mid B) = \dfrac{P(A_i)\,P(B \mid A_i)}{P(B)}
+$$
+
+En el árbol: el camino que interesa, dividido entre la suma de todos los caminos que acaban en $B$.
+
+$P(A_i)$ es la probabilidad **a priori**, antes de saber nada, y $P(A_i \mid B)$, la probabilidad **a posteriori**, después de saber que ha ocurrido $B$.
+
+</Explica>
+
+$$
+P(\text{fallo} \mid \text{avisa}) = \dfrac{0{,}045}{0{,}121} \approx 0{,}3719
+$$
+
+Aunque el sensor acierta el 90 % de los fallos, cuando avisa solo hay un 37 % de probabilidad de que haya uno. No es una trampa: los fallos son tan raros que el 8 % de avisos falsos, sobre muchísimas bicis buenas, pesa más. Aun así el aviso informa mucho, porque la probabilidad ha pasado del 5 % al 37 %.
+
+Ayuda pensarlo con **recuentos**. De 1000 bicis, 50 tienen un fallo y avisa en 45; de las 950 buenas, avisa en 76. En total hay 121 avisos y 45 son de verdad.
+
+<Explica concepto="falsos-positivos">
+
+En una prueba que dice sí o no (un sensor, un test médico, un filtro de correo):
+
+- **Sensibilidad:** $P(\text{positivo} \mid \text{lo tiene})$.
+- **Especificidad:** $P(\text{negativo} \mid \text{no lo tiene})$.
+- **Falso positivo:** da positivo y no lo tiene. **Falso negativo:** da negativo y lo tiene.
+
+Lo que quiere saber quien recibe un positivo es otra cosa, $P(\text{lo tiene} \mid \text{positivo})$. Se calcula con Bayes y depende mucho de lo frecuente que sea el problema.
+
+</Explica>
+
+Aquí la sensibilidad es $0{,}9$ y la especificidad, $0{,}92$.
+
+En R basta con usarlo como calculadora, y con vectores se hacen todos los casos a la vez:
+
+```r
+priori <- c(fallo = 0.05, bien = 0.95)
+avisa <- c(0.90, 0.08)
+total <- sum(priori * avisa)
+total
+priori * avisa / total      # a posteriori
+```
+
+```text
+[1] 0.121
+    fallo      bien
+0.3719008 0.6280992
+```

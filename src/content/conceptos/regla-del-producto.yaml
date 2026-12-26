@@ -1,0 +1,14 @@
+nombre: { es: "Regla del producto", en: "Product rule" }
+tipo: regla
+definicion:
+  es: "La probabilidad de que ocurran los dos es la del primero por la del segundo sabiendo que ha ocurrido el primero."
+  en: "The probability that both happen is that of the first times that of the second knowing that the first has happened."
+formula: "P(A \\cap B) = P(A) \\cdot P(B \\mid A)"
+ejemplo:
+  es: "Dos bicis malas de 3 entre 10: $\\dfrac{3}{10} \\cdot \\dfrac{2}{9}$."
+  en: "Two bad bikes of 3 among 10: $\\dfrac{3}{10} \\cdot \\dfrac{2}{9}$."
+alias: { es: ["probabilidad de la intersección"], en: ["probability of the intersection"] }
+relacionados: [probabilidad-condicionada, sucesos-independientes, diagrama-de-arbol]
+errores:
+  - es: "Multiplicar $P(A) \\cdot P(B)$ sin comprobar que son independientes."
+    en: "Multiplying $P(A) \\cdot P(B)$ without checking that they are independent."
