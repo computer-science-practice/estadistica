@@ -61,5 +61,5 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 16. [Correlation and simple linear regression](temario/tema-16/) · [summary](resumen/tema-16/) · [exercises](ejercicios/tema-16/) · [exam](ejercicios/tema-16/examen/)
 17. [Inference and diagnostics in regression](temario/tema-17/) · [summary](resumen/tema-17/) · [exercises](ejercicios/tema-17/) · [exam](ejercicios/tema-17/examen/)
-18. Multiple linear regression
+18. [Multiple linear regression](temario/tema-18/) · [summary](resumen/tema-18/) · [exercises](ejercicios/tema-18/) · [exam](ejercicios/tema-18/examen/)
 

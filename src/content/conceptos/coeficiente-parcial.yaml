@@ -1,0 +1,13 @@
+nombre: { es: "Coeficiente en una regresión múltiple", en: "Coefficient in a multiple regression" }
+tipo: definicion
+definicion:
+  es: "Lo que cambia $y$, de media, cuando su variable sube una unidad y las demás no cambian."
+  en: "How much $y$ changes, on average, when its variable goes up by one unit and the others do not change."
+ejemplo:
+  es: "A igualdad de lluvia, cada grado más son 14,3 viajes más."
+  en: "For the same rain, each extra degree means 14,3 more trips."
+alias: { es: ["a igualdad de lo demás", "ceteris paribus", "efecto parcial"], en: ["other things being equal", "ceteris paribus", "partial effect"] }
+relacionados: [regresion-multiple, multicolinealidad, correlacion-y-causa]
+errores:
+  - es: "Leerlo sin decir \"a igualdad de las demás\"."
+    en: "Reading it without saying \"other things being equal\"."

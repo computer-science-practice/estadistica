@@ -1,0 +1,199 @@
+---
+title: 'Tema 18. Regresión lineal múltiple'
+description: 'Regresión con varias variables a la vez: qué significa cada coeficiente, cómo entran las variables cualitativas, R² ajustado, el contraste F y qué hacer cuando las variables se pisan unas a otras.'
+sidebar:
+  label: '18. Regresión lineal múltiple'
+  order: 18
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+La duración de un viaje depende de la distancia, pero también de si la bici es eléctrica y de quién la lleva. El tema 17 dejaba un 27 % de la variación sin explicar. Con **varias** variables explicativas se explica más y, sobre todo, se separa el efecto de cada una.
+
+## El modelo
+
+<Explica concepto="regresion-multiple">
+
+La **regresión lineal múltiple** usa $p$ variables explicativas:
+
+$$
+y = \beta_0 + \beta_1x_1 + \beta_2x_2 + \dots + \beta_px_p + \varepsilon
+$$
+
+Los coeficientes $b_0, b_1, \dots, b_p$ se estiman también por **mínimos cuadrados**, con el ordenador. Las condiciones de los errores son las del tema 17, y los residuos tienen $n - p - 1$ grados de libertad.
+
+</Explica>
+
+En R, las variables se suman a la derecha de `~`:
+
+```r
+modelo <- lm(viajes ~ temperatura + lluvia, data = dias)
+round(coef(modelo), 2)
+```
+
+```text
+(Intercept) temperatura      lluvia
+      289.5        14.3       -11.0
+```
+
+La predicción de los viajes de un día es
+
+$$
+\hat{y} = 289{,}5 + 14{,}3 \cdot \text{temperatura} - 11 \cdot \text{lluvia}
+$$
+
+Un día de 20 °C con 5 mm de lluvia: $289{,}5 + 14{,}3 \cdot 20 - 11 \cdot 5 = 520{,}5$ viajes.
+
+<Explica concepto="coeficiente-parcial">
+
+El coeficiente $b_j$ dice cuánto cambia $y$, de media, cuando $x_j$ sube una unidad **y las demás variables no cambian**. Por eso su valor depende de qué otras variables hay en el modelo.
+
+</Explica>
+
+Cada grado más son 14,3 viajes más **a igualdad de lluvia**.
+
+## Variables cualitativas
+
+"Eléctrica: sí o no" no es un número. Se convierte en uno.
+
+<Explica concepto="variable-ficticia">
+
+Una **variable ficticia** vale 1 si el caso es de una categoría y 0 si no. Una variable con $k$ categorías necesita $k - 1$: la que falta es la **categoría de referencia**, y cada coeficiente es la diferencia de media con ella, a igualdad de lo demás.
+
+R las crea solo. La de referencia es la primera por orden alfabético, y el nombre del coeficiente junta el de la variable y el de la categoría: `electricasi`, `abonoocasional`.
+
+</Explica>
+
+```r
+modelo <- lm(duracion ~ distancia + electrica + abono, data = viajes)
+summary(modelo)
+```
+
+```text
+Call:
+lm(formula = duracion ~ distancia + electrica + abono, data = viajes)
+
+Residuals:
+     Min       1Q   Median       3Q      Max
+-10.3671  -2.0178  -0.0762   1.8092   9.9139
+
+Coefficients:
+               Estimate Std. Error t value Pr(>|t|)
+(Intercept)      2.4904     0.5656   4.403 1.62e-05 ***
+distancia        4.5921     0.1598  28.733  < 2e-16 ***
+electricasi     -2.2873     0.4102  -5.576 6.70e-08 ***
+abonoocasional   3.9061     0.4136   9.444  < 2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 3.057 on 236 degrees of freedom
+Multiple R-squared:  0.8244,	Adjusted R-squared:  0.8222
+F-statistic: 369.3 on 3 and 236 DF,  p-value: < 2.2e-16
+```
+
+Se lee así, cada cosa a igualdad de las otras dos:
+
+- Cada kilómetro más, 4,59 minutos más.
+- En bici eléctrica, 2,29 minutos **menos** que en una normal.
+- Los ocasionales, 3,91 minutos **más** que los abonados.
+
+Es como tener cuatro rectas paralelas, una para cada combinación de bici y abono. Un ocasional en eléctrica que hace 4 km: $2{,}4904 + 4{,}5921 \cdot 4 - 2{,}2873 + 3{,}9061 \approx 22{,}48$ minutos.
+
+**Comparar a igualdad de condiciones.** En bruto, los ocasionales tardan 5,98 minutos más que los abonados (tema 13). En el modelo, solo 3,91: el resto era porque hacen viajes más **largos**. La regresión múltiple quita el efecto de las variables que están en el modelo; de las que no están, no puede.
+
+## ¿Sirve el modelo? ¿Y cada variable?
+
+Cada fila de `summary` contrasta si ese coeficiente es 0 **con las demás variables dentro**: $t = \dfrac{b_j}{s_{b_j}}$, con $n - p - 1$ grados de libertad. Aquí todos los p-valores son casi 0: las tres variables aportan algo.
+
+<Explica concepto="contraste-f-del-modelo">
+
+El **contraste F** mira el modelo entero. $H_0: \beta_1 = \beta_2 = \dots = \beta_p = 0$ (ninguna variable sirve) y $H_1$: alguna sirve.
+
+$$
+F = \dfrac{R^2/p}{(1 - R^2)/(n - p - 1)}
+$$
+
+Sigue una F de Fisher con $p$ y $n - p - 1$ grados de libertad. Está en la última línea de `summary`.
+
+</Explica>
+
+$$
+F = \dfrac{0{,}8244/3}{(1 - 0{,}8244)/236} \approx 369{,}3
+$$
+
+El modelo explica el 82,4 % de la variación; con la distancia sola era el 73,1 %.
+
+<Explica concepto="r-cuadrado-ajustado">
+
+$R^2$ **nunca baja** al añadir una variable, aunque sea inútil: no sirve para comparar modelos de distinto tamaño. El **$R^2$ ajustado** descuenta el número de variables:
+
+$$
+R^2_{aj} = 1 - (1 - R^2)\dfrac{n - 1}{n - p - 1}
+$$
+
+Si al añadir una variable baja, esa variable no compensa.
+
+</Explica>
+
+Si se añade la jornada:
+
+```r
+mayor <- lm(duracion ~ distancia + electrica + abono + jornada, data = viajes)
+round(c(summary(modelo)$r.squared, summary(mayor)$r.squared), 4)
+round(c(summary(modelo)$adj.r.squared, summary(mayor)$adj.r.squared), 4)
+```
+
+```text
+[1] 0.8244 0.8247
+[1] 0.8222 0.8217
+```
+
+$R^2$ sube una pizca, pero el ajustado **baja**, y el p-valor de la jornada es 0,55: no hace falta.
+
+## Variables que se pisan
+
+<Explica concepto="multicolinealidad">
+
+Hay **multicolinealidad** cuando unas variables explicativas están muy relacionadas entre sí. El modelo no sabe a cuál dar el mérito, y pasa esto:
+
+- Los errores estándar de sus coeficientes crecen mucho.
+- Los coeficientes cambian de valor, o de signo, al quitar o poner una variable.
+- El contraste F es significativo, pero ninguna variable lo es por separado.
+
+Se mide con el **factor de inflación de la varianza**, donde $R_j^2$ es el $R^2$ de predecir $x_j$ con las demás explicativas:
+
+$$
+FIV_j = \dfrac{1}{1 - R_j^2}
+$$
+
+Vale 1 si $x_j$ no tiene relación con las demás. Por encima de 5 o de 10 hay problemas.
+
+</Explica>
+
+Por ejemplo, la distancia y los pedales que se dan dicen casi lo mismo: con una basta. La multicolinealidad estropea la **interpretación** de los coeficientes, no las predicciones.
+
+En el modelo de la duración no hay ese problema:
+
+```r
+r2 <- summary(lm(distancia ~ electrica + abono, data = viajes))$r.squared
+1 / (1 - r2)
+```
+
+```text
+[1] 1.035042
+```
+
+## Elegir el modelo
+
+<Explica concepto="seleccion-de-variables">
+
+Entre dos modelos que explican casi lo mismo, se prefiere el **más sencillo**. Un método habitual, la **eliminación hacia atrás**: se empieza con todas las variables que tienen sentido, se quita la de p-valor más alto, se vuelve a ajustar y se repite hasta que todas las que quedan aporten algo.
+
+</Explica>
+
+Se quitan **de una en una**, porque al salir una cambian los p-valores de las demás. Y si una variable cualitativa tiene varias ficticias, se queda o se va entera.
+
+Dos avisos:
+
+- Con muchas variables y pocos datos, el modelo se aprende el azar de la muestra (**sobreajuste**) y predice mal los casos nuevos. Una regla práctica son 10 o 20 datos por variable.
+- Sigue siendo un estudio observacional: a igualdad de lo que está **en el modelo**, no de todo lo demás.

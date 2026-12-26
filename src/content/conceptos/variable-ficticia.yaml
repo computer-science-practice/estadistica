@@ -1,0 +1,13 @@
+nombre: { es: "Variable ficticia", en: "Dummy variable" }
+tipo: definicion
+definicion:
+  es: "Vale 1 si el caso es de una categoría y 0 si no. Permite usar variables cualitativas en una regresión."
+  en: "It is 1 if the case belongs to a category and 0 if not. It allows categorical variables to be used in a regression."
+ejemplo:
+  es: "`electricasi` vale 1 en las bicis eléctricas."
+  en: "`electricyes` is 1 for electric bikes."
+alias: { es: ["dummy", "categoría de referencia"], en: ["indicator variable", "reference category"] }
+relacionados: [tipos-de-variables, factor-de-r, regresion-multiple]
+errores:
+  - es: "Poner una ficticia para cada categoría: sobra una."
+    en: "Using a dummy for every category: there is one too many."

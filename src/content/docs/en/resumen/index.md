@@ -36,4 +36,4 @@ A condensed version of each topic, for revision.
 
 16. [Correlation and simple linear regression](tema-16/)
 17. [Inference and diagnostics in regression](tema-17/)
-18. Multiple linear regression
+18. [Multiple linear regression](tema-18/)

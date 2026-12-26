@@ -1,0 +1,11 @@
+nombre: { es: "R² ajustado", en: "Adjusted R²" }
+tipo: definicion
+definicion:
+  es: "$R^2$ con un descuento por cada variable. Sirve para comparar modelos con distinto número de variables."
+  en: "$R^2$ with a discount for each variable. It is used to compare models with different numbers of variables."
+formula: "1 - (1 - R^2)\\dfrac{n - 1}{n - p - 1}"
+ejemplo:
+  es: "Al añadir la jornada, $R^2$ sube y el ajustado baja: no compensa."
+  en: "When the type of day is added, $R^2$ goes up and the adjusted one goes down: it is not worth it."
+alias: { es: ["Adjusted R-squared"], en: ["Adjusted R-squared"] }
+relacionados: [coeficiente-de-determinacion, seleccion-de-variables]

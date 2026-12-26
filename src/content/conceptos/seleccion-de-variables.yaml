@@ -1,0 +1,13 @@
+nombre: { es: "Selección de variables", en: "Variable selection" }
+tipo: metodo
+definicion:
+  es: "Quedarse con el modelo más sencillo que explica casi lo mismo, quitando variables de una en una."
+  en: "Keeping the simplest model that explains almost the same, removing variables one at a time."
+ejemplo:
+  es: "Se quita la jornada, con p-valor de 0,55."
+  en: "The type of day, with a p-value of 0,55, is removed."
+alias: { es: ["eliminación hacia atrás", "sobreajuste"], en: ["backward elimination", "overfitting"] }
+relacionados: [r-cuadrado-ajustado, multicolinealidad, p-valor]
+errores:
+  - es: "Quitar de golpe todas las que no son significativas."
+    en: "Removing at once all those that are not significant."

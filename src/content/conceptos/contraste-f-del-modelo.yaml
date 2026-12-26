@@ -1,0 +1,11 @@
+nombre: { es: "Contraste F del modelo", en: "F test of the model" }
+tipo: metodo
+definicion:
+  es: "Contrasta si alguna de las variables del modelo sirve para explicar $y$."
+  en: "It tests whether any of the variables in the model helps to explain $y$."
+formula: "F = \\dfrac{R^2/p}{(1 - R^2)/(n - p - 1)}"
+ejemplo:
+  es: "`F-statistic: 369.3 on 3 and 236 DF`"
+  en: "`F-statistic: 369.3 on 3 and 236 DF`"
+alias: { es: ["F-statistic"], en: ["F-statistic"] }
+relacionados: [tabla-anova, regresion-multiple, coeficiente-de-determinacion]

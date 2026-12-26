@@ -1,0 +1,11 @@
+nombre: { es: "Regresión lineal múltiple", en: "Multiple linear regression" }
+tipo: definicion
+definicion:
+  es: "Predice una variable numérica con varias explicativas a la vez."
+  en: "It predicts a numerical variable from several explanatory ones at once."
+formula: "\\hat{y} = b_0 + b_1x_1 + \\dots + b_px_p"
+ejemplo:
+  es: "`lm(viajes ~ temperatura + lluvia, data = dias)`"
+  en: "`lm(trips ~ temperature + rain, data = days)`"
+alias: { es: ["modelo lineal", "varias variables explicativas"], en: ["linear model", "several explanatory variables"] }
+relacionados: [recta-de-regresion, modelo-de-regresion, coeficiente-parcial, contraste-f-del-modelo]

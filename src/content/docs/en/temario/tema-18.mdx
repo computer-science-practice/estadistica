@@ -1,0 +1,199 @@
+---
+title: 'Topic 18. Multiple linear regression'
+description: 'Regression with several variables at once: what each coefficient means, how categorical variables come in, adjusted R², the F test and what to do when the variables overlap.'
+sidebar:
+  label: '18. Multiple linear regression'
+  order: 18
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+The duration of a trip depends on the distance, but also on whether the bike is electric and on who rides it. Topic 17 left 27 % of the variation unexplained. With **several** explanatory variables more is explained and, above all, the effect of each one is separated.
+
+## The model
+
+<Explica concepto="regresion-multiple">
+
+**Multiple linear regression** uses $p$ explanatory variables:
+
+$$
+y = \beta_0 + \beta_1x_1 + \beta_2x_2 + \dots + \beta_px_p + \varepsilon
+$$
+
+The coefficients $b_0, b_1, \dots, b_p$ are also estimated by **least squares**, with the computer. The conditions for the errors are those of topic 17, and the residuals have $n - p - 1$ degrees of freedom.
+
+</Explica>
+
+In R, the variables are added to the right of `~`:
+
+```r
+model <- lm(trips ~ temperature + rain, data = days)
+round(coef(model), 2)
+```
+
+```text
+(Intercept) temperature        rain
+      289.5        14.3       -11.0
+```
+
+The prediction of a day's trips is
+
+$$
+\hat{y} = 289{,}5 + 14{,}3 \cdot \text{temperature} - 11 \cdot \text{rain}
+$$
+
+A day at 20 °C with 5 mm of rain: $289{,}5 + 14{,}3 \cdot 20 - 11 \cdot 5 = 520{,}5$ trips.
+
+<Explica concepto="coeficiente-parcial">
+
+The coefficient $b_j$ says how much $y$ changes, on average, when $x_j$ goes up by one unit **and the other variables do not change**. That is why its value depends on which other variables are in the model.
+
+</Explica>
+
+Each extra degree means 14,3 more trips **for the same rain**.
+
+## Categorical variables
+
+"Electric: yes or no" is not a number. It is turned into one.
+
+<Explica concepto="variable-ficticia">
+
+A **dummy variable** is 1 if the case belongs to a category and 0 if not. A variable with $k$ categories needs $k - 1$: the missing one is the **reference category**, and each coefficient is the difference in mean from it, other things being equal.
+
+R creates them by itself. The reference is the first in alphabetical order, and the name of the coefficient joins that of the variable and that of the category: `electricyes`, `passcasual`.
+
+</Explica>
+
+```r
+model <- lm(duration ~ distance + electric + pass, data = trips)
+summary(model)
+```
+
+```text
+Call:
+lm(formula = duration ~ distance + electric + pass, data = trips)
+
+Residuals:
+     Min       1Q   Median       3Q      Max
+-10.3671  -2.0178  -0.0762   1.8092   9.9139
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)
+(Intercept)   2.4904     0.5656   4.403 1.62e-05 ***
+distance      4.5921     0.1598  28.733  < 2e-16 ***
+electricyes  -2.2873     0.4102  -5.576 6.70e-08 ***
+passcasual    3.9061     0.4136   9.444  < 2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 3.057 on 236 degrees of freedom
+Multiple R-squared:  0.8244,	Adjusted R-squared:  0.8222
+F-statistic: 369.3 on 3 and 236 DF,  p-value: < 2.2e-16
+```
+
+It is read like this, each thing with the other two being equal:
+
+- Each extra kilometre, 4,59 more minutes.
+- On an electric bike, 2,29 minutes **less** than on a regular one.
+- Casual users, 3,91 minutes **more** than pass holders.
+
+It is like having four parallel lines, one for each combination of bike and pass. A casual user on an electric bike riding 4 km: $2{,}4904 + 4{,}5921 \cdot 4 - 2{,}2873 + 3{,}9061 \approx 22{,}48$ minutes.
+
+**Comparing like with like.** On the raw data, casual users take 5,98 minutes longer than pass holders (topic 13). In the model, only 3,91: the rest was because they make **longer** trips. Multiple regression removes the effect of the variables in the model; it cannot do so for those that are not there.
+
+## Does the model work? And each variable?
+
+Each row of `summary` tests whether that coefficient is 0 **with the other variables in**: $t = \dfrac{b_j}{s_{b_j}}$, with $n - p - 1$ degrees of freedom. Here all the p-values are almost 0: the three variables contribute something.
+
+<Explica concepto="contraste-f-del-modelo">
+
+The **F test** looks at the whole model. $H_0: \beta_1 = \beta_2 = \dots = \beta_p = 0$ (no variable is of use) and $H_1$: some of them is.
+
+$$
+F = \dfrac{R^2/p}{(1 - R^2)/(n - p - 1)}
+$$
+
+It follows a Fisher's F with $p$ and $n - p - 1$ degrees of freedom. It is in the last line of `summary`.
+
+</Explica>
+
+$$
+F = \dfrac{0{,}8244/3}{(1 - 0{,}8244)/236} \approx 369{,}3
+$$
+
+The model explains 82,4 % of the variation; with the distance alone it was 73,1 %.
+
+<Explica concepto="r-cuadrado-ajustado">
+
+$R^2$ **never goes down** when a variable is added, even a useless one: it is no good for comparing models of different sizes. The **adjusted $R^2$** makes up for the number of variables:
+
+$$
+R^2_{adj} = 1 - (1 - R^2)\dfrac{n - 1}{n - p - 1}
+$$
+
+If it goes down when a variable is added, that variable is not worth it.
+
+</Explica>
+
+If the type of day is added:
+
+```r
+mayor <- lm(duration ~ distance + electric + pass + daytype, data = trips)
+round(c(summary(model)$r.squared, summary(mayor)$r.squared), 4)
+round(c(summary(model)$adj.r.squared, summary(mayor)$adj.r.squared), 4)
+```
+
+```text
+[1] 0.8244 0.8247
+[1] 0.8222 0.8217
+```
+
+$R^2$ goes up a tiny bit, but the adjusted one goes **down**, and the p-value of the type of day is 0,55: it is not needed.
+
+## Overlapping variables
+
+<Explica concepto="multicolinealidad">
+
+There is **multicollinearity** when some explanatory variables are closely related to each other. The model does not know which one to give the credit to, and this happens:
+
+- The standard errors of their coefficients grow a lot.
+- The coefficients change value, or sign, when a variable is removed or added.
+- The F test is significant, but no variable is on its own.
+
+It is measured with the **variance inflation factor**, where $R_j^2$ is the $R^2$ of predicting $x_j$ from the other explanatory ones:
+
+$$
+VIF_j = \dfrac{1}{1 - R_j^2}
+$$
+
+It is 1 if $x_j$ is not related to the others. Above 5 or 10 there are problems.
+
+</Explica>
+
+For example, the distance and the number of pedal strokes say almost the same: one is enough. Multicollinearity spoils the **interpretation** of the coefficients, not the predictions.
+
+In the model of the duration there is no such problem:
+
+```r
+r2 <- summary(lm(distance ~ electric + pass, data = trips))$r.squared
+1 / (1 - r2)
+```
+
+```text
+[1] 1.035042
+```
+
+## Choosing the model
+
+<Explica concepto="seleccion-de-variables">
+
+Between two models that explain almost the same, the **simpler** one is preferred. A common method, **backward elimination**: start with all the variables that make sense, remove the one with the highest p-value, fit again and repeat until all the remaining ones contribute something.
+
+</Explica>
+
+They are removed **one at a time**, because when one leaves the p-values of the others change. And if a categorical variable has several dummies, it stays or goes as a whole.
+
+Two warnings:
+
+- With many variables and few data, the model learns the randomness of the sample (**overfitting**) and predicts new cases badly. A rule of thumb is 10 or 20 data per variable.
+- It is still an observational study: other things being equal among those **in the model**, not everything else.

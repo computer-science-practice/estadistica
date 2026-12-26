@@ -61,5 +61,5 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 16. [Correlación y regresión lineal simple](temario/tema-16/) · [resumen](resumen/tema-16/) · [ejercicios](ejercicios/tema-16/) · [examen](ejercicios/tema-16/examen/)
 17. [Inferencia y diagnóstico en la regresión](temario/tema-17/) · [resumen](resumen/tema-17/) · [ejercicios](ejercicios/tema-17/) · [examen](ejercicios/tema-17/examen/)
-18. Regresión lineal múltiple
+18. [Regresión lineal múltiple](temario/tema-18/) · [resumen](resumen/tema-18/) · [ejercicios](ejercicios/tema-18/) · [examen](ejercicios/tema-18/examen/)
 

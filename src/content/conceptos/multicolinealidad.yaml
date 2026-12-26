@@ -1,0 +1,11 @@
+nombre: { es: "Multicolinealidad", en: "Multicollinearity" }
+tipo: definicion
+definicion:
+  es: "Variables explicativas muy relacionadas entre sí. Hace poco fiables sus coeficientes."
+  en: "Explanatory variables closely related to each other. It makes their coefficients unreliable."
+formula: "\\dfrac{1}{1 - R_j^2}"
+ejemplo:
+  es: "La distancia y el número de pedaladas."
+  en: "The distance and the number of pedal strokes."
+alias: { es: ["colinealidad", "FIV", "factor de inflación de la varianza"], en: ["collinearity", "VIF", "variance inflation factor"] }
+relacionados: [coeficiente-parcial, coeficiente-de-correlacion, seleccion-de-variables]
