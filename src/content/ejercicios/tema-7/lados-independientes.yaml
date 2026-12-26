@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- suma-de-variables
+enunciado:
+  es: ¿Cuándo es cierto que $V(X + Y) = V(X) + V(Y)$?
+  en: When is it true that $V(X + Y) = V(X) + V(Y)$?
+opciones:
+- texto:
+    es: Cuando $X$ e $Y$ son independientes
+    en: When $X$ and $Y$ are independent
+  correcta: true
+  porque:
+    es: Entonces las variaciones no van juntas.
+    en: Then the variations do not go together.
+- texto:
+    es: Siempre, como con la esperanza
+    en: Always, as with the expectation
+  porque:
+    es: Con $Y = X$ sale $4V(X)$, no $2V(X)$.
+    en: With $Y = X$ it gives $4V(X)$, not $2V(X)$.
+- texto:
+    es: Cuando son las dos discretas
+    en: When both are discrete
+  porque:
+    es: También vale para continuas.
+    en: It also holds for continuous ones.
+- texto:
+    es: Cuando tienen la misma media
+    en: When they have the same mean
+  porque:
+    es: La media no influye.
+    en: The mean has no influence.
+pistas:
+- es: Prueba con $Y = X$.
+  en: Try with $Y = X$.
+explicacion:
+  es: La esperanza se suma siempre; la varianza, no ([[suma-de-variables|suma]]).
+  en: Expectation always adds up; variance does not ([[suma-de-variables|sum]]).

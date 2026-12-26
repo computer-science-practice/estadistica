@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-de-densidad
+enunciado:
+  es: ¿Cuál de estas funciones **no** puede ser una densidad en $[0, 2]$, sea cual sea su escala?
+  en: Which of these functions can **not** be a density on $[0, 2]$, whatever its scale?
+opciones:
+- texto:
+    es: La función $f(x) = \dfrac{x}{2}$
+    en: The function $f(x) = \dfrac{x}{2}$
+  porque:
+    es: No es negativa y su área es 1.
+    en: It is not negative and its area is 1.
+- texto:
+    es: La función $f(x) = \dfrac{1}{2}$
+    en: The function $f(x) = \dfrac{1}{2}$
+  porque:
+    es: No es negativa y su área es 1.
+    en: It is not negative and its area is 1.
+- texto:
+    es: La función $f(x) = x - 1$
+    en: The function $f(x) = x - 1$
+  correcta: true
+  porque:
+    es: Es negativa antes del 1 y positiva después.
+    en: It is negative before 1 and positive after.
+- texto:
+    es: La función $f(x) = 1 - \dfrac{x}{2}$
+    en: The function $f(x) = 1 - \dfrac{x}{2}$
+  porque:
+    es: No es negativa y su área es 1.
+    en: It is not negative and its area is 1.
+pistas:
+- es: Mira el signo.
+  en: Look at the sign.
+explicacion:
+  es: Una densidad nunca es negativa ([[funcion-de-densidad|densidad]]).
+  en: A density is never negative ([[funcion-de-densidad|density]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-de-distribucion
+enunciado:
+  es: '`p` guarda las probabilidades de 0, 1, 2 y 3. ¿Qué da `1 - cumsum(p)[2]`?'
+  en: '`p` stores the probabilities of 0, 1, 2 and 3. What does `1 - cumsum(p)[2]` give?'
+opciones:
+- texto:
+    es: La probabilidad de que valga justo 2
+    en: The probability that it is exactly 2
+  porque:
+    es: Eso es `p[3]`.
+    en: That is `p[3]`.
+- texto:
+    es: La probabilidad de que valga más de 2
+    en: The probability that it is more than 2
+  porque:
+    es: 'Sería `1 - cumsum(p)[3]`: R cuenta desde 1.'
+    en: 'It would be `1 - cumsum(p)[3]`: R counts from 1.'
+- texto:
+    es: La probabilidad de que valga 1 o menos
+    en: The probability that it is 1 or less
+  porque:
+    es: Eso es sin el `1 -`.
+    en: That is without the `1 -`.
+- texto:
+    es: La probabilidad de que valga 2 o más
+    en: The probability that it is 2 or more
+  correcta: true
+  porque:
+    es: La posición 2 corresponde al valor 1.
+    en: Position 2 corresponds to the value 1.
+pistas:
+- es: ¿Qué valor está en la posición 2?
+  en: Which value is in position 2?
+explicacion:
+  es: '`cumsum(p)[2]` es $F(1)$, y $1 - F(1) = P(X \ge 2)$ ([[funcion-de-distribucion]]).'
+  en: '`cumsum(p)[2]` is $F(1)$, and $1 - F(1) = P(X \ge 2)$ ([[funcion-de-distribucion|distribution function]]).'

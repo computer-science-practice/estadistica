@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- suma-de-variables
+- transformaciones-lineales
+enunciado:
+  es: $X$ e $Y$ son independientes, con desviaciones típicas $4$ y $1$. ¿Cuál es la desviación típica
+    de $2X - 3Y$?
+  en: $X$ and $Y$ are independent, with standard deviations $4$ and $1$. What is the standard deviation
+    of $2X - 3Y$?
+respuesta:
+  valor: 8,544
+decimales: 4
+pistas:
+- es: Los números salen al cuadrado y las varianzas se suman, también al restar.
+  en: The numbers come out squared and the variances add up, also when subtracting.
+explicacion:
+  es: $\sqrt{2^2 \cdot 4^2 + 3^2 \cdot 1^2} = \sqrt{73} \approx 8{,}544$ ([[suma-de-variables|suma]]).
+  en: $\sqrt{2^2 \cdot 4^2 + 3^2 \cdot 1^2} = \sqrt{73} \approx 8{,}544$ ([[suma-de-variables|sum]]).

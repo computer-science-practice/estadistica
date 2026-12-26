@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- suma-de-variables
+enunciado:
+  es: $X$ e $Y$ son independientes, con desviaciones típicas $6$ y $8$. ¿Cuál es la desviación típica
+    de $X + Y$?
+  en: $X$ and $Y$ are independent, with standard deviations $6$ and $8$. What is the standard deviation
+    of $X + Y$?
+respuesta:
+  valor: '10'
+decimales: 4
+pistas:
+- es: Se suman las varianzas.
+  en: Variances are added.
+explicacion:
+  es: $\sqrt{6^2 + 8^2} = \sqrt{100} \approx 10$ ([[suma-de-variables|suma]]).
+  en: $\sqrt{6^2 + 8^2} = \sqrt{100} \approx 10$ ([[suma-de-variables|sum]]).

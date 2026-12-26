@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- varianza-de-una-variable
+enunciado:
+  es: $X$ solo puede valer $a$ o $-a$, con probabilidad 0,5 cada uno, y su varianza es 49. ¿Cuánto vale
+    $a > 0$?
+  en: $X$ can only be $a$ or $-a$, with probability 0,5 each, and its variance is 49. What is $a > 0$?
+respuesta:
+  valor: '7'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: ¿Cuánto vale la esperanza?
+  en: What is the expectation?
+explicacion:
+  es: $E(X) = 0$ y $E(X^2) = a^2$, así que $a^2 = 49$ y $a = 7$ ([[varianza-de-una-variable|varianza]]).
+  en: $E(X) = 0$ and $E(X^2) = a^2$, so $a^2 = 49$ and $a = 7$ ([[varianza-de-una-variable|variance]]).

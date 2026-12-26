@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- transformaciones-lineales
+enunciado:
+  es: Las averías de un día tienen media 1 y desviación típica 1. El gasto es $G = 40 + 15X$ euros. ¿Cuál
+    es la desviación típica de $G$?
+  en: The faults in a day have mean 1 and standard deviation 1. The expense is $G = 40 + 15X$ euros. What
+    is the standard deviation of $G$?
+respuesta:
+  valor: '15'
+pistas:
+- es: Los 40 € fijos no cambian de un día a otro.
+  en: The fixed 40 € do not change from day to day.
+explicacion:
+  es: $\sigma_G = 15 \cdot 1 = 15$ € ([[transformaciones-lineales|a + bX]]).
+  en: $\sigma_G = 15 \cdot 1 = 15$ € ([[transformaciones-lineales|a + bX]]).

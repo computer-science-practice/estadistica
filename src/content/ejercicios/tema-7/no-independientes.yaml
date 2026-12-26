@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- suma-de-variables
+enunciado:
+  es: En cada viaje, $X$ son los minutos pedaleando e $Y$, los parados. $V(X) = 9$, $V(Y) = 4$ y $V(X
+    + Y) = 20$. ¿Qué se deduce?
+  en: In each trip, $X$ is the minutes pedalling and $Y$, those stopped. $V(X) = 9$, $V(Y) = 4$ and $V(X
+    + Y) = 20$. What follows?
+opciones:
+- texto:
+    es: Que $Y$ vale siempre más que $X$
+    en: That $Y$ is always larger than $X$
+  porque:
+    es: La varianza no dice eso.
+    en: The variance does not say that.
+- texto:
+    es: Que no son independientes
+    en: That they are not independent
+  correcta: true
+  porque:
+    es: Si lo fueran, la suma tendría varianza 13.
+    en: If they were, the sum would have variance 13.
+- texto:
+    es: Que las esperanzas tampoco se suman
+    en: That the expectations do not add up either
+  porque:
+    es: Las esperanzas se suman siempre.
+    en: Expectations always add up.
+- texto:
+    es: 'Que hay un error: tiene que dar 13'
+    en: 'That there is a mistake: it must be 13'
+  porque:
+    es: Solo si fueran independientes.
+    en: Only if they were independent.
+pistas:
+- es: ¿Cuánto valdría si fueran independientes?
+  en: What would it be if they were independent?
+explicacion:
+  es: Al ir juntas (viajes largos, muchas paradas), la varianza de la suma es mayor ([[suma-de-variables|suma]]).
+  en: As they go together (long trips, many stops), the variance of the sum is larger ([[suma-de-variables|sum]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- suma-de-variables
+enunciado:
+  es: Se suman $36$ variables independientes, cada una con media $1{,}5$ y desviación típica $0{,}5$.
+    ¿Cuál es la desviación típica del total?
+  en: $36$ independent variables are added, each with mean $1{,}5$ and standard deviation $0{,}5$. What
+    is the standard deviation of the total?
+respuesta:
+  valor: '3'
+decimales: 4
+pistas:
+- es: La varianza del total es la suma de las varianzas.
+  en: The variance of the total is the sum of the variances.
+explicacion:
+  es: $\sqrt{36 \cdot 0{,}5^2} = 3$; la media no influye ([[suma-de-variables|suma]]).
+  en: $\sqrt{36 \cdot 0{,}5^2} = 3$; the mean has no influence ([[suma-de-variables|sum]]).

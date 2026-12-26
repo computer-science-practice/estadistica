@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-de-densidad
+enunciado:
+  es: ¿Puede valer 2 una función de densidad en algún punto?
+  en: Can a density function be 2 at some point?
+opciones:
+- texto:
+    es: 'No: ninguna probabilidad pasa de 1'
+    en: 'No: no probability exceeds 1'
+  porque:
+    es: La altura no es una probabilidad.
+    en: The height is not a probability.
+- texto:
+    es: Sí, si la variable es discreta
+    en: Yes, if the variable is discrete
+  porque:
+    es: Las discretas no tienen densidad.
+    en: Discrete variables have no density.
+- texto:
+    es: 'No: una densidad siempre baja'
+    en: 'No: a density always decreases'
+  porque:
+    es: Puede subir, bajar o ser constante.
+    en: It can rise, fall or be constant.
+- texto:
+    es: 'Sí: lo que no pasa de 1 es el área'
+    en: 'Yes: what never exceeds 1 is the area'
+  correcta: true
+  porque:
+    es: $f(x) = 2$ en $[0, 0{,}5]$ tiene área 1.
+    en: $f(x) = 2$ on $[0, 0{,}5]$ has area 1.
+pistas:
+- es: Piensa en un intervalo muy estrecho.
+  en: Think of a very narrow interval.
+explicacion:
+  es: La probabilidad es el área ([[funcion-de-densidad|densidad]]).
+  en: The probability is the area ([[funcion-de-densidad|density]]).

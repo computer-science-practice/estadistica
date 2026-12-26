@@ -1,0 +1,35 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-de-densidad
+enunciado:
+  es: $X$ tiene densidad $f(x) = \dfrac{x}{18}$ en $[0, 6]$ y 0 fuera. ¿Cuánto vale $P(3 \le X \le 6)$?
+  en: $X$ has density $f(x) = \dfrac{x}{18}$ on $[0, 6]$ and 0 outside. What is $P(3 \le X \le 6)$?
+figura:
+  grafica:
+    descripcion:
+      es: Densidad f(x) = x/18 entre 0 y 6.
+      en: Density f(x) = x/18 between 0 and 6.
+    x:
+    - -0.5
+    - 6.5
+    y:
+    - -0.017
+    - 0.391
+    curvas:
+    - f: x/18
+      desde: 0
+      hasta: 6
+    areas:
+    - f: x/18
+      desde: 3.0
+      hasta: 6.0
+respuesta:
+  valor: 0,75
+decimales: 4
+pistas:
+- es: Integra la densidad entre los dos valores.
+  en: Integrate the density between the two values.
+explicacion:
+  es: $\displaystyle\int_{3}^{6} \dfrac{x}{18}\,dx = 0{,}75$ ([[funcion-de-densidad|densidad]]).
+  en: $\displaystyle\int_{3}^{6} \dfrac{x}{18}\,dx = 0{,}75$ ([[funcion-de-densidad|density]]).

@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-de-densidad
+enunciado:
+  es: ¿Cuánto vale el área total bajo una función de densidad?
+  en: What is the total area under a density function?
+respuesta:
+  valor: '1'
+pistas:
+- es: Es la probabilidad del suceso seguro.
+  en: It is the probability of the certain event.
+explicacion:
+  es: 'Alguna vez tiene que caer: $P(\Omega) = 1$ ([[funcion-de-densidad|densidad]]).'
+  en: 'It has to fall somewhere: $P(\Omega) = 1$ ([[funcion-de-densidad|density]]).'

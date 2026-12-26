@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- varianza-de-una-variable
+enunciado:
+  es: $X$ vale 9 u 11, y $Y$ vale 0 o 20, siempre con probabilidad 0,5. ¿Qué es correcto?
+  en: $X$ is 9 or 11, and $Y$ is 0 or 20, always with probability 0,5. What is correct?
+opciones:
+- texto:
+    es: Tienen la misma esperanza y distinta varianza
+    en: They have the same expectation and different variance
+  correcta: true
+  porque:
+    es: Las dos tienen media 10; varianzas 1 y 100.
+    en: Both have mean 10; variances 1 and 100.
+- texto:
+    es: La esperanza de $Y$ es mayor que la de $X$
+    en: The expectation of $Y$ is larger than that of $X$
+  porque:
+    es: Las dos valen 10.
+    en: Both are 10.
+- texto:
+    es: Tienen la misma esperanza y la misma varianza
+    en: They have the same expectation and the same variance
+  porque:
+    es: $Y$ se aleja mucho más del 10.
+    en: $Y$ goes much further from 10.
+- texto:
+    es: Tienen la misma varianza y distinta esperanza
+    en: They have the same variance and different expectation
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+pistas:
+- es: Calcula las dos medias.
+  en: Compute both means.
+explicacion:
+  es: La [[varianza-de-una-variable|varianza]] mide cuánto se alejan de la media.
+  en: The [[varianza-de-una-variable|variance]] measures how far they are from the mean.

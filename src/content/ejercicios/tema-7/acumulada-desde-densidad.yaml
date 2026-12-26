@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- esperanza-de-una-continua
+enunciado:
+  es: $X$ tiene densidad $f(x) = 2 - 2x$ en $[0, 1]$. ¿Cuál es su función de distribución en ese intervalo?
+  en: $X$ has density $f(x) = 2 - 2x$ on $[0, 1]$. What is its distribution function on that interval?
+respuesta:
+  valor: 2x - x^2
+etiqueta:
+  es: $F(x) =$
+  en: $F(x) =$
+variables:
+- x
+pistas:
+- es: Integra la densidad desde 0 hasta $x$.
+  en: Integrate the density from 0 to $x$.
+explicacion:
+  es: $F(x) = \displaystyle\int_{0}^{x} (2 - 2t)\,dt = 2x - x^2$, que vale 0 en 0 y 1 en 1 ([[esperanza-de-una-continua|función
+    de distribución]]).
+  en: $F(x) = \displaystyle\int_{0}^{x} (2 - 2t)\,dt = 2x - x^2$, which is 0 at 0 and 1 at 1 ([[esperanza-de-una-continua|distribution
+    function]]).

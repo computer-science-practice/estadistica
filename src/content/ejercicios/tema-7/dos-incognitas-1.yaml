@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- esperanza
+- distribucion-de-probabilidad
+enunciado:
+  es: $X$ vale $0$ con probabilidad $0{,}4$, $2$ con probabilidad $a$ y $5$ con probabilidad $b$. Si $E(X)
+    = 1{,}8$, ¿cuánto vale $b$?
+  en: $X$ is $0$ with probability $0{,}4$, $2$ with probability $a$ and $5$ with probability $b$. If $E(X)
+    = 1{,}8$, what is $b$?
+respuesta:
+  valor: 0,2
+etiqueta:
+  es: $b =$
+  en: $b =$
+decimales: 4
+pistas:
+- es: 'Tienes dos ecuaciones: la suma de probabilidades y la esperanza.'
+  en: 'You have two equations: the sum of probabilities and the expectation.'
+explicacion:
+  es: $a + b = 0{,}6$ y $0 + 2a + 5b = 1{,}8$. Al resolver, $a = 0{,}4$ y $b = 0{,}2$ ([[esperanza]]).
+  en: $a + b = 0{,}6$ and $0 + 2a + 5b = 1{,}8$. Solving, $a = 0{,}4$ and $b = 0{,}2$ ([[esperanza|expectation]]).

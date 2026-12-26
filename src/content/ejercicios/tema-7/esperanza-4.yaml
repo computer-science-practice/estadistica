@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- esperanza
+enunciado:
+  es: Calcula la esperanza de $X$.
+  en: Compute the expectation of $X$.
+figura:
+  codigo:
+    es: 'x          -2     0     3
+
+      P(X = x)  0,3  0,45  0,25'
+    en: 'x          -2     0     3
+
+      P(X = x)  0,3  0,45  0,25'
+respuesta:
+  valor: 0,15
+etiqueta:
+  es: $E(X) =$
+  en: $E(X) =$
+decimales: 4
+pistas:
+- es: Multiplica cada valor por su probabilidad y suma.
+  en: Multiply each value by its probability and add.
+explicacion:
+  es: $E(X) = (-2) \cdot 0{,}3 + 0 \cdot 0{,}45 + 3 \cdot 0{,}25 = 0{,}15$ ([[esperanza]]).
+  en: $E(X) = (-2) \cdot 0{,}3 + 0 \cdot 0{,}45 + 3 \cdot 0{,}25 = 0{,}15$ ([[esperanza|expectation]]).

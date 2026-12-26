@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- suma-de-variables
+enunciado:
+  es: Se devuelven al azar 10 cascos a 10 personas. ¿Cuántas reciben el suyo, **de media**?
+  en: 10 helmets are returned at random to 10 people. How many get their own, **on average**?
+respuesta:
+  valor: '1'
+pistas:
+- es: Suma una variable por persona, que vale 1 si acierta.
+  en: Add one variable per person, which is 1 if it is right.
+explicacion:
+  es: Cada persona recibe el suyo con probabilidad $\dfrac{1}{10}$, y $10 \cdot \dfrac{1}{10} = 1$. No
+    son independientes, pero las esperanzas se suman igual ([[suma-de-variables|suma]]).
+  en: Each person gets their own with probability $\dfrac{1}{10}$, and $10 \cdot \dfrac{1}{10} = 1$. They
+    are not independent, but expectations add up anyway ([[suma-de-variables|sum]]).

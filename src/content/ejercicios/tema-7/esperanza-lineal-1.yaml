@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- transformaciones-lineales
+enunciado:
+  es: $E(X) = 12$. ¿Cuánto vale $E(5 + 2X)$?
+  en: $E(X) = 12$. What is $E(5 + 2X)$?
+respuesta:
+  valor: '29'
+pistas:
+- es: La esperanza cambia igual que la variable.
+  en: The expectation changes just like the variable.
+explicacion:
+  es: $5 + 2 \cdot 12 = 29$ ([[transformaciones-lineales|a + bX]]).
+  en: $5 + 2 \cdot 12 = 29$ ([[transformaciones-lineales|a + bX]]).

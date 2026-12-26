@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- varianza-de-una-variable
+enunciado:
+  es: ¿Qué devuelve la última línea?
+  en: What does the last line return?
+figura:
+  codigo:
+    es: '> x <- c(1, 2, 4)
+
+      > p <- c(0.5, 0.25, 0.25)
+
+      > sum(x^2 * p) - sum(x * p)^2'
+    en: '> x <- c(1, 2, 4)
+
+      > p <- c(0.5, 0.25, 0.25)
+
+      > sum(x^2 * p) - sum(x * p)^2'
+respuesta:
+  valor: 1,5
+pistas:
+- es: Es una fórmula conocida.
+  en: It is a well-known formula.
+explicacion:
+  es: 'Es la varianza: $E(X^2) = 5{,}5$, $E(X) = 2$ y $5{,}5 - 2^2 = 1{,}5$ ([[varianza-de-una-variable|varianza]]).'
+  en: 'It is the variance: $E(X^2) = 5{,}5$, $E(X) = 2$ and $5{,}5 - 2^2 = 1{,}5$ ([[varianza-de-una-variable|variance]]).'

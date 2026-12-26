@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-de-densidad
+enunciado:
+  es: $X$ tiene densidad $f(x) = \dfrac{x}{8}$ en $[0, 4]$. ¿Qué valor $m$ deja la mitad de la probabilidad
+    a cada lado?
+  en: $X$ has density $f(x) = \dfrac{x}{8}$ on $[0, 4]$. Which value $m$ leaves half of the probability
+    on each side?
+respuesta:
+  valor: 2,8284
+etiqueta:
+  es: $m =$
+  en: $m =$
+decimales: 4
+pistas:
+- es: Iguala el área desde 0 hasta $m$ a $0{,}5$.
+  en: Set the area from 0 to $m$ equal to $0{,}5$.
+explicacion:
+  es: $\dfrac{m^2}{16} = 0{,}5$, así que $m = \sqrt{8} \approx 2{,}8284$ ([[funcion-de-densidad|densidad]]).
+  en: $\dfrac{m^2}{16} = 0{,}5$, so $m = \sqrt{8} \approx 2{,}8284$ ([[funcion-de-densidad|density]]).

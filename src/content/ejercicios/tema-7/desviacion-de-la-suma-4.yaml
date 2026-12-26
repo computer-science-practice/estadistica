@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- suma-de-variables
+enunciado:
+  es: $X$ e $Y$ son independientes, con desviaciones típicas $7$ y $1$. ¿Cuál es la desviación típica
+    de $X + Y$?
+  en: $X$ and $Y$ are independent, with standard deviations $7$ and $1$. What is the standard deviation
+    of $X + Y$?
+respuesta:
+  valor: 7,0711
+decimales: 4
+pistas:
+- es: Se suman las varianzas.
+  en: Variances are added.
+explicacion:
+  es: $\sqrt{7^2 + 1^2} = \sqrt{50} \approx 7{,}0711$ ([[suma-de-variables|suma]]).
+  en: $\sqrt{7^2 + 1^2} = \sqrt{50} \approx 7{,}0711$ ([[suma-de-variables|sum]]).

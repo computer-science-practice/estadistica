@@ -1,0 +1,35 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-de-densidad
+enunciado:
+  es: $X$ tiene densidad $f(x) = 3x^2$ en $[0, 1]$ y 0 fuera. ¿Cuánto vale $P(0 \le X \le 0{,}5)$?
+  en: $X$ has density $f(x) = 3x^2$ on $[0, 1]$ and 0 outside. What is $P(0 \le X \le 0{,}5)$?
+figura:
+  grafica:
+    descripcion:
+      es: Densidad f(x) = 3x^2 entre 0 y 1.
+      en: Density f(x) = 3x^2 between 0 and 1.
+    x:
+    - -0.5
+    - 1.5
+    y:
+    - -0.15000000000000002
+    - 3.4499999999999997
+    curvas:
+    - f: 3x^2
+      desde: 0
+      hasta: 1
+    areas:
+    - f: 3x^2
+      desde: 0.0
+      hasta: 0.5
+respuesta:
+  valor: 0,125
+decimales: 4
+pistas:
+- es: Integra la densidad entre los dos valores.
+  en: Integrate the density between the two values.
+explicacion:
+  es: $\displaystyle\int_{0}^{0{,}5} 3x^2\,dx = 0{,}125$ ([[funcion-de-densidad|densidad]]).
+  en: $\displaystyle\int_{0}^{0{,}5} 3x^2\,dx = 0{,}125$ ([[funcion-de-densidad|density]]).

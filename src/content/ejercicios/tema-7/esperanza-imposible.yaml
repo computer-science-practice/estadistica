@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- esperanza
+enunciado:
+  es: ¿Verdadero o falso? La esperanza de una variable es siempre uno de sus valores posibles.
+  en: True or false? The expectation of a variable is always one of its possible values.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Piensa en un dado.
+  en: Think of a die.
+explicacion:
+  es: La de un dado es 3,5, que nunca sale ([[esperanza]]).
+  en: That of a die is 3,5, which never comes out ([[esperanza|expectation]]).

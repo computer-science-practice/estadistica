@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- suma-de-variables
+enunciado:
+  es: $X$ e $Y$ son independientes, con $V(X) = 9$ y $V(Y) = 16$. ¿Cuánto vale $V(X - Y)$?
+  en: $X$ and $Y$ are independent, with $V(X) = 9$ and $V(Y) = 16$. What is $V(X - Y)$?
+respuesta:
+  valor: '25'
+pistas:
+- es: ¿Puede una resta tener menos incertidumbre que cada parte?
+  en: Can a difference be less uncertain than each of its parts?
+explicacion:
+  es: 'Al restar también se acumula la incertidumbre: $9 + 16 = 25$ ([[suma-de-variables|varianza de la
+    resta]]).'
+  en: 'Subtracting also accumulates uncertainty: $9 + 16 = 25$ ([[suma-de-variables|variance of the difference]]).'

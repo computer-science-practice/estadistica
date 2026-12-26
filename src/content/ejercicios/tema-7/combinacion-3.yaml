@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- suma-de-variables
+- transformaciones-lineales
+enunciado:
+  es: $X$ e $Y$ son independientes, con desviaciones típicas $1{,}5$ y $2$. ¿Cuál es la desviación típica
+    de $X - 2Y$?
+  en: $X$ and $Y$ are independent, with standard deviations $1{,}5$ and $2$. What is the standard deviation
+    of $X - 2Y$?
+respuesta:
+  valor: 4,272
+decimales: 4
+pistas:
+- es: Los números salen al cuadrado y las varianzas se suman, también al restar.
+  en: The numbers come out squared and the variances add up, also when subtracting.
+explicacion:
+  es: $\sqrt{1^2 \cdot 1{,}5^2 + 2^2 \cdot 2^2} = \sqrt{18{,}25} \approx 4{,}272$ ([[suma-de-variables|suma]]).
+  en: $\sqrt{1^2 \cdot 1{,}5^2 + 2^2 \cdot 2^2} = \sqrt{18{,}25} \approx 4{,}272$ ([[suma-de-variables|sum]]).

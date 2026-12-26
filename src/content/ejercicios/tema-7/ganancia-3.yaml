@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- esperanza
+enunciado:
+  es: Un boleto cuesta $1$ € y da un premio de $500$ € con probabilidad $0{,}0015$. ¿Cuál es la **ganancia**
+    esperada, en euros?
+  en: A ticket costs $1$ € and gives a prize of $500$ € with probability $0{,}0015$. What is the expected
+    **gain**, in euros?
+respuesta:
+  valor: -0,25
+decimales: 4
+pistas:
+- es: El precio se paga siempre.
+  en: The price is always paid.
+explicacion:
+  es: $500 \cdot 0{,}0015 - 1 = -0{,}25$ € por boleto ([[esperanza]]).
+  en: $500 \cdot 0{,}0015 - 1 = -0{,}25$ € per ticket ([[esperanza|expectation]]).

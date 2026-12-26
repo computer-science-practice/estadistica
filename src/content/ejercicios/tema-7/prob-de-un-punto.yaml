@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-de-densidad
+enunciado:
+  es: $X$ es continua. ¿Cuánto vale $P(X = 5)$?
+  en: $X$ is continuous. What is $P(X = 5)$?
+respuesta:
+  valor: '0'
+pistas:
+- es: ¿Qué área hay sobre un solo punto?
+  en: What area is there above a single point?
+explicacion:
+  es: Un punto no tiene anchura, así que el área es 0 ([[funcion-de-densidad|densidad]]).
+  en: A point has no width, so the area is 0 ([[funcion-de-densidad|density]]).

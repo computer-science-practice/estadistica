@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- suma-de-variables
+enunciado:
+  es: Se suman $25$ variables independientes, cada una con media $4$ y desviación típica $2$. ¿Cuál es
+    la desviación típica del total?
+  en: $25$ independent variables are added, each with mean $4$ and standard deviation $2$. What is the
+    standard deviation of the total?
+respuesta:
+  valor: '10'
+decimales: 4
+pistas:
+- es: La varianza del total es la suma de las varianzas.
+  en: The variance of the total is the sum of the variances.
+explicacion:
+  es: $\sqrt{25 \cdot 2^2} = 10$; la media no influye ([[suma-de-variables|suma]]).
+  en: $\sqrt{25 \cdot 2^2} = 10$; the mean has no influence ([[suma-de-variables|sum]]).

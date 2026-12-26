@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-de-distribucion
+enunciado:
+  es: ¿Cuánto vale $F(2)$, la función de distribución en $2$?
+  en: What is $F(2)$, the distribution function at $2$?
+figura:
+  codigo:
+    es: 'x           0     1     2    3
+
+      P(X = x)  0,5  0,25  0,15  0,1'
+    en: 'x           0     1     2    3
+
+      P(X = x)  0,5  0,25  0,15  0,1'
+respuesta:
+  valor: 0,9
+etiqueta:
+  es: $F(2) =$
+  en: $F(2) =$
+pistas:
+- es: Suma las probabilidades hasta ese valor, incluido.
+  en: Add the probabilities up to that value, included.
+explicacion:
+  es: $0{,}5 + 0{,}25 + 0{,}15 = 0{,}9$ ([[funcion-de-distribucion]]).
+  en: $0{,}5 + 0{,}25 + 0{,}15 = 0{,}9$ ([[funcion-de-distribucion|distribution function]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- esperanza
+enunciado:
+  es: ¿Cuándo es **justo** un juego?
+  en: When is a game **fair**?
+opciones:
+- texto:
+    es: Cuando no cuesta nada jugar
+    en: When playing is free
+  porque:
+    es: Si se puede ganar, la ganancia esperada sería positiva.
+    en: If you can win, the expected gain would be positive.
+- texto:
+    es: Cuando la ganancia esperada es 0
+    en: When the expected gain is 0
+  correcta: true
+  porque:
+    es: A la larga, ni se gana ni se pierde.
+    en: In the long run, nothing is won or lost.
+- texto:
+    es: Cuando se gana la mitad de las veces
+    en: When you win half of the times
+  porque:
+    es: Depende también de cuánto se gana.
+    en: It also depends on how much is won.
+- texto:
+    es: Cuando la varianza es 0
+    en: When the variance is 0
+  porque:
+    es: Entonces no habría azar.
+    en: Then there would be no chance involved.
+pistas:
+- es: Piensa en qué pasa al jugar muchas veces.
+  en: Think of what happens when playing many times.
+explicacion:
+  es: Lo que se paga es igual a lo que se espera cobrar ([[esperanza|juego justo]]).
+  en: What is paid equals what is expected to be received ([[esperanza|fair game]]).

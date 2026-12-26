@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-de-probabilidad
+enunciado:
+  es: ¿Cuánto vale $P(X \ge 2)$?
+  en: What is $P(X \ge 2)$?
+figura:
+  codigo:
+    es: 'x            0    1     2    3
+
+      P(X = x)  0,45  0,3  0,15  0,1'
+    en: 'x            0    1     2    3
+
+      P(X = x)  0,45  0,3  0,15  0,1'
+respuesta:
+  valor: 0,25
+pistas:
+- es: El 2 también cuenta.
+  en: 2 counts too.
+explicacion:
+  es: $0{,}15 + 0{,}1 = 0{,}25$ ([[distribucion-de-probabilidad|función de probabilidad]]).
+  en: $0{,}15 + 0{,}1 = 0{,}25$ ([[distribucion-de-probabilidad|probability function]]).

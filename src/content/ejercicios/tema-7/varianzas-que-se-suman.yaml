@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- suma-de-variables
+enunciado:
+  es: $X$ e $Y$ son independientes, con $V(X) = 3$ y $V(Y) = 5$. ¿Cuánto vale $V(X + Y)$?
+  en: $X$ and $Y$ are independent, with $V(X) = 3$ and $V(Y) = 5$. What is $V(X + Y)$?
+respuesta:
+  valor: '8'
+pistas:
+- es: Al ser independientes, se suman.
+  en: As they are independent, they add up.
+explicacion:
+  es: $3 + 5 = 8$ ([[suma-de-variables|suma]]).
+  en: $3 + 5 = 8$ ([[suma-de-variables|sum]]).

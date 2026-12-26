@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- varianza-de-una-variable
+enunciado:
+  es: $E(X) = 2{,}5$ y $E(X^2) = 7$. ¿Cuánto vale $V(X)$?
+  en: $E(X) = 2{,}5$ and $E(X^2) = 7$. What is $V(X)$?
+respuesta:
+  valor: 0,75
+etiqueta:
+  es: $V(X) =$
+  en: $V(X) =$
+decimales: 4
+pistas:
+- es: $V(X) = E(X^2) - \mu^2$.
+  en: $V(X) = E(X^2) - \mu^2$.
+explicacion:
+  es: $7 - 2{,}5^2 = 0{,}75$ ([[varianza-de-una-variable|varianza]]).
+  en: $7 - 2{,}5^2 = 0{,}75$ ([[varianza-de-una-variable|variance]]).

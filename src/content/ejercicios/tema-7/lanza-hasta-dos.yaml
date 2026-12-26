@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- esperanza
+enunciado:
+  es: Se lanza una moneda hasta que sale cara, con un **máximo de 3** lanzamientos. ¿Cuántos se hacen
+    de media?
+  en: A coin is tossed until heads comes out, with a **maximum of 3** tosses. How many are made on average?
+respuesta:
+  valor: 1,75
+decimales: 4
+pistas:
+- es: ¿Con qué probabilidad se llega al tercero?
+  en: With what probability is the third reached?
+explicacion:
+  es: 'Uno con 0,5, dos con 0,25 y tres con 0,25: $1 \cdot 0{,}5 + 2 \cdot 0{,}25 + 3 \cdot 0{,}25 = 1{,}75$
+    ([[esperanza]]).'
+  en: 'One with 0,5, two with 0,25 and three with 0,25: $1 \cdot 0{,}5 + 2 \cdot 0{,}25 + 3 \cdot 0{,}25
+    = 1{,}75$ ([[esperanza|expectation]]).'

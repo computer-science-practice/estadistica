@@ -1,0 +1,35 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-de-densidad
+enunciado:
+  es: $X$ tiene densidad $f(x) = 2x$ en $[0, 1]$ y 0 fuera. ¿Cuánto vale $P(0{,}5 \le X \le 1)$?
+  en: $X$ has density $f(x) = 2x$ on $[0, 1]$ and 0 outside. What is $P(0{,}5 \le X \le 1)$?
+figura:
+  grafica:
+    descripcion:
+      es: Densidad f(x) = 2x entre 0 y 1.
+      en: Density f(x) = 2x between 0 and 1.
+    x:
+    - -0.5
+    - 1.5
+    y:
+    - -0.1
+    - 2.3
+    curvas:
+    - f: 2x
+      desde: 0
+      hasta: 1
+    areas:
+    - f: 2x
+      desde: 0.5
+      hasta: 1.0
+respuesta:
+  valor: 0,75
+decimales: 4
+pistas:
+- es: Integra la densidad entre los dos valores.
+  en: Integrate the density between the two values.
+explicacion:
+  es: $\displaystyle\int_{0{,}5}^{1} 2x\,dx = 0{,}75$ ([[funcion-de-densidad|densidad]]).
+  en: $\displaystyle\int_{0{,}5}^{1} 2x\,dx = 0{,}75$ ([[funcion-de-densidad|density]]).

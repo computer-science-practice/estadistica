@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- esperanza-de-una-continua
+enunciado:
+  es: $X$ tiene densidad $f(x) = \dfrac{x}{18}$ en $[0, 6]$ y 0 fuera. ¿Cuánto vale $E(X)$?
+  en: $X$ has density $f(x) = \dfrac{x}{18}$ on $[0, 6]$ and 0 outside. What is $E(X)$?
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $E(X) =$
+  en: $E(X) =$
+decimales: 4
+pistas:
+- es: Integra $x f(x)$.
+  en: Integrate $x f(x)$.
+explicacion:
+  es: $E(X) = \displaystyle\int_{0}^{6} x \cdot \dfrac{x}{18}\,dx = 4$ ([[esperanza-de-una-continua|esperanza]]).
+  en: $E(X) = \displaystyle\int_{0}^{6} x \cdot \dfrac{x}{18}\,dx = 4$ ([[esperanza-de-una-continua|expectation]]).

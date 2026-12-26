@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-de-probabilidad
+enunciado:
+  es: ¿Qué probabilidad falta en la tabla?
+  en: Which probability is missing in the table?
+figura:
+  codigo:
+    es: 'x           1    2    3  4
+
+      P(X = x)  0,1  0,2  0,3  ?'
+    en: 'x           1    2    3  4
+
+      P(X = x)  0,1  0,2  0,3  ?'
+respuesta:
+  valor: 0,4
+pistas:
+- es: Todas suman 1.
+  en: They all add up to 1.
+explicacion:
+  es: $1 - 0{,}6 = 0{,}4$ ([[distribucion-de-probabilidad|función de probabilidad]]).
+  en: $1 - 0{,}6 = 0{,}4$ ([[distribucion-de-probabilidad|probability function]]).

@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- esperanza
+enunciado:
+  es: Calcula la esperanza de $X$.
+  en: Compute the expectation of $X$.
+figura:
+  codigo:
+    es: 'x           10   20    40
+
+      P(X = x)  0,35  0,5  0,15'
+    en: 'x           10   20    40
+
+      P(X = x)  0,35  0,5  0,15'
+respuesta:
+  valor: 19,5
+etiqueta:
+  es: $E(X) =$
+  en: $E(X) =$
+decimales: 4
+pistas:
+- es: Multiplica cada valor por su probabilidad y suma.
+  en: Multiply each value by its probability and add.
+explicacion:
+  es: $E(X) = 10 \cdot 0{,}35 + 20 \cdot 0{,}5 + 40 \cdot 0{,}15 = 19{,}5$ ([[esperanza]]).
+  en: $E(X) = 10 \cdot 0{,}35 + 20 \cdot 0{,}5 + 40 \cdot 0{,}15 = 19{,}5$ ([[esperanza|expectation]]).

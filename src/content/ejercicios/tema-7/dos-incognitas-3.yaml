@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- esperanza
+- distribucion-de-probabilidad
+enunciado:
+  es: $X$ vale $-1$ con probabilidad $0{,}25$, $1$ con probabilidad $a$ y $4$ con probabilidad $b$. Si
+    $E(X) = 1{,}7$, ¿cuánto vale $b$?
+  en: $X$ is $-1$ with probability $0{,}25$, $1$ with probability $a$ and $4$ with probability $b$. If
+    $E(X) = 1{,}7$, what is $b$?
+respuesta:
+  valor: 0,4
+etiqueta:
+  es: $b =$
+  en: $b =$
+decimales: 4
+pistas:
+- es: 'Tienes dos ecuaciones: la suma de probabilidades y la esperanza.'
+  en: 'You have two equations: the sum of probabilities and the expectation.'
+explicacion:
+  es: $a + b = 0{,}75$ y $-0{,}25 + a + 4b = 1{,}7$. Al resolver, $a = 0{,}35$ y $b = 0{,}4$ ([[esperanza]]).
+  en: $a + b = 0{,}75$ and $-0{,}25 + a + 4b = 1{,}7$. Solving, $a = 0{,}35$ and $b = 0{,}4$ ([[esperanza|expectation]]).

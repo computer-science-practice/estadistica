@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- esperanza-de-una-continua
+enunciado:
+  es: $X$ tiene densidad $f(x) = \dfrac{1}{5}$ en $[2, 7]$ y 0 fuera. ¿Cuánto vale $E(X)$?
+  en: $X$ has density $f(x) = \dfrac{1}{5}$ on $[2, 7]$ and 0 outside. What is $E(X)$?
+respuesta:
+  valor: 4,5
+etiqueta:
+  es: $E(X) =$
+  en: $E(X) =$
+decimales: 4
+pistas:
+- es: Integra $x f(x)$.
+  en: Integrate $x f(x)$.
+explicacion:
+  es: $E(X) = \displaystyle\int_{2}^{7} x \cdot \dfrac{1}{5}\,dx = \dfrac{9}{2}$ ([[esperanza-de-una-continua|esperanza]]).
+  en: $E(X) = \displaystyle\int_{2}^{7} x \cdot \dfrac{1}{5}\,dx = \dfrac{9}{2}$ ([[esperanza-de-una-continua|expectation]]).

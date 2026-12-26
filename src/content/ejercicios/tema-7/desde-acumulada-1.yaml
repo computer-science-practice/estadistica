@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-de-distribucion
+enunciado:
+  es: La tabla da la función de **distribución** $F$. ¿Cuánto vale $P(X = 2)$?
+  en: The table gives the **distribution** function $F$. What is $P(X = 2)$?
+figura:
+  codigo:
+    es: 'x       0     1    2  3
+
+      F(x)  0,3  0,55  0,9  1'
+    en: 'x       0     1    2  3
+
+      F(x)  0,3  0,55  0,9  1'
+respuesta:
+  valor: 0,35
+pistas:
+- es: Es lo que sube $F$ al llegar a ese valor.
+  en: It is how much $F$ rises on reaching that value.
+explicacion:
+  es: $F(2) - F(1) = 0{,}9 - 0{,}55 = 0{,}35$ ([[funcion-de-distribucion]]).
+  en: $F(2) - F(1) = 0{,}9 - 0{,}55 = 0{,}35$ ([[funcion-de-distribucion|distribution function]]).

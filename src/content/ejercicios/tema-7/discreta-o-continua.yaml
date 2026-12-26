@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- variable-aleatoria
+enunciado:
+  es: ¿Cuál de estas variables es **continua**?
+  en: Which of these variables is **continuous**?
+opciones:
+- texto:
+    es: El peso de una bici elegida al azar
+    en: The weight of a bike chosen at random
+  correcta: true
+  porque:
+    es: 'Se mide: puede valer cualquier número de un intervalo.'
+    en: 'It is measured: it can be any number in an interval.'
+- texto:
+    es: El número de bicis libres a las 9:00
+    en: The number of free bikes at 9:00
+  porque:
+    es: Se cuenta.
+    en: It is counted.
+- texto:
+    es: Los pinchazos de un mes
+    en: The punctures in a month
+  porque:
+    es: Se cuentan.
+    en: They are counted.
+- texto:
+    es: El resultado de lanzar un dado
+    en: The result of rolling a die
+  porque:
+    es: Solo hay seis valores.
+    en: There are only six values.
+pistas:
+- es: ¿Se cuenta o se mide?
+  en: Is it counted or measured?
+explicacion:
+  es: Lo que se mide es continuo; lo que se cuenta, discreto ([[variable-aleatoria]]).
+  en: What is measured is continuous; what is counted, discrete ([[variable-aleatoria|random variable]]).

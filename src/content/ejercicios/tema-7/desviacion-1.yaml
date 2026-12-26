@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- varianza-de-una-variable
+enunciado:
+  es: Calcula la **desviación típica** de $X$.
+  en: Compute the **standard deviation** of $X$.
+figura:
+  codigo:
+    es: 'x           0     1     2    3
+
+      P(X = x)  0,5  0,25  0,15  0,1'
+    en: 'x           0     1     2    3
+
+      P(X = x)  0,5  0,25  0,15  0,1'
+respuesta:
+  valor: 1,0137
+etiqueta:
+  es: $\sigma =$
+  en: $\sigma =$
+decimales: 4
+pistas:
+- es: Calcula $E(X)$, $E(X^2)$, la varianza y la raíz.
+  en: Compute $E(X)$, $E(X^2)$, the variance and the root.
+explicacion:
+  es: $E(X) = 0{,}85$, $E(X^2) = 1{,}75$ y $V(X) = 1{,}75 - 0{,}85^2 = 1{,}0275$; $\sigma \approx 1{,}0137$
+    ([[varianza-de-una-variable|varianza]]).
+  en: $E(X) = 0{,}85$, $E(X^2) = 1{,}75$ and $V(X) = 1{,}75 - 0{,}85^2 = 1{,}0275$; $\sigma \approx 1{,}0137$
+    ([[varianza-de-una-variable|variance]]).

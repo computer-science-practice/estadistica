@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- esperanza-de-una-continua
+enunciado:
+  es: $X$ tiene densidad $f(x) = \dfrac{x}{18}$ en $[0, 6]$ y 0 fuera. ¿Cuánto vale $V(X)$?
+  en: $X$ has density $f(x) = \dfrac{x}{18}$ on $[0, 6]$ and 0 outside. What is $V(X)$?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $V(X) =$
+  en: $V(X) =$
+decimales: 4
+pistas:
+- es: Calcula $E(X)$ y $E(X^2)$ con integrales.
+  en: Compute $E(X)$ and $E(X^2)$ with integrals.
+explicacion:
+  es: $E(X) = 4$, $E(X^2) = 18$ y $V(X) = 18 - \left(4\right)^2 \approx 2$ ([[esperanza-de-una-continua|varianza]]).
+  en: $E(X) = 4$, $E(X^2) = 18$ and $V(X) = 18 - \left(4\right)^2 \approx 2$ ([[esperanza-de-una-continua|variance]]).

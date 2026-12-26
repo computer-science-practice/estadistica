@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- desigualdad-de-chebyshev
+- suma-de-variables
+enunciado:
+  es: El peso de cada bici tiene media 20 kg y desviación típica 1,5, y son independientes. Se cargan
+    36 en un camión. ¿Qué probabilidad hay, **como mínimo**, de que pesen entre 693 y 747 kg?
+  en: The weight of each bike has mean 20 kg and standard deviation 1,5, and they are independent. 36
+    are loaded onto a truck. What is the **minimum** probability that they weigh between 693 and 747 kg?
+respuesta:
+  valor: 0,8889
+decimales: 4
+pistas:
+- es: Calcula la media y la desviación típica del total.
+  en: Compute the mean and standard deviation of the total.
+explicacion:
+  es: 'Media $36 \cdot 20 = 720$ y desviación típica $\sqrt{36} \cdot 1{,}5 = 9$. Los extremos están a
+    $\dfrac{27}{9} = 3$ desviaciones: $1 - \dfrac{1}{9} \approx 0{,}8889$ ([[desigualdad-de-chebyshev|Chebyshev]]).'
+  en: 'Mean $36 \cdot 20 = 720$ and standard deviation $\sqrt{36} \cdot 1{,}5 = 9$. The ends are $\dfrac{27}{9}
+    = 3$ deviations away: $1 - \dfrac{1}{9} \approx 0{,}8889$ ([[desigualdad-de-chebyshev|Chebyshev]]).'

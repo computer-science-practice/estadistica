@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- suma-de-variables
+enunciado:
+  es: $X$ son las averías de un día, con varianza 1, y los días son independientes. ¿Qué varianza tiene
+    el total de **dos días distintos**?
+  en: $X$ is the number of faults in a day, with variance 1, and days are independent. What is the variance
+    of the total of **two different days**?
+opciones:
+- texto:
+    es: 'Vale 1: no cambia al sumar'
+    en: 'It is 1: it does not change when adding'
+  porque:
+    es: Solo no cambia al sumar una constante.
+    en: It only stays the same when adding a constant.
+- texto:
+    es: 'Vale 1,41: la raíz de 2'
+    en: 'It is 1,41: the square root of 2'
+  porque:
+    es: Esa es la desviación típica.
+    en: That is the standard deviation.
+- texto:
+    es: 'Vale 4: es el doble al cuadrado'
+    en: 'It is 4: it is twice, squared'
+  porque:
+    es: Eso es $V(2X)$, el doble de un mismo día.
+    en: That is $V(2X)$, twice the same day.
+- texto:
+    es: 'Vale 2: se suman las varianzas'
+    en: 'It is 2: the variances add up'
+  correcta: true
+  porque:
+    es: $V(X_1 + X_2) = 1 + 1$.
+    en: $V(X_1 + X_2) = 1 + 1$.
+pistas:
+- es: $X_1 + X_2$ no es $2X$.
+  en: $X_1 + X_2$ is not $2X$.
+explicacion:
+  es: Dos días se compensan en parte; doblar uno, no ([[suma-de-variables|suma]]).
+  en: Two days partly offset each other; doubling one does not ([[suma-de-variables|sum]]).

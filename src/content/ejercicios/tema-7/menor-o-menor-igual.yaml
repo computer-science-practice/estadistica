@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-de-distribucion
+enunciado:
+  es: $X$ toma los valores 0, 1, 2 y 3. ¿Con cuál coincide $P(X < 2)$?
+  en: $X$ takes the values 0, 1, 2 and 3. Which one is equal to $P(X < 2)$?
+opciones:
+- texto:
+    es: Con $F(1)$, que suma el 0 y el 1
+    en: $F(1)$, which adds 0 and 1
+  correcta: true
+  porque:
+    es: El 2 no entra.
+    en: 2 is not included.
+- texto:
+    es: Con $1 - F(2)$, que quita hasta el 2
+    en: $1 - F(2)$, which removes up to 2
+  porque:
+    es: Esa es $P(X > 2)$.
+    en: That is $P(X > 2)$.
+- texto:
+    es: Con $F(2)$, que suma hasta el 2
+    en: $F(2)$, which adds up to 2
+  porque:
+    es: Esa es $P(X \le 2)$.
+    en: That is $P(X \le 2)$.
+- texto:
+    es: Con $P(X = 2)$, que es solo el 2
+    en: $P(X = 2)$, which is only 2
+  porque:
+    es: El 2 es justo el que no vale.
+    en: 2 is precisely the one that does not count.
+pistas:
+- es: Escribe qué valores son menores que 2.
+  en: Write down which values are less than 2.
+explicacion:
+  es: En las discretas importa el igual ([[funcion-de-distribucion]]).
+  en: For discrete variables the equal sign matters ([[funcion-de-distribucion|distribution function]]).

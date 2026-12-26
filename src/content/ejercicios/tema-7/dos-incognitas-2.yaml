@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- esperanza
+- distribucion-de-probabilidad
+enunciado:
+  es: $X$ vale $1$ con probabilidad $0{,}5$, $3$ con probabilidad $a$ y $6$ con probabilidad $b$. Si $E(X)
+    = 2{,}6$, ¿cuánto vale $b$?
+  en: $X$ is $1$ with probability $0{,}5$, $3$ with probability $a$ and $6$ with probability $b$. If $E(X)
+    = 2{,}6$, what is $b$?
+respuesta:
+  valor: 0,2
+etiqueta:
+  es: $b =$
+  en: $b =$
+decimales: 4
+pistas:
+- es: 'Tienes dos ecuaciones: la suma de probabilidades y la esperanza.'
+  en: 'You have two equations: the sum of probabilities and the expectation.'
+explicacion:
+  es: $a + b = 0{,}5$ y $0{,}5 + 3a + 6b = 2{,}6$. Al resolver, $a = 0{,}3$ y $b = 0{,}2$ ([[esperanza]]).
+  en: $a + b = 0{,}5$ and $0{,}5 + 3a + 6b = 2{,}6$. Solving, $a = 0{,}3$ and $b = 0{,}2$ ([[esperanza|expectation]]).

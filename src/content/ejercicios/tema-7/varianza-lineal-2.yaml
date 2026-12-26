@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- transformaciones-lineales
+enunciado:
+  es: $X$ tiene desviación típica $2$. ¿Cuánto vale la **varianza** de $10 - 5X$?
+  en: $X$ has standard deviation $2$. What is the **variance** of $10 - 5X$?
+respuesta:
+  valor: '100'
+pistas:
+- es: El número que multiplica sale al cuadrado.
+  en: The multiplying number comes out squared.
+explicacion:
+  es: $(-5)^2 \cdot 2^2 = 100$ ([[transformaciones-lineales|a + bX]]).
+  en: $(-5)^2 \cdot 2^2 = 100$ ([[transformaciones-lineales|a + bX]]).

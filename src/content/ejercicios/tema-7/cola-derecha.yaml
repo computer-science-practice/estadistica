@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-de-distribucion
+enunciado:
+  es: Si $F(7) = 0{,}82$, ¿cuánto vale $P(X > 7)$?
+  en: If $F(7) = 0{,}82$, what is $P(X > 7)$?
+respuesta:
+  valor: 0,18
+pistas:
+- es: Es el suceso contrario.
+  en: It is the complement.
+explicacion:
+  es: $1 - F(7) = 1 - 0{,}82 = 0{,}18$ ([[funcion-de-distribucion]]).
+  en: $1 - F(7) = 1 - 0{,}82 = 0{,}18$ ([[funcion-de-distribucion|distribution function]]).

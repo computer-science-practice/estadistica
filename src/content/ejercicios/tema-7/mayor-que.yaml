@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-de-distribucion
+enunciado:
+  es: $F(12) = 0{,}35$ y $F(20) = 0{,}8$ para una variable continua. ¿Cuánto vale $P(12 < X \le 20)$?
+  en: $F(12) = 0{,}35$ and $F(20) = 0{,}8$ for a continuous variable. What is $P(12 < X \le 20)$?
+respuesta:
+  valor: 0,45
+pistas:
+- es: Quita lo que queda por debajo de 12.
+  en: Remove what lies below 12.
+explicacion:
+  es: $F(20) - F(12) = 0{,}8 - 0{,}35 = 0{,}45$ ([[funcion-de-distribucion]]).
+  en: $F(20) - F(12) = 0{,}8 - 0{,}35 = 0{,}45$ ([[funcion-de-distribucion|distribution function]]).

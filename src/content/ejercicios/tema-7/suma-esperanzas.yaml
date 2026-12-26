@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- suma-de-variables
+enunciado:
+  es: $E(X) = 4$ y $E(Y) = 7$, y no se sabe si son independientes. ¿Cuánto vale $E(X + Y)$?
+  en: $E(X) = 4$ and $E(Y) = 7$, and we do not know whether they are independent. What is $E(X + Y)$?
+respuesta:
+  valor: '11'
+pistas:
+- es: Para la esperanza no hace falta que lo sean.
+  en: For the expectation they need not be.
+explicacion:
+  es: $4 + 7 = 11$ ([[suma-de-variables|suma]]).
+  en: $4 + 7 = 11$ ([[suma-de-variables|sum]]).

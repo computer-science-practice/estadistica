@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- suma-de-variables
+enunciado:
+  es: $X$ e $Y$ son independientes, con desviaciones típicas $2$ y $3$. ¿Cuál es la desviación típica
+    de $X + Y$?
+  en: $X$ and $Y$ are independent, with standard deviations $2$ and $3$. What is the standard deviation
+    of $X + Y$?
+respuesta:
+  valor: 3,6056
+decimales: 4
+pistas:
+- es: Se suman las varianzas.
+  en: Variances are added.
+explicacion:
+  es: $\sqrt{2^2 + 3^2} = \sqrt{13} \approx 3{,}6056$ ([[suma-de-variables|suma]]).
+  en: $\sqrt{2^2 + 3^2} = \sqrt{13} \approx 3{,}6056$ ([[suma-de-variables|sum]]).

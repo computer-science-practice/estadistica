@@ -1,0 +1,35 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-de-densidad
+enunciado:
+  es: $X$ tiene densidad $f(x) = \dfrac{x}{8}$ en $[0, 4]$ y 0 fuera. ¿Cuánto vale $P(0 \le X \le 2)$?
+  en: $X$ has density $f(x) = \dfrac{x}{8}$ on $[0, 4]$ and 0 outside. What is $P(0 \le X \le 2)$?
+figura:
+  grafica:
+    descripcion:
+      es: Densidad f(x) = x/8 entre 0 y 4.
+      en: Density f(x) = x/8 between 0 and 4.
+    x:
+    - -0.5
+    - 4.5
+    y:
+    - -0.025
+    - 0.575
+    curvas:
+    - f: x/8
+      desde: 0
+      hasta: 4
+    areas:
+    - f: x/8
+      desde: 0.0
+      hasta: 2.0
+respuesta:
+  valor: 0,25
+decimales: 4
+pistas:
+- es: Integra la densidad entre los dos valores.
+  en: Integrate the density between the two values.
+explicacion:
+  es: $\displaystyle\int_{0}^{2} \dfrac{x}{8}\,dx = 0{,}25$ ([[funcion-de-densidad|densidad]]).
+  en: $\displaystyle\int_{0}^{2} \dfrac{x}{8}\,dx = 0{,}25$ ([[funcion-de-densidad|density]]).

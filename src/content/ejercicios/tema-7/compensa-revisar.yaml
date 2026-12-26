@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- esperanza
+enunciado:
+  es: Revisar una bici cuesta 6 €. Si no se revisa, se rompe con probabilidad 0,08 y cuesta 90 €; si se
+    revisa, con 0,01. ¿Qué sale más barato de media?
+  en: Checking a bike costs 6 €. If it is not checked, it breaks with probability 0,08 and costs 90 €;
+    if it is checked, with 0,01. Which is cheaper on average?
+opciones:
+- texto:
+    es: 'No revisar: 7,20 € frente a 7,80 €'
+    en: 'Not checking: 7,20 € against 7,80 €'
+  porque:
+    es: Revisando cuesta 6,90 € de media.
+    en: With a check it costs 6,90 € on average.
+- texto:
+    es: 'Revisar: 6,90 € frente a 7,20 €'
+    en: 'Checking: 6,90 € against 7,20 €'
+  correcta: true
+  porque:
+    es: $6 + 0{,}01 \cdot 90 = 6{,}9$.
+    en: $6 + 0{,}01 \cdot 90 = 6{,}9$.
+- texto:
+    es: 'No revisar: 0 € frente a 6 €'
+    en: 'Not checking: 0 € against 6 €'
+  porque:
+    es: Olvida el coste de las roturas.
+    en: It forgets the cost of breakdowns.
+- texto:
+    es: Los dos cuestan lo mismo de media
+    en: Both cost the same on average
+  porque:
+    es: Se llevan 30 céntimos.
+    en: They differ by 30 cents.
+pistas:
+- es: Calcula el coste esperado de cada opción.
+  en: Compute the expected cost of each option.
+explicacion:
+  es: $0{,}08 \cdot 90 = 7{,}2$ € sin revisar ([[esperanza]]).
+  en: $0{,}08 \cdot 90 = 7{,}2$ € without checking ([[esperanza|expectation]]).

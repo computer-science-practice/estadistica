@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-de-distribucion
+enunciado:
+  es: ¿Cuánto vale $F(3)$, la función de distribución en $3$?
+  en: What is $F(3)$, the distribution function at $3$?
+figura:
+  codigo:
+    es: 'x           0     1    2     3    4
+
+      P(X = x)  0,1  0,35  0,3  0,15  0,1'
+    en: 'x           0     1    2     3    4
+
+      P(X = x)  0,1  0,35  0,3  0,15  0,1'
+respuesta:
+  valor: 0,9
+etiqueta:
+  es: $F(3) =$
+  en: $F(3) =$
+pistas:
+- es: Suma las probabilidades hasta ese valor, incluido.
+  en: Add the probabilities up to that value, included.
+explicacion:
+  es: $0{,}1 + 0{,}35 + 0{,}3 + 0{,}15 = 0{,}9$ ([[funcion-de-distribucion]]).
+  en: $0{,}1 + 0{,}35 + 0{,}3 + 0{,}15 = 0{,}9$ ([[funcion-de-distribucion|distribution function]]).

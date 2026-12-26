@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- transformaciones-lineales
+enunciado:
+  es: Si $X$ tiene media $\mu$ y desviación típica $\sigma$, ¿qué media y qué **varianza** tiene $Z =
+    \dfrac{X - \mu}{\sigma}$?
+  en: If $X$ has mean $\mu$ and standard deviation $\sigma$, what mean and **variance** does $Z = \dfrac{X
+    - \mu}{\sigma}$ have?
+respuesta:
+  punto:
+  - '0'
+  - '1'
+etiqueta:
+  es: $(E(Z), V(Z)) =$
+  en: $(E(Z), V(Z)) =$
+pistas:
+- es: Es $a + bX$ con $b = \dfrac{1}{\sigma}$.
+  en: It is $a + bX$ with $b = \dfrac{1}{\sigma}$.
+explicacion:
+  es: $E(Z) = \dfrac{\mu - \mu}{\sigma} = 0$ y $V(Z) = \dfrac{1}{\sigma^2} \cdot \sigma^2 = 1$ ([[transformaciones-lineales|a
+    + bX]]).
+  en: $E(Z) = \dfrac{\mu - \mu}{\sigma} = 0$ and $V(Z) = \dfrac{1}{\sigma^2} \cdot \sigma^2 = 1$ ([[transformaciones-lineales|a
+    + bX]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- esperanza
+enunciado:
+  es: Se lanzan dos dados y $X$ es el **mayor** de los dos. ¿Cuánto vale $E(X)$?
+  en: Two dice are rolled and $X$ is the **larger** of the two. What is $E(X)$?
+respuesta:
+  valor: 4,4722
+decimales: 4
+pistas:
+- es: El mayor vale $k$ en $2k - 1$ de los 36 casos.
+  en: The larger is $k$ in $2k - 1$ of the 36 cases.
+explicacion:
+  es: $E(X) = \dfrac{1 \cdot 1 + 2 \cdot 3 + 3 \cdot 5 + 4 \cdot 7 + 5 \cdot 9 + 6 \cdot 11}{36} = \dfrac{161}{36}
+    \approx 4{,}4722$ ([[esperanza]]).
+  en: $E(X) = \dfrac{1 \cdot 1 + 2 \cdot 3 + 3 \cdot 5 + 4 \cdot 7 + 5 \cdot 9 + 6 \cdot 11}{36} = \dfrac{161}{36}
+    \approx 4{,}4722$ ([[esperanza|expectation]]).

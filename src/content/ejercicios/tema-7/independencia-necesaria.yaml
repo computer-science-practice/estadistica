@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- suma-de-variables
+enunciado:
+  es: $X$ es el resultado de un dado e $Y = 7 - X$. ¿Cuánto vale $V(X + Y)$?
+  en: $X$ is the result of a die and $Y = 7 - X$. What is $V(X + Y)$?
+respuesta:
+  valor: '0'
+pistas:
+- es: ¿Cuánto vale siempre $X + Y$?
+  en: What is $X + Y$ always equal to?
+explicacion:
+  es: $X + Y = 7$ siempre, así que no varía. No se suman las varianzas porque $X$ e $Y$ dependen del todo
+    una de otra ([[suma-de-variables|suma]]).
+  en: $X + Y = 7$ always, so it does not vary. The variances do not add up because $X$ and $Y$ depend
+    completely on each other ([[suma-de-variables|sum]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- esperanza
+enunciado:
+  es: Un seguro cubre un robo de 600 € (probabilidad 0,03) y un golpe de 150 € (probabilidad 0,1), que
+    no pasan a la vez. ¿Qué precio debe tener para que la empresa gane 7 € de media?
+  en: An insurance covers a theft of 600 € (probability 0,03) and a bump of 150 € (probability 0,1), which
+    do not happen together. What price must it have for the company to earn 7 € on average?
+respuesta:
+  valor: '40'
+pistas:
+- es: Calcula lo que espera pagar.
+  en: Work out what it expects to pay.
+explicacion:
+  es: Espera pagar $600 \cdot 0{,}03 + 150 \cdot 0{,}1 = 18 + 15 = 33$ €, y $33 + 7 = 40$ ([[esperanza]]).
+  en: It expects to pay $600 \cdot 0{,}03 + 150 \cdot 0{,}1 = 18 + 15 = 33$ €, and $33 + 7 = 40$ ([[esperanza|expectation]]).

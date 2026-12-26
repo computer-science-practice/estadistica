@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- suma-de-variables
+enunciado:
+  es: $X$ e $Y$ son independientes, con desviaciones típicas $5$ y $12$. ¿Cuál es la desviación típica
+    de $X + Y$?
+  en: $X$ and $Y$ are independent, with standard deviations $5$ and $12$. What is the standard deviation
+    of $X + Y$?
+respuesta:
+  valor: '13'
+decimales: 4
+pistas:
+- es: Se suman las varianzas.
+  en: Variances are added.
+explicacion:
+  es: $\sqrt{5^2 + 12^2} = \sqrt{169} \approx 13$ ([[suma-de-variables|suma]]).
+  en: $\sqrt{5^2 + 12^2} = \sqrt{169} \approx 13$ ([[suma-de-variables|sum]]).

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-de-probabilidad
+enunciado:
+  es: ¿Qué probabilidad falta en la tabla?
+  en: Which probability is missing in the table?
+figura:
+  codigo:
+    es: 'x           0  1     2    3
+
+      P(X = x)  0,5  ?  0,15  0,1'
+    en: 'x           0  1     2    3
+
+      P(X = x)  0,5  ?  0,15  0,1'
+respuesta:
+  valor: 0,25
+pistas:
+- es: Todas suman 1.
+  en: They all add up to 1.
+explicacion:
+  es: $1 - 0{,}75 = 0{,}25$ ([[distribucion-de-probabilidad|función de probabilidad]]).
+  en: $1 - 0{,}75 = 0{,}25$ ([[distribucion-de-probabilidad|probability function]]).

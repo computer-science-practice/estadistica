@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- suma-de-variables
+- transformaciones-lineales
+enunciado:
+  es: $X$ e $Y$ son independientes, con desviaciones típicas $2$ y $5$. ¿Cuál es la desviación típica
+    de $3X - Y$?
+  en: $X$ and $Y$ are independent, with standard deviations $2$ and $5$. What is the standard deviation
+    of $3X - Y$?
+respuesta:
+  valor: 7,8102
+decimales: 4
+pistas:
+- es: Los números salen al cuadrado y las varianzas se suman, también al restar.
+  en: The numbers come out squared and the variances add up, also when subtracting.
+explicacion:
+  es: $\sqrt{3^2 \cdot 2^2 + 1^2 \cdot 5^2} = \sqrt{61} \approx 7{,}8102$ ([[suma-de-variables|suma]]).
+  en: $\sqrt{3^2 \cdot 2^2 + 1^2 \cdot 5^2} = \sqrt{61} \approx 7{,}8102$ ([[suma-de-variables|sum]]).

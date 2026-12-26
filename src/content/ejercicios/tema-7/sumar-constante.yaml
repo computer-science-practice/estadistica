@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- transformaciones-lineales
+enunciado:
+  es: $V(X) = 9$. ¿Cuánto vale $V(X + 20)$?
+  en: $V(X) = 9$. What is $V(X + 20)$?
+respuesta:
+  valor: '9'
+pistas:
+- es: ¿Cambia la dispersión al sumar siempre lo mismo?
+  en: Does the spread change when we always add the same?
+explicacion:
+  es: Sumar mueve todos los valores a la vez ([[transformaciones-lineales|a + bX]]).
+  en: Adding moves all the values at once ([[transformaciones-lineales|a + bX]]).

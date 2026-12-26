@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- suma-de-variables
+- transformaciones-lineales
+enunciado:
+  es: Se hace la **media** de 16 medidas independientes, cada una con desviación típica 6. ¿Qué desviación
+    típica tiene esa media?
+  en: The **mean** of 16 independent measurements is taken, each with standard deviation 6. What is the
+    standard deviation of that mean?
+respuesta:
+  valor: 1,5
+decimales: 4
+pistas:
+- es: Es la suma dividida entre 16.
+  en: It is the sum divided by 16.
+explicacion:
+  es: La suma tiene varianza $16 \cdot 6^2 = 576$; al dividir entre 16, $\dfrac{576}{16^2} = 2{,}25$,
+    y $\sqrt{2{,}25} = 1{,}5$ ([[suma-de-variables|suma]]).
+  en: The sum has variance $16 \cdot 6^2 = 576$; dividing by 16, $\dfrac{576}{16^2} = 2{,}25$, and $\sqrt{2{,}25}
+    = 1{,}5$ ([[suma-de-variables|sum]]).
