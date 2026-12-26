@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- aproximacion-de-poisson
+enunciado:
+  es: ¿Cuál es el **error** (en valor absoluto) al aproximar $P(X = 0)$ de $B(20,\ 0{,}1)$ con una Poisson?
+  en: What is the **error** (in absolute value) when approximating $P(X = 0)$ of $B(20,\ 0{,}1)$ with
+    a Poisson?
+respuesta:
+  valor: 0,0138
+decimales: 4
+pistas:
+- es: Calcula las dos y resta.
+  en: Compute both and subtract.
+explicacion:
+  es: $0{,}9^{20} \approx 0{,}1216$ y $e^{-2} \approx 0{,}1353$. Con todos los decimales, la diferencia
+    es $0{,}0138$ ([[aproximacion-de-poisson|aproximación]]).
+  en: $0{,}9^{20} \approx 0{,}1216$ and $e^{-2} \approx 0{,}1353$. With all the decimals, the difference
+    is $0{,}0138$ ([[aproximacion-de-poisson|approximation]]).

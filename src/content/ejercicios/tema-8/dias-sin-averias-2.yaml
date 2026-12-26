@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- distribucion-binomial
+- distribucion-de-poisson
+enunciado:
+  es: Las averías de cada día siguen una Poisson de media $0{,}5$, independientes entre días. ¿Cuál es
+    la probabilidad de que en $5$ días haya justo $2$ **sin ninguna avería**?
+  en: The faults of each day follow a Poisson with mean $0{,}5$, independent between days. What is the
+    probability that in $5$ days there are exactly $2$ **without any fault**?
+respuesta:
+  valor: 0,2241
+decimales: 4
+pistas:
+- es: Primero, la probabilidad de un día sin averías; después, cuenta los días.
+  en: First, the probability of a day without faults; then, count the days.
+explicacion:
+  es: 'Un día sin averías tiene probabilidad $p = e^{-0{,}5} \approx 0{,}6065$, y los días son $B(5, p)$:
+    $\dbinom{5}{2}p^{2}(1 - p)^{3} \approx 0{,}2241$ ([[distribucion-binomial|binomial]]).'
+  en: 'A day without faults has probability $p = e^{-0{,}5} \approx 0{,}6065$, and the days are $B(5,
+    p)$: $\dbinom{5}{2}p^{2}(1 - p)^{3} \approx 0{,}2241$ ([[distribucion-binomial|binomial]]).'

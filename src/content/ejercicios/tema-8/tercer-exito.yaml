@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- distribucion-binomial
+- distribucion-geometrica
+enunciado:
+  es: Se miran bicis una a una; el 40 % son eléctricas. ¿Cuál es la probabilidad de que la **tercera**
+    eléctrica sea justo la sexta bici?
+  en: Bikes are checked one by one; 40 % are electric. What is the probability that the **third** electric
+    one is exactly the sixth bike?
+respuesta:
+  valor: 0,1382
+decimales: 4
+pistas:
+- es: Antes de la sexta tiene que haber justo dos.
+  en: Before the sixth there must be exactly two.
+explicacion:
+  es: 'Dos entre las cinco primeras, y la sexta eléctrica: $\dbinom{5}{2} \cdot 0{,}4^2 \cdot 0{,}6^3
+    \cdot 0{,}4 \approx 0{,}1382$ ([[distribucion-binomial|binomial]]).'
+  en: 'Two among the first five, and the sixth electric: $\dbinom{5}{2} \cdot 0{,}4^2 \cdot 0{,}6^3 \cdot
+    0{,}4 \approx 0{,}1382$ ([[distribucion-binomial|binomial]]).'

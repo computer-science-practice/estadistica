@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: $X \sim B(400,\ 0{,}05)$. ¿Cuál es su desviación típica?
+  en: $X \sim B(400,\ 0{,}05)$. What is its standard deviation?
+respuesta:
+  valor: 4,3589
+etiqueta:
+  es: $\sigma =$
+  en: $\sigma =$
+decimales: 4
+pistas:
+- es: $V(X) = np(1 - p)$.
+  en: $V(X) = np(1 - p)$.
+explicacion:
+  es: $\sqrt{400 \cdot 0{,}05 \cdot 0{,}95} = \sqrt{19} \approx 4{,}3589$ ([[distribucion-binomial|binomial]]).
+  en: $\sqrt{400 \cdot 0{,}05 \cdot 0{,}95} = \sqrt{19} \approx 4{,}3589$ ([[distribucion-binomial|binomial]]).

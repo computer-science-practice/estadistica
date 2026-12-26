@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ensayo-de-bernoulli
+enunciado:
+  es: ¿Verdadero o falso? En un ensayo de Bernoulli, el "éxito" tiene que ser algo bueno.
+  en: True or false? In a Bernoulli trial, the "success" must be something good.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué se está contando?
+  en: What is being counted?
+explicacion:
+  es: Es el resultado que se cuenta, sea una avería o un acierto ([[ensayo-de-bernoulli|Bernoulli]]).
+  en: It is the result being counted, be it a fault or a hit ([[ensayo-de-bernoulli|Bernoulli]]).

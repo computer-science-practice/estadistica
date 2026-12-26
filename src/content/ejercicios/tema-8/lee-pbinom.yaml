@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribuciones-en-r
+- distribucion-binomial
+enunciado:
+  es: Según la salida, ¿cuál es la probabilidad de tener **más de 3** éxitos?
+  en: According to the output, what is the probability of **more than 3** successes?
+figura:
+  codigo:
+    es: '> round(pbinom(0:5, size = 12, prob = 0.2), 4)
+
+      [1] 0.0687 0.2749 0.5583 0.7946 0.9274 0.9806'
+    en: '> round(pbinom(0:5, size = 12, prob = 0.2), 4)
+
+      [1] 0.0687 0.2749 0.5583 0.7946 0.9274 0.9806'
+respuesta:
+  valor: 0,2054
+decimales: 4
+pistas:
+- es: La primera es la acumulada de 0.
+  en: The first is the cumulative probability of 0.
+explicacion:
+  es: 'La acumulada de 3 es la cuarta: $1 - 0{,}7946 = 0{,}2054$ ([[distribuciones-en-r|en R]]).'
+  en: 'The cumulative probability of 3 is the fourth: $1 - 0{,}7946 = 0{,}2054$ ([[distribuciones-en-r|in
+    R]]).'

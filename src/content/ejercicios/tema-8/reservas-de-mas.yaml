@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: Para una ruta con 20 plazas se aceptan 22 reservas. Cada persona falta con probabilidad 0,1, sin
+    relación. ¿Cuál es la probabilidad de que **alguien se quede sin plaza**?
+  en: For a tour with 20 places, 22 bookings are accepted. Each person misses it with probability 0,1,
+    unrelated. What is the probability that **someone is left without a place**?
+respuesta:
+  valor: 0,3392
+decimales: 4
+pistas:
+- es: Pasa si faltan 0 o 1.
+  en: It happens if 0 or 1 are missing.
+explicacion:
+  es: 'Tienen que ir 21 o 22: $22 \cdot 0{,}1 \cdot 0{,}9^{21} + 0{,}9^{22} \approx 0{,}2407 + 0{,}0985
+    = 0{,}3392$ ([[distribucion-binomial|binomial]]).'
+  en: '21 or 22 must come: $22 \cdot 0{,}1 \cdot 0{,}9^{21} + 0{,}9^{22} \approx 0{,}2407 + 0{,}0985 =
+    0{,}3392$ ([[distribucion-binomial|binomial]]).'

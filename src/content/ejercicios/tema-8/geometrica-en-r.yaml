@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- distribuciones-en-r
+- distribucion-geometrica
+enunciado:
+  es: La probabilidad de acierto es 0,2. ¿Qué instrucción da la probabilidad de que el primer acierto
+    sea **en el intento 5**?
+  en: The probability of success is 0,2. Which instruction gives the probability that the first success
+    comes **at trial 5**?
+opciones:
+- texto:
+    es: '`pgeom(4, 0.2)`'
+    en: '`pgeom(4, 0.2)`'
+  porque:
+    es: Es acertar en el quinto **o antes**.
+    en: It is success at the fifth **or earlier**.
+- texto:
+    es: '`dbinom(1, 5, 0.2)`'
+    en: '`dbinom(1, 5, 0.2)`'
+  porque:
+    es: Es un acierto en cualquiera de los cinco.
+    en: It is one success in any of the five.
+- texto:
+    es: '`dgeom(4, 0.2)`'
+    en: '`dgeom(4, 0.2)`'
+  correcta: true
+  porque:
+    es: 'R cuenta los fracasos: 4 antes del acierto.'
+    en: 'R counts the failures: 4 before the success.'
+- texto:
+    es: '`dgeom(5, 0.2)`'
+    en: '`dgeom(5, 0.2)`'
+  porque:
+    es: Serían 5 fracasos y acertar en el sexto.
+    en: That would be 5 failures and success at the sixth.
+pistas:
+- es: ¿Qué cuenta `dgeom`?
+  en: What does `dgeom` count?
+explicacion:
+  es: '`dgeom(k - 1, p)` es $P(X = k)$ ([[distribucion-geometrica|geométrica]]).'
+  en: '`dgeom(k - 1, p)` is $P(X = k)$ ([[distribucion-geometrica|geometric]]).'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- distribucion-geometrica
+enunciado:
+  es: En cada intento se acierta con probabilidad $p$. La probabilidad de acertar **en los dos primeros**
+    (en el primero o en el segundo) es 0,64. ¿Cuánto vale $p$?
+  en: Each trial succeeds with probability $p$. The probability of the first success coming **in the first
+    two** (at the first or the second) is 0,64. What is $p$?
+respuesta:
+  valor: 0,4
+etiqueta:
+  es: $p =$
+  en: $p =$
+pistas:
+- es: 'Mira lo contrario: fallar los dos.'
+  en: 'Look at the opposite: failing both.'
+explicacion:
+  es: $(1 - p)^2 = 1 - 0{,}64 = 0{,}36$, así que $1 - p = 0{,}6$ y $p = 0{,}4$ ([[distribucion-geometrica|geométrica]]).
+  en: $(1 - p)^2 = 1 - 0{,}64 = 0{,}36$, so $1 - p = 0{,}6$ and $p = 0{,}4$ ([[distribucion-geometrica|geometric]]).

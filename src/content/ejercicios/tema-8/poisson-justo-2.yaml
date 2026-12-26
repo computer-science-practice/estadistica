@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-de-poisson
+enunciado:
+  es: $X \sim Po(3)$. ¿Cuánto vale $P(X = 2)$?
+  en: $X \sim Po(3)$. What is $P(X = 2)$?
+respuesta:
+  valor: 0,224
+decimales: 4
+pistas:
+- es: Usa $e^{-\lambda} \dfrac{\lambda^k}{k!}$.
+  en: Use $e^{-\lambda} \dfrac{\lambda^k}{k!}$.
+explicacion:
+  es: $e^{-3} \cdot \dfrac{3^{2}}{2!} \approx 0{,}224$ ([[distribucion-de-poisson|Poisson]]).
+  en: $e^{-3} \cdot \dfrac{3^{2}}{2!} \approx 0{,}224$ ([[distribucion-de-poisson|Poisson]]).

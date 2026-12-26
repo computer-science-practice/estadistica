@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-de-poisson
+enunciado:
+  es: A una estación llegan al azar $12$ usuarios por hora de media. ¿Cuál es la probabilidad de que en
+    $10$ minutos lleguen justo $3$?
+  en: On average $12$ users per hour arrive at random at a station. What is the probability that exactly
+    $3$ arrive in $10$ minutes?
+respuesta:
+  valor: 0,1804
+decimales: 4
+pistas:
+- es: Calcula primero la media de ese intervalo.
+  en: First compute the mean of that interval.
+explicacion:
+  es: $\lambda = 12 \cdot \dfrac{10}{60} = 2$ y $e^{-2} \cdot \dfrac{2^{3}}{3!} \approx 0{,}1804$ ([[distribucion-de-poisson|Poisson]]).
+  en: $\lambda = 12 \cdot \dfrac{10}{60} = 2$ and $e^{-2} \cdot \dfrac{2^{3}}{3!} \approx 0{,}1804$ ([[distribucion-de-poisson|Poisson]]).

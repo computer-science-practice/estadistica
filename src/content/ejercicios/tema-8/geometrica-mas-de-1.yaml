@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-geometrica
+enunciado:
+  es: Un sensor falla con probabilidad $0{,}1$ en cada uso, y los usos son independientes. ¿Cuál es la
+    probabilidad de que aguante **más de** $5$ usos sin fallar?
+  en: A sensor fails with probability $0{,}1$ in each use, and uses are independent. What is the probability
+    that it lasts **more than** $5$ uses without failing?
+respuesta:
+  valor: 0,5905
+decimales: 4
+pistas:
+- es: Los $5$ primeros tienen que ir bien.
+  en: The first $5$ must work.
+explicacion:
+  es: $P(X > 5) = 0{,}9^{5} \approx 0{,}5905$ ([[distribucion-geometrica|geométrica]]).
+  en: $P(X > 5) = 0{,}9^{5} \approx 0{,}5905$ ([[distribucion-geometrica|geometric]]).

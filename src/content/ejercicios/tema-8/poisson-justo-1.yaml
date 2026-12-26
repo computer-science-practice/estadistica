@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-de-poisson
+enunciado:
+  es: $X \sim Po(2)$. ¿Cuánto vale $P(X = 0)$?
+  en: $X \sim Po(2)$. What is $P(X = 0)$?
+respuesta:
+  valor: 0,1353
+decimales: 4
+pistas:
+- es: Usa $e^{-\lambda} \dfrac{\lambda^k}{k!}$.
+  en: Use $e^{-\lambda} \dfrac{\lambda^k}{k!}$.
+explicacion:
+  es: $e^{-2} \cdot \dfrac{2^{0}}{0!} \approx 0{,}1353$ ([[distribucion-de-poisson|Poisson]]).
+  en: $e^{-2} \cdot \dfrac{2^{0}}{0!} \approx 0{,}1353$ ([[distribucion-de-poisson|Poisson]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: El $25$ % de las bicis necesita aire. Se eligen $8$ al azar. ¿Cuál es la probabilidad de que **como
+    mucho** $2$ lo necesiten?
+  en: $25$ % of the bikes need air. $8$ are chosen at random. What is the probability that **at most**
+    $2$ need it?
+respuesta:
+  valor: 0,6785
+decimales: 4
+pistas:
+- es: Suma las probabilidades desde 0 hasta $2$.
+  en: Add the probabilities from 0 to $2$.
+explicacion:
+  es: $P(X = 0) + P(X = 1) + P(X = 2) \approx 0{,}1001 + 0{,}267 + 0{,}3115$, y sin redondear antes sale
+    $0{,}6785$ ([[distribucion-binomial|binomial]]).
+  en: $P(X = 0) + P(X = 1) + P(X = 2) \approx 0{,}1001 + 0{,}267 + 0{,}3115$, and without rounding first
+    it gives $0{,}6785$ ([[distribucion-binomial|binomial]]).

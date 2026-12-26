@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: $X \sim B(100,\ 0{,}2)$. ¿Cuál es su desviación típica?
+  en: $X \sim B(100,\ 0{,}2)$. What is its standard deviation?
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $\sigma =$
+  en: $\sigma =$
+decimales: 4
+pistas:
+- es: $V(X) = np(1 - p)$.
+  en: $V(X) = np(1 - p)$.
+explicacion:
+  es: $\sqrt{100 \cdot 0{,}2 \cdot 0{,}8} = \sqrt{16} \approx 4$ ([[distribucion-binomial|binomial]]).
+  en: $\sqrt{100 \cdot 0{,}2 \cdot 0{,}8} = \sqrt{16} \approx 4$ ([[distribucion-binomial|binomial]]).

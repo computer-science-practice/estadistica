@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-de-poisson
+enunciado:
+  es: En una estación llegan de media 2 usuarios cada 10 minutos y en otra, 3, de forma independiente.
+    ¿Cuál es la probabilidad de que entre las dos lleguen justo 5 en 10 minutos?
+  en: At one station 2 users arrive every 10 minutes on average and at another, 3, independently. What
+    is the probability that exactly 5 arrive at the two together in 10 minutes?
+respuesta:
+  valor: 0,1755
+decimales: 4
+pistas:
+- es: La suma también es una Poisson.
+  en: The sum is also a Poisson.
+explicacion:
+  es: $\lambda = 2 + 3 = 5$ y $e^{-5} \cdot \dfrac{5^5}{5!} \approx 0{,}1755$ ([[distribucion-de-poisson|Poisson]]).
+  en: $\lambda = 2 + 3 = 5$ and $e^{-5} \cdot \dfrac{5^5}{5!} \approx 0{,}1755$ ([[distribucion-de-poisson|Poisson]]).

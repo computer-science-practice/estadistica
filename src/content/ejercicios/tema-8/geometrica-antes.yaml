@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-geometrica
+enunciado:
+  es: Una app conecta con el anclaje con probabilidad 0,7 en cada intento independiente. ¿Cuál es la probabilidad
+    de conectar **en 3 intentos o menos**?
+  en: An app connects to the dock with probability 0,7 in each independent trial. What is the probability
+    of connecting **in 3 trials or fewer**?
+respuesta:
+  valor: 0,973
+decimales: 4
+pistas:
+- es: Resta de 1 la probabilidad de fallar los tres.
+  en: Subtract from 1 the probability of failing all three.
+explicacion:
+  es: $1 - 0{,}3^3 = 0{,}973$ ([[distribucion-geometrica|geométrica]]).
+  en: $1 - 0{,}3^3 = 0{,}973$ ([[distribucion-geometrica|geometric]]).

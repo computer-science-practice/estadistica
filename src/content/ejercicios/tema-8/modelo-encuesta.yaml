@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: ¿Qué modelo sigue el número de usuarios contentos entre 50 encuestados al azar de 48 000?
+  en: Which model does the number of happy users among 50 surveyed at random out of 48 000 follow?
+opciones:
+- texto:
+    es: Ninguno de los tres
+    en: None of the three
+  porque:
+    es: Sí hay uno de los tres que encaja.
+    en: One of the three does fit.
+- texto:
+    es: Una binomial
+    en: A binomial
+  correcta: true
+  porque:
+    es: La población es tan grande que cada respuesta tiene casi la misma probabilidad, y hay 50 intentos.
+    en: The population is so large that every answer has almost the same probability, and there are 50
+      trials.
+- texto:
+    es: Una Poisson
+    en: A Poisson
+  porque:
+    es: No se cuentan sucesos al azar en un intervalo.
+    en: It does not count random events in an interval.
+- texto:
+    es: Una geométrica
+    en: A geometric
+  porque:
+    es: No se cuentan los intentos hasta el primer éxito.
+    en: It does not count the trials up to the first success.
+pistas:
+- es: ¿Cambia mucho la probabilidad al quitar uno de 48 000?
+  en: Does the probability change much when one of 48 000 is removed?
+explicacion:
+  es: La población es tan grande que cada respuesta tiene casi la misma probabilidad, y hay 50 intentos.
+    Es la clave para elegir el [[distribucion-binomial|modelo]].
+  en: The population is so large that every answer has almost the same probability, and there are 50 trials.
+    It is the key to choosing the [[distribucion-binomial|model]].

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- distribucion-de-poisson
+enunciado:
+  es: Los laborables llegan de media 4 usuarios por hora y los festivos, 1. Se elige un día al azar de
+    la semana (5 laborables y 2 festivos). ¿Cuál es la probabilidad de que en una hora no llegue nadie?
+  en: On weekdays 4 users per hour arrive on average and on holidays, 1. A day of the week is chosen at
+    random (5 weekdays and 2 holidays). What is the probability that nobody arrives in an hour?
+respuesta:
+  valor: 0,1182
+decimales: 4
+pistas:
+- es: Usa la probabilidad total con los dos tipos de día.
+  en: Use total probability with the two kinds of day.
+explicacion:
+  es: $\dfrac{5}{7}e^{-4} + \dfrac{2}{7}e^{-1} \approx 0{,}0131 + 0{,}1051 = 0{,}1182$. No sirve usar
+    la media de todos los días ([[distribucion-de-poisson|Poisson]]).
+  en: $\dfrac{5}{7}e^{-4} + \dfrac{2}{7}e^{-1} \approx 0{,}0131 + 0{,}1051 = 0{,}1182$. Using the mean
+    of all the days does not work ([[distribucion-de-poisson|Poisson]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-de-poisson
+enunciado:
+  es: Las averías de un día siguen una Poisson de media $4$. ¿Cuál es la probabilidad de que haya **más
+    de** $1$?
+  en: The faults in a day follow a Poisson with mean $4$. What is the probability of **more than** $1$?
+respuesta:
+  valor: 0,9084
+decimales: 4
+pistas:
+- es: Resta de 1 las de $0$ a $1$.
+  en: Subtract from 1 those from $0$ to $1$.
+explicacion:
+  es: $1 - e^{-4}\left(1 + 4\right) \approx 0{,}9084$ ([[distribucion-de-poisson|Poisson]]).
+  en: $1 - e^{-4}\left(1 + 4\right) \approx 0{,}9084$ ([[distribucion-de-poisson|Poisson]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-de-poisson
+enunciado:
+  es: Las averías de un día siguen una Poisson de media $2{,}5$. ¿Cuál es la probabilidad de que haya
+    **más de** $3$?
+  en: The faults in a day follow a Poisson with mean $2{,}5$. What is the probability of **more than**
+    $3$?
+respuesta:
+  valor: 0,2424
+decimales: 4
+pistas:
+- es: Resta de 1 las de $0$ a $3$.
+  en: Subtract from 1 those from $0$ to $3$.
+explicacion:
+  es: $1 - e^{-2{,}5}\left(1 + 2{,}5 + \dfrac{2{,}5^2}{2!} + \dfrac{2{,}5^3}{3!}\right) \approx 0{,}2424$
+    ([[distribucion-de-poisson|Poisson]]).
+  en: $1 - e^{-2{,}5}\left(1 + 2{,}5 + \dfrac{2{,}5^2}{2!} + \dfrac{2{,}5^3}{3!}\right) \approx 0{,}2424$
+    ([[distribucion-de-poisson|Poisson]]).

@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: $X \sim B(4,\ 0{,}9)$. ¿Cuánto vale $P(X = 4)$?
+  en: $X \sim B(4,\ 0{,}9)$. What is $P(X = 4)$?
+respuesta:
+  valor: 0,6561
+decimales: 4
+pistas:
+- es: Usa $\dbinom{n}{k}p^k(1 - p)^{n - k}$.
+  en: Use $\dbinom{n}{k}p^k(1 - p)^{n - k}$.
+explicacion:
+  es: $\dbinom{4}{4} \cdot 0{,}9^{4} \cdot 0{,}1^{0} \approx 0{,}6561$ ([[distribucion-binomial|binomial]]).
+  en: $\dbinom{4}{4} \cdot 0{,}9^{4} \cdot 0{,}1^{0} \approx 0{,}6561$ ([[distribucion-binomial|binomial]]).

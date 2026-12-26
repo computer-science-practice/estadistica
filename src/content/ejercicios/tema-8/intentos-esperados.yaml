@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: El 15 % de los viajes acaba en la estación del campus. ¿Cuántos se esperan, de media, entre los
+    240 de una muestra al azar?
+  en: 15 % of the trips end at the campus station. How many are expected, on average, among the 240 of
+    a random sample?
+respuesta:
+  valor: '36'
+pistas:
+- es: La media de una binomial.
+  en: The mean of a binomial.
+explicacion:
+  es: $np = 240 \cdot 0{,}15 = 36$ ([[distribucion-binomial|binomial]]).
+  en: $np = 240 \cdot 0{,}15 = 36$ ([[distribucion-binomial|binomial]]).

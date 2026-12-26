@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- aproximacion-de-poisson
+enunciado:
+  es: Aproxima con una Poisson la probabilidad de que $X = 0$, si $X \sim B(60,\ 0{,}05)$.
+  en: Approximate with a Poisson the probability that $X = 0$, if $X \sim B(60,\ 0{,}05)$.
+respuesta:
+  valor: 0,0498
+decimales: 4
+pistas:
+- es: La media tiene que ser la misma.
+  en: The mean must be the same.
+explicacion:
+  es: $\lambda = 60 \cdot 0{,}05 = 3$ y $e^{-3} \cdot \dfrac{3^{0}}{0!} \approx 0{,}0498$. La binomial
+    exacta da $0{,}0461$ ([[aproximacion-de-poisson|aproximación]]).
+  en: $\lambda = 60 \cdot 0{,}05 = 3$ and $e^{-3} \cdot \dfrac{3^{0}}{0!} \approx 0{,}0498$. The exact
+    binomial gives $0{,}0461$ ([[aproximacion-de-poisson|approximation]]).

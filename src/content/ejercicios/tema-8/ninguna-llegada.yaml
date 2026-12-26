@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-de-poisson
+enunciado:
+  es: A una estación llegan de media 3 usuarios por hora, al azar. ¿Cuál es la probabilidad de que en
+    una hora no llegue nadie?
+  en: On average 3 users per hour arrive at a station, at random. What is the probability that nobody
+    arrives in an hour?
+respuesta:
+  valor: 0,0498
+decimales: 4
+pistas:
+- es: $\lambda^0 = 1$ y $0! = 1$.
+  en: $\lambda^0 = 1$ and $0! = 1$.
+explicacion:
+  es: $e^{-3} \approx 0{,}0498$ ([[distribucion-de-poisson|Poisson]]).
+  en: $e^{-3} \approx 0{,}0498$ ([[distribucion-de-poisson|Poisson]]).

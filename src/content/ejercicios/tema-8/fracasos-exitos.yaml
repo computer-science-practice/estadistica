@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: $X \sim B(10,\ 0{,}7)$ cuenta los viajes a tiempo de 10. ¿Qué distribución siguen los que llegan
+    **tarde**?
+  en: $X \sim B(10,\ 0{,}7)$ counts the trips on time out of 10. What distribution do those that are **late**
+    follow?
+opciones:
+- texto:
+    es: Una binomial $B(10,\ 0{,}3)$
+    en: A binomial $B(10,\ 0{,}3)$
+  correcta: true
+  porque:
+    es: Los mismos intentos y la probabilidad contraria.
+    en: The same trials and the opposite probability.
+- texto:
+    es: Una binomial $B(3,\ 0{,}7)$
+    en: A binomial $B(3,\ 0{,}7)$
+  porque:
+    es: El número de viajes sigue siendo 10.
+    en: The number of trips is still 10.
+- texto:
+    es: La misma binomial $B(10,\ 0{,}7)$
+    en: The same binomial $B(10,\ 0{,}7)$
+  porque:
+    es: Eso solo pasaría con probabilidad 0,5.
+    en: That would only happen with probability 0,5.
+- texto:
+    es: Una Poisson $Po(3)$
+    en: A Poisson $Po(3)$
+  porque:
+    es: 'Hay un número fijo de intentos: 10.'
+    en: 'There is a fixed number of trials: 10.'
+pistas:
+- es: Llegar tarde es lo contrario de llegar a tiempo.
+  en: Being late is the opposite of being on time.
+explicacion:
+  es: Son $10 - X$, con probabilidad $1 - 0{,}7 = 0{,}3$ ([[distribucion-binomial|binomial]]).
+  en: They are $10 - X$, with probability $1 - 0{,}7 = 0{,}3$ ([[distribucion-binomial|binomial]]).

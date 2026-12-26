@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-de-poisson
+enunciado:
+  es: A una estación llegan al azar $15$ usuarios por hora de media. ¿Cuál es la probabilidad de que en
+    $20$ minutos lleguen justo $4$?
+  en: On average $15$ users per hour arrive at random at a station. What is the probability that exactly
+    $4$ arrive in $20$ minutes?
+respuesta:
+  valor: 0,1755
+decimales: 4
+pistas:
+- es: Calcula primero la media de ese intervalo.
+  en: First compute the mean of that interval.
+explicacion:
+  es: $\lambda = 15 \cdot \dfrac{20}{60} = 5$ y $e^{-5} \cdot \dfrac{5^{4}}{4!} \approx 0{,}1755$ ([[distribucion-de-poisson|Poisson]]).
+  en: $\lambda = 15 \cdot \dfrac{20}{60} = 5$ and $e^{-5} \cdot \dfrac{5^{4}}{4!} \approx 0{,}1755$ ([[distribucion-de-poisson|Poisson]]).

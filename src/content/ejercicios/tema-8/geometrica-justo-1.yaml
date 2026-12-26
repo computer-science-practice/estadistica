@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-geometrica
+enunciado:
+  es: Un anclaje falla con probabilidad $0{,}2$ en cada uso, y los usos son independientes. ¿Cuál es la
+    probabilidad de que el primer fallo sea en el uso $3$?
+  en: A dock fails with probability $0{,}2$ in each use, and uses are independent. What is the probability
+    that the first failure comes at use $3$?
+respuesta:
+  valor: 0,128
+decimales: 4
+pistas:
+- es: Los anteriores van bien y ese falla.
+  en: The previous ones work and that one fails.
+explicacion:
+  es: $0{,}8^{2} \cdot 0{,}2 = 0{,}128$ ([[distribucion-geometrica|geométrica]]).
+  en: $0{,}8^{2} \cdot 0{,}2 = 0{,}128$ ([[distribucion-geometrica|geometric]]).

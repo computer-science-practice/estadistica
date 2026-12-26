@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-de-poisson
+enunciado:
+  es: A una estación llegan al azar $3$ usuarios por hora de media. ¿Cuál es la probabilidad de que en
+    $120$ minutos lleguen justo $5$?
+  en: On average $3$ users per hour arrive at random at a station. What is the probability that exactly
+    $5$ arrive in $120$ minutes?
+respuesta:
+  valor: 0,1606
+decimales: 4
+pistas:
+- es: Calcula primero la media de ese intervalo.
+  en: First compute the mean of that interval.
+explicacion:
+  es: $\lambda = 3 \cdot \dfrac{120}{60} = 6$ y $e^{-6} \cdot \dfrac{6^{5}}{5!} \approx 0{,}1606$ ([[distribucion-de-poisson|Poisson]]).
+  en: $\lambda = 3 \cdot \dfrac{120}{60} = 6$ and $e^{-6} \cdot \dfrac{6^{5}}{5!} \approx 0{,}1606$ ([[distribucion-de-poisson|Poisson]]).

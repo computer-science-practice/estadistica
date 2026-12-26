@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: De 4 bicis, cada una falla con probabilidad 0,1, de forma independiente. Se sabe que ha fallado
+    **al menos una**. ¿Cuál es la probabilidad de que hayan fallado justo dos?
+  en: Of 4 bikes, each fails with probability 0,1, independently. We know that **at least one** has failed.
+    What is the probability that exactly two have failed?
+respuesta:
+  valor: 0,1413
+decimales: 4
+pistas:
+- es: Es una probabilidad condicionada.
+  en: It is a conditional probability.
+explicacion:
+  es: $\dfrac{P(X = 2)}{P(X \ge 1)} = \dfrac{6 \cdot 0{,}1^2 \cdot 0{,}9^2}{1 - 0{,}9^4} = \dfrac{0{,}0486}{0{,}3439}
+    \approx 0{,}1413$ ([[distribucion-binomial|binomial]]).
+  en: $\dfrac{P(X = 2)}{P(X \ge 1)} = \dfrac{6 \cdot 0{,}1^2 \cdot 0{,}9^2}{1 - 0{,}9^4} = \dfrac{0{,}0486}{0{,}3439}
+    \approx 0{,}1413$ ([[distribucion-binomial|binomial]]).

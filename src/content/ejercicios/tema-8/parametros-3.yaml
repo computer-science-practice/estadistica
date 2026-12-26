@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: Una variable binomial tiene media $20$ y varianza $16$. ¿Cuánto vale $n$?
+  en: A binomial variable has mean $20$ and variance $16$. What is $n$?
+respuesta:
+  valor: '100'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: 'Divide la varianza entre la media: sale $1 - p$.'
+  en: 'Divide the variance by the mean: it gives $1 - p$.'
+explicacion:
+  es: $1 - p = \dfrac{16}{20} = 0{,}8$, así que $p = 0{,}2$ y $n = \dfrac{20}{0{,}2} = 100$ ([[distribucion-binomial|binomial]]).
+  en: $1 - p = \dfrac{16}{20} = 0{,}8$, so $p = 0{,}2$ and $n = \dfrac{20}{0{,}2} = 100$ ([[distribucion-binomial|binomial]]).

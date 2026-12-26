@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-de-poisson
+enunciado:
+  es: A una estación llegan de media $9$ usuarios por hora. ¿Cuánto vale $\lambda$ para un intervalo de
+    $20$ minutos?
+  en: On average $9$ users per hour arrive at a station. What is $\lambda$ for an interval of $20$ minutes?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $\lambda =$
+  en: $\lambda =$
+pistas:
+- es: Cambia la media al intervalo que se pregunta.
+  en: Convert the mean to the interval in the question.
+explicacion:
+  es: $\lambda = 9 \cdot \dfrac{20}{60} = 3$ ([[distribucion-de-poisson|Poisson]]).
+  en: $\lambda = 9 \cdot \dfrac{20}{60} = 3$ ([[distribucion-de-poisson|Poisson]]).

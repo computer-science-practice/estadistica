@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- ensayo-de-bernoulli
+enunciado:
+  es: Una bici está averiada con probabilidad 0,1. $X$ vale 1 si lo está y 0 si no. ¿Cuánto vale $V(X)$?
+  en: A bike is faulty with probability 0,1. $X$ is 1 if it is and 0 if not. What is $V(X)$?
+respuesta:
+  valor: 0,09
+etiqueta:
+  es: $V(X) =$
+  en: $V(X) =$
+pistas:
+- es: $p(1 - p)$.
+  en: $p(1 - p)$.
+explicacion:
+  es: $0{,}1 \cdot 0{,}9 = 0{,}09$ ([[ensayo-de-bernoulli|Bernoulli]]).
+  en: $0{,}1 \cdot 0{,}9 = 0{,}09$ ([[ensayo-de-bernoulli|Bernoulli]]).

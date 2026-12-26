@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- aproximacion-de-poisson
+enunciado:
+  es: Aproxima con una Poisson la probabilidad de que $X = 4$, si $X \sim B(1500,\ 0{,}002)$.
+  en: Approximate with a Poisson the probability that $X = 4$, if $X \sim B(1500,\ 0{,}002)$.
+respuesta:
+  valor: 0,168
+decimales: 4
+pistas:
+- es: La media tiene que ser la misma.
+  en: The mean must be the same.
+explicacion:
+  es: $\lambda = 1500 \cdot 0{,}002 = 3$ y $e^{-3} \cdot \dfrac{3^{4}}{4!} \approx 0{,}168$. La binomial
+    exacta da $0{,}1682$ ([[aproximacion-de-poisson|aproximación]]).
+  en: $\lambda = 1500 \cdot 0{,}002 = 3$ and $e^{-3} \cdot \dfrac{3^{4}}{4!} \approx 0{,}168$. The exact
+    binomial gives $0{,}1682$ ([[aproximacion-de-poisson|approximation]]).

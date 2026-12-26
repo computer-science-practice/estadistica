@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-geometrica
+enunciado:
+  es: Algo ocurre con probabilidad $0{,}04$ en cada intento, de forma independiente. ¿Cuántos intentos
+    hacen falta **de media** hasta que ocurre por primera vez?
+  en: Something happens with probability $0{,}04$ in each trial, independently. How many trials are needed
+    **on average** until it happens for the first time?
+respuesta:
+  valor: '25'
+pistas:
+- es: Piensa en cuántas veces ocurre de cada 100.
+  en: Think of how many times it happens in every 100.
+explicacion:
+  es: $\dfrac{1}{p} = \dfrac{1}{0{,}04} = 25$ ([[distribucion-geometrica|geométrica]]).
+  en: $\dfrac{1}{p} = \dfrac{1}{0{,}04} = 25$ ([[distribucion-geometrica|geometric]]).

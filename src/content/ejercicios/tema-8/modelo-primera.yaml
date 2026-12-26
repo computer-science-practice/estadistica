@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- distribucion-geometrica
+enunciado:
+  es: ¿Qué modelo sigue el número de bicis que se miran hasta encontrar la primera eléctrica?
+  en: Which model does the number of bikes checked until the first electric one is found follow?
+opciones:
+- texto:
+    es: Ninguno de los tres
+    en: None of the three
+  porque:
+    es: Sí hay uno de los tres que encaja.
+    en: One of the three does fit.
+- texto:
+    es: Una Poisson
+    en: A Poisson
+  porque:
+    es: No se cuentan sucesos al azar en un intervalo.
+    en: It does not count random events in an interval.
+- texto:
+    es: Una binomial
+    en: A binomial
+  porque:
+    es: No hay un número fijo de intentos con dos resultados.
+    en: There is no fixed number of trials with two results.
+- texto:
+    es: Una geométrica
+    en: A geometric
+  correcta: true
+  porque:
+    es: Se repite hasta el primer éxito y se cuentan los intentos.
+    en: It is repeated until the first success and the trials are counted.
+pistas:
+- es: ¿Cuándo se para de mirar?
+  en: When do we stop checking?
+explicacion:
+  es: Se repite hasta el primer éxito y se cuentan los intentos. Es la clave para elegir el [[distribucion-geometrica|modelo]].
+  en: It is repeated until the first success and the trials are counted. It is the key to choosing the
+    [[distribucion-geometrica|model]].

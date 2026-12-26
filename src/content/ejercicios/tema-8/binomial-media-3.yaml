@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: $X \sim B(15,\ 0{,}6)$. ¿Cuál es su media?
+  en: $X \sim B(15,\ 0{,}6)$. What is its mean?
+respuesta:
+  valor: '9'
+etiqueta:
+  es: $E(X) =$
+  en: $E(X) =$
+pistas:
+- es: Número de intentos por probabilidad.
+  en: Number of trials times probability.
+explicacion:
+  es: $np = 15 \cdot 0{,}6 = 9$ ([[distribucion-binomial|binomial]]).
+  en: $np = 15 \cdot 0{,}6 = 9$ ([[distribucion-binomial|binomial]]).

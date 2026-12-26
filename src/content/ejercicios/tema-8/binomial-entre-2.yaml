@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: $X \sim B(15,\ 0{,}2)$. ¿Cuánto vale $P(2 \le X \le 4)$?
+  en: $X \sim B(15,\ 0{,}2)$. What is $P(2 \le X \le 4)$?
+respuesta:
+  valor: 0,6686
+decimales: 4
+pistas:
+- es: Los dos extremos cuentan.
+  en: Both ends count.
+explicacion:
+  es: '$P(X = 2) + P(X = 3) + P(X = 4) \approx 0{,}2309 + 0{,}2501 + 0{,}1876$; con todos los decimales,
+    $0{,}6686$. En R: `pbinom(4, 15, 0.2) - pbinom(1, 15, 0.2)` ([[distribucion-binomial|binomial]]).'
+  en: '$P(X = 2) + P(X = 3) + P(X = 4) \approx 0{,}2309 + 0{,}2501 + 0{,}1876$; with all the decimals,
+    $0{,}6686$. In R: `pbinom(4, 15, 0.2) - pbinom(1, 15, 0.2)` ([[distribucion-binomial|binomial]]).'

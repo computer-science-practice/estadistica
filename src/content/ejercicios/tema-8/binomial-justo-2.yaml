@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: $X \sim B(8,\ 0{,}5)$. ¿Cuánto vale $P(X = 3)$?
+  en: $X \sim B(8,\ 0{,}5)$. What is $P(X = 3)$?
+respuesta:
+  valor: 0,2188
+decimales: 4
+pistas:
+- es: Usa $\dbinom{n}{k}p^k(1 - p)^{n - k}$.
+  en: Use $\dbinom{n}{k}p^k(1 - p)^{n - k}$.
+explicacion:
+  es: $\dbinom{8}{3} \cdot 0{,}5^{3} \cdot 0{,}5^{5} \approx 0{,}2188$ ([[distribucion-binomial|binomial]]).
+  en: $\dbinom{8}{3} \cdot 0{,}5^{3} \cdot 0{,}5^{5} \approx 0{,}2188$ ([[distribucion-binomial|binomial]]).

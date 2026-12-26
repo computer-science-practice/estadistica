@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- distribucion-de-poisson
+enunciado:
+  es: ¿Qué modelo sigue el número de baches que hay en 2 km de carril?
+  en: Which model does the number of potholes in 2 km of lane follow?
+opciones:
+- texto:
+    es: Una geométrica
+    en: A geometric
+  porque:
+    es: No se cuentan los intentos hasta el primer éxito.
+    en: It does not count the trials up to the first success.
+- texto:
+    es: Una Poisson
+    en: A Poisson
+  correcta: true
+  porque:
+    es: Son sucesos al azar repartidos en un tramo, sin un número de intentos.
+    en: They are random events spread along a stretch, without a number of trials.
+- texto:
+    es: Ninguno de los tres
+    en: None of the three
+  porque:
+    es: Sí hay uno de los tres que encaja.
+    en: One of the three does fit.
+- texto:
+    es: Una binomial
+    en: A binomial
+  porque:
+    es: No hay un número fijo de intentos con dos resultados.
+    en: There is no fixed number of trials with two results.
+pistas:
+- es: El intervalo puede ser de tiempo o de espacio.
+  en: The interval may be of time or of space.
+explicacion:
+  es: Son sucesos al azar repartidos en un tramo, sin un número de intentos. Es la clave para elegir el
+    [[distribucion-de-poisson|modelo]].
+  en: They are random events spread along a stretch, without a number of trials. It is the key to choosing
+    the [[distribucion-de-poisson|model]].

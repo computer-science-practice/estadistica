@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- distribuciones-en-r
+- distribucion-de-poisson
+enunciado:
+  es: Cada hora piden bici al azar $8$ personas de media. ¿Cuántas bicis, como mínimo, tiene que haber
+    para atender a todas con probabilidad de al menos $0{,}99$? Usa la salida de R.
+  en: On average $8$ people per hour ask for a bike at random. What is the minimum number of bikes needed
+    to serve them all with probability of at least $0{,}99$? Use the R output.
+figura:
+  codigo:
+    es: "> round(ppois(0:17, 8), 4)\n [1] 0.0003 0.0030 0.0138 0.0424 0.0996 0.1912 0.3134 0.4530 0.5925\
+      \ 0.7166\n[11] 0.8159 0.8881 0.9362 0.9658 0.9827 0.9918 0.9963 0.9984"
+    en: "> round(ppois(0:17, 8), 4)\n [1] 0.0003 0.0030 0.0138 0.0424 0.0996 0.1912 0.3134 0.4530 0.5925\
+      \ 0.7166\n[11] 0.8159 0.8881 0.9362 0.9658 0.9827 0.9918 0.9963 0.9984"
+respuesta:
+  valor: '15'
+pistas:
+- es: Busca el primer valor que llega a $0{,}99$; el primero de la lista es el de 0.
+  en: Look for the first value that reaches $0{,}99$; the first in the list is that of 0.
+explicacion:
+  es: $P(X \le 15) \approx 0{,}9918$ es la primera que llega. Es `qpois(0.99, 8)` ([[distribuciones-en-r|en
+    R]]).
+  en: $P(X \le 15) \approx 0{,}9918$ is the first to reach it. It is `qpois(0.99, 8)` ([[distribuciones-en-r|in
+    R]]).

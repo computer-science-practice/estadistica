@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: Un test tiene 5 preguntas con 4 opciones y una buena. Se contesta al azar. ¿Cuál es la probabilidad
+    de acertar justo 3?
+  en: A test has 5 questions with 4 options and one right. It is answered at random. What is the probability
+    of getting exactly 3 right?
+respuesta:
+  valor: 0,0879
+decimales: 4
+pistas:
+- es: $n = 5$ y $p = \dfrac{1}{4}$.
+  en: $n = 5$ and $p = \dfrac{1}{4}$.
+explicacion:
+  es: $\dbinom{5}{3} \cdot 0{,}25^3 \cdot 0{,}75^2 = 10 \cdot 0{,}015625 \cdot 0{,}5625 \approx 0{,}0879$
+    ([[distribucion-binomial|binomial]]).
+  en: $\dbinom{5}{3} \cdot 0{,}25^3 \cdot 0{,}75^2 = 10 \cdot 0{,}015625 \cdot 0{,}5625 \approx 0{,}0879$
+    ([[distribucion-binomial|binomial]]).

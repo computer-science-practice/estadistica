@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- distribuciones-en-r
+enunciado:
+  es: ¿Qué calcula `ppois(4, 6)`?
+  en: What does `ppois(4, 6)` compute?
+opciones:
+- texto:
+    es: $P(X \le 6)$ con media 4
+    en: $P(X \le 6)$ with mean 4
+  porque:
+    es: El valor va primero y la media, después.
+    en: The value goes first and the mean, second.
+- texto:
+    es: $P(X > 4)$ con media 6
+    en: $P(X > 4)$ with mean 6
+  porque:
+    es: Eso es `1 - ppois(4, 6)`.
+    en: That is `1 - ppois(4, 6)`.
+- texto:
+    es: $P(X \le 4)$ con media 6
+    en: $P(X \le 4)$ with mean 6
+  correcta: true
+  porque:
+    es: La `p` es la acumulada.
+    en: '`p` is the cumulative one.'
+- texto:
+    es: $P(X = 4)$ con media 6
+    en: $P(X = 4)$ with mean 6
+  porque:
+    es: Eso es `dpois(4, 6)`.
+    en: That is `dpois(4, 6)`.
+pistas:
+- es: ¿`p` suma hasta el valor o da solo ese?
+  en: Does `p` add up to the value or give only that one?
+explicacion:
+  es: Es la función de distribución ([[distribuciones-en-r|en R]]).
+  en: It is the distribution function ([[distribuciones-en-r|in R]]).

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: El $40$ % de las bicis necesita aire. Se eligen $6$ al azar. ¿Cuál es la probabilidad de que **como
+    mucho** $1$ lo necesite?
+  en: $40$ % of the bikes need air. $6$ are chosen at random. What is the probability that **at most**
+    $1$ needs it?
+respuesta:
+  valor: 0,2333
+decimales: 4
+pistas:
+- es: Suma las probabilidades desde 0 hasta $1$.
+  en: Add the probabilities from 0 to $1$.
+explicacion:
+  es: $P(X = 0) + P(X = 1) \approx 0{,}0467 + 0{,}1866$, y sin redondear antes sale $0{,}2333$ ([[distribucion-binomial|binomial]]).
+  en: $P(X = 0) + P(X = 1) \approx 0{,}0467 + 0{,}1866$, and without rounding first it gives $0{,}2333$
+    ([[distribucion-binomial|binomial]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-geometrica
+enunciado:
+  es: Una luz falla con probabilidad 0,1 cada noche. Ya ha aguantado 20 noches. ¿Cuál es la probabilidad
+    de que aguante **otras 5**?
+  en: A light fails with probability 0,1 each night. It has already lasted 20 nights. What is the probability
+    that it lasts **another 5**?
+respuesta:
+  valor: 0,5905
+decimales: 4
+pistas:
+- es: ¿Importa lo que ya ha aguantado?
+  en: Does what it has already lasted matter?
+explicacion:
+  es: 'No tiene memoria: $0{,}9^5 \approx 0{,}5905$ ([[distribucion-geometrica|geométrica]]).'
+  en: 'It has no memory: $0{,}9^5 \approx 0{,}5905$ ([[distribucion-geometrica|geometric]]).'

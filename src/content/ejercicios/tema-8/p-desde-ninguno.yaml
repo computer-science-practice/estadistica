@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: En 5 usos independientes, la probabilidad de que un anclaje no falle nunca es 0,5. ¿Cuál es la probabilidad
+    de fallo en cada uso?
+  en: In 5 independent uses, the probability that a dock never fails is 0,5. What is the probability of
+    failure in each use?
+respuesta:
+  valor: 0,1294
+etiqueta:
+  es: $p =$
+  en: $p =$
+decimales: 4
+pistas:
+- es: $(1 - p)^5 = 0{,}5$.
+  en: $(1 - p)^5 = 0{,}5$.
+explicacion:
+  es: $1 - p = \sqrt[5]{0{,}5} \approx 0{,}8706$ y $p \approx 0{,}1294$ ([[distribucion-binomial|binomial]]).
+  en: $1 - p = \sqrt[5]{0{,}5} \approx 0{,}8706$ and $p \approx 0{,}1294$ ([[distribucion-binomial|binomial]]).

@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- distribuciones-en-r
+- distribucion-de-poisson
+enunciado:
+  es: Cada hora piden bici al azar $3$ personas de media. ¿Cuántas bicis, como mínimo, tiene que haber
+    para atender a todas con probabilidad de al menos $0{,}95$? Usa la salida de R.
+  en: On average $3$ people per hour ask for a bike at random. What is the minimum number of bikes needed
+    to serve them all with probability of at least $0{,}95$? Use the R output.
+figura:
+  codigo:
+    es: "> round(ppois(0:12, 3), 4)\n [1] 0.0498 0.1991 0.4232 0.6472 0.8153 0.9161 0.9665 0.9881 0.9962\
+      \ 0.9989\n[11] 0.9997 0.9999 1.0000"
+    en: "> round(ppois(0:12, 3), 4)\n [1] 0.0498 0.1991 0.4232 0.6472 0.8153 0.9161 0.9665 0.9881 0.9962\
+      \ 0.9989\n[11] 0.9997 0.9999 1.0000"
+respuesta:
+  valor: '6'
+pistas:
+- es: Busca el primer valor que llega a $0{,}95$; el primero de la lista es el de 0.
+  en: Look for the first value that reaches $0{,}95$; the first in the list is that of 0.
+explicacion:
+  es: $P(X \le 6) \approx 0{,}9665$ es la primera que llega. Es `qpois(0.95, 3)` ([[distribuciones-en-r|en
+    R]]).
+  en: $P(X \le 6) \approx 0{,}9665$ is the first to reach it. It is `qpois(0.95, 3)` ([[distribuciones-en-r|in
+    R]]).

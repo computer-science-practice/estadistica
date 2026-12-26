@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- distribucion-de-poisson
+enunciado:
+  es: Las llegadas diarias a una estación tienen media 40 y varianza 160. ¿Encaja una Poisson?
+  en: The daily arrivals at a station have mean 40 and variance 160. Does a Poisson fit?
+opciones:
+- texto:
+    es: 'Sí: la varianza es siempre el cuadrado de algo'
+    en: 'Yes: the variance is always the square of something'
+  porque:
+    es: Eso no dice nada del modelo.
+    en: That says nothing about the model.
+- texto:
+    es: 'Sí: la media de una Poisson puede ser 40'
+    en: 'Yes: the mean of a Poisson can be 40'
+  porque:
+    es: La media sí, pero la varianza no encaja.
+    en: The mean can, but the variance does not fit.
+- texto:
+    es: 'No: la media tiene que ser menor que 10'
+    en: 'No: the mean must be less than 10'
+  porque:
+    es: Vale cualquier media positiva.
+    en: Any positive mean works.
+- texto:
+    es: 'No: la varianza tendría que ser parecida a 40'
+    en: 'No: the variance should be close to 40'
+  correcta: true
+  porque:
+    es: En una Poisson son iguales.
+    en: In a Poisson they are equal.
+pistas:
+- es: ¿Qué relación tienen la media y la varianza?
+  en: What is the relation between the mean and the variance?
+explicacion:
+  es: Seguramente hay días muy distintos entre sí, como laborables y festivos ([[distribucion-de-poisson|Poisson]]).
+  en: There are probably very different days, such as weekdays and holidays ([[distribucion-de-poisson|Poisson]]).

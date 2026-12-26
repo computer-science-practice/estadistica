@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: Se cuentan los días de lluvia de una semana y se propone $B(7,\ 0{,}3)$. ¿Cuál es la pega más importante?
+  en: The rainy days in a week are counted and $B(7,\ 0{,}3)$ is proposed. What is the most important
+    objection?
+opciones:
+- texto:
+    es: El número de días no está fijado de antemano
+    en: The number of days is not fixed beforehand
+  porque:
+    es: 'Sí lo está: son 7.'
+    en: 'It is: there are 7.'
+- texto:
+    es: Con 7 intentos la binomial no se puede usar
+    en: With 7 trials the binomial cannot be used
+  porque:
+    es: Vale cualquier número de intentos.
+    en: Any number of trials works.
+- texto:
+    es: Un día de lluvia hace más probable otro al día siguiente
+    en: A rainy day makes another one the next day more likely
+  correcta: true
+  porque:
+    es: Los intentos no son independientes.
+    en: The trials are not independent.
+- texto:
+    es: Llover no puede ser un éxito porque no es bueno
+    en: Rain cannot be a success because it is not good
+  porque:
+    es: El éxito es solo lo que se cuenta.
+    en: The success is only what is counted.
+pistas:
+- es: Repasa las condiciones una a una.
+  en: Go over the conditions one by one.
+explicacion:
+  es: 'Falla la independencia: el tiempo suele venir por rachas ([[distribucion-binomial|binomial]]).'
+  en: 'Independence fails: the weather tends to come in spells ([[distribucion-binomial|binomial]]).'

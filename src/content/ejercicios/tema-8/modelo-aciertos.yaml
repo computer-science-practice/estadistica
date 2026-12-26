@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: ¿Qué modelo sigue el número de bicis averiadas entre 20 elegidas al azar de miles?
+  en: Which model does the number of faulty bikes among 20 chosen at random out of thousands follow?
+opciones:
+- texto:
+    es: Una geométrica
+    en: A geometric
+  porque:
+    es: No se cuentan los intentos hasta el primer éxito.
+    en: It does not count the trials up to the first success.
+- texto:
+    es: Una Poisson
+    en: A Poisson
+  porque:
+    es: No se cuentan sucesos al azar en un intervalo.
+    en: It does not count random events in an interval.
+- texto:
+    es: Una binomial
+    en: A binomial
+  correcta: true
+  porque:
+    es: Hay 20 intentos con la misma probabilidad y se cuentan los éxitos.
+    en: There are 20 trials with the same probability and the successes are counted.
+- texto:
+    es: Ninguno de los tres
+    en: None of the three
+  porque:
+    es: Sí hay uno de los tres que encaja.
+    en: One of the three does fit.
+pistas:
+- es: ¿Se sabe cuántos intentos hay?
+  en: Do we know how many trials there are?
+explicacion:
+  es: Hay 20 intentos con la misma probabilidad y se cuentan los éxitos. Es la clave para elegir el [[distribucion-binomial|modelo]].
+  en: There are 20 trials with the same probability and the successes are counted. It is the key to choosing
+    the [[distribucion-binomial|model]].

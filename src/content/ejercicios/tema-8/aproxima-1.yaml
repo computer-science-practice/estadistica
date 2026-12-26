@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- aproximacion-de-poisson
+enunciado:
+  es: Aproxima con una Poisson la probabilidad de que $X = 2$, si $X \sim B(400,\ 0{,}01)$.
+  en: Approximate with a Poisson the probability that $X = 2$, if $X \sim B(400,\ 0{,}01)$.
+respuesta:
+  valor: 0,1465
+decimales: 4
+pistas:
+- es: La media tiene que ser la misma.
+  en: The mean must be the same.
+explicacion:
+  es: $\lambda = 400 \cdot 0{,}01 = 4$ y $e^{-4} \cdot \dfrac{4^{2}}{2!} \approx 0{,}1465$. La binomial
+    exacta da $0{,}1462$ ([[aproximacion-de-poisson|aproximación]]).
+  en: $\lambda = 400 \cdot 0{,}01 = 4$ and $e^{-4} \cdot \dfrac{4^{2}}{2!} \approx 0{,}1465$. The exact
+    binomial gives $0{,}1462$ ([[aproximacion-de-poisson|approximation]]).

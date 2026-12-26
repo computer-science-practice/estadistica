@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: $X \sim B(50,\ 0{,}3)$. ¿Cuál es su desviación típica?
+  en: $X \sim B(50,\ 0{,}3)$. What is its standard deviation?
+respuesta:
+  valor: 3,2404
+etiqueta:
+  es: $\sigma =$
+  en: $\sigma =$
+decimales: 4
+pistas:
+- es: $V(X) = np(1 - p)$.
+  en: $V(X) = np(1 - p)$.
+explicacion:
+  es: $\sqrt{50 \cdot 0{,}3 \cdot 0{,}7} = \sqrt{10{,}5} \approx 3{,}2404$ ([[distribucion-binomial|binomial]]).
+  en: $\sqrt{50 \cdot 0{,}3 \cdot 0{,}7} = \sqrt{10{,}5} \approx 3{,}2404$ ([[distribucion-binomial|binomial]]).

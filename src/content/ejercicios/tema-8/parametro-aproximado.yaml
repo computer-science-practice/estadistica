@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- aproximacion-de-poisson
+enunciado:
+  es: Se quiere aproximar $B(500,\ 0{,}01)$ con una Poisson. ¿Qué $\lambda$ se usa?
+  en: We want to approximate $B(500,\ 0{,}01)$ with a Poisson. Which $\lambda$ is used?
+respuesta:
+  valor: '5'
+etiqueta:
+  es: $\lambda =$
+  en: $\lambda =$
+pistas:
+- es: Tienen que tener la misma media.
+  en: They must have the same mean.
+explicacion:
+  es: $\lambda = np = 500 \cdot 0{,}01 = 5$ ([[aproximacion-de-poisson|aproximación]]).
+  en: $\lambda = np = 500 \cdot 0{,}01 = 5$ ([[aproximacion-de-poisson|approximation]]).

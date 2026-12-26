@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- distribucion-de-poisson
+enunciado:
+  es: Las averías de una semana siguen una $Po(6)$. La reparación cuesta 200 € fijos a la semana más 35
+    € por avería. ¿Cuál es la **desviación típica** del coste semanal, en euros?
+  en: The faults in a week follow a $Po(6)$. Repairs cost a fixed 200 € per week plus 35 € per fault.
+    What is the **standard deviation** of the weekly cost, in euros?
+respuesta:
+  valor: 85,7321
+decimales: 4
+pistas:
+- es: El coste es $200 + 35X$.
+  en: The cost is $200 + 35X$.
+explicacion:
+  es: 'Los 200 € no cambian la dispersión: $35\sqrt{6} \approx 85{,}7321$ ([[distribucion-de-poisson|Poisson]]).'
+  en: 'The 200 € do not change the spread: $35\sqrt{6} \approx 85{,}7321$ ([[distribucion-de-poisson|Poisson]]).'

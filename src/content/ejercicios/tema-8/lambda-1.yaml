@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-de-poisson
+enunciado:
+  es: A una estación llegan de media $12$ usuarios por hora. ¿Cuánto vale $\lambda$ para un intervalo
+    de $10$ minutos?
+  en: On average $12$ users per hour arrive at a station. What is $\lambda$ for an interval of $10$ minutes?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $\lambda =$
+  en: $\lambda =$
+pistas:
+- es: Cambia la media al intervalo que se pregunta.
+  en: Convert the mean to the interval in the question.
+explicacion:
+  es: $\lambda = 12 \cdot \dfrac{10}{60} = 2$ ([[distribucion-de-poisson|Poisson]]).
+  en: $\lambda = 12 \cdot \dfrac{10}{60} = 2$ ([[distribucion-de-poisson|Poisson]]).

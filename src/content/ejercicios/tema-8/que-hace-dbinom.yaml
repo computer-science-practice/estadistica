@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- distribuciones-en-r
+enunciado:
+  es: ¿Qué calcula `dbinom(3, 12, 0.4)`?
+  en: What does `dbinom(3, 12, 0.4)` compute?
+opciones:
+- texto:
+    es: La probabilidad de 12 éxitos en 3 intentos
+    en: The probability of 12 successes in 3 trials
+  porque:
+    es: Primero va el valor y después el número de intentos.
+    en: The value comes first and then the number of trials.
+- texto:
+    es: Tres valores al azar de una binomial
+    en: Three random values from a binomial
+  porque:
+    es: Eso es `rbinom(3, 12, 0.4)`.
+    en: That is `rbinom(3, 12, 0.4)`.
+- texto:
+    es: La probabilidad de 3 éxitos o menos en 12
+    en: The probability of 3 successes or fewer in 12
+  porque:
+    es: Eso es `pbinom(3, 12, 0.4)`.
+    en: That is `pbinom(3, 12, 0.4)`.
+- texto:
+    es: La probabilidad de 3 éxitos en 12 intentos
+    en: The probability of 3 successes in 12 trials
+  correcta: true
+  porque:
+    es: Es $P(X = 3)$.
+    en: It is $P(X = 3)$.
+pistas:
+- es: La `d` es la de un solo valor.
+  en: '`d` is for a single value.'
+explicacion:
+  es: '`d` da $P(X = k)$ y `p`, $P(X \le k)$ ([[distribuciones-en-r|en R]]).'
+  en: '`d` gives $P(X = k)$ and `p`, $P(X \le k)$ ([[distribuciones-en-r|in R]]).'

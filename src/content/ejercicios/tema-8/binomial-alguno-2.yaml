@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: Cada usuario olvida cerrar bien la bici con probabilidad $0{,}08$, sin relación entre ellos. ¿Cuál
+    es la probabilidad de que lo olvide **al menos uno** de $12$?
+  en: Each user forgets to lock the bike properly with probability $0{,}08$, unrelated to each other.
+    What is the probability that **at least one** of $12$ forgets?
+respuesta:
+  valor: 0,6323
+decimales: 4
+pistas:
+- es: Resta la probabilidad de que no lo olvide nadie.
+  en: Subtract the probability that nobody forgets.
+explicacion:
+  es: $1 - P(X = 0) = 1 - 0{,}92^{12} \approx 0{,}6323$ ([[distribucion-binomial|binomial]]).
+  en: $1 - P(X = 0) = 1 - 0{,}92^{12} \approx 0{,}6323$ ([[distribucion-binomial|binomial]]).

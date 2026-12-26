@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: ¿Qué hace falta para que un recuento de éxitos sea binomial?
+  en: What is needed for a count of successes to be binomial?
+opciones:
+- texto:
+    es: Que la probabilidad de éxito sea 0,5
+    en: The probability of success to be 0,5
+  porque:
+    es: Vale cualquier $p$.
+    en: Any $p$ works.
+- texto:
+    es: Que haya al menos 30 intentos
+    en: At least 30 trials
+  porque:
+    es: Vale cualquier $n$.
+    en: Any $n$ works.
+- texto:
+    es: Que los intentos se paren al primer éxito
+    en: The trials to stop at the first success
+  porque:
+    es: Eso es una geométrica.
+    en: That is a geometric.
+- texto:
+    es: Intentos independientes con la misma probabilidad
+    en: Independent trials with the same probability
+  correcta: true
+  porque:
+    es: Y un número de intentos fijo.
+    en: And a fixed number of trials.
+pistas:
+- es: Piensa en lanzar una moneda 10 veces.
+  en: Think of tossing a coin 10 times.
+explicacion:
+  es: $n$ fijo, misma $p$ e independencia ([[distribucion-binomial|binomial]]).
+  en: Fixed $n$, same $p$ and independence ([[distribucion-binomial|binomial]]).

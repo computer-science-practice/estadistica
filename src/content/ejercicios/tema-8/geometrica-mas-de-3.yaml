@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-geometrica
+enunciado:
+  es: Un sensor falla con probabilidad $0{,}02$ en cada uso, y los usos son independientes. ¿Cuál es la
+    probabilidad de que aguante **más de** $40$ usos sin fallar?
+  en: A sensor fails with probability $0{,}02$ in each use, and uses are independent. What is the probability
+    that it lasts **more than** $40$ uses without failing?
+respuesta:
+  valor: 0,4457
+decimales: 4
+pistas:
+- es: Los $40$ primeros tienen que ir bien.
+  en: The first $40$ must work.
+explicacion:
+  es: $P(X > 40) = 0{,}98^{40} \approx 0{,}4457$ ([[distribucion-geometrica|geométrica]]).
+  en: $P(X > 40) = 0{,}98^{40} \approx 0{,}4457$ ([[distribucion-geometrica|geometric]]).

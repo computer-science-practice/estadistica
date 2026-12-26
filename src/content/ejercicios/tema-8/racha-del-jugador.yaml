@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- distribucion-geometrica
+enunciado:
+  es: 'En un juego se gana con probabilidad 0,25. Alguien ha perdido 10 veces seguidas y dice: "ahora
+    me toca". ¿Qué es correcto?'
+  en: 'In a game you win with probability 0,25. Someone has lost 10 times in a row and says: "now it is
+    my turn". What is correct?'
+opciones:
+- texto:
+    es: La siguiente la gana con 0,25, como siempre
+    en: They win the next one with 0,25, as always
+  correcta: true
+  porque:
+    es: Los intentos no recuerdan los anteriores.
+    en: Trials do not remember the previous ones.
+- texto:
+    es: La siguiente la gana con menos de 0,25
+    en: They win the next one with less than 0,25
+  porque:
+    es: Las derrotas tampoco quitan probabilidad.
+    en: Losses do not take probability away either.
+- texto:
+    es: La siguiente la gana con más de 0,25
+    en: They win the next one with more than 0,25
+  porque:
+    es: El juego no compensa las derrotas.
+    en: The game does not make up for the losses.
+- texto:
+    es: La siguiente la gana seguro
+    en: They are certain to win the next one
+  porque:
+    es: Nunca es seguro.
+    en: It is never certain.
+pistas:
+- es: La geométrica no tiene memoria.
+  en: The geometric has no memory.
+explicacion:
+  es: Perder 10 seguidas tiene probabilidad $0{,}75^{10} \approx 0{,}0563$, pero eso ya ha pasado ([[distribucion-geometrica|sin
+    memoria]]).
+  en: Losing 10 in a row has probability $0{,}75^{10} \approx 0{,}0563$, but that has already happened
+    ([[distribucion-geometrica|memoryless]]).

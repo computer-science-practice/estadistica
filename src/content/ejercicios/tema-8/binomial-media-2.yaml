@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: $X \sim B(200,\ 0{,}03)$. ¿Cuál es su media?
+  en: $X \sim B(200,\ 0{,}03)$. What is its mean?
+respuesta:
+  valor: '6'
+etiqueta:
+  es: $E(X) =$
+  en: $E(X) =$
+pistas:
+- es: Número de intentos por probabilidad.
+  en: Number of trials times probability.
+explicacion:
+  es: $np = 200 \cdot 0{,}03 = 6$ ([[distribucion-binomial|binomial]]).
+  en: $np = 200 \cdot 0{,}03 = 6$ ([[distribucion-binomial|binomial]]).

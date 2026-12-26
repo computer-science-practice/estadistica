@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-de-poisson
+enunciado:
+  es: $X \sim Po(9)$. ¿Cuál es su **desviación típica**?
+  en: $X \sim Po(9)$. What is its **standard deviation**?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $\sigma =$
+  en: $\sigma =$
+pistas:
+- es: En una Poisson, la varianza es igual a la media.
+  en: In a Poisson, the variance equals the mean.
+explicacion:
+  es: $\sigma = \sqrt{\lambda} = \sqrt{9} = 3$ ([[distribucion-de-poisson|Poisson]]).
+  en: $\sigma = \sqrt{\lambda} = \sqrt{9} = 3$ ([[distribucion-de-poisson|Poisson]]).

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-de-poisson
+enunciado:
+  es: A una estación llegan de media $4$ usuarios por hora. ¿Cuánto vale $\lambda$ para un intervalo de
+    $90$ minutos?
+  en: On average $4$ users per hour arrive at a station. What is $\lambda$ for an interval of $90$ minutes?
+respuesta:
+  valor: '6'
+etiqueta:
+  es: $\lambda =$
+  en: $\lambda =$
+pistas:
+- es: Cambia la media al intervalo que se pregunta.
+  en: Convert the mean to the interval in the question.
+explicacion:
+  es: $\lambda = 4 \cdot \dfrac{90}{60} = 6$ ([[distribucion-de-poisson|Poisson]]).
+  en: $\lambda = 4 \cdot \dfrac{90}{60} = 6$ ([[distribucion-de-poisson|Poisson]]).

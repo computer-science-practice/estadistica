@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- distribuciones-en-r
+enunciado:
+  es: ¿Qué significa que `qbinom(0.9, 30, 0.2)` dé 9?
+  en: What does it mean that `qbinom(0.9, 30, 0.2)` gives 9?
+opciones:
+- texto:
+    es: La probabilidad de 9 éxitos es 0,9
+    en: The probability of 9 successes is 0,9
+  porque:
+    es: Esa sería `dbinom(9, 30, 0.2)`, mucho menor.
+    en: That would be `dbinom(9, 30, 0.2)`, much smaller.
+- texto:
+    es: 9 es el primer valor con $P(X \le 9) \ge 0{,}9$
+    en: 9 is the first value with $P(X \le 9) \ge 0{,}9$
+  correcta: true
+  porque:
+    es: La `q` da el valor desde la probabilidad.
+    en: '`q` gives the value from the probability.'
+- texto:
+    es: La media de éxitos es 9
+    en: The mean number of successes is 9
+  porque:
+    es: La media es $30 \cdot 0{,}2 = 6$.
+    en: The mean is $30 \cdot 0{,}2 = 6$.
+- texto:
+    es: 9 de cada 10 intentos son éxitos
+    en: 9 out of 10 trials are successes
+  porque:
+    es: La probabilidad de éxito es 0,2.
+    en: The probability of success is 0,2.
+pistas:
+- es: '`q` va al revés que `p`.'
+  en: '`q` goes the opposite way to `p`.'
+explicacion:
+  es: Con 8 no se llega a 0,9 y con 9 sí ([[distribuciones-en-r|en R]]).
+  en: With 8 it does not reach 0,9 and with 9 it does ([[distribuciones-en-r|in R]]).

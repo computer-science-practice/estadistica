@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-de-poisson
+enunciado:
+  es: $X \sim Po(4)$. ¿Cuánto vale $P(X = 5)$?
+  en: $X \sim Po(4)$. What is $P(X = 5)$?
+respuesta:
+  valor: 0,1563
+decimales: 4
+pistas:
+- es: Usa $e^{-\lambda} \dfrac{\lambda^k}{k!}$.
+  en: Use $e^{-\lambda} \dfrac{\lambda^k}{k!}$.
+explicacion:
+  es: $e^{-4} \cdot \dfrac{4^{5}}{5!} \approx 0{,}1563$ ([[distribucion-de-poisson|Poisson]]).
+  en: $e^{-4} \cdot \dfrac{4^{5}}{5!} \approx 0{,}1563$ ([[distribucion-de-poisson|Poisson]]).

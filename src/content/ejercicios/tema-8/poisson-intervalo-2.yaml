@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-de-poisson
+enunciado:
+  es: A una estación llegan al azar $6$ usuarios por hora de media. ¿Cuál es la probabilidad de que en
+    $30$ minutos llegue justo $1$?
+  en: On average $6$ users per hour arrive at random at a station. What is the probability that exactly
+    $1$ arrives in $30$ minutes?
+respuesta:
+  valor: 0,1494
+decimales: 4
+pistas:
+- es: Calcula primero la media de ese intervalo.
+  en: First compute the mean of that interval.
+explicacion:
+  es: $\lambda = 6 \cdot \dfrac{30}{60} = 3$ y $e^{-3} \cdot \dfrac{3^{1}}{1!} \approx 0{,}1494$ ([[distribucion-de-poisson|Poisson]]).
+  en: $\lambda = 6 \cdot \dfrac{30}{60} = 3$ and $e^{-3} \cdot \dfrac{3^{1}}{1!} \approx 0{,}1494$ ([[distribucion-de-poisson|Poisson]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- aproximacion-de-poisson
+enunciado:
+  es: ¿Cuál de estas binomiales se aproxima bien con una Poisson?
+  en: Which of these binomials is well approximated by a Poisson?
+opciones:
+- texto:
+    es: La de $n = 10$ y $p = 0{,}9$
+    en: The one with $n = 10$ and $p = 0{,}9$
+  porque:
+    es: El éxito es casi seguro.
+    en: Success is almost certain.
+- texto:
+    es: La de $n = 5$ y $p = 0{,}4$
+    en: The one with $n = 5$ and $p = 0{,}4$
+  porque:
+    es: $n$ es pequeña y $p$, grande.
+    en: $n$ is small and $p$, large.
+- texto:
+    es: La de $n = 800$ y $p = 0{,}5$
+    en: The one with $n = 800$ and $p = 0{,}5$
+  porque:
+    es: $p$ es demasiado grande.
+    en: $p$ is too large.
+- texto:
+    es: La de $n = 800$ y $p = 0{,}005$
+    en: The one with $n = 800$ and $p = 0{,}005$
+  correcta: true
+  porque:
+    es: $n$ grande y $p$ muy pequeña.
+    en: Large $n$ and very small $p$.
+pistas:
+- es: Los éxitos tienen que ser raros.
+  en: Successes must be rare.
+explicacion:
+  es: 'Con $p$ pequeña, $np(1 - p) \approx np$: media y varianza casi iguales ([[aproximacion-de-poisson|aproximación]]).'
+  en: 'With small $p$, $np(1 - p) \approx np$: mean and variance almost equal ([[aproximacion-de-poisson|approximation]]).'

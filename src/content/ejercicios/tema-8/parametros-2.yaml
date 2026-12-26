@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: Una variable binomial tiene media $6$ y varianza $4{,}2$. ¿Cuánto vale $n$?
+  en: A binomial variable has mean $6$ and variance $4{,}2$. What is $n$?
+respuesta:
+  valor: '20'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: 'Divide la varianza entre la media: sale $1 - p$.'
+  en: 'Divide the variance by the mean: it gives $1 - p$.'
+explicacion:
+  es: $1 - p = \dfrac{4{,}2}{6} = 0{,}7$, así que $p = 0{,}3$ y $n = \dfrac{6}{0{,}3} = 20$ ([[distribucion-binomial|binomial]]).
+  en: $1 - p = \dfrac{4{,}2}{6} = 0{,}7$, so $p = 0{,}3$ and $n = \dfrac{6}{0{,}3} = 20$ ([[distribucion-binomial|binomial]]).

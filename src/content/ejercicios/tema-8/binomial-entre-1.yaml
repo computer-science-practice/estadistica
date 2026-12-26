@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: $X \sim B(10,\ 0{,}4)$. ¿Cuánto vale $P(3 \le X \le 5)$?
+  en: $X \sim B(10,\ 0{,}4)$. What is $P(3 \le X \le 5)$?
+respuesta:
+  valor: 0,6665
+decimales: 4
+pistas:
+- es: Los dos extremos cuentan.
+  en: Both ends count.
+explicacion:
+  es: '$P(X = 3) + P(X = 4) + P(X = 5) \approx 0{,}215 + 0{,}2508 + 0{,}2007$; con todos los decimales,
+    $0{,}6665$. En R: `pbinom(5, 10, 0.4) - pbinom(2, 10, 0.4)` ([[distribucion-binomial|binomial]]).'
+  en: '$P(X = 3) + P(X = 4) + P(X = 5) \approx 0{,}215 + 0{,}2508 + 0{,}2007$; with all the decimals,
+    $0{,}6665$. In R: `pbinom(5, 10, 0.4) - pbinom(2, 10, 0.4)` ([[distribucion-binomial|binomial]]).'

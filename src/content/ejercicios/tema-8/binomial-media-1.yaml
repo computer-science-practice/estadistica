@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-binomial
+enunciado:
+  es: $X \sim B(40,\ 0{,}25)$. ¿Cuál es su media?
+  en: $X \sim B(40,\ 0{,}25)$. What is its mean?
+respuesta:
+  valor: '10'
+etiqueta:
+  es: $E(X) =$
+  en: $E(X) =$
+pistas:
+- es: Número de intentos por probabilidad.
+  en: Number of trials times probability.
+explicacion:
+  es: $np = 40 \cdot 0{,}25 = 10$ ([[distribucion-binomial|binomial]]).
+  en: $np = 40 \cdot 0{,}25 = 10$ ([[distribucion-binomial|binomial]]).
