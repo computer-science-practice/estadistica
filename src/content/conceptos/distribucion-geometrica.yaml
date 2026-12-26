@@ -1,0 +1,14 @@
+nombre: { es: "Distribución geométrica", en: "Geometric distribution" }
+tipo: definicion
+definicion:
+  es: "Número de intentos hasta el primer éxito, contando el del éxito."
+  en: "Number of trials up to the first success, including the successful one."
+formula: "P(X = k) = (1 - p)^{k - 1}\\,p"
+ejemplo:
+  es: "Con $p = 0{,}05$ se esperan 20 intentos de media."
+  en: "With $p = 0{,}05$, 20 trials are expected on average."
+alias: { es: ["sin memoria", "dgeom", "pgeom"], en: ["memoryless", "dgeom", "pgeom"] }
+relacionados: [ensayo-de-bernoulli, distribucion-binomial, distribuciones-en-r]
+errores:
+  - es: "En R, `dgeom` cuenta los fracasos, no los intentos."
+    en: "In R, `dgeom` counts the failures, not the trials."

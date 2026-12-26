@@ -20,7 +20,7 @@ A full explanation of each topic in the subject.
 5. [Events, counting and probability](tema-5/)
 6. [Conditional probability and Bayes' theorem](tema-6/)
 7. [Random variables: expectation and variance](tema-7/)
-8. Discrete models: binomial, geometric and Poisson
+8. [Discrete models: binomial, geometric and Poisson](tema-8/)
 9. Continuous models: uniform, exponential and normal
 
 ## Inference

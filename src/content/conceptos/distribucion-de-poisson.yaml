@@ -1,0 +1,14 @@
+nombre: { es: "Distribución de Poisson", en: "Poisson distribution" }
+tipo: definicion
+definicion:
+  es: "Número de veces que ocurre algo en un intervalo cuando ocurre al azar con un ritmo medio constante."
+  en: "Number of times something happens in an interval when it happens at random at a constant mean rate."
+formula: "P(X = k) = e^{-\\lambda}\\,\\dfrac{\\lambda^k}{k!}"
+ejemplo:
+  es: "Con media 2, $P(X = 3) \\approx 0{,}1804$."
+  en: "With mean 2, $P(X = 3) \\approx 0{,}1804$."
+alias: { es: ["Po(λ)", "lambda", "dpois", "ppois"], en: ["Po(λ)", "lambda", "dpois", "ppois"] }
+relacionados: [aproximacion-de-poisson, distribucion-binomial, distribuciones-en-r]
+errores:
+  - es: "No cambiar $\\lambda$ cuando cambia el intervalo."
+    en: "Not changing $\\lambda$ when the interval changes."

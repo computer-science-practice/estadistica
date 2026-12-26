@@ -1,0 +1,13 @@
+nombre: { es: "Distribuciones en R", en: "Distributions in R" }
+tipo: metodo
+definicion:
+  es: "`d` da la probabilidad (o la densidad), `p` la acumulada, `q` el cuantil y `r` valores al azar, seguidos del nombre de la distribución."
+  en: "`d` gives the probability (or the density), `p` the cumulative one, `q` the quantile and `r` random values, followed by the name of the distribution."
+ejemplo:
+  es: "`pbinom(4, 10, 0.3)` es $P(X \\le 4)$."
+  en: "`pbinom(4, 10, 0.3)` is $P(X \\le 4)$."
+alias: { es: ["dbinom", "pbinom", "qbinom", "dpois", "ppois", "dgeom"], en: ["dbinom", "pbinom", "qbinom", "dpois", "ppois", "dgeom"] }
+relacionados: [distribucion-binomial, distribucion-de-poisson, distribucion-geometrica, funcion-de-distribucion]
+errores:
+  - es: "Usar `1 - pbinom(5, …)` para \"5 o más\": es `1 - pbinom(4, …)`."
+    en: "Using `1 - pbinom(5, …)` for \"5 or more\": it is `1 - pbinom(4, …)`."

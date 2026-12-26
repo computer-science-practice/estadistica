@@ -1,0 +1,192 @@
+---
+title: 'Tema 8. Modelos discretos: binomial, geométrica y Poisson'
+description: 'Las tres distribuciones discretas que más se usan: binomial (cuántas veces), geométrica (cuándo la primera) y Poisson (cuántas en un tiempo), a mano y en R.'
+sidebar:
+  label: '8. Modelos discretos: binomial, geométrica y Poisson'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Datos from '@computer-science-practice/toolkit/components/Datos.astro';
+
+Muchos problemas distintos tienen la misma estructura: contar aciertos, esperar al primero, contar llegadas. Para cada estructura hay un **modelo** con sus fórmulas ya hechas. Lo importante es reconocer cuál toca.
+
+## Ensayos de Bernoulli
+
+<Explica concepto="ensayo-de-bernoulli">
+
+Un **ensayo de Bernoulli** es un experimento con dos resultados: **éxito**, con probabilidad $p$, y **fracaso**, con probabilidad $q = 1 - p$. La variable que vale 1 si hay éxito y 0 si no cumple
+
+$$
+E(X) = p \qquad V(X) = p(1 - p)
+$$
+
+</Explica>
+
+"Éxito" es solo el resultado que se cuenta, aunque sea malo: que una bici esté averiada puede ser el éxito.
+
+## Binomial: cuántas veces
+
+<Explica concepto="distribucion-binomial">
+
+Se repite $n$ veces un ensayo de Bernoulli, con la **misma** probabilidad $p$ y de forma **independiente**. El número de éxitos $X$ sigue una distribución **binomial**, $X \sim B(n, p)$:
+
+$$
+P(X = k) = \dbinom{n}{k} p^k (1 - p)^{n - k} \qquad k = 0, 1, \dots, n
+$$
+
+$$
+E(X) = np \qquad V(X) = np(1 - p)
+$$
+
+</Explica>
+
+La fórmula sale del árbol: cada camino con $k$ éxitos tiene probabilidad $p^k(1 - p)^{n - k}$, y hay $\dbinom{n}{k}$ caminos así, uno por cada forma de elegir en qué ensayos están los éxitos. La media y la varianza salen de sumar $n$ ensayos independientes.
+
+**Ejemplo.** El 30 % de los viajes son en eléctrica. De 10 viajes elegidos al azar, la probabilidad de que justo 4 lo sean es
+
+$$
+P(X = 4) = \dbinom{10}{4} \cdot 0{,}3^4 \cdot 0{,}7^6 = 210 \cdot 0{,}0081 \cdot 0{,}117649 \approx 0{,}2001
+$$
+
+De media habrá $10 \cdot 0{,}3 = 3$, con desviación típica $\sqrt{10 \cdot 0{,}3 \cdot 0{,}7} \approx 1{,}4491$.
+
+<Datos
+	tipo="barras"
+	categorias={['0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10']}
+	series={[{ valores: [0.0282, 0.1211, 0.2335, 0.2668, 0.2001, 0.1029, 0.0368, 0.009, 0.0014, 0.0001, 0] }]}
+	cifras={false}
+	ejeY="P(X = k)"
+	descripcion="Barras de la distribución binomial con n = 10 y p = 0,3: la más alta es la de 3, con 0,2668, y a partir de 7 casi no se ven."
+	pie="Distribución B(10, 0,3)."
+/>
+
+**Al menos uno** se hace con el contrario: $P(X \ge 1) = 1 - P(X = 0) = 1 - 0{,}7^{10} \approx 0{,}9718$.
+
+Hay que comprobar las condiciones. Si se cogen 4 bicis de 10 **sin devolver**, la probabilidad cambia de una a otra y no es binomial (es la [[extraccion-sin-devolucion]]). Si la población es muy grande comparada con la muestra (10 viajes entre miles), casi no cambia y la binomial vale.
+
+## La binomial en R
+
+<Explica concepto="distribuciones-en-r">
+
+En R, cada distribución tiene un nombre y se le pone delante una letra:
+
+- **`d`**: la probabilidad de un valor, $P(X = k)$.
+- **`p`**: la acumulada, $P(X \le k)$.
+- **`q`**: el cuantil, el primer valor cuya acumulada llega a una probabilidad.
+- **`r`**: valores al azar.
+
+Los nombres son `binom`, `geom` y `pois`, y en el tema siguiente, `unif`, `exp` y `norm`.
+
+</Explica>
+
+```r
+dbinom(4, size = 10, prob = 0.3)         # justo 4
+pbinom(4, size = 10, prob = 0.3)         # 4 o menos
+1 - pbinom(4, size = 10, prob = 0.3)     # más de 4
+qbinom(0.95, size = 10, prob = 0.3)
+```
+
+```text
+[1] 0.2001209
+[1] 0.8497317
+[1] 0.1502683
+[1] 5
+```
+
+Para "5 o más" se resta la acumulada de 4: $P(X \ge 5) = 1 - P(X \le 4)$. El error de siempre es restar la de 5.
+
+## Geométrica: cuándo la primera
+
+<Explica concepto="distribucion-geometrica">
+
+Se repite un ensayo de Bernoulli hasta el **primer éxito**. El número de intentos $X$, contando el del éxito, sigue una distribución **geométrica**:
+
+$$
+P(X = k) = (1 - p)^{k - 1}\,p \qquad k = 1, 2, 3, \dots
+$$
+
+$$
+E(X) = \dfrac{1}{p} \qquad V(X) = \dfrac{1 - p}{p^2} \qquad P(X > k) = (1 - p)^k
+$$
+
+</Explica>
+
+$P(X > k)$ es fácil de recordar: para necesitar más de $k$ intentos, los $k$ primeros tienen que fallar.
+
+**Ejemplo.** Un puesto de anclaje falla una de cada 20 veces ($p = 0{,}05$). La probabilidad de que el primer fallo llegue justo en el uso 3 es $0{,}95^2 \cdot 0{,}05 \approx 0{,}0451$; de media hay que esperar $\dfrac{1}{0{,}05} = 20$ usos, y la probabilidad de aguantar más de 30 usos es $0{,}95^{30} \approx 0{,}2146$.
+
+La geométrica **no tiene memoria**: si ya ha aguantado 30 usos, la probabilidad de que aguante otros 10 es la misma que al principio.
+
+**Cuidado con R:** `dgeom` y `pgeom` no cuentan los intentos, sino los **fracasos** antes del éxito, uno menos. $P(X = 3)$ es `dgeom(2, 0.05)`.
+
+```r
+dgeom(2, prob = 0.05)
+1 - pgeom(29, prob = 0.05)       # más de 30 intentos: 30 fracasos o más
+```
+
+```text
+[1] 0.045125
+[1] 0.2146388
+```
+
+## Poisson: cuántas en un tiempo
+
+<Explica concepto="distribucion-de-poisson">
+
+Cuando algo ocurre **al azar** a lo largo del tiempo (o del espacio), con un ritmo medio constante y sin que una vez influya en otra, el número de veces $X$ que ocurre en un intervalo sigue una distribución de **Poisson** de media $\lambda$, $X \sim Po(\lambda)$:
+
+$$
+P(X = k) = e^{-\lambda}\,\dfrac{\lambda^k}{k!} \qquad k = 0, 1, 2, \dots
+$$
+
+$$
+E(X) = \lambda \qquad V(X) = \lambda
+$$
+
+</Explica>
+
+$\lambda$ tiene que ser la media **del intervalo que se pregunta**. Si llegan de media 6 usuarios por hora, en 20 minutos llegan de media $6 \cdot \dfrac{20}{60} = 2$.
+
+**Ejemplo.** Con 2 llegadas de media en 20 minutos, la probabilidad de que lleguen justo 3 es $e^{-2} \cdot \dfrac{2^3}{3!} \approx 0{,}1804$, y la de que no llegue nadie, $e^{-2} \approx 0{,}1353$.
+
+```r
+dpois(3, lambda = 2)
+ppois(3, lambda = 2)
+1 - ppois(3, lambda = 2)
+```
+
+```text
+[1] 0.180447
+[1] 0.8571235
+[1] 0.1428765
+```
+
+Las variables de Poisson **independientes** se suman bien: si en una estación llegan $Po(2)$ y en otra $Po(3)$, entre las dos llegan $Po(5)$.
+
+## Poisson en lugar de binomial
+
+<Explica concepto="aproximacion-de-poisson">
+
+Si $n$ es grande y $p$ pequeña, la binomial $B(n, p)$ se parece mucho a una Poisson de media $\lambda = np$. Una guía: $n \ge 30$ y $p \le 0{,}1$.
+
+</Explica>
+
+De 1000 anclajes, cada uno falla hoy con probabilidad 0,002. La probabilidad de que fallen justo 3 es, con $\lambda = 1000 \cdot 0{,}002 = 2$, la de antes:
+
+```r
+dbinom(3, size = 1000, prob = 0.002)
+dpois(3, lambda = 2)
+```
+
+```text
+[1] 0.1806277
+[1] 0.180447
+```
+
+## Qué modelo toca
+
+- ¿Se sabe cuántos intentos hay y se cuentan los éxitos? **Binomial**.
+- ¿Se intenta hasta que salga? **Geométrica**.
+- ¿Se cuentan cosas que ocurren en un tiempo o un espacio, sin un número de intentos? **Poisson**.
+- ¿Se cogen varios de un grupo pequeño sin devolver? Ninguno de los tres: se cuenta con [[combinaciones]].

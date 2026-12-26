@@ -1,0 +1,11 @@
+nombre: { es: "Ensayo de Bernoulli", en: "Bernoulli trial" }
+tipo: definicion
+definicion:
+  es: "Experimento con dos resultados, éxito (probabilidad $p$) y fracaso."
+  en: "Experiment with two results, success (probability $p$) and failure."
+formula: "E(X) = p \\qquad V(X) = p(1 - p)"
+ejemplo:
+  es: "Mirar si una bici está averiada."
+  en: "Checking whether a bike is faulty."
+alias: { es: ["éxito y fracaso"], en: ["success and failure"] }
+relacionados: [distribucion-binomial, distribucion-geometrica]

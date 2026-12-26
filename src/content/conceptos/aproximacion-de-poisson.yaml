@@ -1,0 +1,13 @@
+nombre: { es: "Aproximación de la binomial por Poisson", en: "Poisson approximation to the binomial" }
+tipo: regla
+definicion:
+  es: "Con $n$ grande y $p$ pequeña, $B(n, p)$ se parece a una Poisson de media $np$."
+  en: "With large $n$ and small $p$, $B(n, p)$ is close to a Poisson with mean $np$."
+formula: "B(n, p) \\approx Po(np)"
+ejemplo:
+  es: "$B(1000,\\ 0{,}002)$ se aproxima con $Po(2)$."
+  en: "$B(1000,\\ 0{,}002)$ is approximated by $Po(2)$."
+relacionados: [distribucion-binomial, distribucion-de-poisson]
+errores:
+  - es: "Usarla con una $p$ grande."
+    en: "Using it with a large $p$."

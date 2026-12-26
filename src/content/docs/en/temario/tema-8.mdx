@@ -1,0 +1,192 @@
+---
+title: 'Topic 8. Discrete models: binomial, geometric and Poisson'
+description: 'The three most used discrete distributions: binomial (how many times), geometric (when the first) and Poisson (how many in a period), by hand and in R.'
+sidebar:
+  label: '8. Discrete models: binomial, geometric and Poisson'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Datos from '@computer-science-practice/toolkit/components/Datos.astro';
+
+Many different problems have the same structure: counting successes, waiting for the first one, counting arrivals. For each structure there is a **model** with its formulas ready. The important thing is recognising which one applies.
+
+## Bernoulli trials
+
+<Explica concepto="ensayo-de-bernoulli">
+
+A **Bernoulli trial** is an experiment with two results: **success**, with probability $p$, and **failure**, with probability $q = 1 - p$. The variable that is 1 if there is a success and 0 if not satisfies
+
+$$
+E(X) = p \qquad V(X) = p(1 - p)
+$$
+
+</Explica>
+
+"Success" is only the result that is counted, even if it is bad: a faulty bike can be the success.
+
+## Binomial: how many times
+
+<Explica concepto="distribucion-binomial">
+
+A Bernoulli trial is repeated $n$ times, with the **same** probability $p$ and **independently**. The number of successes $X$ follows a **binomial** distribution, $X \sim B(n, p)$:
+
+$$
+P(X = k) = \dbinom{n}{k} p^k (1 - p)^{n - k} \qquad k = 0, 1, \dots, n
+$$
+
+$$
+E(X) = np \qquad V(X) = np(1 - p)
+$$
+
+</Explica>
+
+The formula comes from the tree: each path with $k$ successes has probability $p^k(1 - p)^{n - k}$, and there are $\dbinom{n}{k}$ such paths, one for each way of choosing in which trials the successes are. The mean and the variance come from adding $n$ independent trials.
+
+**Example.** 30 % of the trips are on electric bikes. Of 10 trips chosen at random, the probability that exactly 4 are electric is
+
+$$
+P(X = 4) = \dbinom{10}{4} \cdot 0{,}3^4 \cdot 0{,}7^6 = 210 \cdot 0{,}0081 \cdot 0{,}117649 \approx 0{,}2001
+$$
+
+On average there will be $10 \cdot 0{,}3 = 3$, with standard deviation $\sqrt{10 \cdot 0{,}3 \cdot 0{,}7} \approx 1{,}4491$.
+
+<Datos
+	tipo="barras"
+	categorias={['0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10']}
+	series={[{ valores: [0.0282, 0.1211, 0.2335, 0.2668, 0.2001, 0.1029, 0.0368, 0.009, 0.0014, 0.0001, 0] }]}
+	cifras={false}
+	ejeY="P(X = k)"
+	descripcion="Bars of the binomial distribution with n = 10 and p = 0,3: the tallest is 3, with 0,2668, and from 7 on they are barely visible."
+	pie="Distribution B(10, 0,3)."
+/>
+
+**At least one** is done with the complement: $P(X \ge 1) = 1 - P(X = 0) = 1 - 0{,}7^{10} \approx 0{,}9718$.
+
+The conditions must be checked. If 4 bikes out of 10 are taken **without replacement**, the probability changes from one to the next and it is not binomial (it is [[extraccion-sin-devolucion|drawing without replacement]]). If the population is very large compared with the sample (10 trips among thousands), it hardly changes and the binomial works.
+
+## The binomial in R
+
+<Explica concepto="distribuciones-en-r">
+
+In R, each distribution has a name with a letter in front:
+
+- **`d`**: the probability of a value, $P(X = k)$.
+- **`p`**: the cumulative one, $P(X \le k)$.
+- **`q`**: the quantile, the first value whose cumulative probability reaches a given one.
+- **`r`**: random values.
+
+The names are `binom`, `geom` and `pois`, and in the next topic, `unif`, `exp` and `norm`.
+
+</Explica>
+
+```r
+dbinom(4, size = 10, prob = 0.3)         # exactly 4
+pbinom(4, size = 10, prob = 0.3)         # 4 or fewer
+1 - pbinom(4, size = 10, prob = 0.3)     # more than 4
+qbinom(0.95, size = 10, prob = 0.3)
+```
+
+```text
+[1] 0.2001209
+[1] 0.8497317
+[1] 0.1502683
+[1] 5
+```
+
+For "5 or more" we subtract the cumulative probability of 4: $P(X \ge 5) = 1 - P(X \le 4)$. The usual mistake is subtracting that of 5.
+
+## Geometric: when the first
+
+<Explica concepto="distribucion-geometrica">
+
+A Bernoulli trial is repeated until the **first success**. The number of trials $X$, including the successful one, follows a **geometric** distribution:
+
+$$
+P(X = k) = (1 - p)^{k - 1}\,p \qquad k = 1, 2, 3, \dots
+$$
+
+$$
+E(X) = \dfrac{1}{p} \qquad V(X) = \dfrac{1 - p}{p^2} \qquad P(X > k) = (1 - p)^k
+$$
+
+</Explica>
+
+$P(X > k)$ is easy to remember: to need more than $k$ trials, the first $k$ must fail.
+
+**Example.** A dock fails once every 20 times ($p = 0{,}05$). The probability that the first failure comes exactly at use 3 is $0{,}95^2 \cdot 0{,}05 \approx 0{,}0451$; on average we must wait $\dfrac{1}{0{,}05} = 20$ uses, and the probability of lasting more than 30 uses is $0{,}95^{30} \approx 0{,}2146$.
+
+The geometric distribution **has no memory**: if it has already lasted 30 uses, the probability that it lasts another 10 is the same as at the start.
+
+**Careful with R:** `dgeom` and `pgeom` do not count the trials, but the **failures** before the success, one fewer. $P(X = 3)$ is `dgeom(2, 0.05)`.
+
+```r
+dgeom(2, prob = 0.05)
+1 - pgeom(29, prob = 0.05)       # more than 30 trials: 30 failures or more
+```
+
+```text
+[1] 0.045125
+[1] 0.2146388
+```
+
+## Poisson: how many in a period
+
+<Explica concepto="distribucion-de-poisson">
+
+When something happens **at random** over time (or space), at a constant mean rate and without one occurrence affecting another, the number of times $X$ that it happens in an interval follows a **Poisson** distribution with mean $\lambda$, $X \sim Po(\lambda)$:
+
+$$
+P(X = k) = e^{-\lambda}\,\dfrac{\lambda^k}{k!} \qquad k = 0, 1, 2, \dots
+$$
+
+$$
+E(X) = \lambda \qquad V(X) = \lambda
+$$
+
+</Explica>
+
+$\lambda$ must be the mean **of the interval in the question**. If 6 users arrive per hour on average, in 20 minutes $6 \cdot \dfrac{20}{60} = 2$ arrive on average.
+
+**Example.** With 2 arrivals on average in 20 minutes, the probability of exactly 3 is $e^{-2} \cdot \dfrac{2^3}{3!} \approx 0{,}1804$, and that of nobody arriving, $e^{-2} \approx 0{,}1353$.
+
+```r
+dpois(3, lambda = 2)
+ppois(3, lambda = 2)
+1 - ppois(3, lambda = 2)
+```
+
+```text
+[1] 0.180447
+[1] 0.8571235
+[1] 0.1428765
+```
+
+**Independent** Poisson variables add up well: if $Po(2)$ arrive at one station and $Po(3)$ at another, $Po(5)$ arrive at the two together.
+
+## Poisson instead of binomial
+
+<Explica concepto="aproximacion-de-poisson">
+
+If $n$ is large and $p$ small, the binomial $B(n, p)$ is very similar to a Poisson with mean $\lambda = np$. A guide: $n \ge 30$ and $p \le 0{,}1$.
+
+</Explica>
+
+Of 1000 docks, each fails today with probability 0,002. The probability that exactly 3 fail is, with $\lambda = 1000 \cdot 0{,}002 = 2$, the one above:
+
+```r
+dbinom(3, size = 1000, prob = 0.002)
+dpois(3, lambda = 2)
+```
+
+```text
+[1] 0.1806277
+[1] 0.180447
+```
+
+## Which model applies
+
+- Do we know how many trials there are and count the successes? **Binomial**.
+- Do we try until it happens? **Geometric**.
+- Do we count things that happen in a time or a space, without a number of trials? **Poisson**.
+- Do we take several from a small group without replacement? None of the three: count with [[combinaciones|combinations]].
