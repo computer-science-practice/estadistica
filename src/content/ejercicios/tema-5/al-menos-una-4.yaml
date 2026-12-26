@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- extraccion-sin-devolucion
+- propiedades-de-la-probabilidad
+enunciado:
+  es: De $15$ bicis, $4$ tienen un defecto. Se revisan $6$ al azar. ¿Cuál es la probabilidad de encontrar
+    **al menos una** defectuosa?
+  en: Of $15$ bikes, $4$ have a defect. $6$ are checked at random. What is the probability of finding
+    **at least one** defective bike?
+respuesta:
+  valor: 0,9077
+decimales: 4
+pistas:
+- es: Calcula la probabilidad de que las $6$ estén bien.
+  en: Compute the probability that all $6$ are fine.
+explicacion:
+  es: $1 - \dfrac{\binom{11}{6}}{\binom{15}{6}} = 1 - \dfrac{462}{5005} \approx 0{,}9077$ ([[extraccion-sin-devolucion|sin
+    devolución]]).
+  en: $1 - \dfrac{\binom{11}{6}}{\binom{15}{6}} = 1 - \dfrac{462}{5005} \approx 0{,}9077$ ([[extraccion-sin-devolucion|without
+    replacement]]).

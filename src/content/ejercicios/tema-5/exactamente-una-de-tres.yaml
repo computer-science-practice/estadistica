@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- operaciones-con-sucesos
+enunciado:
+  es: ¿Cómo se escribe "ocurre $A$ o $B$, pero no los dos"?
+  en: How do we write "$A$ or $B$ happens, but not both"?
+opciones:
+- texto:
+    es: $\overline{A} \cap \overline{B}$, ni uno ni otro
+    en: $\overline{A} \cap \overline{B}$, neither
+  porque:
+    es: Ahí no ocurre ninguno.
+    en: There neither happens.
+- texto:
+    es: $(A \setminus B) \cup (B \setminus A)$, solo uno u otro
+    en: $(A \setminus B) \cup (B \setminus A)$, only one or the other
+  correcta: true
+  porque:
+    es: Son las dos partes sin el centro.
+    en: They are the two parts without the centre.
+- texto:
+    es: $\overline{A \cap B}$, no los dos
+    en: $\overline{A \cap B}$, not both
+  porque:
+    es: También vale si no ocurre ninguno.
+    en: It also holds if neither happens.
+- texto:
+    es: $(A \cup B) \setminus A$, la unión menos $A$
+    en: $(A \cup B) \setminus A$, the union minus $A$
+  porque:
+    es: Eso deja solo la parte de $B$.
+    en: That leaves only the part of $B$.
+pistas:
+- es: Son dos partes separadas del diagrama.
+  en: They are two separate parts of the diagram.
+explicacion:
+  es: También se puede escribir $(A \cup B) \setminus (A \cap B)$ ([[operaciones-con-sucesos|operaciones]]).
+  en: It can also be written $(A \cup B) \setminus (A \cap B)$ ([[operaciones-con-sucesos|operations]]).

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- probabilidad-de-la-union
+enunciado:
+  es: De 100 usuarios, 50 usan la bici para el trabajo, 40 para pasear y 30 para el deporte; 20 para el
+    trabajo y pasear, 10 para el trabajo y el deporte, 15 para pasear y el deporte, y 5 para las tres
+    cosas. ¿Cuántos no la usan para nada de eso?
+  en: Of 100 users, 50 use the bike for work, 40 for leisure and 30 for sport; 20 for work and leisure,
+    10 for work and sport, 15 for leisure and sport, and 5 for all three. How many use it for none of
+    those?
+respuesta:
+  valor: '20'
+pistas:
+- es: Dibuja tres círculos y rellena desde el centro.
+  en: Draw three circles and fill in from the centre.
+explicacion:
+  es: 'Para alguna de las tres: $50 + 40 + 30 - 20 - 10 - 15 + 5 = 80$. Se suma el 5 porque al restar
+    las parejas se había quitado una vez de más. Quedan $100 - 80 = 20$ ([[probabilidad-de-la-union|unión]]).'
+  en: 'For some of the three: $50 + 40 + 30 - 20 - 10 - 15 + 5 = 80$. The 5 is added because subtracting
+    the pairs had removed it once too often. That leaves $100 - 80 = 20$ ([[probabilidad-de-la-union|union]]).'

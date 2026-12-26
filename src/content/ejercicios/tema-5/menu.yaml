@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- principio-del-producto
+enunciado:
+  es: Al alquilar una bici se elige entre 4 tamaños, 3 colores y con o sin casco. ¿Cuántas elecciones
+    distintas hay?
+  en: When renting a bike you choose among 4 sizes, 3 colours, and with or without a helmet. How many
+    different choices are there?
+respuesta:
+  valor: '24'
+pistas:
+- es: El casco también son dos opciones.
+  en: The helmet is also two options.
+explicacion:
+  es: $4 \cdot 3 \cdot 2 = 24$ ([[principio-del-producto]]).
+  en: $4 \cdot 3 \cdot 2 = 24$ ([[principio-del-producto|multiplication principle]]).

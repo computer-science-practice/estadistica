@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- operaciones-con-sucesos
+enunciado:
+  es: $A$ es "falla la luz" y $B$, "fallan los frenos". ¿Cómo se escribe "no falla ninguna de las dos
+    cosas"?
+  en: $A$ is "the light fails" and $B$, "the brakes fail". How do we write "neither fails"?
+opciones:
+- texto:
+    es: $\overline{A} \cap \overline{B}$, no $A$ y no $B$
+    en: $\overline{A} \cap \overline{B}$, not $A$ and not $B$
+  correcta: true
+  porque:
+    es: Las dos tienen que ir bien.
+    en: Both must work.
+- texto:
+    es: $\overline{A \cap B}$, no los dos
+    en: $\overline{A \cap B}$, not both
+  porque:
+    es: También ocurre si falla solo una.
+    en: It also happens if only one fails.
+- texto:
+    es: $A \cup B$, al menos uno
+    en: $A \cup B$, at least one
+  porque:
+    es: Es justo lo contrario.
+    en: It is exactly the opposite.
+- texto:
+    es: $\overline{A} \cup \overline{B}$, no $A$ o no $B$
+    en: $\overline{A} \cup \overline{B}$, not $A$ or not $B$
+  porque:
+    es: Eso deja que falle una.
+    en: That lets one fail.
+pistas:
+- es: Tienen que cumplirse las dos negaciones.
+  en: Both negations must hold.
+explicacion:
+  es: Es también $\overline{A \cup B}$, por De Morgan ([[operaciones-con-sucesos|operaciones]]).
+  en: It is also $\overline{A \cup B}$, by De Morgan ([[operaciones-con-sucesos|operations]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- espacio-muestral-y-sucesos
+enunciado:
+  es: Se lanza una moneda 3 veces y se apunta la lista de resultados. ¿Cuántos elementos tiene el espacio
+    muestral?
+  en: A coin is tossed 3 times and the list of results is recorded. How many elements does the sample
+    space have?
+respuesta:
+  valor: '8'
+pistas:
+- es: Hay dos resultados en cada lanzamiento.
+  en: There are two results in each toss.
+explicacion:
+  es: $2 \cdot 2 \cdot 2 = 8$ listas ([[espacio-muestral-y-sucesos|espacio muestral]]).
+  en: $2 \cdot 2 \cdot 2 = 8$ lists ([[espacio-muestral-y-sucesos|sample space]]).

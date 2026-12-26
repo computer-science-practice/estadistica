@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sucesos-incompatibles
+enunciado:
+  es: $A$ y $B$ son incompatibles, con $P(A) = 0{,}25$ y $P(B) = 0{,}4$. ¿Cuánto vale $P(A \cup B)$?
+  en: $A$ and $B$ are mutually exclusive, with $P(A) = 0{,}25$ and $P(B) = 0{,}4$. What is $P(A \cup B)$?
+respuesta:
+  valor: 0,65
+pistas:
+- es: ¿Cuánto vale la intersección?
+  en: What is the intersection?
+explicacion:
+  es: 'No comparten nada, así que se suman: $0{,}25 + 0{,}4 = 0{,}65$ ([[sucesos-incompatibles]]).'
+  en: 'They share nothing, so we add: $0{,}25 + 0{,}4 = 0{,}65$ ([[sucesos-incompatibles|mutually exclusive]]).'

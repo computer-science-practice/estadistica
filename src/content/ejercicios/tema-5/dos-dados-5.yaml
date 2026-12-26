@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-laplace
+enunciado:
+  es: Se lanzan dos dados. ¿Cuál es la probabilidad de que la diferencia sea 2?
+  en: Two dice are rolled. What is the probability that the difference is 2?
+respuesta:
+  valor: 0,2222
+etiqueta:
+  es: $P =$
+  en: $P =$
+decimales: 4
+pistas:
+- es: 'Hay 36 resultados igual de probables: piensa en un dado rojo y otro azul.'
+  en: 'There are 36 equally likely results: think of a red die and a blue one.'
+explicacion:
+  es: 'Hay $8$ casos favorables de $36$: $P = \dfrac{8}{36} \approx 0{,}2222$ ([[regla-de-laplace|Laplace]]).'
+  en: 'There are $8$ favourable cases out of $36$: $P = \dfrac{8}{36} \approx 0{,}2222$ ([[regla-de-laplace|Laplace]]).'

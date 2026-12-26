@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- probabilidad-de-la-union
+- operaciones-con-sucesos
+enunciado:
+  es: $P(A) = 0{,}55$, $P(B) = 0{,}4$ y $P(\overline{A} \cap \overline{B}) = 0{,}2$. ¿Cuánto vale $P(A
+    \cap \overline{B})$?
+  en: $P(A) = 0{,}55$, $P(B) = 0{,}4$ and $P(\overline{A} \cap \overline{B}) = 0{,}2$. What is $P(A \cap
+    \overline{B})$?
+respuesta:
+  valor: 0,4
+pistas:
+- es: Fuera de los dos está $0{,}2$; saca primero la unión.
+  en: Outside both there is $0{,}2$; find the union first.
+explicacion:
+  es: '$P(A \cup B) = 1 - 0{,}2 = 0{,}8$. Solo $A$ es la unión sin $B$: $0{,}8 - 0{,}4 = 0{,}4$ ([[operaciones-con-sucesos|De
+    Morgan]]).'
+  en: '$P(A \cup B) = 1 - 0{,}2 = 0{,}8$. Only $A$ is the union without $B$: $0{,}8 - 0{,}4 = 0{,}4$ ([[operaciones-con-sucesos|De
+    Morgan]]).'

@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- probabilidad-de-la-union
+enunciado:
+  es: Se elige un usuario al azar de la tabla. ¿Cuál es la probabilidad de que tenga abono anual **o**
+    más de 30 años?
+  en: A user is chosen at random from the table. What is the probability that they have an annual pass
+    **or** are over 30?
+figura:
+  codigo:
+    es: '           anual  ocasional
+
+      hasta 30      42         38
+
+      más de 30     75         45'
+    en: '          annual  casual
+
+      up to 30      42      38
+
+      over 30       75      45'
+respuesta:
+  valor: 0,81
+decimales: 4
+pistas:
+- es: Suma los dos grupos y quita los que están en ambos.
+  en: Add the two groups and remove those in both.
+explicacion:
+  es: $\dfrac{117 + 120 - 75}{200} = \dfrac{162}{200} = 0{,}81$ ([[probabilidad-de-la-union|unión]]).
+  en: $\dfrac{117 + 120 - 75}{200} = \dfrac{162}{200} = 0{,}81$ ([[probabilidad-de-la-union|union]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- extraccion-sin-devolucion
+enunciado:
+  es: De 9 bicis, 4 son eléctricas. Se cogen 3 al azar. ¿Cuál es la probabilidad de que al menos dos sean
+    eléctricas?
+  en: Of 9 bikes, 4 are electric. 3 are taken at random. What is the probability that at least two are
+    electric?
+respuesta:
+  valor: 0,4048
+decimales: 4
+pistas:
+- es: 'Suma dos casos: justo dos y justo tres.'
+  en: 'Add two cases: exactly two and exactly three.'
+explicacion:
+  es: $\dfrac{\binom{4}{2} \binom{5}{1} + \binom{4}{3}}{\binom{9}{3}} = \dfrac{30 + 4}{84} \approx 0{,}4048$
+    ([[extraccion-sin-devolucion|sin devolución]]).
+  en: $\dfrac{\binom{4}{2} \binom{5}{1} + \binom{4}{3}}{\binom{9}{3}} = \dfrac{30 + 4}{84} \approx 0{,}4048$
+    ([[extraccion-sin-devolucion|without replacement]]).

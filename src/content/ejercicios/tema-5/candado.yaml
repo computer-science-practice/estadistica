@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- variaciones-y-permutaciones
+enunciado:
+  es: ¿Cuántos códigos de 3 cifras (del 0 al 9) tiene un candado, si se pueden repetir?
+  en: How many 3-digit codes (0 to 9) does a lock have, if digits may be repeated?
+respuesta:
+  valor: '1000'
+pistas:
+- es: Hay 10 opciones en cada rueda.
+  en: There are 10 options on each wheel.
+explicacion:
+  es: $10^3 = 1000$ ([[variaciones-y-permutaciones|con repetición]]).
+  en: $10^3 = 1000$ ([[variaciones-y-permutaciones|with repetition]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- combinaciones
+enunciado:
+  es: ¿Qué calcula `choose(9, 4)` en R?
+  en: What does `choose(9, 4)` compute in R?
+opciones:
+- texto:
+    es: Las formas de ordenar 9 elementos
+    en: The ways of ordering 9 elements
+  porque:
+    es: Eso es `factorial(9)`.
+    en: That is `factorial(9)`.
+- texto:
+    es: Los grupos de 4 que salen de 9
+    en: The groups of 4 out of 9
+  correcta: true
+  porque:
+    es: Es $\dbinom{9}{4}$.
+    en: It is $\dbinom{9}{4}$.
+- texto:
+    es: El producto de 9 por 4
+    en: The product of 9 and 4
+  porque:
+    es: Eso es `9 * 4`.
+    en: That is `9 * 4`.
+- texto:
+    es: Cuatro números al azar entre 1 y 9
+    en: Four random numbers from 1 to 9
+  porque:
+    es: Eso es `sample(1:9, 4)`.
+    en: That is `sample(1:9, 4)`.
+pistas:
+- es: '*Choose* es "elegir".'
+  en: It is about choosing.
+explicacion:
+  es: '`choose(n, k)` da el número combinatorio ([[combinaciones]]).'
+  en: '`choose(n, k)` gives the binomial coefficient ([[combinaciones|combinations]]).'

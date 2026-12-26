@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- operaciones-con-sucesos
+enunciado:
+  es: '$A$: "la bici tiene luz"; $B$: "la bici tiene timbre". ¿Qué quiere decir $\overline{A \cap B}$?'
+  en: '$A$: "the bike has a light"; $B$: "the bike has a bell". What does $\overline{A \cap B}$ mean?'
+opciones:
+- texto:
+    es: Le falta la luz, el timbre o las dos cosas
+    en: The light, the bell or both are missing
+  correcta: true
+  porque:
+    es: Es $\overline{A} \cup \overline{B}$.
+    en: It is $\overline{A} \cup \overline{B}$.
+- texto:
+    es: Tiene la luz, pero le falta el timbre
+    en: It has a light, but the bell is missing
+  porque:
+    es: Es solo una de las posibilidades.
+    en: It is only one of the possibilities.
+- texto:
+    es: Le falta justo una de las dos cosas
+    en: Exactly one of the two is missing
+  porque:
+    es: También ocurre si le faltan las dos.
+    en: It also happens if both are missing.
+- texto:
+    es: No tiene ni luz ni timbre
+    en: It has neither light nor bell
+  porque:
+    es: Eso es $\overline{A \cup B}$.
+    en: That is $\overline{A \cup B}$.
+pistas:
+- es: Niega "tiene las dos".
+  en: Negate "it has both".
+explicacion:
+  es: Por De Morgan, $\overline{A \cap B} = \overline{A} \cup \overline{B}$ ([[operaciones-con-sucesos|De
+    Morgan]]).
+  en: By De Morgan, $\overline{A \cap B} = \overline{A} \cup \overline{B}$ ([[operaciones-con-sucesos|De
+    Morgan]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- extraccion-sin-devolucion
+enunciado:
+  es: En un cajón hay 5 pares de guantes distintos. Se sacan 2 guantes al azar. ¿Cuál es la probabilidad
+    de que formen un par?
+  en: A drawer has 5 different pairs of gloves. 2 gloves are taken at random. What is the probability
+    that they form a pair?
+respuesta:
+  valor: 0,1111
+decimales: 4
+pistas:
+- es: ¿Cuántos grupos de 2 guantes hay, y cuántos son un par?
+  en: How many groups of 2 gloves are there, and how many are a pair?
+explicacion:
+  es: 'Hay 5 pares entre $\dbinom{10}{2} = 45$ grupos: $\dfrac{5}{45} = \dfrac{1}{9}$ ([[extraccion-sin-devolucion|sin
+    devolución]]).'
+  en: 'There are 5 pairs among $\dbinom{10}{2} = 45$ groups: $\dfrac{5}{45} = \dfrac{1}{9}$ ([[extraccion-sin-devolucion|without
+    replacement]]).'

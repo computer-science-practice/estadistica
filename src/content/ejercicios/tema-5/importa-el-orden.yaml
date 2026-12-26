@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- combinaciones
+- variaciones-y-permutaciones
+enunciado:
+  es: ¿En cuál de estos casos se usan **combinaciones**?
+  en: In which of these cases are **combinations** used?
+opciones:
+- texto:
+    es: Repartir oro, plata y bronce entre 20
+    en: Giving gold, silver and bronze among 20
+  porque:
+    es: Importa quién queda primero.
+    en: It matters who comes first.
+- texto:
+    es: Elegir 3 bicis de 20 para revisarlas
+    en: Choosing 3 of 20 bikes to check them
+  correcta: true
+  porque:
+    es: Da igual en qué orden se elijan.
+    en: The order in which they are chosen does not matter.
+- texto:
+    es: Hacer una contraseña de 3 letras
+    en: Making a 3-letter password
+  porque:
+    es: ABC y CBA son distintas.
+    en: ABC and CBA are different.
+- texto:
+    es: Colocar 3 bicis en 3 puestos
+    en: Placing 3 bikes in 3 docks
+  porque:
+    es: 'Se ordenan: son permutaciones.'
+    en: 'They are ordered: they are permutations.'
+pistas:
+- es: ¿Dónde da igual el orden?
+  en: Where does the order not matter?
+explicacion:
+  es: Si solo importa quién entra en el grupo, son [[combinaciones]].
+  en: If only who is in the group matters, they are [[combinaciones|combinations]].

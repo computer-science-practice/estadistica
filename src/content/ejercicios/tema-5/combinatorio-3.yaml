@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- combinaciones
+enunciado:
+  es: ¿Cuántos grupos de $2$ bicis se pueden elegir entre $12$?
+  en: How many groups of $2$ bikes can be chosen out of $12$?
+respuesta:
+  valor: '66'
+pistas:
+- es: No importa el orden.
+  en: The order does not matter.
+explicacion:
+  es: $\dbinom{12}{2} = \dfrac{12 \cdot 11}{2 \cdot 1} = 66$ ([[combinaciones]]).
+  en: $\dbinom{12}{2} = \dfrac{12 \cdot 11}{2 \cdot 1} = 66$ ([[combinaciones|combinations]]).

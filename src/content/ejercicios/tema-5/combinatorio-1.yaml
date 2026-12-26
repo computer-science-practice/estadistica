@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- combinaciones
+enunciado:
+  es: ¿Cuántos grupos de $2$ bicis se pueden elegir entre $6$?
+  en: How many groups of $2$ bikes can be chosen out of $6$?
+respuesta:
+  valor: '15'
+pistas:
+- es: No importa el orden.
+  en: The order does not matter.
+explicacion:
+  es: $\dbinom{6}{2} = \dfrac{6 \cdot 5}{2 \cdot 1} = 15$ ([[combinaciones]]).
+  en: $\dbinom{6}{2} = \dfrac{6 \cdot 5}{2 \cdot 1} = 15$ ([[combinaciones|combinations]]).

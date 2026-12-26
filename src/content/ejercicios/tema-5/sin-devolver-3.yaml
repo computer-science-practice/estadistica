@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- extraccion-sin-devolucion
+enunciado:
+  es: De $8$ bicis, $3$ son eléctricas. Se cogen $2$ al azar. ¿Cuál es la probabilidad de que justo $2$
+    sean eléctricas?
+  en: Of $8$ bikes, $3$ are electric. $2$ are taken at random. What is the probability that exactly $2$
+    are electric?
+respuesta:
+  valor: 0,1071
+decimales: 4
+pistas:
+- es: 'Favorables: elige las eléctricas y elige las demás.'
+  en: 'Favourable: choose the electric ones and choose the rest.'
+explicacion:
+  es: $\dfrac{\binom{3}{2} \binom{5}{0}}{\binom{8}{2}} = \dfrac{3 \cdot 1}{28} \approx 0{,}1071$ ([[extraccion-sin-devolucion|sin
+    devolución]]).
+  en: $\dfrac{\binom{3}{2} \binom{5}{0}}{\binom{8}{2}} = \dfrac{3 \cdot 1}{28} \approx 0{,}1071$ ([[extraccion-sin-devolucion|without
+    replacement]]).

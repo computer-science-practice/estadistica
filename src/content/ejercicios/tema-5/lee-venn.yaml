@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- probabilidad-de-la-union
+enunciado:
+  es: Según el diagrama, ¿cuánto vale $P(B)$?
+  en: According to the diagram, what is $P(B)$?
+figura:
+  datos:
+    tipo: venn
+    descripcion:
+      es: 'Diagrama de Venn: solo A 0,25; los dos 0,15; solo B 0,35; ninguno 0,25.'
+      en: 'Venn diagram: only A 0,25; both 0,15; only B 0,35; neither 0,25.'
+    valores:
+      a: 0,25
+      ab: 0,15
+      b: 0,35
+      fuera: 0,25
+respuesta:
+  valor: 0,5
+pistas:
+- es: $B$ incluye también lo que comparte con $A$.
+  en: $B$ also includes what it shares with $A$.
+explicacion:
+  es: $0{,}15 + 0{,}35 = 0{,}5$ ([[operaciones-con-sucesos|sucesos]]).
+  en: $0{,}15 + 0{,}35 = 0{,}5$ ([[operaciones-con-sucesos|events]]).

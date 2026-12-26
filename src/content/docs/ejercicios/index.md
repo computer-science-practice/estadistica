@@ -16,3 +16,7 @@ página y las [tablas](../tablas/).
 2. [Primeros pasos con R](tema-2/) · [examen](tema-2/examen/)
 3. [Tablas y gráficos](tema-3/) · [examen](tema-3/examen/)
 4. [Medidas de centro, dispersión y posición](tema-4/) · [examen](tema-4/examen/)
+
+## Probabilidad
+
+5. [Sucesos, recuento y probabilidad](tema-5/) · [examen](tema-5/examen/)

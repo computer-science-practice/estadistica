@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- combinaciones
+enunciado:
+  es: ¿Cuántos grupos de $3$ bicis se pueden elegir entre $8$?
+  en: How many groups of $3$ bikes can be chosen out of $8$?
+respuesta:
+  valor: '56'
+pistas:
+- es: No importa el orden.
+  en: The order does not matter.
+explicacion:
+  es: $\dbinom{8}{3} = \dfrac{8 \cdot 7 \cdot 6}{3 \cdot 2 \cdot 1} = 56$ ([[combinaciones]]).
+  en: $\dbinom{8}{3} = \dfrac{8 \cdot 7 \cdot 6}{3 \cdot 2 \cdot 1} = 56$ ([[combinaciones|combinations]]).

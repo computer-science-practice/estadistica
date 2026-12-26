@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- variaciones-y-permutaciones
+enunciado:
+  es: ¿De cuántas formas se pueden ordenar las letras de CARRETERA?
+  en: In how many ways can the letters of CARRETERA be ordered?
+respuesta:
+  valor: '15120'
+pistas:
+- es: Mira qué letras se repiten.
+  en: Look at which letters are repeated.
+explicacion:
+  es: 'Hay $9$ letras y 3 se repiten: $\dfrac{9!}{3! \cdot 2! \cdot 2!} = 15120$ ([[variaciones-y-permutaciones|permutaciones]]).'
+  en: 'There are $9$ letters and 3 are repeated: $\dfrac{9!}{3! \cdot 2! \cdot 2!} = 15120$ ([[variaciones-y-permutaciones|permutations]]).'

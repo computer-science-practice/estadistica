@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-laplace
+enunciado:
+  es: Se lanzan dos monedas. ¿Cuál es la probabilidad de que salga justo una cara?
+  en: Two coins are tossed. What is the probability of exactly one head?
+respuesta:
+  valor: 0,5
+decimales: 4
+pistas:
+- es: Escribe los cuatro resultados.
+  en: Write down the four results.
+explicacion:
+  es: 'De CC, CX, XC y XX valen dos: $\dfrac{2}{4} = 0{,}5$ ([[regla-de-laplace|Laplace]]).'
+  en: 'Of HH, HT, TH and TT, two count: $\dfrac{2}{4} = 0{,}5$ ([[regla-de-laplace|Laplace]]).'

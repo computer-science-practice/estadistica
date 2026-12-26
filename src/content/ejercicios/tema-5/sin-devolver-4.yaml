@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- extraccion-sin-devolucion
+enunciado:
+  es: De $20$ bicis, $6$ son eléctricas. Se cogen $5$ al azar. ¿Cuál es la probabilidad de que justo $1$
+    sea eléctrica?
+  en: Of $20$ bikes, $6$ are electric. $5$ are taken at random. What is the probability that exactly $1$
+    is electric?
+respuesta:
+  valor: 0,3874
+decimales: 4
+pistas:
+- es: 'Favorables: elige las eléctricas y elige las demás.'
+  en: 'Favourable: choose the electric ones and choose the rest.'
+explicacion:
+  es: $\dfrac{\binom{6}{1} \binom{14}{4}}{\binom{20}{5}} = \dfrac{6 \cdot 1001}{15504} \approx 0{,}3874$
+    ([[extraccion-sin-devolucion|sin devolución]]).
+  en: $\dfrac{\binom{6}{1} \binom{14}{4}}{\binom{20}{5}} = \dfrac{6 \cdot 1001}{15504} \approx 0{,}3874$
+    ([[extraccion-sin-devolucion|without replacement]]).

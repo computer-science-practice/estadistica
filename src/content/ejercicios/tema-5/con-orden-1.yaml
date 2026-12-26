@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- variaciones-y-permutaciones
+enunciado:
+  es: En una carrera corren $8$ ciclistas. ¿De cuántas formas pueden quedar los $3$ primeros puestos?
+  en: $8$ cyclists take part in a race. In how many ways can the first $3$ places turn out?
+respuesta:
+  valor: '336'
+pistas:
+- es: Importa el orden y nadie repite.
+  en: The order matters and nobody repeats.
+explicacion:
+  es: $8 \cdot 7 \cdot 6 = 336$ ([[variaciones-y-permutaciones|variaciones]]).
+  en: $8 \cdot 7 \cdot 6 = 336$ ([[variaciones-y-permutaciones|variations]]).

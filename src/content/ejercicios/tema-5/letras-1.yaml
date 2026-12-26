@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- variaciones-y-permutaciones
+enunciado:
+  es: ¿De cuántas formas se pueden ordenar las letras de RUEDA?
+  en: In how many ways can the letters of RUEDA be ordered?
+respuesta:
+  valor: '120'
+pistas:
+- es: Mira qué letras se repiten.
+  en: Look at which letters are repeated.
+explicacion:
+  es: 'Hay $5$ letras: $\dfrac{5!}{1!} = 120$ ([[variaciones-y-permutaciones|permutaciones]]).'
+  en: 'There are $5$ letters: $\dfrac{5!}{1!} = 120$ ([[variaciones-y-permutaciones|permutations]]).'

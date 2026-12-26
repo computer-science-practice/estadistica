@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- principio-del-producto
+- propiedades-de-la-probabilidad
+enunciado:
+  es: Una contraseña tiene 4 símbolos, cada uno una de 26 letras o una de 10 cifras. ¿Cuántas tienen **al
+    menos una** cifra?
+  en: A password has 4 symbols, each one of 26 letters or one of 10 digits. How many have **at least one**
+    digit?
+respuesta:
+  valor: '1222640'
+pistas:
+- es: Cuenta todas y quita las que solo tienen letras.
+  en: Count them all and remove those with only letters.
+explicacion:
+  es: $36^4 - 26^4 = 1679616 - 456976 = 1222640$ ([[principio-del-producto]]).
+  en: $36^4 - 26^4 = 1679616 - 456976 = 1222640$ ([[principio-del-producto|multiplication principle]]).

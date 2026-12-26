@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- combinaciones
+enunciado:
+  es: ¿Con qué número coincide $\dbinom{15}{11}$?
+  en: Which number is equal to $\dbinom{15}{11}$?
+opciones:
+- texto:
+    es: Con $\dbinom{11}{4}$, con el 11 arriba
+    en: $\dbinom{11}{4}$, with 11 on top
+  porque:
+    es: El total sigue siendo 15.
+    en: The total is still 15.
+- texto:
+    es: Con $11!$, las formas de ordenarlos
+    en: $11!$, the ways of ordering them
+  porque:
+    es: Aquí no importa el orden.
+    en: The order does not matter here.
+- texto:
+    es: Con $\dbinom{15}{4}$, los que se quedan fuera
+    en: $\dbinom{15}{4}$, those left out
+  correcta: true
+  porque:
+    es: Elegir 11 es dejar fuera 4.
+    en: Choosing 11 is leaving out 4.
+- texto:
+    es: Con $\dbinom{15}{10}$, uno menos
+    en: $\dbinom{15}{10}$, one fewer
+  porque:
+    es: 'Es otro número: el de $\dbinom{15}{5}$.'
+    en: 'It is another number: that of $\dbinom{15}{5}$.'
+pistas:
+- es: Elegir los que entran es elegir los que no.
+  en: Choosing those in is choosing those out.
+explicacion:
+  es: $\dbinom{n}{k} = \dbinom{n}{n - k}$ ([[combinaciones]]).
+  en: $\dbinom{n}{k} = \dbinom{n}{n - k}$ ([[combinaciones|combinations]]).

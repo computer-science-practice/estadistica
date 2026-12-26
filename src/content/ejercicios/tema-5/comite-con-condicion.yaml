@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- combinaciones
+enunciado:
+  es: De 7 mecánicos y 5 conductores se elige un comité de 4 con **al menos 3** mecánicos. ¿Cuántos comités
+    hay?
+  en: From 7 mechanics and 5 drivers a committee of 4 is chosen with **at least 3** mechanics. How many
+    committees are there?
+respuesta:
+  valor: '210'
+pistas:
+- es: 'Son dos casos separados: 3 o 4 mecánicos.'
+  en: 'There are two separate cases: 3 or 4 mechanics.'
+explicacion:
+  es: $\dbinom{7}{3} \cdot \dbinom{5}{1} + \dbinom{7}{4} = 175 + 35 = 210$ ([[combinaciones]]).
+  en: $\dbinom{7}{3} \cdot \dbinom{5}{1} + \dbinom{7}{4} = 175 + 35 = 210$ ([[combinaciones|combinations]]).

@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- variaciones-y-permutaciones
+enunciado:
+  es: ¿De cuántas formas se pueden ordenar las letras de BICICLETA?
+  en: In how many ways can the letters of BICICLETA be ordered?
+respuesta:
+  valor: '90720'
+pistas:
+- es: Mira qué letras se repiten.
+  en: Look at which letters are repeated.
+explicacion:
+  es: 'Hay $9$ letras y 2 se repiten: $\dfrac{9!}{2! \cdot 2!} = 90720$ ([[variaciones-y-permutaciones|permutaciones]]).'
+  en: 'There are $9$ letters and 2 are repeated: $\dfrac{9!}{2! \cdot 2!} = 90720$ ([[variaciones-y-permutaciones|permutations]]).'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- extraccion-sin-devolucion
+enunciado:
+  es: De $12$ bicis, $5$ son eléctricas. Se cogen $4$ al azar. ¿Cuál es la probabilidad de que justo $2$
+    sean eléctricas?
+  en: Of $12$ bikes, $5$ are electric. $4$ are taken at random. What is the probability that exactly $2$
+    are electric?
+respuesta:
+  valor: 0,4242
+decimales: 4
+pistas:
+- es: 'Favorables: elige las eléctricas y elige las demás.'
+  en: 'Favourable: choose the electric ones and choose the rest.'
+explicacion:
+  es: $\dfrac{\binom{5}{2} \binom{7}{2}}{\binom{12}{4}} = \dfrac{10 \cdot 21}{495} \approx 0{,}4242$ ([[extraccion-sin-devolucion|sin
+    devolución]]).
+  en: $\dfrac{\binom{5}{2} \binom{7}{2}}{\binom{12}{4}} = \dfrac{10 \cdot 21}{495} \approx 0{,}4242$ ([[extraccion-sin-devolucion|without
+    replacement]]).

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- extraccion-sin-devolucion
+enunciado:
+  es: Para "justo una de las 3 bicis elegidas de 10 es de las 4 eléctricas", ¿por qué da lo mismo contar
+    con orden que sin él?
+  en: For "exactly one of the 3 bikes chosen out of 10 is one of the 4 electric ones", why does counting
+    with or without order give the same result?
+opciones:
+- texto:
+    es: Solo hay una bici eléctrica entre las tres
+    en: There is only one electric bike among the three
+  porque:
+    es: Eso no explica por qué coincide.
+    en: That does not explain why they agree.
+- texto:
+    es: Las tres bicis son iguales entre sí
+    en: The three bikes are identical
+  porque:
+    es: Son distintas; por eso hay órdenes.
+    en: They are different; that is why there are orders.
+- texto:
+    es: Favorables y posibles se multiplican los dos por $3!$
+    en: Favourable and possible are both multiplied by $3!$
+  correcta: true
+  porque:
+    es: Al dividir, el $3!$ se va.
+    en: When dividing, the $3!$ cancels.
+- texto:
+    es: El orden nunca cambia un recuento
+    en: The order never changes a count
+  porque:
+    es: 'Sí lo cambia: 720 frente a 120.'
+    en: 'It does: 720 against 120.'
+pistas:
+- es: ¿Por cuánto se multiplica cada recuento al ordenar?
+  en: By how much is each count multiplied when ordering?
+explicacion:
+  es: Lo que no se puede hacer es contar arriba con orden y abajo sin él ([[extraccion-sin-devolucion|sin
+    devolución]]).
+  en: What we cannot do is count with order on top and without it below ([[extraccion-sin-devolucion|without
+    replacement]]).

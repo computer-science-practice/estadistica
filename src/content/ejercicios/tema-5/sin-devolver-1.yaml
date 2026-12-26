@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- extraccion-sin-devolucion
+enunciado:
+  es: De $10$ bicis, $4$ son eléctricas. Se cogen $3$ al azar. ¿Cuál es la probabilidad de que justo $1$
+    sea eléctrica?
+  en: Of $10$ bikes, $4$ are electric. $3$ are taken at random. What is the probability that exactly $1$
+    is electric?
+respuesta:
+  valor: 0,5
+decimales: 4
+pistas:
+- es: 'Favorables: elige las eléctricas y elige las demás.'
+  en: 'Favourable: choose the electric ones and choose the rest.'
+explicacion:
+  es: $\dfrac{\binom{4}{1} \binom{6}{2}}{\binom{10}{3}} = \dfrac{4 \cdot 15}{120} \approx 0{,}5$ ([[extraccion-sin-devolucion|sin
+    devolución]]).
+  en: $\dfrac{\binom{4}{1} \binom{6}{2}}{\binom{10}{3}} = \dfrac{4 \cdot 15}{120} \approx 0{,}5$ ([[extraccion-sin-devolucion|without
+    replacement]]).

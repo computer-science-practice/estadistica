@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- propiedades-de-la-probabilidad
+enunciado:
+  es: La probabilidad de que una bici tenga una avería hoy es $0{,}03$. ¿Cuál es la probabilidad de que
+    no la tenga?
+  en: The probability that a bike has a fault today is $0{,}03$. What is the probability that it does
+    not?
+respuesta:
+  valor: 0,97
+pistas:
+- es: Es el suceso contrario.
+  en: It is the complement.
+explicacion:
+  es: $1 - 0{,}03 = 0{,}97$ ([[propiedades-de-la-probabilidad|suceso contrario]]).
+  en: $1 - 0{,}03 = 0{,}97$ ([[propiedades-de-la-probabilidad|complement]]).

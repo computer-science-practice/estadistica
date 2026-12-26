@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- probabilidad-de-la-union
+- operaciones-con-sucesos
+enunciado:
+  es: $P(A) = 0{,}62$, $P(B) = 0{,}33$ y $P(\overline{A} \cap \overline{B}) = 0{,}18$. ¿Cuánto vale $P(A
+    \cap \overline{B})$?
+  en: $P(A) = 0{,}62$, $P(B) = 0{,}33$ and $P(\overline{A} \cap \overline{B}) = 0{,}18$. What is $P(A
+    \cap \overline{B})$?
+respuesta:
+  valor: 0,49
+pistas:
+- es: Fuera de los dos está $0{,}18$; saca primero la unión.
+  en: Outside both there is $0{,}18$; find the union first.
+explicacion:
+  es: '$P(A \cup B) = 1 - 0{,}18 = 0{,}82$. Solo $A$ es la unión sin $B$: $0{,}82 - 0{,}33 = 0{,}49$ ([[operaciones-con-sucesos|De
+    Morgan]]).'
+  en: '$P(A \cup B) = 1 - 0{,}18 = 0{,}82$. Only $A$ is the union without $B$: $0{,}82 - 0{,}33 = 0{,}49$
+    ([[operaciones-con-sucesos|De Morgan]]).'

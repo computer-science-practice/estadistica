@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- combinaciones
+enunciado:
+  es: 'Para hacer comités de 4 con al menos 3 mecánicos (hay 7, y 5 conductores), alguien elige 3 mecánicos
+    y después una persona cualquiera de las 9 que quedan: $\dbinom{7}{3} \cdot 9 = 315$. ¿Qué falla?'
+  en: 'To make committees of 4 with at least 3 mechanics (there are 7, and 5 drivers), someone chooses
+    3 mechanics and then any of the 9 people left: $\dbinom{7}{3} \cdot 9 = 315$. What is wrong?'
+opciones:
+- texto:
+    es: No cuenta los comités de 4 mecánicos
+    en: It does not count the committees of 4 mechanics
+  porque:
+    es: Sí los cuenta, y de más.
+    en: It does count them, and too many times.
+- texto:
+    es: Falta dividir todo entre $4!$
+    en: It must all be divided by $4!$
+  porque:
+    es: Las combinaciones ya no miran el orden.
+    en: Combinations already ignore the order.
+- texto:
+    es: Tendría que sumar en lugar de multiplicar
+    en: It should add instead of multiplying
+  porque:
+    es: Son dos pasos, así que se multiplica.
+    en: There are two steps, so we multiply.
+- texto:
+    es: Cuenta varias veces los comités de 4 mecánicos
+    en: It counts the committees of 4 mechanics several times
+  correcta: true
+  porque:
+    es: Cada uno sale 4 veces, según quién se elija al final.
+    en: Each one appears 4 times, depending on who is chosen last.
+pistas:
+- es: ¿Con cuántas elecciones sale el comité de los mecánicos 1, 2, 3 y 4?
+  en: How many choices lead to the committee of mechanics 1, 2, 3 and 4?
+explicacion:
+  es: 'Hay $35$ comités de cuatro mecánicos contados 4 veces: sobran $3 \cdot 35 = 105$, y $315 - 105
+    = 210$ ([[combinaciones]]).'
+  en: 'There are $35$ committees of four mechanics counted 4 times: $3 \cdot 35 = 105$ too many, and $315
+    - 105 = 210$ ([[combinaciones|combinations]]).'

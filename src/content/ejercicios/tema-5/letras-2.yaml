@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- variaciones-y-permutaciones
+enunciado:
+  es: ¿De cuántas formas se pueden ordenar las letras de CADENA?
+  en: In how many ways can the letters of CADENA be ordered?
+respuesta:
+  valor: '360'
+pistas:
+- es: Mira qué letras se repiten.
+  en: Look at which letters are repeated.
+explicacion:
+  es: 'Hay $6$ letras y una se repite: $\dfrac{6!}{2!} = 360$ ([[variaciones-y-permutaciones|permutaciones]]).'
+  en: 'There are $6$ letters and one is repeated: $\dfrac{6!}{2!} = 360$ ([[variaciones-y-permutaciones|permutations]]).'

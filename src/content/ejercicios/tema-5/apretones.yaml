@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- combinaciones
+enunciado:
+  es: En una reunión de 9 personas todas se saludan una vez entre sí. ¿Cuántos saludos hay?
+  en: At a meeting of 9 people everyone greets everyone else once. How many greetings are there?
+respuesta:
+  valor: '36'
+pistas:
+- es: Un saludo es un grupo de dos personas.
+  en: A greeting is a group of two people.
+explicacion:
+  es: $\dbinom{9}{2} = \dfrac{9 \cdot 8}{2} = 36$ ([[combinaciones]]).
+  en: $\dbinom{9}{2} = \dfrac{9 \cdot 8}{2} = 36$ ([[combinaciones|combinations]]).

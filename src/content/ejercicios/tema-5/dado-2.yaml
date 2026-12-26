@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-laplace
+enunciado:
+  es: Se lanza un dado. ¿Cuál es la probabilidad de que salga un número mayor que 2?
+  en: A die is rolled. What is the probability that the number is greater than 2?
+respuesta:
+  valor: 0,6667
+etiqueta:
+  es: $P =$
+  en: $P =$
+decimales: 4
+pistas:
+- es: Escribe los resultados que valen.
+  en: Write down the results that count.
+explicacion:
+  es: 'Valen $\{3, 4, 5, 6\}$: $P = \dfrac{4}{6}$ ([[regla-de-laplace|Laplace]]).'
+  en: 'The favourable ones are $\{3, 4, 5, 6\}$: $P = \dfrac{4}{6}$ ([[regla-de-laplace|Laplace]]).'

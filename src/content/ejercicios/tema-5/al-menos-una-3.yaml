@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- extraccion-sin-devolucion
+- propiedades-de-la-probabilidad
+enunciado:
+  es: De $20$ bicis, $5$ tienen un defecto. Se revisan $3$ al azar. ¿Cuál es la probabilidad de encontrar
+    **al menos una** defectuosa?
+  en: Of $20$ bikes, $5$ have a defect. $3$ are checked at random. What is the probability of finding
+    **at least one** defective bike?
+respuesta:
+  valor: 0,6009
+decimales: 4
+pistas:
+- es: Calcula la probabilidad de que las $3$ estén bien.
+  en: Compute the probability that all $3$ are fine.
+explicacion:
+  es: $1 - \dfrac{\binom{15}{3}}{\binom{20}{3}} = 1 - \dfrac{455}{1140} \approx 0{,}6009$ ([[extraccion-sin-devolucion|sin
+    devolución]]).
+  en: $1 - \dfrac{\binom{15}{3}}{\binom{20}{3}} = 1 - \dfrac{455}{1140} \approx 0{,}6009$ ([[extraccion-sin-devolucion|without
+    replacement]]).

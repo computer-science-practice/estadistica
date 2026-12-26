@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- combinaciones
+- principio-del-producto
+enunciado:
+  es: Hay 5 mecánicos y 6 repartidores. ¿Cuántos equipos de 2 mecánicos y 2 repartidores se pueden hacer?
+  en: There are 5 mechanics and 6 drivers. How many teams of 2 mechanics and 2 drivers can be made?
+respuesta:
+  valor: '150'
+pistas:
+- es: Elige cada grupo por separado y multiplica.
+  en: Choose each group separately and multiply.
+explicacion:
+  es: $\dbinom{5}{2} \cdot \dbinom{6}{2} = 10 \cdot 15 = 150$ ([[combinaciones]]).
+  en: $\dbinom{5}{2} \cdot \dbinom{6}{2} = 10 \cdot 15 = 150$ ([[combinaciones|combinations]]).

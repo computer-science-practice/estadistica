@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- principio-del-producto
+enunciado:
+  es: ¿Cuántos códigos de 4 cifras **sin repetir** acaban en cifra par? Pueden empezar por 0.
+  en: How many 4-digit codes **without repetition** end in an even digit? They may start with 0.
+respuesta:
+  valor: '2520'
+pistas:
+- es: Empieza por la cifra que tiene la condición.
+  en: Start with the digit that has the condition.
+explicacion:
+  es: 'La última, 5 opciones; después quedan 9, 8 y 7 para las otras: $5 \cdot 9 \cdot 8 \cdot 7 = 2520$
+    ([[principio-del-producto]]).'
+  en: 'The last one, 5 options; then 9, 8 and 7 are left for the others: $5 \cdot 9 \cdot 8 \cdot 7 =
+    2520$ ([[principio-del-producto|multiplication principle]]).'

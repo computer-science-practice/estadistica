@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- propiedades-de-la-probabilidad
+enunciado:
+  es: ¿Cuál de estos números **no** puede ser una probabilidad?
+  en: Which of these numbers can **not** be a probability?
+opciones:
+- texto:
+    es: El número 1,2
+    en: The number 1,2
+  correcta: true
+  porque:
+    es: Ninguna probabilidad pasa de 1.
+    en: No probability is above 1.
+- texto:
+    es: El número 0,001
+    en: The number 0,001
+  porque:
+    es: Es muy pequeña, pero válida.
+    en: It is very small, but valid.
+- texto:
+    es: El número 0
+    en: The number 0
+  porque:
+    es: Es la del suceso imposible.
+    en: It is that of the impossible event.
+- texto:
+    es: El número 1
+    en: The number 1
+  porque:
+    es: Es la del suceso seguro.
+    en: It is that of the certain event.
+pistas:
+- es: ¿Entre qué valores está siempre?
+  en: Between which values does it always lie?
+explicacion:
+  es: $0 \le P(A) \le 1$ ([[propiedades-de-la-probabilidad|propiedades]]).
+  en: $0 \le P(A) \le 1$ ([[propiedades-de-la-probabilidad|properties]]).

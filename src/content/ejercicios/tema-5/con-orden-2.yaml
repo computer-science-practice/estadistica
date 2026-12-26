@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- variaciones-y-permutaciones
+enunciado:
+  es: En una carrera corren $10$ ciclistas. ¿De cuántas formas pueden quedar los $2$ primeros puestos?
+  en: $10$ cyclists take part in a race. In how many ways can the first $2$ places turn out?
+respuesta:
+  valor: '90'
+pistas:
+- es: Importa el orden y nadie repite.
+  en: The order matters and nobody repeats.
+explicacion:
+  es: $10 \cdot 9 = 90$ ([[variaciones-y-permutaciones|variaciones]]).
+  en: $10 \cdot 9 = 90$ ([[variaciones-y-permutaciones|variations]]).

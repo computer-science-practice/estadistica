@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- regla-de-laplace
+enunciado:
+  es: Se lanzan dos dados. ¿Cuál es la probabilidad de que el **mayor** de los dos sea justo 4?
+  en: Two dice are rolled. What is the probability that the **larger** of the two is exactly 4?
+respuesta:
+  valor: 0,1944
+decimales: 4
+pistas:
+- es: '"Mayor igual a 4" es "los dos hasta 4" sin "los dos hasta 3".'
+  en: '"The larger is 4" is "both up to 4" without "both up to 3".'
+explicacion:
+  es: $\dfrac{4^2 - 3^2}{36} = \dfrac{7}{36} \approx 0{,}1944$ ([[regla-de-laplace|Laplace]]).
+  en: $\dfrac{4^2 - 3^2}{36} = \dfrac{7}{36} \approx 0{,}1944$ ([[regla-de-laplace|Laplace]]).

@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- combinaciones
+enunciado:
+  es: ¿Cuántos grupos de $4$ bicis se pueden elegir entre $7$?
+  en: How many groups of $4$ bikes can be chosen out of $7$?
+respuesta:
+  valor: '35'
+pistas:
+- es: No importa el orden.
+  en: The order does not matter.
+explicacion:
+  es: $\dbinom{7}{4} = \dfrac{7 \cdot 6 \cdot 5 \cdot 4}{4 \cdot 3 \cdot 2 \cdot 1} = 35$ ([[combinaciones]]).
+  en: $\dbinom{7}{4} = \dfrac{7 \cdot 6 \cdot 5 \cdot 4}{4 \cdot 3 \cdot 2 \cdot 1} = 35$ ([[combinaciones|combinations]]).

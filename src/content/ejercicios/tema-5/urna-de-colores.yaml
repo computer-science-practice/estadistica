@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-laplace
+enunciado:
+  es: 'En una estación hay 12 bicis: 5 rojas, 4 azules y 3 verdes. Se coge una al azar. ¿Cuál es la probabilidad
+    de que **no** sea roja?'
+  en: 'At a station there are 12 bikes: 5 red, 4 blue and 3 green. One is taken at random. What is the
+    probability that it is **not** red?'
+respuesta:
+  valor: 0,5833
+decimales: 4
+pistas:
+- es: Cuenta las azules y las verdes.
+  en: Count the blue and the green ones.
+explicacion:
+  es: $\dfrac{4 + 3}{12} = \dfrac{7}{12}$ ([[regla-de-laplace|Laplace]]).
+  en: $\dfrac{4 + 3}{12} = \dfrac{7}{12}$ ([[regla-de-laplace|Laplace]]).

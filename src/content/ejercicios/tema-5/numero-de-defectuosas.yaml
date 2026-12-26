@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- extraccion-sin-devolucion
+enunciado:
+  es: En una caja de 8 piezas hay $K$ defectuosas. Al sacar 2 al azar, la probabilidad de que las dos
+    estén **bien** es $\dfrac{15}{28}$. ¿Cuánto vale $K$?
+  en: In a box of 8 parts there are $K$ defective ones. When 2 are taken at random, the probability that
+    both are **good** is $\dfrac{15}{28}$. What is $K$?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $K =$
+  en: $K =$
+pistas:
+- es: Hay $\dbinom{8}{2} = 28$ grupos posibles.
+  en: There are $\dbinom{8}{2} = 28$ possible groups.
+explicacion:
+  es: 'Las buenas forman 15 parejas, y $\dbinom{6}{2} = 15$: hay 6 buenas y $8 - 6 = 2$ defectuosas ([[extraccion-sin-devolucion|sin
+    devolución]]).'
+  en: 'The good ones make 15 pairs, and $\dbinom{6}{2} = 15$: there are 6 good ones and $8 - 6 = 2$ defective
+    ones ([[extraccion-sin-devolucion|without replacement]]).'

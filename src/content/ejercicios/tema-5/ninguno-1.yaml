@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- probabilidad-de-la-union
+- propiedades-de-la-probabilidad
+enunciado:
+  es: $P(A) = 0{,}45$, $P(B) = 0{,}3$ y $P(A \cap B) = 0{,}12$. ¿Cuál es la probabilidad de que **no ocurra
+    ninguno**?
+  en: $P(A) = 0{,}45$, $P(B) = 0{,}3$ and $P(A \cap B) = 0{,}12$. What is the probability that **neither
+    happens**?
+respuesta:
+  valor: 0,37
+pistas:
+- es: Es lo contrario de "al menos uno".
+  en: It is the complement of "at least one".
+explicacion:
+  es: $P(A \cup B) = 0{,}63$ y $1 - 0{,}63 = 0{,}37$ ([[propiedades-de-la-probabilidad|contrario]]).
+  en: $P(A \cup B) = 0{,}63$ and $1 - 0{,}63 = 0{,}37$ ([[propiedades-de-la-probabilidad|complement]]).

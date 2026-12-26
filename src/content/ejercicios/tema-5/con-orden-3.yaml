@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- variaciones-y-permutaciones
+enunciado:
+  es: En una carrera corren $6$ ciclistas. ¿De cuántas formas pueden quedar los $4$ primeros puestos?
+  en: $6$ cyclists take part in a race. In how many ways can the first $4$ places turn out?
+respuesta:
+  valor: '360'
+pistas:
+- es: Importa el orden y nadie repite.
+  en: The order matters and nobody repeats.
+explicacion:
+  es: $6 \cdot 5 \cdot 4 \cdot 3 = 360$ ([[variaciones-y-permutaciones|variaciones]]).
+  en: $6 \cdot 5 \cdot 4 \cdot 3 = 360$ ([[variaciones-y-permutaciones|variations]]).

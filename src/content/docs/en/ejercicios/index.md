@@ -16,3 +16,7 @@ the page and the [tables](../tablas/).
 2. [First steps with R](tema-2/) · [exam](tema-2/examen/)
 3. [Tables and charts](tema-3/) · [exam](tema-3/examen/)
 4. [Measures of centre, spread and position](tema-4/) · [exam](tema-4/examen/)
+
+## Probability
+
+5. [Events, counting and probability](tema-5/) · [exam](tema-5/examen/)

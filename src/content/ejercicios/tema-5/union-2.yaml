@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- probabilidad-de-la-union
+enunciado:
+  es: $P(A) = 0{,}42$, $P(B) = 0{,}35$ y $P(A \cap B) = 0{,}2$. ¿Cuánto vale $P(A \cup B)$?
+  en: $P(A) = 0{,}42$, $P(B) = 0{,}35$ and $P(A \cap B) = 0{,}2$. What is $P(A \cup B)$?
+respuesta:
+  valor: 0,57
+pistas:
+- es: Suma y quita lo que has contado dos veces.
+  en: Add and take away what you counted twice.
+explicacion:
+  es: $0{,}42 + 0{,}35 - 0{,}2 = 0{,}57$ ([[probabilidad-de-la-union|unión]]).
+  en: $0{,}42 + 0{,}35 - 0{,}2 = 0{,}57$ ([[probabilidad-de-la-union|union]]).

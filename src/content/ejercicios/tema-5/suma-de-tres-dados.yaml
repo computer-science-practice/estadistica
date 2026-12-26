@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- regla-de-laplace
+enunciado:
+  es: Se lanzan tres dados. ¿Cuál es la probabilidad de que sumen 5?
+  en: Three dice are rolled. What is the probability that they add up to 5?
+respuesta:
+  valor: 0,0278
+decimales: 4
+pistas:
+- es: Busca los grupos que suman 5 y cuenta sus órdenes.
+  en: Find the groups that add up to 5 and count their orders.
+explicacion:
+  es: '$1 + 1 + 3$ y $1 + 2 + 2$, cada uno en 3 órdenes: $\dfrac{6}{216} \approx 0{,}0278$ ([[regla-de-laplace|Laplace]]).'
+  en: '$1 + 1 + 3$ and $1 + 2 + 2$, each in 3 orders: $\dfrac{6}{216} \approx 0{,}0278$ ([[regla-de-laplace|Laplace]]).'

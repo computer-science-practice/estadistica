@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- propiedades-de-la-probabilidad
+enunciado:
+  es: ¿Qué probabilidad **estima** esta instrucción?
+  en: Which probability does this instruction **estimate**?
+figura:
+  codigo:
+    es: '> mean(replicate(10000, sum(sample(1:6, 2, replace = TRUE)) >= 10))'
+    en: '> mean(replicate(10000, sum(sample(1:6, 2, replace = TRUE)) >= 10))'
+opciones:
+- texto:
+    es: Que dos dados sean distintos
+    en: That two dice are different
+  porque:
+    es: 'No los compara: los suma.'
+    en: 'It does not compare them: it adds them.'
+- texto:
+    es: Que dos dados sumen 10 o más
+    en: That two dice add up to 10 or more
+  correcta: true
+  porque:
+    es: Lanza dos dados diez mil veces.
+    en: It rolls two dice ten thousand times.
+- texto:
+    es: Que un dado saque 10 o más
+    en: That one die gives 10 or more
+  porque:
+    es: Con un dado es imposible.
+    en: With one die it is impossible.
+- texto:
+    es: Que diez dados sumen 2 o más
+    en: That ten dice add up to 2 or more
+  porque:
+    es: El 2 es el número de dados.
+    en: The 2 is the number of dice.
+pistas:
+- es: Lee de dentro hacia fuera.
+  en: Read from the inside out.
+explicacion:
+  es: Se lanzan 2 dados, se suman, se comparan con 10 y `mean` da la frecuencia relativa ([[propiedades-de-la-probabilidad|probabilidad]]).
+  en: 2 dice are rolled, added and compared with 10, and `mean` gives the relative frequency ([[propiedades-de-la-probabilidad|probability]]).

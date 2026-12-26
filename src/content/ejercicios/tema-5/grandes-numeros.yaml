@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- propiedades-de-la-probabilidad
+enunciado:
+  es: Se lanza una moneda equilibrada muchas veces. ¿Qué dice la ley de los grandes números?
+  en: A fair coin is tossed many times. What does the law of large numbers say?
+opciones:
+- texto:
+    es: La proporción de caras se acerca a 0,5
+    en: The proportion of heads gets close to 0,5
+  correcta: true
+  porque:
+    es: Lo que se acerca es la frecuencia relativa.
+    en: What gets close is the relative frequency.
+- texto:
+    es: Tras varias cruces toca cara
+    en: After several tails, a head is due
+  porque:
+    es: La moneda no tiene memoria.
+    en: The coin has no memory.
+- texto:
+    es: Salen exactamente la mitad de caras
+    en: Exactly half of them are heads
+  porque:
+    es: Casi nunca salen justo la mitad.
+    en: It is hardly ever exactly half.
+- texto:
+    es: Con 10 lanzamientos salen 5 caras
+    en: With 10 tosses there are 5 heads
+  porque:
+    es: Con pocos puede salir casi cualquier cosa.
+    en: With few tosses almost anything can happen.
+pistas:
+- es: Habla de la frecuencia relativa cuando se repite muchas veces.
+  en: It is about the relative frequency when repeating many times.
+explicacion:
+  es: La frecuencia relativa se acerca a la probabilidad; no compensa lo que ya ha salido ([[propiedades-de-la-probabilidad|probabilidad]]).
+  en: The relative frequency approaches the probability; it does not make up for what has already come
+    out ([[propiedades-de-la-probabilidad|probability]]).

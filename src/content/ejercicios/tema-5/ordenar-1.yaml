@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- variaciones-y-permutaciones
+enunciado:
+  es: ¿De cuántas formas se pueden colocar $4$ bicis distintas en fila?
+  en: In how many ways can $4$ different bikes be placed in a row?
+respuesta:
+  valor: '24'
+pistas:
+- es: Para el primer sitio hay todas; para el siguiente, una menos.
+  en: For the first place there are all of them; for the next, one fewer.
+explicacion:
+  es: $4! = 4 \cdot 3 \cdot 2 \cdot 1 = 24$ ([[variaciones-y-permutaciones|permutaciones]]).
+  en: $4! = 4 \cdot 3 \cdot 2 \cdot 1 = 24$ ([[variaciones-y-permutaciones|permutations]]).

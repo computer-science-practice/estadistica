@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- combinaciones
+enunciado:
+  es: Con un grupo de $n$ personas se pueden hacer 45 parejas. ¿Cuánto vale $n$?
+  en: With a group of $n$ people 45 pairs can be made. What is $n$?
+respuesta:
+  valor: '10'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: $\dbinom{n}{2} = \dfrac{n(n - 1)}{2}$.
+  en: $\dbinom{n}{2} = \dfrac{n(n - 1)}{2}$.
+explicacion:
+  es: $n(n - 1) = 90$, y $10 \cdot 9 = 90$ ([[combinaciones]]).
+  en: $n(n - 1) = 90$, and $10 \cdot 9 = 90$ ([[combinaciones|combinations]]).

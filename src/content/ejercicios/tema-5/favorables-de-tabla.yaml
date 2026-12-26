@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-laplace
+enunciado:
+  es: Se elige un usuario al azar de la tabla. ¿Cuál es la probabilidad de que tenga abono anual **y**
+    más de 30 años?
+  en: A user is chosen at random from the table. What is the probability that they have an annual pass
+    **and** are over 30?
+figura:
+  codigo:
+    es: '           anual  ocasional
+
+      hasta 30      42         38
+
+      más de 30     75         45'
+    en: '          annual  casual
+
+      up to 30      42      38
+
+      over 30       75      45'
+respuesta:
+  valor: 0,375
+decimales: 4
+pistas:
+- es: Divide entre todos los usuarios.
+  en: Divide by all the users.
+explicacion:
+  es: $\dfrac{75}{200} = 0{,}375$ ([[regla-de-laplace|Laplace]]).
+  en: $\dfrac{75}{200} = 0{,}375$ ([[regla-de-laplace|Laplace]]).

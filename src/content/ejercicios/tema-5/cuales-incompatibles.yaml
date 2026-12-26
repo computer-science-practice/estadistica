@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sucesos-incompatibles
+enunciado:
+  es: Se lanza un dado. ¿Qué dos sucesos son incompatibles?
+  en: A die is rolled. Which two events are mutually exclusive?
+opciones:
+- texto:
+    es: '"Sale un 6" y "sale mayor que 4"'
+    en: '"A 6" and "greater than 4"'
+  porque:
+    es: Con el 6 ocurren los dos.
+    en: With the 6 both happen.
+- texto:
+    es: '"Sale impar" y "sale menor que 4"'
+    en: '"An odd number" and "less than 4"'
+  porque:
+    es: Con un 1 o un 3 ocurren los dos.
+    en: With a 1 or a 3 both happen.
+- texto:
+    es: '"Sale par" y "sale un 5"'
+    en: '"An even number" and "a 5"'
+  correcta: true
+  porque:
+    es: 'El 5 es impar: no pueden ocurrir a la vez.'
+    en: '5 is odd: they cannot happen at once.'
+- texto:
+    es: '"Sale par" y "sale mayor que 3"'
+    en: '"An even number" and "greater than 3"'
+  porque:
+    es: Con un 4 o un 6 ocurren los dos.
+    en: With a 4 or a 6 both happen.
+pistas:
+- es: Busca los que no comparten ningún resultado.
+  en: Look for those that share no result.
+explicacion:
+  es: Su intersección es vacía ([[sucesos-incompatibles]]).
+  en: Their intersection is empty ([[sucesos-incompatibles|mutually exclusive]]).

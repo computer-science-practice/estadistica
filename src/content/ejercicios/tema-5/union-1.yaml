@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- probabilidad-de-la-union
+enunciado:
+  es: $P(A) = 0{,}5$, $P(B) = 0{,}3$ y $P(A \cap B) = 0{,}1$. ¿Cuánto vale $P(A \cup B)$?
+  en: $P(A) = 0{,}5$, $P(B) = 0{,}3$ and $P(A \cap B) = 0{,}1$. What is $P(A \cup B)$?
+respuesta:
+  valor: 0,7
+pistas:
+- es: Suma y quita lo que has contado dos veces.
+  en: Add and take away what you counted twice.
+explicacion:
+  es: $0{,}5 + 0{,}3 - 0{,}1 = 0{,}7$ ([[probabilidad-de-la-union|unión]]).
+  en: $0{,}5 + 0{,}3 - 0{,}1 = 0{,}7$ ([[probabilidad-de-la-union|union]]).

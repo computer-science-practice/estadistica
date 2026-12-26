@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- extraccion-sin-devolucion
+enunciado:
+  es: ¿Qué instrucción elige 5 estaciones distintas al azar entre las 90?
+  en: Which instruction chooses 5 different stations at random out of the 90?
+opciones:
+- texto:
+    es: '`choose(90, 5)`'
+    en: '`choose(90, 5)`'
+  porque:
+    es: Cuenta los grupos, no elige uno.
+    en: It counts the groups, it does not choose one.
+- texto:
+    es: '`sample(1:5, 90)`'
+    en: '`sample(1:5, 90)`'
+  porque:
+    es: 'Pide 90 de 5: da un error.'
+    en: 'It asks for 90 out of 5: it gives an error.'
+- texto:
+    es: '`sample(1:90, 5, replace = TRUE)`'
+    en: '`sample(1:90, 5, replace = TRUE)`'
+  porque:
+    es: Podría salir dos veces la misma.
+    en: The same one could come out twice.
+- texto:
+    es: '`sample(1:90, 5)`'
+    en: '`sample(1:90, 5)`'
+  correcta: true
+  porque:
+    es: Por defecto no repite.
+    en: By default it does not repeat.
+pistas:
+- es: '`replace` es "devolver".'
+  en: '`replace` means putting back.'
+explicacion:
+  es: '`sample(x, n)` coge $n$ sin devolverlos ([[extraccion-sin-devolucion|sin devolución]]).'
+  en: '`sample(x, n)` takes $n$ without replacement ([[extraccion-sin-devolucion|without replacement]]).'

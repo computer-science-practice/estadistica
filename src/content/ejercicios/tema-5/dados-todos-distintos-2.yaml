@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- regla-de-laplace
+- variaciones-y-permutaciones
+enunciado:
+  es: Se lanzan $4$ dados. ¿Cuál es la probabilidad de que salgan todos distintos?
+  en: $4$ dice are rolled. What is the probability that they all show different numbers?
+respuesta:
+  valor: 0,2778
+decimales: 4
+pistas:
+- es: Los casos posibles son con repetición; los favorables, sin repetición.
+  en: The possible cases are with repetition; the favourable ones, without.
+explicacion:
+  es: $\dfrac{6 \cdot 5 \cdot 4 \cdot 3}{6^4} = \dfrac{360}{1296} \approx 0{,}2778$ ([[regla-de-laplace|Laplace]]).
+  en: $\dfrac{6 \cdot 5 \cdot 4 \cdot 3}{6^4} = \dfrac{360}{1296} \approx 0{,}2778$ ([[regla-de-laplace|Laplace]]).

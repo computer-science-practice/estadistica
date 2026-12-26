@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- principio-del-producto
+enunciado:
+  es: Una matrícula tiene 2 letras de entre 20 y después 3 cifras, y todo se puede repetir. ¿Cuántas matrículas
+    hay?
+  en: A plate has 2 letters out of 20 and then 3 digits, and everything may be repeated. How many plates
+    are there?
+respuesta:
+  valor: '400000'
+pistas:
+- es: Multiplica las opciones de los cinco pasos.
+  en: Multiply the options of the five steps.
+explicacion:
+  es: $20^2 \cdot 10^3 = 400\,000$ ([[principio-del-producto]]).
+  en: $20^2 \cdot 10^3 = 400\,000$ ([[principio-del-producto|multiplication principle]]).

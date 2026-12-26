@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- propiedades-de-la-probabilidad
+enunciado:
+  es: Se lanza una moneda 4 veces. ¿Cuál es la probabilidad de que salga al menos una cara?
+  en: A coin is tossed 4 times. What is the probability of at least one head?
+respuesta:
+  valor: 0,9375
+decimales: 4
+pistas:
+- es: Calcula la de que no salga ninguna.
+  en: Compute that of no heads at all.
+explicacion:
+  es: 'De los $2^4 = 16$ casos, solo uno no tiene caras: $1 - \dfrac{1}{16} = 0{,}9375$ ([[propiedades-de-la-probabilidad|contrario]]).'
+  en: 'Of the $2^4 = 16$ cases, only one has no heads: $1 - \dfrac{1}{16} = 0{,}9375$ ([[propiedades-de-la-probabilidad|complement]]).'

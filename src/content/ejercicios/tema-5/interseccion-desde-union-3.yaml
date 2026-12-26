@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- probabilidad-de-la-union
+enunciado:
+  es: $P(A) = 0{,}55$, $P(B) = 0{,}25$ y $P(A \cup B) = 0{,}68$. ¿Cuánto vale $P(A \cap B)$?
+  en: $P(A) = 0{,}55$, $P(B) = 0{,}25$ and $P(A \cup B) = 0{,}68$. What is $P(A \cap B)$?
+respuesta:
+  valor: 0,12
+pistas:
+- es: Despeja la intersección en la fórmula de la unión.
+  en: Solve the union formula for the intersection.
+explicacion:
+  es: $0{,}55 + 0{,}25 - 0{,}68 = 0{,}12$ ([[probabilidad-de-la-union|unión]]).
+  en: $0{,}55 + 0{,}25 - 0{,}68 = 0{,}12$ ([[probabilidad-de-la-union|union]]).

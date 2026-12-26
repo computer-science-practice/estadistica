@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- sucesos-incompatibles
+enunciado:
+  es: Si $P(A) = 0{,}7$ y $P(B) = 0{,}5$, ¿qué se puede asegurar?
+  en: If $P(A) = 0{,}7$ and $P(B) = 0{,}5$, what can be guaranteed?
+opciones:
+- texto:
+    es: Que son incompatibles
+    en: That they are mutually exclusive
+  porque:
+    es: Entonces la unión pasaría de 1.
+    en: Then the union would exceed 1.
+- texto:
+    es: Que hay un error en los datos
+    en: That there is an error in the data
+  porque:
+    es: Pueden solaparse.
+    en: They may overlap.
+- texto:
+    es: Que uno es el contrario del otro
+    en: That one is the complement of the other
+  porque:
+    es: Las probabilidades tendrían que sumar 1.
+    en: The probabilities would have to add up to 1.
+- texto:
+    es: Que no son incompatibles
+    en: That they are not mutually exclusive
+  correcta: true
+  porque:
+    es: Si lo fueran, la unión valdría 1,2.
+    en: If they were, the union would be 1,2.
+pistas:
+- es: ¿Cuánto valdría la unión si no se solaparan?
+  en: What would the union be if they did not overlap?
+explicacion:
+  es: Como $P(A \cup B) \le 1$, la intersección vale al menos $0{,}2$ ([[sucesos-incompatibles]]).
+  en: As $P(A \cup B) \le 1$, the intersection is at least $0{,}2$ ([[sucesos-incompatibles|mutually exclusive]]).

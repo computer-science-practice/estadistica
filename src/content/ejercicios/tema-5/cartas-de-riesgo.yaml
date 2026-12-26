@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- combinaciones
+enunciado:
+  es: Se elige al azar un grupo de 2 bicis entre 6. ¿Cuál es la probabilidad de que la bici número 1 esté
+    en el grupo?
+  en: A group of 2 bikes out of 6 is chosen at random. What is the probability that bike number 1 is in
+    the group?
+respuesta:
+  valor: 0,3333
+decimales: 4
+pistas:
+- es: ¿Cuántos grupos contienen la bici 1?
+  en: How many groups contain bike 1?
+explicacion:
+  es: 'La bici 1 va con una de las otras 5: $\dfrac{5}{15} = \dfrac{1}{3}$ ([[combinaciones]]).'
+  en: 'Bike 1 goes with one of the other 5: $\dfrac{5}{15} = \dfrac{1}{3}$ ([[combinaciones|combinations]]).'

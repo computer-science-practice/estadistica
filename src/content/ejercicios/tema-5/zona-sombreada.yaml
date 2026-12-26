@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- operaciones-con-sucesos
+enunciado:
+  es: ¿Qué suceso es la zona sombreada?
+  en: Which event is the shaded area?
+figura:
+  datos:
+    tipo: venn
+    descripcion:
+      es: Diagrama de Venn de A y B con sombra solo en la parte de A que no está en B.
+      en: Venn diagram of A and B shaded only in the part of A that is not in B.
+    sombra:
+    - a
+opciones:
+- texto:
+    es: $A \cap B$, los dos
+    en: $A \cap B$, both
+  porque:
+    es: Es la parte del centro.
+    en: That is the central part.
+- texto:
+    es: $A \cup B$, al menos uno
+    en: $A \cup B$, at least one
+  porque:
+    es: Serían las tres partes de dentro.
+    en: That would be the three inner parts.
+- texto:
+    es: $A \setminus B$, solo $A$
+    en: $A \setminus B$, only $A$
+  correcta: true
+  porque:
+    es: Está en $A$, pero no en $B$.
+    en: It is in $A$, but not in $B$.
+- texto:
+    es: $\overline{B}$, no $B$
+    en: $\overline{B}$, not $B$
+  porque:
+    es: Incluiría también lo de fuera.
+    en: It would also include the outside.
+pistas:
+- es: ¿Está dentro de $B$?
+  en: Is it inside $B$?
+explicacion:
+  es: Es la diferencia $A \cap \overline{B}$ ([[operaciones-con-sucesos|operaciones]]).
+  en: It is the difference $A \cap \overline{B}$ ([[operaciones-con-sucesos|operations]]).

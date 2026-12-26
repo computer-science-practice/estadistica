@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- propiedades-de-la-probabilidad
+enunciado:
+  es: Se estima una probabilidad con 100 simulaciones y sale 0,43; con 100 000, sale 0,381. El cálculo
+    exacto da 0,38. ¿Qué indica?
+  en: A probability is estimated with 100 simulations, giving 0,43; with 100 000, it gives 0,381. The
+    exact calculation gives 0,38. What does this show?
+opciones:
+- texto:
+    es: El programa de las 100 simulaciones tenía un error
+    en: The program with 100 simulations had a bug
+  porque:
+    es: Con tan pocas es normal desviarse así.
+    en: With so few, such a deviation is normal.
+- texto:
+    es: La probabilidad cambia según cuántas veces se repite
+    en: The probability changes with the number of repetitions
+  porque:
+    es: La probabilidad es siempre 0,38.
+    en: The probability is always 0,38.
+- texto:
+    es: Con más repeticiones, la frecuencia se suele acercar más
+    en: With more repetitions, the frequency usually gets closer
+  correcta: true
+  porque:
+    es: Es la ley de los grandes números.
+    en: It is the law of large numbers.
+- texto:
+    es: El cálculo exacto tendría que dar 0,381
+    en: The exact calculation should give 0,381
+  porque:
+    es: La simulación solo aproxima.
+    en: The simulation only approximates.
+pistas:
+- es: ¿Cuál es la aproximación y cuál, el valor?
+  en: Which is the approximation and which the value?
+explicacion:
+  es: La simulación da una frecuencia relativa, que se acerca a la probabilidad ([[propiedades-de-la-probabilidad|grandes
+    números]]).
+  en: The simulation gives a relative frequency, which approaches the probability ([[propiedades-de-la-probabilidad|large
+    numbers]]).

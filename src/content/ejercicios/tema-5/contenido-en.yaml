@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- propiedades-de-la-probabilidad
+enunciado:
+  es: Si siempre que ocurre $A$ ocurre también $B$, ¿qué se puede asegurar?
+  en: If whenever $A$ happens $B$ happens too, what can be guaranteed?
+opciones:
+- texto:
+    es: Que $P(A) = P(B)$, porque van juntos
+    en: That $P(A) = P(B)$, because they go together
+  porque:
+    es: $B$ puede ocurrir sin $A$.
+    en: $B$ may happen without $A$.
+- texto:
+    es: Que $P(A) \ge P(B)$, porque $A$ va primero
+    en: That $P(A) \ge P(B)$, because $A$ comes first
+  porque:
+    es: $B$ puede ocurrir también sin $A$.
+    en: $B$ may also happen without $A$.
+- texto:
+    es: Que $P(A) \le P(B)$, porque $A$ está dentro
+    en: That $P(A) \le P(B)$, because $A$ is inside
+  correcta: true
+  porque:
+    es: Todos los resultados de $A$ son de $B$.
+    en: All the results of $A$ belong to $B$.
+- texto:
+    es: Que $P(A \cap B) = P(B)$, porque coinciden
+    en: That $P(A \cap B) = P(B)$, because they coincide
+  porque:
+    es: La intersección es $A$.
+    en: The intersection is $A$.
+pistas:
+- es: Dibuja $A$ dentro de $B$.
+  en: Draw $A$ inside $B$.
+explicacion:
+  es: $A \subset B$ ([[propiedades-de-la-probabilidad|propiedades]]).
+  en: $A \subset B$ ([[propiedades-de-la-probabilidad|properties]]).

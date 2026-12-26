@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- propiedades-de-la-probabilidad
+enunciado:
+  es: El $35$ % de los usuarios lleva casco y el $10$ % lleva casco y luces. ¿Cuál es la probabilidad
+    de que un usuario al azar lleve casco, pero no luces?
+  en: $35$ % of users wear a helmet and $10$ % have a helmet and lights. What is the probability that
+    a random user has a helmet, but no lights?
+respuesta:
+  valor: 0,25
+pistas:
+- es: Quita a los que llevan casco los que también llevan luces.
+  en: From those with a helmet, remove those who also have lights.
+explicacion:
+  es: $P(A \setminus B) = 0{,}35 - 0{,}1 = 0{,}25$ ([[propiedades-de-la-probabilidad|diferencia]]).
+  en: $P(A \setminus B) = 0{,}35 - 0{,}1 = 0{,}25$ ([[propiedades-de-la-probabilidad|difference]]).

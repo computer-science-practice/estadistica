@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- probabilidad-de-la-union
+enunciado:
+  es: $P(A) = 0{,}5$, $P(B) = 0{,}4$ y $P(A \cap B) = 0{,}2$. ¿Cuál es la probabilidad de que ocurra **justo
+    uno** de los dos?
+  en: $P(A) = 0{,}5$, $P(B) = 0{,}4$ and $P(A \cap B) = 0{,}2$. What is the probability that **exactly
+    one** of them happens?
+respuesta:
+  valor: 0,5
+pistas:
+- es: Quita la intersección de cada uno.
+  en: Remove the intersection from each one.
+explicacion:
+  es: 'Solo $A$: $0{,}5 - 0{,}2 = 0{,}3$; solo $B$: $0{,}4 - 0{,}2 = 0{,}2$. En total, $0{,}3 + 0{,}2
+    = 0{,}5$ ([[operaciones-con-sucesos|diferencia]]).'
+  en: 'Only $A$: $0{,}5 - 0{,}2 = 0{,}3$; only $B$: $0{,}4 - 0{,}2 = 0{,}2$. In total, $0{,}3 + 0{,}2
+    = 0{,}5$ ([[operaciones-con-sucesos|difference]]).'

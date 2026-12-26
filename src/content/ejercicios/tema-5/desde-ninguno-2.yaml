@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- probabilidad-de-la-union
+- operaciones-con-sucesos
+enunciado:
+  es: $P(A) = 0{,}3$, $P(B) = 0{,}45$ y $P(\overline{A} \cap \overline{B}) = 0{,}35$. ¿Cuánto vale $P(A
+    \cap \overline{B})$?
+  en: $P(A) = 0{,}3$, $P(B) = 0{,}45$ and $P(\overline{A} \cap \overline{B}) = 0{,}35$. What is $P(A \cap
+    \overline{B})$?
+respuesta:
+  valor: 0,2
+pistas:
+- es: Fuera de los dos está $0{,}35$; saca primero la unión.
+  en: Outside both there is $0{,}35$; find the union first.
+explicacion:
+  es: '$P(A \cup B) = 1 - 0{,}35 = 0{,}65$. Solo $A$ es la unión sin $B$: $0{,}65 - 0{,}45 = 0{,}2$ ([[operaciones-con-sucesos|De
+    Morgan]]).'
+  en: '$P(A \cup B) = 1 - 0{,}35 = 0{,}65$. Only $A$ is the union without $B$: $0{,}65 - 0{,}45 = 0{,}2$
+    ([[operaciones-con-sucesos|De Morgan]]).'

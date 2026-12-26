@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- variaciones-y-permutaciones
+enunciado:
+  es: En una fila de 5 puestos se colocan al azar 5 bicis, 2 de ellas eléctricas. ¿Cuál es la probabilidad
+    de que las eléctricas **no** queden juntas?
+  en: 5 bikes, 2 of them electric, are placed at random in a row of 5 docks. What is the probability that
+    the electric ones are **not** next to each other?
+respuesta:
+  valor: 0,6
+decimales: 4
+pistas:
+- es: Cuenta los pares de puestos vecinos.
+  en: Count the pairs of neighbouring docks.
+explicacion:
+  es: 'Hay $\dbinom{5}{2} = 10$ pares de puestos y 4 son vecinos: $1 - \dfrac{4}{10} = 0{,}6$ ([[combinaciones]]).'
+  en: 'There are $\dbinom{5}{2} = 10$ pairs of docks and 4 are neighbours: $1 - \dfrac{4}{10} = 0{,}6$
+    ([[combinaciones|combinations]]).'
