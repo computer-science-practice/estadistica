@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: 'La pendiente estimada es $-0{,}9$ y su error estándar, $0{,}3$. ¿Cuánto vale el estadístico $t$
+    para $H_0: \beta_1 = 0$?'
+  en: 'The estimated slope is $-0{,}9$ and its standard error, $0{,}3$. What is the statistic $t$ for
+    $H_0: \beta_1 = 0$?'
+respuesta:
+  valor: '-3'
+etiqueta:
+  es: $t =$
+  en: $t =$
+pistas:
+- es: $t = \dfrac{b}{s_b}$.
+  en: $t = \dfrac{b}{s_b}$.
+explicacion:
+  es: $t = \dfrac{-0{,}9}{0{,}3} = -3$ ([[contraste-de-la-pendiente]]).
+  en: $t = \dfrac{-0{,}9}{0{,}3} = -3$ ([[contraste-de-la-pendiente|test for the slope]]).

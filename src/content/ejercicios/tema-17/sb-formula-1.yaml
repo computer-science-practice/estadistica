@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: $s_e = 6$ y $S_{xx} = 144$. ¿Cuál es el error estándar de la pendiente?
+  en: $s_e = 6$ and $S_{xx} = 144$. What is the standard error of the slope?
+respuesta:
+  valor: 0,5
+etiqueta:
+  es: $s_b =$
+  en: $s_b =$
+pistas:
+- es: $s_b = \dfrac{s_e}{\sqrt{S_{xx}}}$.
+  en: $s_b = \dfrac{s_e}{\sqrt{S_{xx}}}$.
+explicacion:
+  es: $s_b = \dfrac{6}{\sqrt{144}} = 0{,}5$ ([[contraste-de-la-pendiente]]).
+  en: $s_b = \dfrac{6}{\sqrt{144}} = 0{,}5$ ([[contraste-de-la-pendiente|test for the slope]]).

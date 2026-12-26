@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: ¿Qué función da los intervalos de confianza de $\beta_0$ y $\beta_1$?
+  en: Which function gives the confidence intervals for $\beta_0$ and $\beta_1$?
+opciones:
+- texto:
+    es: '`confint(modelo)`'
+    en: '`confint(model)`'
+  correcta: true
+  porque:
+    es: Una fila para cada coeficiente.
+    en: One row for each coefficient.
+- texto:
+    es: '`predict(modelo)`'
+    en: '`predict(model)`'
+  porque:
+    es: Da los valores ajustados.
+    en: It gives the fitted values.
+- texto:
+    es: '`resid(modelo)`'
+    en: '`resid(model)`'
+  porque:
+    es: Da los residuos.
+    en: It gives the residuals.
+- texto:
+    es: '`coef(modelo)`'
+    en: '`coef(model)`'
+  porque:
+    es: Solo da las estimaciones.
+    en: It only gives the estimates.
+pistas:
+- es: De *confidence interval*.
+  en: From *confidence interval*.
+explicacion:
+  es: Por defecto, al 95 %; con `level = 0.99`, al 99 % ([[contraste-de-la-pendiente]]).
+  en: By default, at 95 %; with `level = 0.99`, at 99 % ([[contraste-de-la-pendiente|test for the slope]]).

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: 'El contraste de la pendiente se puede hacer solo con $r$: $t = \dfrac{r\sqrt{n - 2}}{\sqrt{1 -
+    r^2}}$. ¿Cuánto vale $t$ con $r = 0{,}8$ y $n = 11$?'
+  en: 'The test for the slope can be done with $r$ alone: $t = \dfrac{r\sqrt{n - 2}}{\sqrt{1 - r^2}}$.
+    What is $t$ with $r = 0{,}8$ and $n = 11$?'
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $t =$
+  en: $t =$
+decimales: 3
+pistas:
+- es: Sustituye con cuidado las raíces.
+  en: Substitute the roots with care.
+explicacion:
+  es: $t = \dfrac{0{,}8\sqrt{9}}{\sqrt{1 - 0{,}64}} \approx 4$, con $9$ grados de libertad ([[contraste-de-la-pendiente]]).
+  en: $t = \dfrac{0{,}8\sqrt{9}}{\sqrt{1 - 0{,}64}} \approx 4$, with $9$ degrees of freedom ([[contraste-de-la-pendiente|test
+    for the slope]]).

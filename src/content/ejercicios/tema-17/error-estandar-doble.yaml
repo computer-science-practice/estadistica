@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: ¿Cuál de estos cambios hace **más pequeño** el error estándar de la pendiente?
+  en: Which of these changes makes the standard error of the slope **smaller**?
+opciones:
+- texto:
+    es: Medir solo cerca de $\bar{x}$
+    en: Measuring only near $\bar{x}$
+  porque:
+    es: $S_{xx}$ sería menor.
+    en: $S_{xx}$ would be smaller.
+- texto:
+    es: Usar un aparato menos preciso
+    en: Using a less accurate device
+  porque:
+    es: $s_e$ crecería.
+    en: $s_e$ would grow.
+- texto:
+    es: Quitar la mitad de los datos
+    en: Removing half the data
+  porque:
+    es: $S_{xx}$ bajaría.
+    en: $S_{xx}$ would go down.
+- texto:
+    es: Medir con $x$ más separadas
+    en: Measuring with $x$ further apart
+  correcta: true
+  porque:
+    es: Crece $S_{xx}$, que divide.
+    en: $S_{xx}$, which divides, grows.
+pistas:
+- es: $s_b = \dfrac{s_e}{\sqrt{S_{xx}}}$.
+  en: $s_b = \dfrac{s_e}{\sqrt{S_{xx}}}$.
+explicacion:
+  es: También ayuda tener más datos ([[contraste-de-la-pendiente]]).
+  en: Having more data also helps ([[contraste-de-la-pendiente|test for the slope]]).

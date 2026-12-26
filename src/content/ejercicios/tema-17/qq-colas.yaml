@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- grafico-cuantil-cuantil
+enunciado:
+  es: En un gráfico Q-Q de residuos, el centro sigue la recta, pero a la derecha los puntos quedan muy
+    **por encima** y a la izquierda, muy **por debajo**. ¿Qué pasa?
+  en: In a Q-Q plot of residuals, the middle follows the line, but on the right the points are well **above**
+    it and on the left, well **below**. What is happening?
+opciones:
+- texto:
+    es: Los residuos son normales
+    en: The residuals are normal
+  porque:
+    es: Entonces seguirían la recta también en los extremos.
+    en: Then they would follow the line at the ends too.
+- texto:
+    es: La varianza es menor de lo esperado
+    en: The variance is smaller than expected
+  porque:
+    es: El gráfico compara formas.
+    en: The plot compares shapes.
+- texto:
+    es: La relación es una curva
+    en: The relation is a curve
+  porque:
+    es: Se vería en el gráfico de residuos.
+    en: It would show in the residual plot.
+- texto:
+    es: Hay más residuos extremos que en una normal
+    en: There are more extreme residuals than in a normal
+  correcta: true
+  porque:
+    es: Las dos colas son más largas.
+    en: Both tails are longer.
+pistas:
+- es: Los residuos grandes son más grandes de lo que tocaría.
+  en: The large residuals are larger than they should be.
+explicacion:
+  es: 'Son colas pesadas: habrá más errores grandes de los que promete el intervalo ([[grafico-cuantil-cuantil]]).'
+  en: 'They are heavy tails: there will be more large errors than the interval promises ([[grafico-cuantil-cuantil|Q-Q
+    plot]]).'

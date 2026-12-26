@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: En esta salida falta el valor de $t$ de la valoración. ¿Cuánto vale?
+  en: The $t$ value of the rating is missing in this output. What is it?
+figura:
+  codigo:
+    es: "> round(summary(lm(valoracion ~ distancia, data = viajes))$coefficients[, 1:2], 5)\n        \
+      \    Estimate Std. Error\n(Intercept)  4.50708    0.14564\ndistancia   -0.19492    0.04388"
+    en: "> round(summary(lm(rating ~ distance, data = trips))$coefficients[, 1:2], 5)\n            Estimate\
+      \ Std. Error\n(Intercept)  4.50708    0.14564\ndistance    -0.19492    0.04388"
+respuesta:
+  valor: -4,4418
+etiqueta:
+  es: $t =$
+  en: $t =$
+decimales: 2
+pistas:
+- es: Estimación entre error estándar, en la fila de la distancia.
+  en: Estimate over standard error, in the distance row.
+explicacion:
+  es: '$\dfrac{-0{,}19492}{0{,}04388} \approx -4{,}4421$: la valoración baja con la distancia ([[contraste-de-la-pendiente]]).'
+  en: '$\dfrac{-0{,}19492}{0{,}04388} \approx -4{,}4421$: the rating goes down with the distance ([[contraste-de-la-pendiente|test
+    for the slope]]).'

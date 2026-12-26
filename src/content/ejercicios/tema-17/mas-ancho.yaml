@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- intervalo-de-prediccion
+enunciado:
+  es: Para la misma $x$, ¿cuál de los dos intervalos es más ancho?
+  en: For the same $x$, which of the two intervals is wider?
+opciones:
+- texto:
+    es: El de confianza de la media
+    en: The confidence one, for the mean
+  porque:
+    es: Una media se conoce mejor que un caso suelto.
+    en: A mean is known better than a single case.
+- texto:
+    es: Depende del signo de la pendiente
+    en: It depends on the sign of the slope
+  porque:
+    es: La pendiente no influye en la anchura.
+    en: The slope does not affect the width.
+- texto:
+    es: Son iguales
+    en: They are equal
+  porque:
+    es: El de predicción lleva un 1 más dentro de la raíz.
+    en: The prediction one has an extra 1 inside the root.
+- texto:
+    es: El de predicción de un caso
+    en: The prediction one, for a single case
+  correcta: true
+  porque:
+    es: Suma el error propio de ese caso.
+    en: It adds the error of that case itself.
+pistas:
+- es: ¿Qué es más fácil de acertar?
+  en: Which is easier to get right?
+explicacion:
+  es: Los dos tienen el mismo centro, $\hat{y}_0$ ([[intervalo-de-prediccion]]).
+  en: Both have the same centre, $\hat{y}_0$ ([[intervalo-de-prediccion|prediction interval]]).

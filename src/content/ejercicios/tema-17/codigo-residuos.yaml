@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- grafico-de-residuos
+enunciado:
+  es: ¿Qué instrucción dibuja los residuos frente a los valores ajustados?
+  en: Which instruction draws the residuals against the fitted values?
+opciones:
+- texto:
+    es: '`hist(fitted(modelo))`'
+    en: '`hist(fitted(model))`'
+  porque:
+    es: No dibuja los residuos.
+    en: It does not draw the residuals.
+- texto:
+    es: '`plot(resid(modelo), fitted(modelo))`'
+    en: '`plot(resid(model), fitted(model))`'
+  porque:
+    es: Los ejes están cambiados.
+    en: The axes are swapped.
+- texto:
+    es: '`qqnorm(resid(modelo))`'
+    en: '`qqnorm(resid(model))`'
+  porque:
+    es: Es el gráfico Q-Q.
+    en: That is the Q-Q plot.
+- texto:
+    es: '`plot(fitted(modelo), resid(modelo))`'
+    en: '`plot(fitted(model), resid(model))`'
+  correcta: true
+  porque:
+    es: Ajustados en horizontal y residuos en vertical.
+    en: Fitted on the horizontal axis and residuals on the vertical one.
+pistas:
+- es: Primero va el eje horizontal.
+  en: The horizontal axis goes first.
+explicacion:
+  es: '`fitted` da los $\hat{y}$ y `resid`, los $e$ ([[grafico-de-residuos]]).'
+  en: '`fitted` gives the $\hat{y}$ and `resid`, the $e$ ([[grafico-de-residuos|residual plot]]).'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: ¿Qué distribución sigue $t = \dfrac{b}{s_b}$ con 15 datos si $\beta_1 = 0$?
+  en: Which distribution does $t = \dfrac{b}{s_b}$ follow with 15 data if $\beta_1 = 0$?
+opciones:
+- texto:
+    es: Una t de Student con 14 grados de libertad
+    en: A Student's t with 14 degrees of freedom
+  porque:
+    es: Se estiman dos parámetros, no uno.
+    en: Two parameters are estimated, not one.
+- texto:
+    es: Una t de Student con 13 grados de libertad
+    en: A Student's t with 13 degrees of freedom
+  correcta: true
+  porque:
+    es: $15 - 2 = 13$.
+    en: $15 - 2 = 13$ degrees of freedom.
+- texto:
+    es: Una chi-cuadrado con 13 grados de libertad
+    en: A chi-squared with 13 degrees of freedom
+  porque:
+    es: $t$ puede ser negativa.
+    en: $t$ can be negative.
+- texto:
+    es: Una normal estándar
+    en: A standard normal
+  porque:
+    es: Con $\sigma$ estimada es una t.
+    en: With $\sigma$ estimated it is a t.
+pistas:
+- es: La recta gasta dos grados de libertad.
+  en: The line uses up two degrees of freedom.
+explicacion:
+  es: $n - 2$ ([[contraste-de-la-pendiente]]).
+  en: $n - 2$ ([[contraste-de-la-pendiente|test for the slope]]).

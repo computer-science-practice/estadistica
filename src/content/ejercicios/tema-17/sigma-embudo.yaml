@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- modelo-de-regresion
+enunciado:
+  es: La duración verdadera es $y = 2 + 5x + \varepsilon$, pero la $\sigma$ del error es $0{,}5x$. ¿Qué
+    probabilidad hay de pasar en más de 2 minutos de la recta con $x = 1$ y con $x = 4$?
+  en: The true duration is $y = 2 + 5x + \varepsilon$, but the $\sigma$ of the error is $0{,}5x$. What
+    is the probability of exceeding the line by over 2 minutes with $x = 1$ and with $x = 4$?
+respuesta:
+  punto:
+  - '0'
+  - 0,1587
+decimales: 4
+pistas:
+- es: $\sigma$ vale 0,5 y 2.
+  en: $\sigma$ is 0,5 and 2.
+explicacion:
+  es: Con $x = 1$, $z = 4$ y la probabilidad es casi 0; con $x = 4$, $z = 1$ y es 0,1587. Un solo $s_e$
+    no sirve para las dos ([[modelo-de-regresion]]).
+  en: With $x = 1$, $z = 4$ and the probability is almost 0; with $x = 4$, $z = 1$ and it is 0,1587. A
+    single $s_e$ does not work for both ([[modelo-de-regresion|regression model]]).

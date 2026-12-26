@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grafico-de-residuos
+enunciado:
+  es: ¿Cómo tiene que ser el gráfico de residuos de un buen modelo?
+  en: What should the residual plot of a good model look like?
+opciones:
+- texto:
+    es: Una nube sin forma alrededor del 0
+    en: A shapeless cloud around 0
+  correcta: true
+  porque:
+    es: Lo que queda es solo azar.
+    en: What is left is only chance.
+- texto:
+    es: Una parábola centrada
+    en: A centred parabola
+  porque:
+    es: Indicaría que la relación es una curva.
+    en: It would show that the relation is a curve.
+- texto:
+    es: Todos los puntos justo en el 0
+    en: All the points exactly at 0
+  porque:
+    es: Siempre hay algo de error.
+    en: There is always some error.
+- texto:
+    es: Una recta que sube
+    en: A rising line
+  porque:
+    es: Los residuos no pueden tener tendencia.
+    en: Residuals cannot have a trend.
+pistas:
+- es: No debe quedar nada por explicar.
+  en: There must be nothing left to explain.
+explicacion:
+  es: Ni curva ni embudo ([[grafico-de-residuos]]).
+  en: Neither a curve nor a funnel ([[grafico-de-residuos|residual plot]]).

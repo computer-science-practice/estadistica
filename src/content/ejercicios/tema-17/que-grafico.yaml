@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- grafico-cuantil-cuantil
+enunciado:
+  es: ¿Con qué gráfico se comprueba si los errores son normales?
+  en: Which plot is used to check whether the errors are normal?
+opciones:
+- texto:
+    es: Con el Q-Q de los residuos
+    en: The Q-Q of the residuals
+  correcta: true
+  porque:
+    es: Compara sus cuantiles con los de una normal.
+    en: It compares their quantiles with those of a normal.
+- texto:
+    es: Con el de dispersión de $x$ e $y$
+    en: The scatter plot of $x$ and $y$
+  porque:
+    es: Ese es para ver la relación.
+    en: That is for seeing the relation.
+- texto:
+    es: Con el Q-Q de la variable $x$
+    en: The Q-Q of the variable $x$
+  porque:
+    es: La $x$ no tiene que ser normal.
+    en: The $x$ need not be normal.
+- texto:
+    es: Con el de residuos frente a ajustados
+    en: The residuals against fitted values one
+  porque:
+    es: Ese es para la linealidad y la varianza.
+    en: That is for linearity and variance.
+pistas:
+- es: La condición es de los errores.
+  en: The condition is about the errors.
+explicacion:
+  es: '`qqnorm(resid(modelo))` ([[grafico-cuantil-cuantil]]).'
+  en: '`qqnorm(resid(model))` ([[grafico-cuantil-cuantil|Q-Q plot]]).'

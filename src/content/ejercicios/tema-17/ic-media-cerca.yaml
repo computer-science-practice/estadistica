@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- intervalo-de-prediccion
+enunciado:
+  es: En la media, $x_0 = \bar{x}$, con $n = 25$ y $s_e = 10$, ¿cuántas veces es más ancho el intervalo
+    de predicción que el de la media?
+  en: At the mean, $x_0 = \bar{x}$, with $n = 25$ and $s_e = 10$, how many times wider is the prediction
+    interval than that of the mean?
+respuesta:
+  valor: 5,099
+decimales: 2
+pistas:
+- es: Se cancela todo menos las raíces.
+  en: Everything cancels out except the roots.
+explicacion:
+  es: $\dfrac{\sqrt{1 + 1/25}}{\sqrt{1/25}} = \sqrt{26} \approx 5{,}099$ ([[intervalo-de-prediccion]]).
+  en: $\dfrac{\sqrt{1 + 1/25}}{\sqrt{1/25}} = \sqrt{26} \approx 5{,}099$ ([[intervalo-de-prediccion|prediction
+    interval]]).

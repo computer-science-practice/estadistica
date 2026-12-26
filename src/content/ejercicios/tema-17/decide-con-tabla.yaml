@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: 'Con 12 datos, $b = 0{,}6$ y $s_b = 0{,}25$. Con la [tabla de la t](/estadistica/tablas/#t-de-student),
+    ¿se rechaza $H_0: \beta_1 = 0$ al 5 %, bilateral?'
+  en: 'With 12 data, $b = 0{,}6$ and $s_b = 0{,}25$. With the [t table](/estadistica/en/tablas/#students-t),
+    is $H_0: \beta_1 = 0$ rejected at 5 %, two-sided?'
+opciones:
+- texto:
+    es: 'No: $t = 0{,}15$ no llega a 2,2281'
+    en: 'No: $t = 0{,}15$ does not reach 2,2281'
+  porque:
+    es: Se divide, no se multiplica.
+    en: Divide, do not multiply.
+- texto:
+    es: 'Sí: $b = 0{,}6$ pasa de 0,05'
+    en: 'Yes: $b = 0{,}6$ exceeds 0,05'
+  porque:
+    es: No se compara $b$ con $\alpha$.
+    en: $b$ is not compared with $\alpha$.
+- texto:
+    es: 'No: $t = 2{,}4$ no llega a 3,1693'
+    en: 'No: $t = 2{,}4$ does not reach 3,1693'
+  porque:
+    es: Ese es el valor crítico al 1 %.
+    en: That is the critical value at 1 %.
+- texto:
+    es: 'Sí: $t = 2{,}4$ pasa de 2,2281'
+    en: 'Yes: $t = 2{,}4$ exceeds 2,2281'
+  correcta: true
+  porque:
+    es: Con 10 grados de libertad.
+    en: With 10 degrees of freedom.
+pistas:
+- es: 10 grados de libertad y 0,025 en cada cola.
+  en: 10 degrees of freedom and 0,025 in each tail.
+explicacion:
+  es: $t = \dfrac{0{,}6}{0{,}25} = 2{,}4$ ([[contraste-de-la-pendiente]]).
+  en: $t = \dfrac{0{,}6}{0{,}25} = 2{,}4$ ([[contraste-de-la-pendiente|test for the slope]]).

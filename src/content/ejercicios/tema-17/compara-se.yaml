@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- error-estandar-residual
+enunciado:
+  es: Dos rectas predicen la misma $y$ con los mismos datos y una sola $x$ cada una. La A tiene $s_e =
+    3$ y la B, $s_e = 5$. ¿Cuál tiene mayor $R^2$?
+  en: Two lines predict the same $y$ with the same data and a single $x$ each. A has $s_e = 3$ and B,
+    $s_e = 5$. Which one has the larger $R^2$?
+opciones:
+- texto:
+    es: Depende de las pendientes
+    en: It depends on the slopes
+  porque:
+    es: Basta con $SC_R$ y $S_{yy}$.
+    en: $SC_R$ and $S_{yy}$ are enough.
+- texto:
+    es: La recta A
+    en: Line A
+  correcta: true
+  porque:
+    es: Tiene menos error, y $S_{yy}$ es la misma.
+    en: It has less error, and $S_{yy}$ is the same.
+- texto:
+    es: Tienen el mismo
+    en: They have the same
+  porque:
+    es: $SC_R$ es distinta.
+    en: $SC_R$ is different.
+- texto:
+    es: La recta B
+    en: Line B
+  porque:
+    es: Más error es menos $R^2$.
+    en: More error is less $R^2$.
+pistas:
+- es: $R^2 = 1 - \dfrac{SC_R}{S_{yy}}$.
+  en: $R^2 = 1 - \dfrac{SC_R}{S_{yy}}$.
+explicacion:
+  es: Con la misma $y$ y el mismo $n$, menos $s_e$ es más $R^2$ ([[error-estandar-residual]]).
+  en: With the same $y$ and the same $n$, a smaller $s_e$ means a larger $R^2$ ([[error-estandar-residual|residual
+    standard error]]).

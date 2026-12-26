@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grafico-cuantil-cuantil
+enunciado:
+  es: ¿Verdadero o falso? Para la regresión lineal, la variable $x$ tiene que seguir una normal.
+  en: True or false? For linear regression, the variable $x$ must follow a normal.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué se dibuja en el gráfico Q-Q?
+  en: What is drawn in the Q-Q plot?
+explicacion:
+  es: Los que tienen que ser normales son los errores; por eso se dibujan los residuos ([[grafico-cuantil-cuantil]]).
+  en: It is the errors that must be normal; that is why the residuals are drawn ([[grafico-cuantil-cuantil|Q-Q
+    plot]]).

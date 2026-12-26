@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- intervalo-de-prediccion
+enunciado:
+  es: La recta es $\hat{y} = 1{,}5 + 0{,}8x$, con $n = 12$, $s_e = 2$, $\bar{x} = 12$ y $S_{xx} = 90$.
+    ¿Cuál es el intervalo del 95 % para **un caso nuevo** con $x_0 = 15$? Usa $t_{0,025} = 2{,}2281$.
+  en: The line is $\hat{y} = 1{,}5 + 0{,}8x$, with $n = 12$, $s_e = 2$, $\bar{x} = 12$ and $S_{xx} = 90$.
+    What is the 95 % interval for **one new case** with $x_0 = 15$? Use $t_{0,025} = 2{,}2281$.
+respuesta:
+  punto:
+  - 8,652495
+  - 18,347505
+etiqueta:
+  es: $IP =$
+  en: $IP =$
+decimales: 2
+pistas:
+- es: $\hat{y}_0$ y el margen con el 1 dentro de la raíz.
+  en: $\hat{y}_0$ and the margin with the 1 inside the root.
+explicacion:
+  es: $\hat{y}_0 = 13{,}5$ y el margen es $2{,}2281 \cdot 2\sqrt{1 + \dfrac{1}{12} + \dfrac{(15 - 12)^2}{90}}
+    \approx 4{,}848$ ([[intervalo-de-prediccion]]).
+  en: $\hat{y}_0 = 13{,}5$ and the margin is $2{,}2281 \cdot 2\sqrt{1 + \dfrac{1}{12} + \dfrac{(15 - 12)^2}{90}}
+    \approx 4{,}848$ ([[intervalo-de-prediccion|prediction interval]]).

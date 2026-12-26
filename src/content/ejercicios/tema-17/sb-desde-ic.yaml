@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: 'Un artículo solo da el intervalo del 95 % de la pendiente, $(1{,}2;\ 5{,}2)$, con 18 datos. ¿Cuánto
+    vale $t$ para $H_0: \beta_1 = 0$? Usa $t_{0,025} = 2{,}1199$.'
+  en: 'An article only gives the 95 % interval of the slope, $(1{,}2;\ 5{,}2)$, with 18 data. What is
+    $t$ for $H_0: \beta_1 = 0$? Use $t_{0,025} = 2{,}1199$.'
+respuesta:
+  valor: 3,3918
+etiqueta:
+  es: $t =$
+  en: $t =$
+decimales: 2
+pistas:
+- es: El centro es $b$ y el margen, $t_{0,025} \cdot s_b$.
+  en: The centre is $b$ and the margin, $t_{0,025} \cdot s_b$.
+explicacion:
+  es: $b = 3{,}2$, $s_b = \dfrac{2}{2{,}1199} \approx 0{,}9434$ y $t = \dfrac{3{,}2 \cdot 2{,}1199}{2}
+    \approx 3{,}3918$ ([[contraste-de-la-pendiente]]).
+  en: $b = 3{,}2$, $s_b = \dfrac{2}{2{,}1199} \approx 0{,}9434$ and $t = \dfrac{3{,}2 \cdot 2{,}1199}{2}
+    \approx 3{,}3918$ ([[contraste-de-la-pendiente|test for the slope]]).

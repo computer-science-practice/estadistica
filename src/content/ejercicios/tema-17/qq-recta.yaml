@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grafico-cuantil-cuantil
+enunciado:
+  es: En un gráfico Q-Q, los puntos están casi todos sobre la recta. ¿Qué indica?
+  en: In a Q-Q plot, almost all the points are on the line. What does it show?
+opciones:
+- texto:
+    es: Que $R^2$ es casi 1
+    en: That $R^2$ is almost 1
+  porque:
+    es: No tiene que ver con el ajuste.
+    en: It has nothing to do with the fit.
+- texto:
+    es: Que la relación entre $x$ e $y$ es una recta
+    en: That the relation between $x$ and $y$ is a line
+  porque:
+    es: Eso se ve en el gráfico de residuos.
+    en: That shows in the residual plot.
+- texto:
+    es: Que la varianza es constante
+    en: That the variance is constant
+  porque:
+    es: Eso se ve en el gráfico de residuos.
+    en: That shows in the residual plot.
+- texto:
+    es: Que los residuos son casi normales
+    en: That the residuals are almost normal
+  correcta: true
+  porque:
+    es: Es lo que compara este gráfico.
+    en: That is what this plot compares.
+pistas:
+- es: ¿Con qué distribución se comparan los datos?
+  en: Which distribution are the data compared with?
+explicacion:
+  es: Se dibuja con `qqnorm` y `qqline` ([[grafico-cuantil-cuantil]]).
+  en: It is drawn with `qqnorm` and `qqline` ([[grafico-cuantil-cuantil|Q-Q plot]]).

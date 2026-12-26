@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: La distancia pasa de km a metros. ¿Qué les pasa a $b$, a $s_b$ y a $t$?
+  en: The distance goes from km to metres. What happens to $b$, $s_b$ and $t$?
+opciones:
+- texto:
+    es: Ninguno cambia
+    en: None of them changes
+  porque:
+    es: $b$ son minutos por cada unidad de $x$.
+    en: $b$ is minutes per unit of $x$.
+- texto:
+    es: $b$ y $s_b$ se dividen entre 1000, y $t$ no cambia
+    en: $b$ and $s_b$ are divided by 1000, and $t$ does not change
+  correcta: true
+  porque:
+    es: El cociente se queda igual.
+    en: The quotient stays the same.
+- texto:
+    es: Los tres se dividen entre 1000
+    en: All three are divided by 1000
+  porque:
+    es: $t$ no tiene unidades.
+    en: $t$ has no units.
+- texto:
+    es: $b$ se divide entre 1000, y $s_b$ y $t$ no cambian
+    en: $b$ is divided by 1000, and $s_b$ and $t$ do not change
+  porque:
+    es: $s_b$ tiene las mismas unidades que $b$.
+    en: $s_b$ has the same units as $b$.
+pistas:
+- es: ¿Cuántos minutos más son por cada **metro**?
+  en: How many more minutes is it for each **metre**?
+explicacion:
+  es: Las conclusiones no pueden depender de las unidades ([[contraste-de-la-pendiente]]).
+  en: The conclusions cannot depend on the units ([[contraste-de-la-pendiente|test for the slope]]).

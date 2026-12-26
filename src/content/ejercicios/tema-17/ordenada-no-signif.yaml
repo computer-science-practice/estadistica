@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: En una recta, `(Intercept)` tiene un p-valor de 0,7 y la pendiente, de 0,001. ¿Hay relación entre
+    $x$ e $y$?
+  en: In a line, `(Intercept)` has a p-value of 0,7 and the slope, of 0,001. Is there a relation between
+    $x$ and $y$?
+opciones:
+- texto:
+    es: 'No: el p-valor medio pasa de 0,05'
+    en: 'No: the mean p-value is over 0,05'
+  porque:
+    es: Los p-valores no se promedian.
+    en: P-values are not averaged.
+- texto:
+    es: 'No: tienen que salir significativas las dos'
+    en: 'No: both must be significant'
+  porque:
+    es: La ordenada en el origen no mide la relación.
+    en: The intercept does not measure the relation.
+- texto:
+    es: 'Sí: la relación la dice la pendiente'
+    en: 'Yes: the slope tells about the relation'
+  correcta: true
+  porque:
+    es: El otro p-valor es de si la recta pasa por el origen.
+    en: The other p-value is about whether the line goes through the origin.
+- texto:
+    es: 'No se sabe: se contradicen'
+    en: 'Unknown: they contradict each other'
+  porque:
+    es: Contrastan cosas distintas.
+    en: They test different things.
+pistas:
+- es: ¿Qué coeficiente multiplica a la $x$?
+  en: Which coefficient multiplies the $x$?
+explicacion:
+  es: Que $\beta_0$ pueda ser 0 no importa casi nunca ([[contraste-de-la-pendiente]]).
+  en: Whether $\beta_0$ may be 0 hardly ever matters ([[contraste-de-la-pendiente|test for the slope]]).

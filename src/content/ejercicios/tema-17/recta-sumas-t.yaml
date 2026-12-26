@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: De 27 datos, $S_{xx} = 100$, $S_{xy} = 60$ y $S_{yy} = 136$. ¿Cuánto vale el $t$ de la pendiente?
+  en: For 27 data, $S_{xx} = 100$, $S_{xy} = 60$ and $S_{yy} = 136$. What is the $t$ of the slope?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $t =$
+  en: $t =$
+pistas:
+- es: $SC_R = 136 - \dfrac{60^2}{100}$.
+  en: $SC_R = 136 - \dfrac{60^2}{100}$.
+explicacion:
+  es: $b = 0{,}6$, $SC_R = 100$, $s_e = \sqrt{\dfrac{100}{25}} = 2$, $s_b = \dfrac{2}{\sqrt{100}} = 0{,}2$
+    y $t = \dfrac{0{,}6}{0{,}2} = 3$ ([[contraste-de-la-pendiente]]).
+  en: $b = 0{,}6$, $SC_R = 100$, $s_e = \sqrt{\dfrac{100}{25}} = 2$, $s_b = \dfrac{2}{\sqrt{100}} = 0{,}2$
+    and $t = \dfrac{0{,}6}{0{,}2} = 3$ ([[contraste-de-la-pendiente|test for the slope]]).

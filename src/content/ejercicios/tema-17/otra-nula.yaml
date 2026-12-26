@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: 'El fabricante dice que cada kilómetro gasta 4 % de batería. Con 26 pruebas sale $b = 4{,}6$ y $s_b
+    = 0{,}25$. ¿Cuánto vale $t$ para $H_0: \beta_1 = 4$?'
+  en: 'The manufacturer says that each kilometre uses 4 % of the battery. With 26 tests we get $b = 4{,}6$
+    and $s_b = 0{,}25$. What is $t$ for $H_0: \beta_1 = 4$?'
+respuesta:
+  valor: 2,4
+etiqueta:
+  es: $t =$
+  en: $t =$
+pistas:
+- es: Ahora $H_0$ no dice 0.
+  en: Now $H_0$ does not say 0.
+explicacion:
+  es: '$t = \dfrac{4{,}6 - 4}{0{,}25} = 2{,}4$. Con 24 grados de libertad, el valor crítico bilateral
+    al 5 % es 2,0639: gasta más de lo que dice ([[contraste-de-la-pendiente]]).'
+  en: '$t = \dfrac{4{,}6 - 4}{0{,}25} = 2{,}4$. With 24 degrees of freedom, the two-sided critical value
+    at 5 % is 2,0639: it uses more than claimed ([[contraste-de-la-pendiente|test for the slope]]).'

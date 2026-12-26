@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- error-estandar-residual
+enunciado:
+  es: Se ajusta una recta a $20$ datos. ¿Cuántos grados de libertad quedan para los residuos?
+  en: A line is fitted to $20$ data. How many degrees of freedom are left for the residuals?
+respuesta:
+  valor: '18'
+pistas:
+- es: La recta estima dos números.
+  en: The line estimates two numbers.
+explicacion:
+  es: $n - 2 = 20 - 2 = 18$, uno por $a$ y otro por $b$ ([[error-estandar-residual]]).
+  en: $n - 2 = 20 - 2 = 18$, one for $a$ and one for $b$ ([[error-estandar-residual|residual standard
+    error]]).

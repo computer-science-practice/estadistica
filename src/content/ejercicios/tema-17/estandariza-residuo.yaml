@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- error-estandar-residual
+enunciado:
+  es: Un viaje tiene un residuo de 11,3 minutos en una recta con $s_e = 3{,}77$. ¿A cuántas veces $s_e$
+    está de la recta?
+  en: A trip has a residual of 11,3 minutes in a line with $s_e = 3{,}77$. How many times $s_e$ is it
+    away from the line?
+respuesta:
+  valor: 2,9973
+decimales: 2
+pistas:
+- es: Divide.
+  en: Divide.
+explicacion:
+  es: '$\dfrac{11{,}3}{3{,}77} \approx 3$: con errores normales pasa unas 3 veces de cada 1000 ([[error-estandar-residual]]).'
+  en: '$\dfrac{11{,}3}{3{,}77} \approx 3$: with normal errors it happens about 3 times in 1000 ([[error-estandar-residual|residual
+    standard error]]).'

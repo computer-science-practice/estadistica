@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: 'R da un p-valor de 0,08 para una pendiente **positiva**. Se había planteado antes $H_1: \beta_1
+    > 0$. ¿Cuál es el p-valor?'
+  en: 'R gives a p-value of 0,08 for a **positive** slope. $H_1: \beta_1 > 0$ had been set beforehand.
+    What is the p-value?'
+respuesta:
+  valor: 0,04
+pistas:
+- es: R da siempre el bilateral.
+  en: R always gives the two-sided one.
+explicacion:
+  es: 'La estimación va en el sentido de $H_1$, así que es una sola cola: $\dfrac{0{,}08}{2} = 0{,}04$
+    ([[contraste-de-la-pendiente]]).'
+  en: 'The estimate goes in the direction of $H_1$, so it is a single tail: $\dfrac{0{,}08}{2} = 0{,}04$
+    ([[contraste-de-la-pendiente|test for the slope]]).'

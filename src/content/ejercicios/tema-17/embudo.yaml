@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grafico-de-residuos
+enunciado:
+  es: En un gráfico de residuos, los puntos se abren cada vez más hacia la derecha. ¿Qué condición falla?
+  en: In a residual plot, the points open up more and more towards the right. Which condition fails?
+opciones:
+- texto:
+    es: La normalidad
+    en: Normality
+  porque:
+    es: Se mira en el gráfico Q-Q.
+    en: It is checked in the Q-Q plot.
+- texto:
+    es: La varianza constante
+    en: Constant variance
+  correcta: true
+  porque:
+    es: La dispersión crece con la predicción.
+    en: The spread grows with the prediction.
+- texto:
+    es: La independencia
+    en: Independence
+  porque:
+    es: No se ve en la abertura de la nube.
+    en: It does not show in how the cloud opens up.
+- texto:
+    es: La linealidad
+    en: Linearity
+  porque:
+    es: Se vería una curva.
+    en: A curve would show.
+pistas:
+- es: Tiene forma de embudo.
+  en: It is shaped like a funnel.
+explicacion:
+  es: Las predicciones grandes son menos precisas ([[grafico-de-residuos]]).
+  en: Large predictions are less accurate ([[grafico-de-residuos|residual plot]]).

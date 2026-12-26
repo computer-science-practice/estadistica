@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- intervalo-de-prediccion
+enunciado:
+  es: Quieres saber entre qué valores estará la duración de **tu** próximo viaje de 3 km. ¿Qué opción
+    de `predict` usas?
+  en: You want to know between which values the duration of **your** next 3 km trip will be. Which option
+    of `predict` do you use?
+opciones:
+- texto:
+    es: '`interval = "confidence"`'
+    en: '`interval = "confidence"`'
+  porque:
+    es: Es para la media de los viajes de 3 km.
+    en: It is for the mean of 3 km trips.
+- texto:
+    es: '`interval = "residual"`'
+    en: '`interval = "residual"`'
+  porque:
+    es: No existe esa opción.
+    en: That option does not exist.
+- texto:
+    es: '`interval = "prediction"`'
+    en: '`interval = "prediction"`'
+  correcta: true
+  porque:
+    es: Es un caso, no una media.
+    en: It is one case, not a mean.
+- texto:
+    es: '`interval = "mean"`'
+    en: '`interval = "mean"`'
+  porque:
+    es: No existe esa opción.
+    en: That option does not exist.
+pistas:
+- es: ¿Una media o un caso?
+  en: A mean or one case?
+explicacion:
+  es: Sale más ancho, porque cada viaje es distinto ([[intervalo-de-prediccion]]).
+  en: It comes out wider, because each trip is different ([[intervalo-de-prediccion|prediction interval]]).

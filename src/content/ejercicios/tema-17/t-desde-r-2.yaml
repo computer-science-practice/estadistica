@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: 'El contraste de la pendiente se puede hacer solo con $r$: $t = \dfrac{r\sqrt{n - 2}}{\sqrt{1 -
+    r^2}}$. ¿Cuánto vale $t$ con $r = -0{,}4$ y $n = 27$?'
+  en: 'The test for the slope can be done with $r$ alone: $t = \dfrac{r\sqrt{n - 2}}{\sqrt{1 - r^2}}$.
+    What is $t$ with $r = -0{,}4$ and $n = 27$?'
+respuesta:
+  valor: -2,182179
+etiqueta:
+  es: $t =$
+  en: $t =$
+decimales: 3
+pistas:
+- es: Sustituye con cuidado las raíces.
+  en: Substitute the roots with care.
+explicacion:
+  es: $t = \dfrac{-0{,}4\sqrt{25}}{\sqrt{1 - 0{,}16}} \approx -2{,}1822$, con $25$ grados de libertad
+    ([[contraste-de-la-pendiente]]).
+  en: $t = \dfrac{-0{,}4\sqrt{25}}{\sqrt{1 - 0{,}16}} \approx -2{,}1822$, with $25$ degrees of freedom
+    ([[contraste-de-la-pendiente|test for the slope]]).

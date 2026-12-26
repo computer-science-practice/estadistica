@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- error-estandar-residual
+enunciado:
+  es: ¿Cuánto vale el error estándar residual, $s_e$, de la recta de regresión?
+  en: What is the residual standard error, $s_e$, of the regression line?
+figura:
+  codigo:
+    es: 'x  1  2   3   4   5
+
+      y  4  6  11  12  17'
+    en: 'x  1  2   3   4   5
+
+      y  4  6  11  12  17'
+respuesta:
+  valor: 1,095445
+etiqueta:
+  es: $s_e =$
+  en: $s_e =$
+decimales: 3
+pistas:
+- es: $SC_R = S_{yy} - \dfrac{S_{xy}^2}{S_{xx}}$, entre $n - 2$, y la raíz.
+  en: $SC_R = S_{yy} - \dfrac{S_{xy}^2}{S_{xx}}$, over $n - 2$, and the root.
+explicacion:
+  es: $SC_R = 106 - \dfrac{(32)^2}{10} \approx 3{,}6$ y $s_e = \sqrt{\dfrac{3{,}6}{3}} \approx 1{,}095$
+    ([[error-estandar-residual]]).
+  en: $SC_R = 106 - \dfrac{(32)^2}{10} \approx 3{,}6$ and $s_e = \sqrt{\dfrac{3{,}6}{3}} \approx 1{,}095$
+    ([[error-estandar-residual|residual standard error]]).

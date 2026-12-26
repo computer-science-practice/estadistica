@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: ¿Verdadero o falso? Un p-valor de $10^{-9}$ en la pendiente quiere decir que $x$ explica casi toda
+    la variación de $y$.
+  en: True or false? A p-value of $10^{-9}$ for the slope means that $x$ explains almost all the variation
+    of $y$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué número dice cuánto explica?
+  en: Which number says how much it explains?
+explicacion:
+  es: Dice que la relación existe; cuánto explica lo dice $R^2$, que puede ser pequeño ([[contraste-de-la-pendiente]]).
+  en: It says that the relation exists; how much it explains is given by $R^2$, which may be small ([[contraste-de-la-pendiente|test
+    for the slope]]).

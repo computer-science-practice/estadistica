@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- error-estandar-residual
+enunciado:
+  es: La suma de los cuadrados de los residuos es $225$, con $11$ datos. ¿Cuánto vale $s_e$?
+  en: The sum of the squares of the residuals is $225$, with $11$ data. What is $s_e$?
+respuesta:
+  valor: '5'
+etiqueta:
+  es: $s_e =$
+  en: $s_e =$
+pistas:
+- es: $s_e = \sqrt{\dfrac{SC_R}{n - 2}}$.
+  en: $s_e = \sqrt{\dfrac{SC_R}{n - 2}}$.
+explicacion:
+  es: $s_e = \sqrt{\dfrac{225}{9}} = 5$ ([[error-estandar-residual]]).
+  en: $s_e = \sqrt{\dfrac{225}{9}} = 5$ ([[error-estandar-residual|residual standard error]]).

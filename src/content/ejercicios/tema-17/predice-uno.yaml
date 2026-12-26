@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- intervalo-de-prediccion
+enunciado:
+  es: ¿Qué se puede decir de un viaje de 2 km, según esta salida?
+  en: What can be said about a 2 km trip, according to this output?
+figura:
+  codigo:
+    es: "> modelo <- lm(duracion ~ distancia, data = viajes)\n> round(predict(modelo, data.frame(distancia\
+      \ = 2), interval = \"prediction\"), 1)\n   fit lwr  upr\n1 11.9 4.5 19.4"
+    en: "> model <- lm(duration ~ distance, data = trips)\n> round(predict(model, data.frame(distance\
+      \ = 2), interval = \"prediction\"), 1)\n   fit lwr  upr\n1 11.9 4.5 19.4"
+opciones:
+- texto:
+    es: Uno cualquiera durará, con un 95 %, entre 4,5 y 19,4 minutos
+    en: Any single one will last, with 95 %, between 4,5 and 19,4 minutes
+  correcta: true
+  porque:
+    es: Es el intervalo para un caso.
+    en: It is the interval for one case.
+- texto:
+    es: Todos los de 2 km duran entre 4,5 y 19,4 minutos
+    en: All the 2 km ones last between 4,5 and 19,4 minutes
+  porque:
+    es: El 5 % puede quedar fuera.
+    en: 5 % may be outside.
+- texto:
+    es: El 95 % de **todos** los viajes dura entre 4,5 y 19,4 minutos
+    en: 95 % of **all** the trips last between 4,5 and 19,4 minutes
+  porque:
+    es: Solo habla de los de 2 km.
+    en: It is only about the 2 km ones.
+- texto:
+    es: La media de los de 2 km está entre 4,5 y 19,4 minutos
+    en: The mean of the 2 km ones is between 4,5 and 19,4 minutes
+  porque:
+    es: Para la media es más estrecho.
+    en: For the mean it is narrower.
+pistas:
+- es: ¿Qué `interval` se ha pedido?
+  en: Which `interval` was requested?
+explicacion:
+  es: El centro, 11,9, es la predicción de la recta ([[intervalo-de-prediccion]]).
+  en: The centre, 11,9, is the prediction of the line ([[intervalo-de-prediccion|prediction interval]]).

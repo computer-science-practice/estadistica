@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: ¿Cuál es el **error estándar** de la pendiente en esta salida?
+  en: What is the **standard error** of the slope in this output?
+figura:
+  codigo:
+    es: "> round(summary(lm(duracion ~ distancia, data = viajes))$coefficients, 4)\n            Estimate\
+      \ Std. Error t value Pr(>|t|)\n(Intercept)   2.0833     0.6430  3.2400   0.0014\ndistancia     4.9223\
+      \     0.1938 25.4043   0.0000"
+    en: "> round(summary(lm(duration ~ distance, data = trips))$coefficients, 4)\n            Estimate\
+      \ Std. Error t value Pr(>|t|)\n(Intercept)   2.0833     0.6430  3.2400   0.0014\ndistance      4.9223\
+      \     0.1938 25.4043   0.0000"
+respuesta:
+  valor: 0,1938
+etiqueta:
+  es: $s_b =$
+  en: $s_b =$
+decimales: 4
+pistas:
+- es: Fila de la distancia, columna `Std. Error`.
+  en: Distance row, `Std. Error` column.
+explicacion:
+  es: La otra fila es la de la ordenada en el origen ([[contraste-de-la-pendiente]]).
+  en: The other row is that of the intercept ([[contraste-de-la-pendiente|test for the slope]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- modelo-de-regresion
+enunciado:
+  es: Con 500 datos, ¿qué fallo es más grave para las conclusiones?
+  en: With 500 data, which failure is most serious for the conclusions?
+opciones:
+- texto:
+    es: Que los errores no sean del todo normales
+    en: That the errors are not quite normal
+  porque:
+    es: Con muchos datos importa poco.
+    en: With many data it matters little.
+- texto:
+    es: Que la ordenada en el origen no tenga sentido
+    en: That the intercept makes no sense
+  porque:
+    es: Pasa a menudo y no estropea nada.
+    en: It often happens and spoils nothing.
+- texto:
+    es: Que la relación sea una curva
+    en: That the relation is a curve
+  correcta: true
+  porque:
+    es: La recta diría algo falso para muchas $x$.
+    en: The line would say something false for many $x$.
+- texto:
+    es: Que la $x$ no sea normal
+    en: That the $x$ is not normal
+  porque:
+    es: No es una condición.
+    en: It is not a condition.
+pistas:
+- es: El teorema del límite central ayuda con una de ellas.
+  en: The central limit theorem helps with one of them.
+explicacion:
+  es: La linealidad es lo primero que se mira ([[modelo-de-regresion]]).
+  en: Linearity is the first thing to look at ([[modelo-de-regresion|regression model]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- intervalo-de-prediccion
+enunciado:
+  es: Con muchos datos, $s_e = 3{,}8$. Para una $x_0$ cercana a la media, ¿cuál es, más o menos, el margen
+    del intervalo de predicción del 95 %? Usa 1,96 y solo el 1 de la raíz.
+  en: With many data, $s_e = 3{,}8$. For an $x_0$ near the mean, what is, roughly, the margin of the 95 %
+    prediction interval? Use 1,96 and only the 1 in the root.
+respuesta:
+  valor: 7,448
+decimales: 2
+pistas:
+- es: Los otros sumandos son casi 0.
+  en: The other terms are almost 0.
+explicacion:
+  es: $1{,}96 \cdot 3{,}8 = 7{,}448$ ([[intervalo-de-prediccion]]).
+  en: $1{,}96 \cdot 3{,}8 = 7{,}448$ ([[intervalo-de-prediccion|prediction interval]]).

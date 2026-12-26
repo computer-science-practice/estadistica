@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- modelo-de-regresion
+enunciado:
+  es: La recta verdadera es $y = 10 + 3x + \varepsilon$, con $\sigma = 2$. ¿Cuál es la probabilidad de
+    que un caso con $x = 5$ tenga $y > 27$?
+  en: The true line is $y = 10 + 3x + \varepsilon$, with $\sigma = 2$. What is the probability that a
+    case with $x = 5$ has $y > 27$?
+respuesta:
+  valor: 0,1587
+decimales: 4
+pistas:
+- es: Para $x = 5$, $y$ es normal de media 25.
+  en: For $x = 5$, $y$ is normal with mean 25.
+explicacion:
+  es: $z = \dfrac{27 - 25}{2} = 1$ y $1 - 0{,}8413 = 0{,}1587$ ([[modelo-de-regresion]]).
+  en: $z = \dfrac{27 - 25}{2} = 1$ and $1 - 0{,}8413 = 0{,}1587$ ([[modelo-de-regresion|regression model]]).

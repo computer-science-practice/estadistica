@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- error-estandar-residual
+enunciado:
+  es: Con 52 datos, $R^2 = 0{,}8$ y $S_{yy} = 1000$. ¿Cuánto vale $s_e$?
+  en: With 52 data, $R^2 = 0{,}8$ and $S_{yy} = 1000$. What is $s_e$?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $s_e =$
+  en: $s_e =$
+pistas:
+- es: $SC_R = (1 - R^2) \cdot S_{yy}$.
+  en: $SC_R = (1 - R^2) \cdot S_{yy}$.
+explicacion:
+  es: $SC_R = 0{,}2 \cdot 1000 = 200$ y $s_e = \sqrt{\dfrac{200}{50}} = 2$ ([[error-estandar-residual]]).
+  en: $SC_R = 0{,}2 \cdot 1000 = 200$ and $s_e = \sqrt{\dfrac{200}{50}} = 2$ ([[error-estandar-residual|residual
+    standard error]]).

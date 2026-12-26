@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- grafico-cuantil-cuantil
+enunciado:
+  es: Unos residuos tienen media 0 y una cola muy larga **a la derecha**. ¿Qué parte del gráfico Q-Q se
+    separa más de la recta?
+  en: Some residuals have mean 0 and a very long tail **to the right**. Which part of the Q-Q plot strays
+    furthest from the line?
+opciones:
+- texto:
+    es: 'Ninguna: la media es 0'
+    en: 'None: the mean is 0'
+  porque:
+    es: La media no dice nada de la forma.
+    en: The mean says nothing about the shape.
+- texto:
+    es: El centro, por encima
+    en: The middle, above it
+  porque:
+    es: Lo raro está en el extremo.
+    en: The odd part is at the end.
+- texto:
+    es: La derecha, por encima
+    en: The right, above it
+  correcta: true
+  porque:
+    es: Los residuos grandes lo son más que en una normal.
+    en: The large residuals are larger than in a normal.
+- texto:
+    es: La derecha, por debajo
+    en: The right, below it
+  porque:
+    es: Eso sería una cola corta.
+    en: That would be a short tail.
+pistas:
+- es: La cola derecha son los residuos más grandes.
+  en: The right tail holds the largest residuals.
+explicacion:
+  es: Puede arreglarse, por ejemplo, con el logaritmo de $y$ ([[grafico-cuantil-cuantil]]).
+  en: It may be fixed, for example, with the logarithm of $y$ ([[grafico-cuantil-cuantil|Q-Q plot]]).

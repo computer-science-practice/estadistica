@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: Con $17$ datos, $b = 6$ y $s_b = 1{,}5$. ¿Cuál es el intervalo del 95 % para $\beta_1$? Usa $t_{0,025}
+    = 2{,}1314$.
+  en: With $17$ data, $b = 6$ and $s_b = 1{,}5$. What is the 95 % interval for $\beta_1$? Use $t_{0,025}
+    = 2{,}1314$.
+respuesta:
+  punto:
+  - 2,802826
+  - 9,197174
+etiqueta:
+  es: $IC =$
+  en: $IC =$
+decimales: 3
+pistas:
+- es: $b \pm t_{\alpha/2} \cdot s_b$.
+  en: $b \pm t_{\alpha/2} \cdot s_b$.
+explicacion:
+  es: El margen es $2{,}1314 \cdot 1{,}5 \approx 3{,}197$, con $15$ grados de libertad ([[contraste-de-la-pendiente]]).
+  en: The margin is $2{,}1314 \cdot 1{,}5 \approx 3{,}197$, with $15$ degrees of freedom ([[contraste-de-la-pendiente|test
+    for the slope]]).

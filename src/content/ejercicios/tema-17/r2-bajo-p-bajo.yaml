@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: La valoración según la distancia da un p-valor de $1{,}4 \cdot 10^{-5}$ y $R^2 = 0{,}077$. ¿Cómo
+    se lee?
+  en: The rating by distance gives a p-value of $1{,}4 \cdot 10^{-5}$ and $R^2 = 0{,}077$. How is it read?
+opciones:
+- texto:
+    es: Hay relación, y es muy fuerte
+    en: There is a relation, and it is very strong
+  porque:
+    es: Un p-valor bajo no mide la fuerza.
+    en: A low p-value does not measure strength.
+- texto:
+    es: Hay relación, pero es débil
+    en: There is a relation, but it is weak
+  correcta: true
+  porque:
+    es: Existe, y solo explica el 7,7 %.
+    en: It exists, and only explains 7,7 %.
+- texto:
+    es: No hay relación, porque $R^2$ es casi 0
+    en: There is no relation, because $R^2$ is almost 0
+  porque:
+    es: El contraste la detecta.
+    en: The test detects it.
+- texto:
+    es: Los dos números se contradicen
+    en: Both numbers contradict each other
+  porque:
+    es: Responden a preguntas distintas.
+    en: They answer different questions.
+pistas:
+- es: Una cosa es que exista y otra, que sea fuerte.
+  en: Existing is one thing and being strong is another.
+explicacion:
+  es: Con 240 datos se detectan relaciones pequeñas ([[contraste-de-la-pendiente]]).
+  en: With 240 data small relations are detected ([[contraste-de-la-pendiente|test for the slope]]).

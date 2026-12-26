@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelo-de-regresion
+enunciado:
+  es: Se mide la temperatura **cada hora** durante dos días seguidos y se ajusta una recta. ¿Qué condición
+    es más dudosa?
+  en: The temperature is measured **every hour** for two consecutive days and a line is fitted. Which
+    condition is most doubtful?
+opciones:
+- texto:
+    es: Que haya más de 30 datos
+    en: That there are more than 30 data
+  porque:
+    es: Hay 48, y además no es una condición.
+    en: There are 48, and it is not a condition anyway.
+- texto:
+    es: Que la pendiente sea positiva
+    en: That the slope is positive
+  porque:
+    es: No es una condición del modelo.
+    en: It is not a condition of the model.
+- texto:
+    es: Que los errores tengan media 0
+    en: That the errors have mean 0
+  porque:
+    es: Es la linealidad, y no depende de medir seguido.
+    en: That is linearity, and it does not depend on measuring in a row.
+- texto:
+    es: La independencia de los errores
+    en: Independence of the errors
+  correcta: true
+  porque:
+    es: Una hora se parece a la anterior.
+    en: One hour resembles the previous one.
+pistas:
+- es: ¿Se parecen unas medidas a las siguientes?
+  en: Do some measurements resemble the next ones?
+explicacion:
+  es: Con datos en el tiempo hay que tener cuidado ([[modelo-de-regresion]]).
+  en: With data over time care is needed ([[modelo-de-regresion|regression model]]).

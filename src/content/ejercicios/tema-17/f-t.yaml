@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: En una regresión con **una** sola $x$, la pendiente tiene $t = 6$. ¿Cuánto vale `F-statistic`?
+  en: In a regression with a **single** $x$, the slope has $t = 6$. What is `F-statistic`?
+respuesta:
+  valor: '36'
+pistas:
+- es: $F = t^2$.
+  en: $F = t^2$.
+explicacion:
+  es: '$6^2 = 36$: los dos contrastan lo mismo ([[contraste-de-la-pendiente]]).'
+  en: '$6^2 = 36$: both test the same thing ([[contraste-de-la-pendiente|test for the slope]]).'

@@ -37,3 +37,4 @@ the page and the [tables](../tablas/).
 ## Regression
 
 16. [Correlation and simple linear regression](tema-16/) · [exam](tema-16/examen/)
+17. [Inference and diagnostics in regression](tema-17/) · [exam](tema-17/examen/)

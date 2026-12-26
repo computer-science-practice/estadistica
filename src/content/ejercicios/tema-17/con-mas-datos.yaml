@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- intervalo-de-prediccion
+enunciado:
+  es: Se pasa de 100 a 100 000 datos. ¿Qué les pasa a los dos intervalos para el mismo $x_0$?
+  en: We go from 100 to 100 000 data. What happens to both intervals for the same $x_0$?
+opciones:
+- texto:
+    es: Ninguno cambia, porque la recta es la misma
+    en: Neither changes, because the line is the same
+  porque:
+    es: La recta se conoce mucho mejor.
+    en: The line is known much better.
+- texto:
+    es: El de predicción se estrecha más que el de la media
+    en: The prediction one narrows more than that of the mean
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: Los dos se quedan casi sin anchura
+    en: Both are left with almost no width
+  porque:
+    es: Un caso suelto sigue teniendo su error.
+    en: A single case still has its own error.
+- texto:
+    es: El de la media casi desaparece; el de predicción, no
+    en: The one for the mean almost vanishes; the prediction one does not
+  correcta: true
+  porque:
+    es: El 1 de dentro de la raíz no depende de $n$.
+    en: The 1 inside the root does not depend on $n$.
+pistas:
+- es: ¿Qué parte de la fórmula no depende de $n$?
+  en: Which part of the formula does not depend on $n$?
+explicacion:
+  es: El de predicción se queda en unos $\pm 1{,}96 \cdot \sigma$ ([[intervalo-de-prediccion]]).
+  en: The prediction one stays at about $\pm 1{,}96 \cdot \sigma$ ([[intervalo-de-prediccion|prediction
+    interval]]).

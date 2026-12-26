@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: '¿Cuánto vale el estadístico $t$ para $H_0: \beta_1 = 0$ con estos datos?'
+  en: 'What is the statistic $t$ for $H_0: \beta_1 = 0$ with these data?'
+figura:
+  codigo:
+    es: 'x  1  2  3   4   5
+
+      y  5  7  8  12  13'
+    en: 'x  1  2  3   4   5
+
+      y  5  7  8  12  13'
+respuesta:
+  valor: 8,344554
+etiqueta:
+  es: $t =$
+  en: $t =$
+decimales: 2
+pistas:
+- es: $b$, $SC_R$, $s_e$, $s_b$ y $t$, por ese orden.
+  en: $b$, $SC_R$, $s_e$, $s_b$ and $t$, in that order.
+explicacion:
+  es: $b \approx 2{,}1$, $SC_R \approx 1{,}9$, $s_e \approx 0{,}7958$ y $s_b \approx 0{,}2517$, así que
+    $t \approx 8{,}34$, con $3$ grados de libertad ([[contraste-de-la-pendiente]]).
+  en: $b \approx 2{,}1$, $SC_R \approx 1{,}9$, $s_e \approx 0{,}7958$ and $s_b \approx 0{,}2517$, so $t
+    \approx 8{,}34$, with $3$ degrees of freedom ([[contraste-de-la-pendiente|test for the slope]]).

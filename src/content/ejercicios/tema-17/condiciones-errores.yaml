@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelo-de-regresion
+enunciado:
+  es: ¿Verdadero o falso? En el modelo de regresión, la $y$ tiene que ser normal si se juntan los datos
+    de todas las $x$.
+  en: True or false? In the regression model, the $y$ must be normal when the data of all the $x$ are
+    put together.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿De quién habla la condición?
+  en: Who is the condition about?
+explicacion:
+  es: 'La condición es de los **errores**: para cada $x$, la $y$ es normal alrededor de la recta ([[modelo-de-regresion]]).'
+  en: 'The condition is about the **errors**: for each $x$, the $y$ is normal around the line ([[modelo-de-regresion|regression
+    model]]).'

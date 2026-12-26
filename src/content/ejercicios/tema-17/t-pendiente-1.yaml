@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: 'La pendiente estimada es $4{,}8$ y su error estándar, $1{,}2$. ¿Cuánto vale el estadístico $t$
+    para $H_0: \beta_1 = 0$?'
+  en: 'The estimated slope is $4{,}8$ and its standard error, $1{,}2$. What is the statistic $t$ for $H_0:
+    \beta_1 = 0$?'
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $t =$
+  en: $t =$
+pistas:
+- es: $t = \dfrac{b}{s_b}$.
+  en: $t = \dfrac{b}{s_b}$.
+explicacion:
+  es: $t = \dfrac{4{,}8}{1{,}2} = 4$ ([[contraste-de-la-pendiente]]).
+  en: $t = \dfrac{4{,}8}{1{,}2} = 4$ ([[contraste-de-la-pendiente|test for the slope]]).

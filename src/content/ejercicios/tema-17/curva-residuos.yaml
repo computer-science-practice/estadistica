@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grafico-de-residuos
+enunciado:
+  es: Los residuos son negativos en los extremos y positivos en el centro. ¿Qué pasa?
+  en: The residuals are negative at the ends and positive in the middle. What is happening?
+opciones:
+- texto:
+    es: Todo va bien, porque suman 0
+    en: All is well, because they add up to 0
+  porque:
+    es: Siempre suman 0.
+    en: They always add up to 0.
+- texto:
+    es: Los errores no son normales, sino uniformes
+    en: The errors are not normal, but uniform
+  porque:
+    es: Lo que se ve es una forma, no una distribución.
+    en: What shows is a shape, not a distribution.
+- texto:
+    es: La pendiente es negativa, y por eso cambian
+    en: The slope is negative, and that is why they change
+  porque:
+    es: No depende del signo de la pendiente.
+    en: It does not depend on the sign of the slope.
+- texto:
+    es: La relación es una curva, no una recta
+    en: The relation is a curve, not a line
+  correcta: true
+  porque:
+    es: Los residuos conservan la forma que la recta no recoge.
+    en: The residuals keep the shape that the line misses.
+pistas:
+- es: Los residuos no tendrían que tener ninguna forma.
+  en: The residuals should have no shape at all.
+explicacion:
+  es: Falla la linealidad, que es la condición más importante ([[grafico-de-residuos]]).
+  en: Linearity fails, which is the most important condition ([[grafico-de-residuos|residual plot]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: '¿Qué quiere decir $H_0: \beta_1 = 0$?'
+  en: 'What does $H_0: \beta_1 = 0$ mean?'
+opciones:
+- texto:
+    es: Que las dos variables tienen la misma media
+    en: That both variables have the same mean
+  porque:
+    es: No compara medias.
+    en: It does not compare means.
+- texto:
+    es: Que $x$ no tiene relación lineal con $y$ en la población
+    en: That $x$ has no linear relation with $y$ in the population
+  correcta: true
+  porque:
+    es: La recta verdadera sería horizontal.
+    en: The true line would be horizontal.
+- texto:
+    es: Que la recta de la población pasa por el origen de coordenadas
+    en: That the population line goes through the origin
+  porque:
+    es: Eso sería $\beta_0 = 0$.
+    en: That would be $\beta_0 = 0$.
+- texto:
+    es: Que la pendiente de la recta de la muestra es 0
+    en: That the slope of the sample line is 0
+  porque:
+    es: Las hipótesis hablan de la población.
+    en: Hypotheses are about the population.
+pistas:
+- es: Si la pendiente es 0, ¿cambia $y$ con $x$?
+  en: If the slope is 0, does $y$ change with $x$?
+explicacion:
+  es: Es lo que contrasta R en la fila de la $x$ ([[contraste-de-la-pendiente]]).
+  en: It is what R tests in the row of the $x$ ([[contraste-de-la-pendiente|test for the slope]]).

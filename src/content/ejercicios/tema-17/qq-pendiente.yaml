@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- grafico-cuantil-cuantil
+enunciado:
+  es: En un gráfico Q-Q se dibujan los residuos **sin** dividir entre nada, y los puntos siguen una recta
+    que pasa por (0, 0) y por (2, 7,4). ¿Cuál es, más o menos, la desviación típica de los residuos?
+  en: In a Q-Q plot the residuals are drawn **without** dividing them by anything, and the points follow
+    a line through (0, 0) and (2, 7,4). What is, roughly, the standard deviation of the residuals?
+respuesta:
+  valor: 3,7
+pistas:
+- es: En horizontal está $z$, y un dato normal es $\mu + z\sigma$.
+  en: The horizontal axis is $z$, and a normal value is $\mu + z\sigma$.
+explicacion:
+  es: 'La pendiente de la recta es $\sigma$: $\dfrac{7{,}4}{2} = 3{,}7$ ([[grafico-cuantil-cuantil]]).'
+  en: 'The slope of the line is $\sigma$: $\dfrac{7{,}4}{2} = 3{,}7$ ([[grafico-cuantil-cuantil|Q-Q plot]]).'

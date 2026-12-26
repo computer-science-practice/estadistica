@@ -37,3 +37,4 @@ página y las [tablas](../tablas/).
 ## Regresión
 
 16. [Correlación y regresión lineal simple](tema-16/) · [examen](tema-16/examen/)
+17. [Inferencia y diagnóstico en la regresión](tema-17/) · [examen](tema-17/examen/)

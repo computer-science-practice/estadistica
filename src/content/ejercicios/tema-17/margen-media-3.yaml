@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- intervalo-de-prediccion
+enunciado:
+  es: Una recta con $n = 40$, $s_e = 3$, $\bar{x} = 9$ y $S_{xx} = 90$. ¿Cuál es el **margen** del intervalo
+    del 95 % para la **media** cuando $x_0 = 12$? Usa $t_{0,025} = 2{,}0244$.
+  en: A line with $n = 40$, $s_e = 3$, $\bar{x} = 9$ and $S_{xx} = 90$. What is the **margin** of the
+    95 % interval for the **mean** when $x_0 = 12$? Use $t_{0,025} = 2{,}0244$.
+respuesta:
+  valor: 2,1472
+decimales: 2
+pistas:
+- es: Sin el 1 dentro de la raíz.
+  en: Without the 1 inside the root.
+explicacion:
+  es: $2{,}0244 \cdot 3\sqrt{\dfrac{1}{40} + \dfrac{(12 - 9)^2}{90}} \approx 2{,}1472$ ([[intervalo-de-prediccion]]).
+  en: $2{,}0244 \cdot 3\sqrt{\dfrac{1}{40} + \dfrac{(12 - 9)^2}{90}} \approx 2{,}1472$ ([[intervalo-de-prediccion|prediction
+    interval]]).

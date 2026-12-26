@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: $b = 10$, $s_b = 2$ y el valor crítico es 2,1. ¿Cuál es el intervalo para $\beta_1$?
+  en: $b = 10$, $s_b = 2$ and the critical value is 2,1. What is the interval for $\beta_1$?
+respuesta:
+  punto:
+  - 5,8
+  - 14,2
+etiqueta:
+  es: $IC =$
+  en: $IC =$
+pistas:
+- es: $b \pm t_{\alpha/2} \cdot s_b$.
+  en: $b \pm t_{\alpha/2} \cdot s_b$.
+explicacion:
+  es: $10 \pm 2{,}1 \cdot 2 = 10 \pm 4{,}2$ ([[contraste-de-la-pendiente]]).
+  en: $10 \pm 2{,}1 \cdot 2 = 10 \pm 4{,}2$ ([[contraste-de-la-pendiente|test for the slope]]).

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: Alguien copia y pega cada dato, y pasa de 20 a 40 filas. La recta no cambia. ¿Qué le pasa al $t$
+    de la pendiente?
+  en: Someone copies and pastes each value, going from 20 to 40 rows. The line does not change. What happens
+    to the $t$ of the slope?
+opciones:
+- texto:
+    es: Se duplica, porque hay el doble de datos
+    en: It doubles, because there are twice as many data
+  porque:
+    es: Va con la raíz, no con $n$.
+    en: It goes with the root, not with $n$.
+- texto:
+    es: Se queda igual, porque la recta es la misma
+    en: It stays the same, because the line is the same
+  porque:
+    es: $n$ y $S_{xx}$ cambian.
+    en: $n$ and $S_{xx}$ change.
+- texto:
+    es: Crece alrededor de un 45 %, sin ningún dato nuevo
+    en: It grows by about 45 %, with no new data at all
+  correcta: true
+  porque:
+    es: $\sqrt{\dfrac{38}{18}} \approx 1{,}45$.
+    en: $\sqrt{\dfrac{38}{18}} \approx 1{,}45$ times.
+- texto:
+    es: Se reduce a la mitad, porque los datos están repetidos
+    en: It is halved, because the data are repeated
+  porque:
+    es: R no sabe que están repetidos.
+    en: R does not know that they are repeated.
+pistas:
+- es: $SC_R$ y $S_{xx}$ se duplican.
+  en: $SC_R$ and $S_{xx}$ double.
+explicacion:
+  es: Falla la independencia, y el p-valor sale falsamente pequeño ([[contraste-de-la-pendiente]]).
+  en: Independence fails, and the p-value comes out falsely small ([[contraste-de-la-pendiente|test for
+    the slope]]).

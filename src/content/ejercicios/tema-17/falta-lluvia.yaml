@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- modelo-de-regresion
+enunciado:
+  es: Se predicen los viajes del día con la temperatura, y los residuos salen casi todos **negativos los
+    días de lluvia**. ¿Qué se hace?
+  en: The day's trips are predicted from the temperature, and the residuals are almost all **negative
+    on rainy days**. What is done?
+opciones:
+- texto:
+    es: Meter la lluvia en el modelo, como otra $x$
+    en: Put the rain in the model, as another $x$
+  correcta: true
+  porque:
+    es: Los residuos dicen que falta esa variable.
+    en: The residuals say that this variable is missing.
+- texto:
+    es: Nada, porque la suma de todos es 0
+    en: Nothing, because they all add up to 0
+  porque:
+    es: Eso pasa siempre.
+    en: That always happens.
+- texto:
+    es: Quitar los días de lluvia, porque estropean la recta
+    en: Remove the rainy days, because they spoil the line
+  porque:
+    es: El modelo dejaría de valer para esos días.
+    en: The model would no longer work for those days.
+- texto:
+    es: Quitar la temperatura, porque se equivoca
+    en: Remove the temperature, because it is wrong
+  porque:
+    es: Sigue explicando una parte.
+    en: It still explains part of it.
+pistas:
+- es: Los residuos no tendrían que depender de nada conocido.
+  en: The residuals should not depend on anything known.
+explicacion:
+  es: Es la idea de la regresión múltiple, el tema 18 ([[modelo-de-regresion]]).
+  en: That is the idea of multiple regression, topic 18 ([[modelo-de-regresion|regression model]]).

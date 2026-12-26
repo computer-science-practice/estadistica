@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- intervalo-de-prediccion
+enunciado:
+  es: ¿Para qué $x_0$ es más estrecho el intervalo de la media?
+  en: For which $x_0$ is the interval of the mean narrowest?
+opciones:
+- texto:
+    es: Es igual para todas
+    en: It is the same for all
+  porque:
+    es: Depende de lo lejos que esté $x_0$ de la media.
+    en: It depends on how far $x_0$ is from the mean.
+- texto:
+    es: Para $x_0 = \bar{x}$
+    en: For $x_0 = \bar{x}$
+  correcta: true
+  porque:
+    es: El sumando $(x_0 - \bar{x})^2$ vale 0.
+    en: The term $(x_0 - \bar{x})^2$ is 0.
+- texto:
+    es: Para $x_0 = 0$
+    en: For $x_0 = 0$
+  porque:
+    es: Suele estar lejos de los datos.
+    en: It is usually far from the data.
+- texto:
+    es: Para la $x$ más grande
+    en: For the largest $x$
+  porque:
+    es: Ahí es más ancho.
+    en: It is wider there.
+pistas:
+- es: Mira la fórmula.
+  en: Look at the formula.
+explicacion:
+  es: Lejos de la media, un pequeño error en la pendiente se nota más ([[intervalo-de-prediccion]]).
+  en: Far from the mean, a small error in the slope is more noticeable ([[intervalo-de-prediccion|prediction
+    interval]]).

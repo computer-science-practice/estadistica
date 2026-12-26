@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: '¿Verdadero o falso? El intervalo del 95 % para $\beta_1$ es $(0{,}3;\ 1{,}9)$. ¿Se rechaza $H_0:
+    \beta_1 = 0$ al 5 %?'
+  en: 'True or false? The 95 % interval for $\beta_1$ is $(0{,}3;\ 1{,}9)$. Is $H_0: \beta_1 = 0$ rejected
+    at 5 %?'
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Está el 0 dentro?
+  en: Is 0 inside?
+explicacion:
+  es: 'El 0 queda fuera: hay relación, y es positiva ([[contraste-de-la-pendiente]]).'
+  en: '0 is outside: there is a relation, and it is positive ([[contraste-de-la-pendiente|test for the
+    slope]]).'

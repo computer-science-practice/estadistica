@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- grafico-de-residuos
+enunciado:
+  es: Se ajusta una recta a los puntos de $y = x^2$ con $x = 0, 1, 2, 3, 4$. La recta sale $\hat{y} =
+    -2 + 4x$. ¿Cuáles son los residuos de $x = 0$ y $x = 2$?
+  en: A line is fitted to the points of $y = x^2$ with $x = 0, 1, 2, 3, 4$. The line is $\hat{y} = -2
+    + 4x$. What are the residuals for $x = 0$ and $x = 2$?
+respuesta:
+  punto:
+  - '2'
+  - '-2'
+pistas:
+- es: $x^2 - (-2 + 4x)$.
+  en: $x^2 - (-2 + 4x)$.
+explicacion:
+  es: 'Son 2, −1, −2, −1 y 2: positivos en los extremos y negativos en el centro, la U que delata una
+    curva ([[grafico-de-residuos]]).'
+  en: 'They are 2, −1, −2, −1 and 2: positive at the ends and negative in the middle, the U that gives
+    away a curve ([[grafico-de-residuos|residual plot]]).'

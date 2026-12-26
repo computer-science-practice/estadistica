@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- intervalo-de-prediccion
+enunciado:
+  es: $s_e = 3$, $n = 100$ y $S_{xx} = 400$. El intervalo de la media tiene un margen de $2 \cdot s_e\sqrt{\dfrac{1}{n}
+    + \dfrac{(x_0 - \bar{x})^2}{S_{xx}}}$. ¿A qué **distancia** de $\bar{x}$ vale 3?
+  en: $s_e = 3$, $n = 100$ and $S_{xx} = 400$. The interval of the mean has a margin of $2 \cdot s_e\sqrt{\dfrac{1}{n}
+    + \dfrac{(x_0 - \bar{x})^2}{S_{xx}}}$. At what **distance** from $\bar{x}$ is it 3?
+respuesta:
+  valor: 9,798
+decimales: 2
+pistas:
+- es: $\dfrac{1}{100} + \dfrac{d^2}{400} = \left(\dfrac{3}{6}\right)^2$.
+  en: $\dfrac{1}{100} + \dfrac{d^2}{400} = \left(\dfrac{3}{6}\right)^2$.
+explicacion:
+  es: $\dfrac{d^2}{400} = 0{,}25 - 0{,}01 = 0{,}24$, así que $d = \sqrt{96} \approx 9{,}798$ ([[intervalo-de-prediccion]]).
+  en: $\dfrac{d^2}{400} = 0{,}25 - 0{,}01 = 0{,}24$, so $d = \sqrt{96} \approx 9{,}798$ ([[intervalo-de-prediccion|prediction
+    interval]]).

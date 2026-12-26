@@ -1,0 +1,81 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grafico-de-residuos
+enunciado:
+  es: ¿Qué problema se ve en este gráfico de residuos?
+  en: What problem can be seen in this residual plot?
+figura:
+  grafica:
+    descripcion:
+      es: 'Residuos frente a ajustados: positivos a la izquierda, negativos en el centro y otra vez positivos
+        a la derecha, en forma de U.'
+      en: 'Residuals against fitted values: positive on the left, negative in the middle and positive
+        again on the right, U-shaped.'
+    x:
+    - 0
+    - 11
+    y:
+    - -5
+    - 6
+    horizontales:
+    - 0
+    puntos:
+    - x: 1
+      y: 4.2
+    - x: 2
+      y: 1.9
+    - x: 3
+      y: 0.3
+    - x: 4
+      y: -1.4
+    - x: 5
+      y: -2.1
+    - x: 6
+      y: -2.3
+    - x: 7
+      y: -1.6
+    - x: 8
+      y: 0.2
+    - x: 9
+      y: 1.7
+    - x: 10
+      y: 3.9
+    paso:
+    - 1
+    - 1
+    ejes:
+    - ajustado
+    - residuo
+opciones:
+- texto:
+    es: Falla la normalidad
+    en: Normality fails
+  porque:
+    es: Aquí se ve una curva, no una distribución.
+    en: A curve shows here, not a distribution.
+- texto:
+    es: Falla la varianza constante
+    en: Constant variance fails
+  porque:
+    es: 'No se abren: siguen una curva.'
+    en: 'They do not open up: they follow a curve.'
+- texto:
+    es: Falla la linealidad
+    en: Linearity fails
+  correcta: true
+  porque:
+    es: Tienen forma de U.
+    en: They are U-shaped.
+- texto:
+    es: Ninguno
+    en: None
+  porque:
+    es: Tienen una forma muy clara.
+    en: They have a very clear shape.
+pistas:
+- es: ¿Tienen alguna forma?
+  en: Do they have any shape?
+explicacion:
+  es: Una recta no recoge bien esta relación ([[grafico-de-residuos]]).
+  en: A line does not capture this relation well ([[grafico-de-residuos|residual plot]]).

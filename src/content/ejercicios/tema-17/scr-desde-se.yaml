@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- error-estandar-residual
+enunciado:
+  es: Con 27 datos, $s_e = 4$. ¿Cuánto vale la suma de los cuadrados de los residuos?
+  en: With 27 data, $s_e = 4$. What is the sum of the squares of the residuals?
+respuesta:
+  valor: '400'
+etiqueta:
+  es: $SC_R =$
+  en: $SC_R =$
+pistas:
+- es: Despeja $SC_R$.
+  en: Solve for $SC_R$.
+explicacion:
+  es: $SC_R = s_e^2 \cdot (n - 2) = 16 \cdot 25 = 400$ ([[error-estandar-residual]]).
+  en: $SC_R = s_e^2 \cdot (n - 2) = 16 \cdot 25 = 400$ ([[error-estandar-residual|residual standard error]]).

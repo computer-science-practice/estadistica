@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- error-estandar-residual
+enunciado:
+  es: 'En la salida de R se lee "Residual standard error: 3.2 on 46 degrees of freedom". ¿Cuántos datos
+    hay, con una sola $x$?'
+  en: 'R''s output reads "Residual standard error: 3.2 on 46 degrees of freedom". How many data are there,
+    with a single $x$?'
+respuesta:
+  valor: '48'
+pistas:
+- es: Son $n - 2$.
+  en: It is $n - 2$.
+explicacion:
+  es: $n = 46 + 2 = 48$ ([[error-estandar-residual]]).
+  en: $n = 46 + 2 = 48$ ([[error-estandar-residual|residual standard error]]).

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- intervalo-de-prediccion
+enunciado:
+  es: 'Con el intervalo de **confianza** de la media para $x = 4$ km, de 21,2 a 22,4 minutos, una empresa
+    promete: "tu viaje de 4 km durará entre 21 y 23 minutos". ¿Qué pasará?'
+  en: 'With the **confidence** interval of the mean for $x = 4$ km, from 21,2 to 22,4 minutes, a company
+    promises: "your 4 km trip will take between 21 and 23 minutes". What will happen?'
+opciones:
+- texto:
+    es: Que lo cumplirá en el 95 % de los viajes
+    en: That it will keep it on 95 % of the trips
+  porque:
+    es: El 95 % es de la media, no de los viajes.
+    en: The 95 % is about the mean, not the trips.
+- texto:
+    es: Que lo cumplirá en la mitad, por ser la media
+    en: That it will keep it on half, being the mean
+  porque:
+    es: Con $s_e = 3{,}77$, un margen de 1 minuto cubre mucho menos.
+    en: With $s_e = 3{,}77$, a 1 minute margin covers much less.
+- texto:
+    es: Que lo incumplirá en la mayoría de los viajes
+    en: That it will break the promise on most trips
+  correcta: true
+  porque:
+    es: Cada viaje varía mucho más que la media.
+    en: Each trip varies much more than the mean.
+- texto:
+    es: Que lo cumplirá en todos los viajes
+    en: That it will keep it on all the trips
+  porque:
+    es: Ni un intervalo de predicción asegura eso.
+    en: Not even a prediction interval ensures that.
+pistas:
+- es: ¿Cuánto se separa un viaje suelto de la recta?
+  en: How far is a single trip from the line?
+explicacion:
+  es: Haría falta el de predicción, de 14,3 a 29,2 ([[intervalo-de-prediccion]]).
+  en: The prediction one would be needed, from 14,3 to 29,2 ([[intervalo-de-prediccion|prediction interval]]).

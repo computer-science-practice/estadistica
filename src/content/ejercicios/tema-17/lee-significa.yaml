@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: En una regresión, la fila de la $x$ tiene un p-valor de 0,3. Con $\alpha = 0{,}05$, ¿qué se concluye?
+  en: In a regression, the row of the $x$ has a p-value of 0,3. With $\alpha = 0{,}05$, what is the conclusion?
+opciones:
+- texto:
+    es: La pendiente es 0,3
+    en: The slope is 0,3
+  porque:
+    es: La pendiente está en `Estimate`.
+    en: The slope is in `Estimate`.
+- texto:
+    es: La $x$ y la $y$ son independientes, seguro
+    en: The $x$ and the $y$ are certainly independent
+  porque:
+    es: No rechazar no es demostrar.
+    en: Not rejecting is not proving.
+- texto:
+    es: La $x$ explica el 30 % de la $y$
+    en: The $x$ explains 30 % of the $y$
+  porque:
+    es: Eso lo diría $R^2$.
+    en: $R^2$ would say that.
+- texto:
+    es: No hay pruebas de relación lineal
+    en: There is no evidence of a linear relation
+  correcta: true
+  porque:
+    es: 0,3 es mayor que 0,05.
+    en: 0,3 is over 0,05.
+pistas:
+- es: Compara el p-valor con $\alpha$.
+  en: Compare the p-value with $\alpha$.
+explicacion:
+  es: Con más datos quizá se vería ([[contraste-de-la-pendiente]]).
+  en: With more data it might show ([[contraste-de-la-pendiente|test for the slope]]).

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: 'El contraste de la pendiente se puede hacer solo con $r$: $t = \dfrac{r\sqrt{n - 2}}{\sqrt{1 -
+    r^2}}$. ¿Cuánto vale $t$ con $r = 0{,}6$ y $n = 18$?'
+  en: 'The test for the slope can be done with $r$ alone: $t = \dfrac{r\sqrt{n - 2}}{\sqrt{1 - r^2}}$.
+    What is $t$ with $r = 0{,}6$ and $n = 18$?'
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $t =$
+  en: $t =$
+decimales: 3
+pistas:
+- es: Sustituye con cuidado las raíces.
+  en: Substitute the roots with care.
+explicacion:
+  es: $t = \dfrac{0{,}6\sqrt{16}}{\sqrt{1 - 0{,}36}} \approx 3$, con $16$ grados de libertad ([[contraste-de-la-pendiente]]).
+  en: $t = \dfrac{0{,}6\sqrt{16}}{\sqrt{1 - 0{,}36}} \approx 3$, with $16$ degrees of freedom ([[contraste-de-la-pendiente|test
+    for the slope]]).

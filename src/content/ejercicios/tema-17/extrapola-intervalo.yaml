@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- intervalo-de-prediccion
+enunciado:
+  es: Los datos van de 1 a 6 km. R da un intervalo de predicción del 95 % para 25 km. ¿Es de fiar?
+  en: The data go from 1 to 6 km. R gives a 95 % prediction interval for 25 km. Is it reliable?
+opciones:
+- texto:
+    es: 'No: R no puede calcularlo para 25 km'
+    en: 'No: R cannot compute it for 25 km'
+  porque:
+    es: Lo calcula sin avisar.
+    en: It computes it without a warning.
+- texto:
+    es: 'Sí: el 95 % vale para cualquier $x$'
+    en: 'Yes: the 95 % holds for any $x$'
+  porque:
+    es: Vale si el modelo vale ahí.
+    en: It holds if the model holds there.
+- texto:
+    es: 'Sí: al estar lejos de la media, R ya lo ensancha'
+    en: 'Yes: being far from the mean, R already widens it'
+  porque:
+    es: Eso solo cuenta el error de la recta, no que deje de ser una recta.
+    en: That only accounts for the error of the line, not for it no longer being a line.
+- texto:
+    es: 'No: supone que la recta sigue valiendo hasta ahí'
+    en: 'No: it assumes that the line still holds that far'
+  correcta: true
+  porque:
+    es: La fórmula ensancha el intervalo, pero no sabe si cambia la relación.
+    en: The formula widens the interval, but does not know whether the relation changes.
+pistas:
+- es: Es extrapolar.
+  en: It is extrapolating.
+explicacion:
+  es: 'R no avisa: hay que mirar el intervalo de las $x$ ([[intervalo-de-prediccion]]).'
+  en: 'R does not warn: the interval of the $x$ must be checked ([[intervalo-de-prediccion|prediction
+    interval]]).'

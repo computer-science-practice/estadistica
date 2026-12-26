@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: 'Con $r = 0{,}2$, ¿a partir de cuántos datos es significativa la relación al 5 %, bilateral, usando
+    1,96 como valor crítico? Pista: $t = \dfrac{r\sqrt{n - 2}}{\sqrt{1 - r^2}}$.'
+  en: 'With $r = 0{,}2$, from how many data on is the relation significant at 5 %, two-sided, using 1,96
+    as critical value? Hint: $t = \dfrac{r\sqrt{n - 2}}{\sqrt{1 - r^2}}$.'
+respuesta:
+  valor: '95'
+etiqueta:
+  es: $n \ge$
+  en: $n \ge$
+pistas:
+- es: Despeja $n - 2 \ge \dfrac{1{,}96^2 \cdot (1 - r^2)}{r^2}$.
+  en: Solve $n - 2 \ge \dfrac{1{,}96^2 \cdot (1 - r^2)}{r^2}$.
+explicacion:
+  es: '$n - 2 \ge \dfrac{3{,}8416 \cdot 0{,}96}{0{,}04} = 92{,}1984$, así que $n \ge 95$: con muchos datos,
+    hasta una correlación pequeña es significativa ([[contraste-de-la-pendiente]]).'
+  en: '$n - 2 \ge \dfrac{3{,}8416 \cdot 0{,}96}{0{,}04} = 92{,}1984$, so $n \ge 95$: with many data, even
+    a small correlation is significant ([[contraste-de-la-pendiente|test for the slope]]).'

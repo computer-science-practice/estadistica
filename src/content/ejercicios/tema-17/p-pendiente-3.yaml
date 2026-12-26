@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: 'Una recta con $9$ datos da $t = 3{,}1$ para la pendiente. ¿Cuál es el p-valor de $H_1: \beta_1
+    \ne 0$?'
+  en: 'A line with $9$ data gives $t = 3{,}1$ for the slope. What is the p-value of $H_1: \beta_1 \ne
+    0$?'
+figura:
+  codigo:
+    es: '> round(pt(3.1, c(7, 8, 9)), 4)
+
+      [1] 0.9913 0.9927 0.9936'
+    en: '> round(pt(3.1, c(7, 8, 9)), 4)
+
+      [1] 0.9913 0.9927 0.9936'
+respuesta:
+  valor: 0,017322
+decimales: 3
+pistas:
+- es: $n - 2$ grados de libertad y dos colas.
+  en: $n - 2$ degrees of freedom and two tails.
+explicacion:
+  es: Con $7$ grados de libertad, $2 \cdot (1 - 0{,}9913) = 0{,}0174$ ([[contraste-de-la-pendiente]]).
+  en: With $7$ degrees of freedom, $2 \cdot (1 - 0{,}9913) = 0{,}0174$ ([[contraste-de-la-pendiente|test
+    for the slope]]).

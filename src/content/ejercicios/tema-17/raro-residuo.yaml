@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- grafico-de-residuos
+enunciado:
+  es: Un punto de un gráfico de residuos está a 5 veces $s_e$ del 0. ¿Qué se hace **primero**?
+  en: A point of a residual plot is 5 times $s_e$ away from 0. What is done **first**?
+opciones:
+- texto:
+    es: 'Nada: siempre hay alguno así'
+    en: 'Nothing: there is always one like that'
+  porque:
+    es: Con una normal, a 5 veces no sale casi nunca.
+    en: With a normal, 5 times almost never happens.
+- texto:
+    es: Mirar de dónde sale ese dato
+    en: Look at where that value comes from
+  correcta: true
+  porque:
+    es: Puede ser un error al apuntarlo o un caso especial.
+    en: It may be a recording mistake or a special case.
+- texto:
+    es: Cambiarlo por la predicción
+    en: Replace it with the prediction
+  porque:
+    es: Sería inventar un dato.
+    en: That would be making up a value.
+- texto:
+    es: Borrarlo para que el ajuste mejore
+    en: Delete it so that the fit improves
+  porque:
+    es: No se borra un dato porque moleste.
+    en: A value is not deleted because it is a nuisance.
+pistas:
+- es: Es muy raro, pero ¿por qué?
+  en: It is very odd, but why?
+explicacion:
+  es: Si es un error se corrige; si es real, se cuenta que está ([[grafico-de-residuos]]).
+  en: If it is a mistake it is corrected; if it is real, it is reported ([[grafico-de-residuos|residual
+    plot]]).

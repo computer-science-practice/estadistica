@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- error-estandar-residual
+enunciado:
+  es: La duración se mide en minutos y la distancia, en km. ¿En qué unidades está $s_e$?
+  en: Duration is measured in minutes and distance, in km. What are the units of $s_e$?
+opciones:
+- texto:
+    es: En minutos
+    en: Minutes
+  correcta: true
+  porque:
+    es: Mide errores al predecir la duración.
+    en: It measures errors when predicting the duration.
+- texto:
+    es: No tiene unidades
+    en: It has no units
+  porque:
+    es: Eso le pasa a $r$.
+    en: That is what happens to $r$.
+- texto:
+    es: En kilómetros
+    en: Kilometres
+  porque:
+    es: No mide errores en la distancia.
+    en: It does not measure errors in the distance.
+- texto:
+    es: En minutos por kilómetro
+    en: Minutes per kilometre
+  porque:
+    es: Esa es la unidad de la pendiente.
+    en: That is the unit of the slope.
+pistas:
+- es: Es la dispersión de los residuos.
+  en: It is the spread of the residuals.
+explicacion:
+  es: Las de la respuesta, como los residuos ([[error-estandar-residual]]).
+  en: Those of the response, like the residuals ([[error-estandar-residual|residual standard error]]).

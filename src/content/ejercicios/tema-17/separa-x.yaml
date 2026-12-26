@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: Se va a hacer un experimento con 20 medidas para estimar una pendiente entre $x = 0$ y $x = 10$.
+    Si se sabe que la relación es lineal, ¿dónde conviene medir?
+  en: An experiment with 20 measurements will be made to estimate a slope between $x = 0$ and $x = 10$.
+    If the relation is known to be linear, where is it best to measure?
+opciones:
+- texto:
+    es: La mitad en 0 y la mitad en 10
+    en: Half at 0 and half at 10
+  correcta: true
+  porque:
+    es: Así $S_{xx}$ es máxima y $s_b$, mínima.
+    en: That makes $S_{xx}$ largest and $s_b$ smallest.
+- texto:
+    es: Todas entre 4 y 6
+    en: All between 4 and 6
+  porque:
+    es: $S_{xx}$ sería muy pequeña.
+    en: $S_{xx}$ would be very small.
+- texto:
+    es: Todas en 5
+    en: All at 5
+  porque:
+    es: '$S_{xx} = 0$: no se puede estimar la pendiente.'
+    en: '$S_{xx} = 0$: the slope cannot be estimated.'
+- texto:
+    es: Da igual, porque $n$ es la misma
+    en: It does not matter, because $n$ is the same
+  porque:
+    es: También cuenta lo separadas que estén.
+    en: How far apart they are also counts.
+pistas:
+- es: $s_b = \dfrac{s_e}{\sqrt{S_{xx}}}$.
+  en: $s_b = \dfrac{s_e}{\sqrt{S_{xx}}}$.
+explicacion:
+  es: 'Eso sí: sin puntos en medio no se podría ver si la relación es una curva ([[contraste-de-la-pendiente]]).'
+  en: However, with no points in between, a curved relation would not show ([[contraste-de-la-pendiente|test
+    for the slope]]).

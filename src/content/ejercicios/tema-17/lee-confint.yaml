@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: ¿Qué dice esta salida sobre la temperatura y los viajes del día?
+  en: What does this output say about temperature and the day's trips?
+figura:
+  codigo:
+    es: "> round(confint(lm(viajes ~ temperatura, data = dias)), 1)\n            2.5 % 97.5 %\n(Intercept)\
+      \ 165.5  355.7\ntemperatura   9.3   19.0"
+    en: "> round(confint(lm(trips ~ temperature, data = days)), 1)\n            2.5 % 97.5 %\n(Intercept)\
+      \ 165.5  355.7\ntemperature   9.3   19.0"
+opciones:
+- texto:
+    es: Cada grado más son, de media, entre 9 y 19 viajes más
+    en: Each extra degree means, on average, between 9 and 19 more trips
+  correcta: true
+  porque:
+    es: Es el intervalo de la pendiente.
+    en: It is the interval of the slope.
+- texto:
+    es: Cada día se hacen entre 9 y 19 viajes
+    en: Between 9 and 19 trips are made each day
+  porque:
+    es: Es lo que cambian los viajes por grado.
+    en: It is how much the trips change per degree.
+- texto:
+    es: La temperatura explica entre el 9 y el 19 %
+    en: Temperature explains between 9 and 19 %
+  porque:
+    es: Eso sería sobre $R^2$.
+    en: That would be about $R^2$.
+- texto:
+    es: No hay pruebas de relación entre las dos
+    en: There is no evidence of a relation between them
+  porque:
+    es: El 0 queda fuera del intervalo.
+    en: 0 is outside the interval.
+pistas:
+- es: Mira la fila de la temperatura.
+  en: Look at the temperature row.
+explicacion:
+  es: Con una confianza del 95 % ([[contraste-de-la-pendiente]]).
+  en: With 95 % confidence ([[contraste-de-la-pendiente|test for the slope]]).

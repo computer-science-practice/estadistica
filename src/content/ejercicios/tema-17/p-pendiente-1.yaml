@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: 'Una recta con $14$ datos da $t = 2{,}5$ para la pendiente. ¿Cuál es el p-valor de $H_1: \beta_1
+    \ne 0$?'
+  en: 'A line with $14$ data gives $t = 2{,}5$ for the slope. What is the p-value of $H_1: \beta_1 \ne
+    0$?'
+figura:
+  codigo:
+    es: '> round(pt(2.5, c(12, 13, 14)), 4)
+
+      [1] 0.9860 0.9867 0.9873'
+    en: '> round(pt(2.5, c(12, 13, 14)), 4)
+
+      [1] 0.9860 0.9867 0.9873'
+respuesta:
+  valor: 0,027915
+decimales: 3
+pistas:
+- es: $n - 2$ grados de libertad y dos colas.
+  en: $n - 2$ degrees of freedom and two tails.
+explicacion:
+  es: Con $12$ grados de libertad, $2 \cdot (1 - 0{,}986) = 0{,}028$ ([[contraste-de-la-pendiente]]).
+  en: With $12$ degrees of freedom, $2 \cdot (1 - 0{,}986) = 0{,}028$ ([[contraste-de-la-pendiente|test
+    for the slope]]).

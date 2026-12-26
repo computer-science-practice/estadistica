@@ -1,0 +1,90 @@
+tipo: test
+dificultad: media
+conceptos:
+- grafico-de-residuos
+enunciado:
+  es: Se predice la duración con este gráfico de residuos. ¿Qué intervalos de predicción serán **demasiado
+    estrechos**?
+  en: The duration is predicted with this residual plot. Which prediction intervals will be **too narrow**?
+figura:
+  grafica:
+    descripcion:
+      es: 'Residuos frente a ajustados en forma de embudo: a la izquierda, cerca de 0; a la derecha, entre
+        −9 y 9.'
+      en: 'Funnel-shaped residuals against fitted values: on the left, close to 0; on the right, between
+        −9 and 9.'
+    x:
+    - 0
+    - 36
+    y:
+    - -12
+    - 12
+    horizontales:
+    - 0
+    puntos:
+    - x: 3
+      y: 0.5
+    - x: 5
+      y: -0.8
+    - x: 7
+      y: 1.4
+    - x: 10
+      y: -2
+    - x: 12
+      y: 2.6
+    - x: 15
+      y: -3.5
+    - x: 17
+      y: 3.9
+    - x: 20
+      y: -5
+    - x: 22
+      y: 4.4
+    - x: 25
+      y: -6.4
+    - x: 27
+      y: 6.9
+    - x: 30
+      y: -8
+    - x: 32
+      y: 8.8
+    - x: 34
+      y: -9
+    paso:
+    - 5
+    - 3
+    ejes:
+    - ajustado
+    - residuo
+opciones:
+- texto:
+    es: 'Ninguno: los residuos suman 0'
+    en: 'None: the residuals add up to 0'
+  porque:
+    es: Siempre suman 0.
+    en: They always add up to 0.
+- texto:
+    es: Los de los viajes cortos
+    en: Those of short trips
+  porque:
+    es: Ahí serán demasiado anchos.
+    en: There they will be too wide.
+- texto:
+    es: Los de los viajes largos
+    en: Those of long trips
+  correcta: true
+  porque:
+    es: Ahí los errores son mayores de lo que dice $s_e$.
+    en: There the errors are larger than $s_e$ says.
+- texto:
+    es: Todos por igual
+    en: All equally
+  porque:
+    es: El error no es igual en todos.
+    en: The error is not the same in all.
+pistas:
+- es: $s_e$ es una media de todos los errores.
+  en: $s_e$ is an average of all the errors.
+explicacion:
+  es: Falla la varianza constante ([[grafico-de-residuos]]).
+  en: Constant variance fails ([[grafico-de-residuos|residual plot]]).

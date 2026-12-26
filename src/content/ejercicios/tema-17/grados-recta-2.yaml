@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- error-estandar-residual
+enunciado:
+  es: Se ajusta una recta a $35$ datos. ¿Cuántos grados de libertad quedan para los residuos?
+  en: A line is fitted to $35$ data. How many degrees of freedom are left for the residuals?
+respuesta:
+  valor: '33'
+pistas:
+- es: La recta estima dos números.
+  en: The line estimates two numbers.
+explicacion:
+  es: $n - 2 = 35 - 2 = 33$, uno por $a$ y otro por $b$ ([[error-estandar-residual]]).
+  en: $n - 2 = 35 - 2 = 33$, one for $a$ and one for $b$ ([[error-estandar-residual|residual standard
+    error]]).

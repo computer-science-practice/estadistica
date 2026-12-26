@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- intervalo-de-prediccion
+enunciado:
+  es: Se calculan intervalos de **predicción** del 90 % para 60 viajes nuevos. Si el modelo es bueno,
+    ¿cuántos se espera que queden **fuera** de su intervalo?
+  en: 90 % **prediction** intervals are computed for 60 new trips. If the model is good, how many are
+    expected to fall **outside** their interval?
+respuesta:
+  valor: '6'
+pistas:
+- es: El 10 % queda fuera.
+  en: 10 % fall outside.
+explicacion:
+  es: $60 \cdot 0{,}1 = 6$. Si quedan muchos más fuera, falla alguna condición ([[intervalo-de-prediccion]]).
+  en: $60 \cdot 0{,}1 = 6$. If many more fall outside, some condition fails ([[intervalo-de-prediccion|prediction
+    interval]]).

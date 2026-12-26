@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contraste-de-la-pendiente
+enunciado:
+  es: 'Se comparan **dos grupos** con una recta: $x = 0$ para los abonados y $x = 1$ para los ocasionales.
+    ¿Qué es la pendiente?'
+  en: '**Two groups** are compared with a line: $x = 0$ for pass holders and $x = 1$ for casual users.
+    What is the slope?'
+opciones:
+- texto:
+    es: La correlación entre los dos grupos
+    en: The correlation between both groups
+  porque:
+    es: Los grupos no se correlacionan.
+    en: Groups are not correlated.
+- texto:
+    es: La diferencia entre las medias de los dos grupos
+    en: The difference between the means of both groups
+  correcta: true
+  porque:
+    es: $\hat{y}$ pasa de $a$ a $a + b$.
+    en: $\hat{y}$ goes from $a$ to $a + b$.
+- texto:
+    es: La media del grupo de los ocasionales
+    en: The mean of the casual users group
+  porque:
+    es: Esa es $a + b$.
+    en: That is $a + b$.
+- texto:
+    es: 'Nada: la $x$ tiene que ser una medida'
+    en: 'Nothing: the $x$ must be a measurement'
+  porque:
+    es: Se puede usar 0 y 1 para dos grupos.
+    en: 0 and 1 can be used for two groups.
+pistas:
+- es: ¿Qué predice la recta con $x = 0$ y con $x = 1$?
+  en: What does the line predict for $x = 0$ and $x = 1$?
+explicacion:
+  es: Su contraste es el de dos medias con varianza común (tema 13), y es la base del tema 18 ([[contraste-de-la-pendiente]]).
+  en: Its test is that for two means with common variance (topic 13), and it is the basis of topic 18
+    ([[contraste-de-la-pendiente|test for the slope]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelo-de-regresion
+enunciado:
+  es: ¿Qué diferencia hay entre $b$ y $\beta_1$?
+  en: What is the difference between $b$ and $\beta_1$?
+opciones:
+- texto:
+    es: $b$ sale de la muestra y $\beta_1$ es la de la población
+    en: $b$ comes from the sample and $\beta_1$ is the population's
+  correcta: true
+  porque:
+    es: $b$ estima $\beta_1$.
+    en: $b$ estimates $\beta_1$.
+- texto:
+    es: $b$ es la pendiente y $\beta_1$, la ordenada en el origen
+    en: $b$ is the slope and $\beta_1$, the intercept
+  porque:
+    es: Las dos son pendientes.
+    en: Both are slopes.
+- texto:
+    es: $\beta_1$ sale de la muestra y $b$ es la de la población
+    en: $\beta_1$ comes from the sample and $b$ is the population's
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: 'Ninguna: son dos nombres de lo mismo'
+    en: 'None: they are two names for the same thing'
+  porque:
+    es: Con otra muestra, $b$ cambiaría y $\beta_1$ no.
+    en: With another sample, $b$ would change and $\beta_1$ would not.
+pistas:
+- es: Las letras griegas son parámetros.
+  en: Greek letters are parameters.
+explicacion:
+  es: Como $\bar{x}$ y $\mu$ ([[modelo-de-regresion]]).
+  en: Like $\bar{x}$ and $\mu$ ([[modelo-de-regresion|regression model]]).
