@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- regresion-multiple
+enunciado:
+  es: Tras ajustar un modelo con tres variables, ¿cómo se comprueba que la varianza de los errores es
+    constante?
+  en: After fitting a model with three variables, how is it checked that the variance of the errors is
+    constant?
+opciones:
+- texto:
+    es: Con los residuos frente a los valores ajustados
+    en: With the residuals against the fitted values
+  correcta: true
+  porque:
+    es: Vale con cualquier número de variables.
+    en: It works with any number of variables.
+- texto:
+    es: Con el factor de inflación de la varianza de cada una
+    en: With the variance inflation factor of each one
+  porque:
+    es: Eso mide la multicolinealidad.
+    en: That measures multicollinearity.
+- texto:
+    es: Con el diagrama de dispersión de cada par de variables
+    en: With the scatter plot of each pair of variables
+  porque:
+    es: Eso muestra relaciones, no errores.
+    en: That shows relations, not errors.
+- texto:
+    es: Con el contraste F de la última línea de la salida
+    en: With the F test in the last line of the output
+  porque:
+    es: Eso mira si el modelo sirve.
+    en: That checks whether the model is of use.
+pistas:
+- es: Es el mismo gráfico del tema 17.
+  en: It is the same plot as in topic 17.
+explicacion:
+  es: Un embudo es la señal de alarma ([[regresion-multiple]]).
+  en: A funnel is the warning sign ([[regresion-multiple|multiple regression]]).

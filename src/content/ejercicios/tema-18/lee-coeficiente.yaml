@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coeficiente-parcial
+enunciado:
+  es: En $\hat{y} = 3 + 4{,}5x_1 - 2x_2$, $y$ es la duración (min), $x_1$ la distancia (km) y $x_2$ el
+    número de marchas. ¿Qué quiere decir el 4,5?
+  en: In $\hat{y} = 3 + 4{,}5x_1 - 2x_2$, $y$ is the duration (min), $x_1$ the distance (km) and $x_2$
+    the number of gears. What does the 4,5 mean?
+opciones:
+- texto:
+    es: Cada km más son 4,5 min más, cambie lo que cambie
+    en: Each extra km means 4,5 more min, whatever else changes
+  porque:
+    es: Solo si las marchas son las mismas.
+    en: Only if the gears are the same.
+- texto:
+    es: Los viajes duran de media 4,5 min
+    en: Trips last 4,5 min on average
+  porque:
+    es: Es un cambio, no una media.
+    en: It is a change, not a mean.
+- texto:
+    es: La distancia explica el 4,5 % de la duración
+    en: The distance explains 4,5 % of the duration
+  porque:
+    es: Eso no lo dice un coeficiente.
+    en: A coefficient does not say that.
+- texto:
+    es: Con las mismas marchas, cada km más son 4,5 min más
+    en: With the same gears, each extra km means 4,5 more min
+  correcta: true
+  porque:
+    es: Las demás variables no cambian.
+    en: The other variables do not change.
+pistas:
+- es: ¿Qué pasa con la otra variable mientras tanto?
+  en: What happens to the other variable meanwhile?
+explicacion:
+  es: '"A igualdad de lo demás" ([[coeficiente-parcial]]).'
+  en: '"Other things being equal" ([[coeficiente-parcial|coefficient in a multiple regression]]).'

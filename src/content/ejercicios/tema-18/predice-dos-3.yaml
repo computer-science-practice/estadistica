@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regresion-multiple
+enunciado:
+  es: Un modelo es $\hat{y} = 8{,}5 + 0{,}5x_1 - 2x_2$. ¿Qué predice para $x_1 = 20$ y $x_2 = 3$?
+  en: A model is $\hat{y} = 8{,}5 + 0{,}5x_1 - 2x_2$. What does it predict for $x_1 = 20$ and $x_2 = 3$?
+respuesta:
+  valor: 12,5
+etiqueta:
+  es: $\hat{y} =$
+  en: $\hat{y} =$
+pistas:
+- es: Sustituye cada variable.
+  en: Substitute each variable.
+explicacion:
+  es: $8{,}5 + 0{,}5 \cdot 20 - 2 \cdot 3 = 12{,}5$ ([[regresion-multiple]]).
+  en: $8{,}5 + 0{,}5 \cdot 20 - 2 \cdot 3 = 12{,}5$ ([[regresion-multiple|multiple regression]]).

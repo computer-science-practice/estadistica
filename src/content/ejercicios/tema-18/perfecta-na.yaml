@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- multicolinealidad
+enunciado:
+  es: En un modelo se meten la distancia en km **y** la misma distancia en metros. ¿Qué hace `lm`?
+  en: A model includes the distance in km **and** the same distance in metres. What does `lm` do?
+figura:
+  codigo:
+    es: "> viajes$metros <- 1000 * viajes$distancia\n> round(coef(lm(duracion ~ distancia + metros, data\
+      \ = viajes)), 2)\n(Intercept)   distancia      metros\n       2.08        4.92          NA"
+    en: "> trips$metros <- 1000 * trips$distance\n> round(coef(lm(duration ~ distance + metros, data =\
+      \ trips)), 2)\n(Intercept)    distance      metros\n       2.08        4.92          NA"
+opciones:
+- texto:
+    es: Reparte el efecto a medias entre las dos
+    en: It splits the effect between both
+  porque:
+    es: Hay infinitos repartos posibles, y no elige.
+    en: There are infinitely many possible splits, and it does not choose.
+- texto:
+    es: Dice que la distancia en metros no influye
+    en: It says that the distance in metres has no influence
+  porque:
+    es: '`NA` quiere decir que no se puede estimar.'
+    en: '`NA` means that it cannot be estimated.'
+- texto:
+    es: Da un error porque faltan datos en `metros`
+    en: It gives an error because `metros` has missing data
+  porque:
+    es: No falta ningún dato.
+    en: No data are missing.
+- texto:
+    es: Deja una fuera, con `NA`, porque sobra
+    en: It leaves one out, with `NA`, because it is redundant
+  correcta: true
+  porque:
+    es: Una se calcula exactamente con la otra.
+    en: One is computed exactly from the other.
+pistas:
+- es: ¿Aporta algo la segunda, si ya está la primera?
+  en: Does the second one add anything, with the first already in?
+explicacion:
+  es: 'Es multicolinealidad perfecta: $R_j^2 = 1$ ([[multicolinealidad]]).'
+  en: 'It is perfect multicollinearity: $R_j^2 = 1$ ([[multicolinealidad|multicollinearity]]).'

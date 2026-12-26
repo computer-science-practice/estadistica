@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regresion-multiple
+enunciado:
+  es: Un modelo tiene $2$ variables explicativas numéricas y $25$ datos. ¿Cuántos grados de libertad tienen
+    los residuos?
+  en: A model has $2$ numerical explanatory variables and $25$ data. How many degrees of freedom do the
+    residuals have?
+respuesta:
+  valor: '22'
+pistas:
+- es: Se estiman las pendientes y la ordenada en el origen.
+  en: The slopes and the intercept are estimated.
+explicacion:
+  es: $n - p - 1 = 25 - 2 - 1 = 22$ ([[regresion-multiple]]).
+  en: $n - p - 1 = 25 - 2 - 1 = 22$ ([[regresion-multiple|multiple regression]]).

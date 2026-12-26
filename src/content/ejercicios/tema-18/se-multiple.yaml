@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regresion-multiple
+enunciado:
+  es: Un modelo con 4 variables y 55 datos tiene $\sum e^2 = 450$. ¿Cuánto vale el error estándar residual
+    $s_e$?
+  en: A model with 4 variables and 55 data has $\sum e^2 = 450$. What is the residual standard error $s_e$?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $s_e =$
+  en: $s_e =$
+pistas:
+- es: Se divide entre $n - p - 1$.
+  en: It is divided by $n - p - 1$.
+explicacion:
+  es: $\sqrt{\dfrac{450}{50}} = 3$ ([[regresion-multiple]]).
+  en: $\sqrt{\dfrac{450}{50}} = 3$ ([[regresion-multiple|multiple regression]]).

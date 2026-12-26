@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- r-cuadrado-ajustado
+enunciado:
+  es: Un modelo con $2$ variables y $13$ datos tiene $R^2 = 0{,}9$. ¿Cuánto vale el $R^2$ ajustado?
+  en: A model with $2$ variables and $13$ data has $R^2 = 0{,}9$. What is the adjusted $R^2$?
+respuesta:
+  valor: 0,88
+decimales: 4
+pistas:
+- es: $1 - (1 - R^2)\dfrac{n - 1}{n - p - 1}$.
+  en: $1 - (1 - R^2)\dfrac{n - 1}{n - p - 1}$.
+explicacion:
+  es: $1 - 0{,}1 \cdot \dfrac{12}{10} \approx 0{,}88$ ([[r-cuadrado-ajustado]]).
+  en: $1 - 0{,}1 \cdot \dfrac{12}{10} \approx 0{,}88$ ([[r-cuadrado-ajustado|adjusted R²]]).

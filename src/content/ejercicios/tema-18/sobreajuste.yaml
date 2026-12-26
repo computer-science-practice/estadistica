@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- seleccion-de-variables
+enunciado:
+  es: Un modelo con 18 variables y 20 datos tiene $R^2 = 0{,}99$. ¿Qué se puede esperar con datos nuevos?
+  en: A model with 18 variables and 20 data has $R^2 = 0{,}99$. What can be expected with new data?
+opciones:
+- texto:
+    es: Que prediga mal
+    en: That it predicts badly
+  correcta: true
+  porque:
+    es: Se ha aprendido el azar de la muestra.
+    en: It has learned the randomness of the sample.
+- texto:
+    es: Que haga falta otra variable
+    en: That another variable is needed
+  porque:
+    es: Ya sobran.
+    en: There are already too many.
+- texto:
+    es: Que acierte el 99 %
+    en: That it gets 99 % right
+  porque:
+    es: $R^2$ no cuenta aciertos.
+    en: $R^2$ does not count hits.
+- texto:
+    es: Que acierte siempre
+    en: That it is always right
+  porque:
+    es: Con casi tantas variables como datos se ajusta a cualquier cosa.
+    en: With almost as many variables as data it fits anything.
+pistas:
+- es: Hay casi una variable por dato.
+  en: There is almost one variable per value.
+explicacion:
+  es: Se llama sobreajuste ([[seleccion-de-variables]]).
+  en: It is called overfitting ([[seleccion-de-variables|variable selection]]).

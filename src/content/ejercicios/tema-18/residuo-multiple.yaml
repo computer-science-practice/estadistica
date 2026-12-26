@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regresion-multiple
+enunciado:
+  es: Un modelo es $\hat{y} = 12 + 3x_1 - 0{,}5x_2$. Un caso tiene $x_1 = 6$, $x_2 = 8$ e $y = 24$. ¿Cuánto
+    vale su residuo?
+  en: A model is $\hat{y} = 12 + 3x_1 - 0{,}5x_2$. A case has $x_1 = 6$, $x_2 = 8$ and $y = 24$. What
+    is its residual?
+respuesta:
+  valor: '-2'
+pistas:
+- es: Dato menos predicción.
+  en: Value minus prediction.
+explicacion:
+  es: $\hat{y} = 12 + 18 - 4 = 26$ y $24 - 26 = -2$ ([[regresion-multiple]]).
+  en: $\hat{y} = 12 + 18 - 4 = 26$ and $24 - 26 = -2$ ([[regresion-multiple|multiple regression]]).

@@ -1,0 +1,50 @@
+tipo: test
+dificultad: alta
+conceptos:
+- r-cuadrado-ajustado
+enunciado:
+  es: ¿Qué variable aporta más al añadirla a un modelo que ya tiene la distancia?
+  en: Which variable adds the most to a model that already has the distance?
+figura:
+  codigo:
+    es: "> ajustado <- function(m) round(summary(m)$adj.r.squared, 4)\n> c(electrica = ajustado(lm(duracion\
+      \ ~ distancia + electrica, data = viajes)),\n>   abono = ajustado(lm(duracion ~ distancia + abono,\
+      \ data = viajes)),\n>   barrio = ajustado(lm(duracion ~ distancia + barrio, data = viajes)))\nelectrica\
+      \     abono    barrio\n   0.7560    0.7996    0.7323"
+    en: "> ajustado <- function(m) round(summary(m)$adj.r.squared, 4)\n> c(electric = ajustado(lm(duration\
+      \ ~ distance + electric, data = trips)),\n>   pass = ajustado(lm(duration ~ distance + pass, data\
+      \ = trips)),\n>   district = ajustado(lm(duration ~ distance + district, data = trips)))\nelectric\
+      \     pass district\n  0.7560   0.7996   0.7323"
+opciones:
+- texto:
+    es: El tipo de bici
+    en: The type of bike
+  porque:
+    es: Aporta, pero menos.
+    en: It contributes, but less.
+- texto:
+    es: El abono
+    en: The pass
+  correcta: true
+  porque:
+    es: Su modelo tiene el ajustado más alto.
+    en: Its model has the highest adjusted one.
+- texto:
+    es: Todas por igual
+    en: All equally
+  porque:
+    es: Los tres ajustados son distintos.
+    en: The three adjusted ones are different.
+- texto:
+    es: El barrio
+    en: The district
+  porque:
+    es: Es la que menos aporta, y pone tres ficticias.
+    en: It contributes the least, and brings three dummies.
+pistas:
+- es: Con la distancia sola, el ajustado es 0,7294.
+  en: With the distance alone, the adjusted one is 0,7294.
+explicacion:
+  es: Es el primer paso de elegir variables hacia delante, de una en una ([[r-cuadrado-ajustado]]).
+  en: It is the first step of choosing variables forwards, one at a time ([[r-cuadrado-ajustado|adjusted
+    R²]]).

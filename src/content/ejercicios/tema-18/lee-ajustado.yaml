@@ -1,0 +1,64 @@
+tipo: test
+dificultad: media
+conceptos:
+- r-cuadrado-ajustado
+enunciado:
+  es: El primer número de cada par es el modelo sin `jornada` y el segundo, con ella. ¿Qué se decide?
+  en: The first number of each pair is the model without `daytype` and the second, with it. What is decided?
+figura:
+  codigo:
+    es: '> m1 <- lm(duracion ~ distancia + electrica + abono, data = viajes)
+
+      > m2 <- lm(duracion ~ distancia + electrica + abono + jornada, data = viajes)
+
+      > round(c(summary(m1)$r.squared, summary(m2)$r.squared), 4)
+
+      > round(c(summary(m1)$adj.r.squared, summary(m2)$adj.r.squared), 4)
+
+      [1] 0.8244 0.8247
+
+      [1] 0.8222 0.8217'
+    en: '> m1 <- lm(duration ~ distance + electric + pass, data = trips)
+
+      > m2 <- lm(duration ~ distance + electric + pass + daytype, data = trips)
+
+      > round(c(summary(m1)$r.squared, summary(m2)$r.squared), 4)
+
+      > round(c(summary(m1)$adj.r.squared, summary(m2)$adj.r.squared), 4)
+
+      [1] 0.8244 0.8247
+
+      [1] 0.8222 0.8217'
+opciones:
+- texto:
+    es: Quitar también la distancia
+    en: Remove the distance too
+  porque:
+    es: No hay nada en contra de la distancia.
+    en: There is nothing against the distance.
+- texto:
+    es: Dejar la jornada fuera
+    en: Leave the type of day out
+  correcta: true
+  porque:
+    es: El ajustado baja al ponerla.
+    en: The adjusted one goes down with it.
+- texto:
+    es: Ponerla, porque $R^2$ sube
+    en: Put it in, because $R^2$ goes up
+  porque:
+    es: $R^2$ sube siempre.
+    en: $R^2$ always goes up.
+- texto:
+    es: Ponerla, porque el ajustado casi no cambia
+    en: Put it in, because the adjusted one hardly changes
+  porque:
+    es: Entonces mejor el modelo sencillo.
+    en: Then the simple model is better.
+pistas:
+- es: Mira la segunda línea.
+  en: Look at the second line.
+explicacion:
+  es: La jornada no aporta nada que no digan ya las otras ([[r-cuadrado-ajustado]]).
+  en: The type of day adds nothing that the others do not already say ([[r-cuadrado-ajustado|adjusted
+    R²]]).

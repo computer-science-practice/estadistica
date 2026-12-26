@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- coeficiente-parcial
+enunciado:
+  es: En un modelo con 3 variables y $67$ datos, un coeficiente vale $-12$, con error estándar $4$. ¿Cuál
+    es su intervalo del 95 %? Usa $t_{0,025} = 1{,}9983$.
+  en: In a model with 3 variables and $67$ data, a coefficient is $-12$, with standard error $4$. What
+    is its 95 % interval? Use $t_{0,025} = 1{,}9983$.
+respuesta:
+  punto:
+  - -19,9932
+  - -4,0068
+etiqueta:
+  es: $IC =$
+  en: $IC =$
+decimales: 3
+pistas:
+- es: $b_j \pm t_{\alpha/2} \cdot s_{b_j}$.
+  en: $b_j \pm t_{\alpha/2} \cdot s_{b_j}$.
+explicacion:
+  es: 'El margen es $1{,}9983 \cdot 4 \approx 7{,}9932$, con $67 - 3 - 1 = 63$ grados de libertad: el
+    0 queda fuera ([[coeficiente-parcial]]).'
+  en: 'The margin is $1{,}9983 \cdot 4 \approx 7{,}9932$, with $67 - 3 - 1 = 63$ degrees of freedom: 0
+    is outside ([[coeficiente-parcial|coefficient in a multiple regression]]).'

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-f-del-modelo
+enunciado:
+  es: '`F-statistic: 8.4 on 5 and 74 DF`. ¿Cuántas variables y cuántos datos tiene el modelo (variables;
+    datos)?'
+  en: '`F-statistic: 8.4 on 5 and 74 DF`. How many variables and how many data does the model have (variables;
+    data)?'
+respuesta:
+  punto:
+  - '5'
+  - '80'
+pistas:
+- es: $n - p - 1 = 74$.
+  en: $n - p - 1 = 74$.
+explicacion:
+  es: $n = 74 + 5 + 1 = 80$ ([[contraste-f-del-modelo]]).
+  en: $n = 74 + 5 + 1 = 80$ ([[contraste-f-del-modelo|F test of the model]]).

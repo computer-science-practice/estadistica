@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-f-del-modelo
+enunciado:
+  es: Un modelo con $9$ variables y $50$ datos tiene $\sum e^2 = 640$ y $S_{yy} = 800$. ¿Cuánto vale $F$?
+  en: A model with $9$ variables and $50$ data has $\sum e^2 = 640$ and $S_{yy} = 800$. What is $F$?
+respuesta:
+  valor: 1,111111
+etiqueta:
+  es: $F =$
+  en: $F =$
+decimales: 3
+pistas:
+- es: Primero $R^2 = 1 - \dfrac{\sum e^2}{S_{yy}}$.
+  en: First $R^2 = 1 - \dfrac{\sum e^2}{S_{yy}}$.
+explicacion:
+  es: $R^2 = 1 - \dfrac{640}{800} = 0{,}2$ y $F = \dfrac{0{,}2/9}{0{,}8/40} \approx 1{,}111$ ([[contraste-f-del-modelo]]).
+  en: $R^2 = 1 - \dfrac{640}{800} = 0{,}2$ and $F = \dfrac{0{,}2/9}{0{,}8/40} \approx 1{,}111$ ([[contraste-f-del-modelo|F
+    test of the model]]).

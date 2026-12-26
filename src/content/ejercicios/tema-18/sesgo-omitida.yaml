@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- coeficiente-parcial
+enunciado:
+  es: La duración verdadera es $y = 2 + 5x + 4f$ ($f = 1$, ocasionales). Los abonados hacen de media 2
+    km y los ocasionales, 3. ¿Qué diferencia de medias entre los dos grupos se ve **en bruto**?
+  en: The true duration is $y = 2 + 5x + 4f$ ($f = 1$, casual users). Pass holders ride 2 km on average
+    and casual users, 3. What difference of means between both groups is seen in the **raw** data?
+respuesta:
+  valor: '9'
+pistas:
+- es: Calcula la media de cada grupo.
+  en: Compute the mean of each group.
+explicacion:
+  es: '$21 - 12 = 9$: 4 son del tipo de usuario y 5, del kilómetro de más ([[coeficiente-parcial]]).'
+  en: '$21 - 12 = 9$: 4 come from the type of user and 5, from the extra kilometre ([[coeficiente-parcial|coefficient
+    in a multiple regression]]).'

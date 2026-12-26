@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-f-del-modelo
+enunciado:
+  es: Un modelo con $2$ variables y $23$ datos tiene $R^2 = 0{,}75$. ¿Cuánto vale el estadístico $F$ del
+    modelo?
+  en: A model with $2$ variables and $23$ data has $R^2 = 0{,}75$. What is the $F$ statistic of the model?
+respuesta:
+  valor: '30'
+etiqueta:
+  es: $F =$
+  en: $F =$
+decimales: 3
+pistas:
+- es: $F = \dfrac{R^2/p}{(1 - R^2)/(n - p - 1)}$.
+  en: $F = \dfrac{R^2/p}{(1 - R^2)/(n - p - 1)}$.
+explicacion:
+  es: $F = \dfrac{0{,}75/2}{0{,}25/20} \approx 30$, con $2$ y $20$ grados de libertad ([[contraste-f-del-modelo]]).
+  en: $F = \dfrac{0{,}75/2}{0{,}25/20} \approx 30$, with $2$ and $20$ degrees of freedom ([[contraste-f-del-modelo|F
+    test of the model]]).

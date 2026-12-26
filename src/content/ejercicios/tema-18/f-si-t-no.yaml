@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- multicolinealidad
+enunciado:
+  es: El contraste F da un p-valor de 0,0001, pero los dos coeficientes tienen p-valores de 0,4 y 0,5.
+    ¿Qué es lo más probable?
+  en: The F test gives a p-value of 0,0001, but both coefficients have p-values of 0,4 and 0,5. What is
+    most likely?
+opciones:
+- texto:
+    es: Que las dos variables dicen casi lo mismo
+    en: That both variables say almost the same
+  correcta: true
+  porque:
+    es: Con la otra dentro, cada una sobra.
+    en: With the other one in, each is superfluous.
+- texto:
+    es: Que hay un error en la salida
+    en: That there is a mistake in the output
+  porque:
+    es: Es típico de la multicolinealidad.
+    en: It is typical of multicollinearity.
+- texto:
+    es: Que faltan datos en una de las variables
+    en: That one of the variables has missing data
+  porque:
+    es: No se nota así.
+    en: It does not show like that.
+- texto:
+    es: Que ninguna de las dos sirve
+    en: That neither is of use
+  porque:
+    es: El F dice que alguna sirve.
+    en: The F says that some is.
+pistas:
+- es: Cada $t$ se calcula con la otra variable dentro.
+  en: Each $t$ is computed with the other variable in.
+explicacion:
+  es: Se quita una de las dos y se vuelve a ajustar ([[multicolinealidad]]).
+  en: One of the two is removed and the model is fitted again ([[multicolinealidad|multicollinearity]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-f-del-modelo
+enunciado:
+  es: Un modelo con $2$ variables y $21$ datos tiene $\sum e^2 = 90$ y $S_{yy} = 360$. ¿Cuánto vale $F$?
+  en: A model with $2$ variables and $21$ data has $\sum e^2 = 90$ and $S_{yy} = 360$. What is $F$?
+respuesta:
+  valor: '27'
+etiqueta:
+  es: $F =$
+  en: $F =$
+decimales: 3
+pistas:
+- es: Primero $R^2 = 1 - \dfrac{\sum e^2}{S_{yy}}$.
+  en: First $R^2 = 1 - \dfrac{\sum e^2}{S_{yy}}$.
+explicacion:
+  es: $R^2 = 1 - \dfrac{90}{360} = 0{,}75$ y $F = \dfrac{0{,}75/2}{0{,}25/18} \approx 27$ ([[contraste-f-del-modelo]]).
+  en: $R^2 = 1 - \dfrac{90}{360} = 0{,}75$ and $F = \dfrac{0{,}75/2}{0{,}25/18} \approx 27$ ([[contraste-f-del-modelo|F
+    test of the model]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regresion-multiple
+enunciado:
+  es: Un modelo tiene $3$ variables explicativas numéricas y $60$ datos. ¿Cuántos grados de libertad tienen
+    los residuos?
+  en: A model has $3$ numerical explanatory variables and $60$ data. How many degrees of freedom do the
+    residuals have?
+respuesta:
+  valor: '56'
+pistas:
+- es: Se estiman las pendientes y la ordenada en el origen.
+  en: The slopes and the intercept are estimated.
+explicacion:
+  es: $n - p - 1 = 60 - 3 - 1 = 56$ ([[regresion-multiple]]).
+  en: $n - p - 1 = 60 - 3 - 1 = 56$ ([[regresion-multiple|multiple regression]]).

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- coeficiente-parcial
+enunciado:
+  es: En un modelo con 3 variables y $22$ datos, un coeficiente vale $0{,}45$, con error estándar $0{,}3$.
+    ¿Cuál es su intervalo del 95 %? Usa $t_{0,025} = 2{,}1009$.
+  en: In a model with 3 variables and $22$ data, a coefficient is $0{,}45$, with standard error $0{,}3$.
+    What is its 95 % interval? Use $t_{0,025} = 2{,}1009$.
+respuesta:
+  punto:
+  - -0,18027
+  - 1,08027
+etiqueta:
+  es: $IC =$
+  en: $IC =$
+decimales: 3
+pistas:
+- es: $b_j \pm t_{\alpha/2} \cdot s_{b_j}$.
+  en: $b_j \pm t_{\alpha/2} \cdot s_{b_j}$.
+explicacion:
+  es: 'El margen es $2{,}1009 \cdot 0{,}3 \approx 0{,}6303$, con $22 - 3 - 1 = 18$ grados de libertad:
+    el 0 queda dentro ([[coeficiente-parcial]]).'
+  en: 'The margin is $2{,}1009 \cdot 0{,}3 \approx 0{,}6303$, with $22 - 3 - 1 = 18$ degrees of freedom:
+    0 is inside ([[coeficiente-parcial|coefficient in a multiple regression]]).'

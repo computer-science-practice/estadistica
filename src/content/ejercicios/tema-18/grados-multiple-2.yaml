@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regresion-multiple
+enunciado:
+  es: Un modelo tiene $5$ variables explicativas numéricas y $100$ datos. ¿Cuántos grados de libertad
+    tienen los residuos?
+  en: A model has $5$ numerical explanatory variables and $100$ data. How many degrees of freedom do the
+    residuals have?
+respuesta:
+  valor: '94'
+pistas:
+- es: Se estiman las pendientes y la ordenada en el origen.
+  en: The slopes and the intercept are estimated.
+explicacion:
+  es: $n - p - 1 = 100 - 5 - 1 = 94$ ([[regresion-multiple]]).
+  en: $n - p - 1 = 100 - 5 - 1 = 94$ ([[regresion-multiple|multiple regression]]).

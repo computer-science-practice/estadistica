@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- r-cuadrado-ajustado
+enunciado:
+  es: ¿Qué número de esta salida se usa para comparar este modelo con otro de más variables?
+  en: Which number in this output is used to compare this model with another one with more variables?
+figura:
+  codigo:
+    es: "> modelo <- lm(viajes ~ temperatura + lluvia, data = dias)\n> round(c(r2 = summary(modelo)$r.squared,\
+      \ ajustado = summary(modelo)$adj.r.squared), 4)\n      r2 ajustado\n  0.6621   0.6543"
+    en: "> model <- lm(trips ~ temperature + rain, data = days)\n> round(c(r2 = summary(model)$r.squared,\
+      \ ajustado = summary(model)$adj.r.squared), 4)\n      r2 ajustado\n  0.6621   0.6543"
+respuesta:
+  valor: 0,6543
+decimales: 4
+pistas:
+- es: El otro nunca baja al añadir variables.
+  en: The other never goes down when variables are added.
+explicacion:
+  es: El ajustado descuenta el número de variables ([[r-cuadrado-ajustado]]).
+  en: The adjusted one makes up for the number of variables ([[r-cuadrado-ajustado|adjusted R²]]).

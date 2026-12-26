@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- multicolinealidad
+enunciado:
+  es: Al predecir $x_1$ con las demás variables explicativas sale $R_1^2 = 0{,}8$. ¿Cuánto vale su factor
+    de inflación de la varianza?
+  en: Predicting $x_1$ from the other explanatory variables gives $R_1^2 = 0{,}8$. What is its variance
+    inflation factor?
+respuesta:
+  valor: '5'
+pistas:
+- es: $\dfrac{1}{1 - R_j^2}$.
+  en: $\dfrac{1}{1 - R_j^2}$.
+explicacion:
+  es: $\dfrac{1}{1 - 0{,}8} = 5$ ([[multicolinealidad]]).
+  en: $\dfrac{1}{1 - 0{,}8} = 5$ ([[multicolinealidad|multicollinearity]]).

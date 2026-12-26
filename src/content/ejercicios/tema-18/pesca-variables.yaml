@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- seleccion-de-variables
+enunciado:
+  es: Se prueban 60 variables que **no** tienen nada que ver con la respuesta, cada una con $\alpha =
+    0{,}05$, y se dejan en el modelo las significativas. ¿Cuántas se espera que queden?
+  en: 60 variables that have **nothing** to do with the response are tried, each with $\alpha = 0{,}05$,
+    and the significant ones are kept in the model. How many are expected to remain?
+respuesta:
+  valor: '3'
+pistas:
+- es: Cada una pasa por azar con probabilidad 0,05.
+  en: Each one gets through by chance with probability 0,05.
+explicacion:
+  es: '$60 \cdot 0{,}05 = 3$: el modelo parecerá bueno y fallará con datos nuevos ([[seleccion-de-variables]]).'
+  en: '$60 \cdot 0{,}05 = 3$: the model will look good and fail with new data ([[seleccion-de-variables|variable
+    selection]]).'

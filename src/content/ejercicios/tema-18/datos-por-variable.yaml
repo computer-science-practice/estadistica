@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- seleccion-de-variables
+enunciado:
+  es: Con la regla de 20 datos por variable, ¿cuántas variables, como mucho, se pueden usar con 90 días?
+  en: With the rule of 20 data per variable, how many variables at most can be used with 90 days?
+respuesta:
+  valor: '4'
+pistas:
+- es: Redondea hacia abajo.
+  en: Round down.
+explicacion:
+  es: $\dfrac{90}{20} = 4{,}5$, es decir, 4 ([[seleccion-de-variables]]).
+  en: $\dfrac{90}{20} = 4{,}5$, that is, 4 ([[seleccion-de-variables|variable selection]]).

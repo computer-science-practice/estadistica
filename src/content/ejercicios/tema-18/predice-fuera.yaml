@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- regresion-multiple
+enunciado:
+  es: Los datos tienen días fríos con lluvia y días cálidos sin lluvia. El modelo predice para un día
+    de 30 °C con 25 mm. ¿Es de fiar?
+  en: The data have cold days with rain and warm days without it. The model predicts for a day at 30 °C
+    with 25 mm. Is it reliable?
+opciones:
+- texto:
+    es: 'Sí: 30 °C y 25 mm están en los datos por separado'
+    en: 'Yes: 30 °C and 25 mm are in the data separately'
+  porque:
+    es: Lo que falta es verlos juntos.
+    en: What is missing is seeing them together.
+- texto:
+    es: 'Sí: para eso se usan las dos variables a la vez'
+    en: 'Yes: that is what both variables are used together for'
+  porque:
+    es: El modelo no ha visto nada parecido.
+    en: The model has seen nothing like it.
+- texto:
+    es: 'No: con dos variables nunca se puede predecir'
+    en: 'No: with two variables predicting is never possible'
+  porque:
+    es: Se puede cerca de los datos.
+    en: It is possible near the data.
+- texto:
+    es: 'No: no hay ningún dato con esa combinación'
+    en: 'No: there are no data with that combination'
+  correcta: true
+  porque:
+    es: Es extrapolar, aunque cada valor por separado esté en los datos.
+    en: It is extrapolating, even if each value on its own is in the data.
+pistas:
+- es: Mira las dos variables a la vez.
+  en: Look at both variables at once.
+explicacion:
+  es: En la regresión múltiple, extrapolar es más difícil de ver ([[regresion-multiple]]).
+  en: In multiple regression, extrapolation is harder to spot ([[regresion-multiple|multiple regression]]).

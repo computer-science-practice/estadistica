@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contraste-f-del-modelo
+enunciado:
+  es: ¿Qué quiere decir que el contraste F de un modelo con cuatro variables sea significativo?
+  en: What does it mean for the F test of a model with four variables to be significant?
+opciones:
+- texto:
+    es: Que las cuatro sirven
+    en: That all four are of use
+  porque:
+    es: Eso se mira con cada $t$.
+    en: That is checked with each $t$.
+- texto:
+    es: Que el modelo cumple las condiciones
+    en: That the model meets the conditions
+  porque:
+    es: Eso se mira con los residuos.
+    en: That is checked with the residuals.
+- texto:
+    es: Que $R^2$ es mayor que 0,5
+    en: That $R^2$ is over 0,5
+  porque:
+    es: Con muchos datos, puede ser pequeño.
+    en: With many data, it may be small.
+- texto:
+    es: Que al menos una de las cuatro sirve
+    en: That at least one of the four is of use
+  correcta: true
+  porque:
+    es: Es $H_1$.
+    en: That is $H_1$.
+pistas:
+- es: $H_0$ dice que ninguna sirve.
+  en: $H_0$ says that none is of use.
+explicacion:
+  es: 'Es como el ANOVA: dice que hay algo, no qué ([[contraste-f-del-modelo]]).'
+  en: 'It is like ANOVA: it says that there is something, not what ([[contraste-f-del-modelo|F test of
+    the model]]).'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- seleccion-de-variables
+enunciado:
+  es: En `lm(duracion ~ distancia + barrio, data = viajes)`, dos de las tres ficticias de `barrio` tienen
+    p-valores altos y la otra, bajo. ¿Se pueden quitar solo esas dos?
+  en: In `lm(duration ~ distance + district, data = trips)`, two of the three dummies of `district` have
+    high p-values and the other, a low one. Can just those two be removed?
+opciones:
+- texto:
+    es: 'No: la variable se queda o se va entera'
+    en: 'No: the variable stays or goes as a whole'
+  correcta: true
+  porque:
+    es: Quitar dos mezclaría barrios con la referencia.
+    en: Removing two would mix districts with the reference.
+- texto:
+    es: Sí, si se quitan de una en una
+    en: Yes, if they are removed one at a time
+  porque:
+    es: El problema es el mismo.
+    en: The problem is the same.
+- texto:
+    es: 'No: hay que quitar la del p-valor bajo'
+    en: 'No: the one with the low p-value must be removed'
+  porque:
+    es: Es la que más dice.
+    en: It is the one that says most.
+- texto:
+    es: 'Sí: cada ficticia es una variable distinta'
+    en: 'Yes: each dummy is a separate variable'
+  porque:
+    es: Las tres describen una sola variable.
+    en: All three describe a single variable.
+pistas:
+- es: ¿Con quién se compararían los demás barrios?
+  en: Who would the other districts be compared with?
+explicacion:
+  es: Se compara el modelo con y sin `barrio` ([[seleccion-de-variables]]).
+  en: The model with and without `district` is compared ([[seleccion-de-variables|variable selection]]).

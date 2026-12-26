@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-f-del-modelo
+enunciado:
+  es: Un modelo con $5$ variables y $206$ datos tiene $R^2 = 0{,}12$. ¿Cuánto vale el estadístico $F$
+    del modelo?
+  en: A model with $5$ variables and $206$ data has $R^2 = 0{,}12$. What is the $F$ statistic of the model?
+respuesta:
+  valor: 5,454545
+etiqueta:
+  es: $F =$
+  en: $F =$
+decimales: 3
+pistas:
+- es: $F = \dfrac{R^2/p}{(1 - R^2)/(n - p - 1)}$.
+  en: $F = \dfrac{R^2/p}{(1 - R^2)/(n - p - 1)}$.
+explicacion:
+  es: $F = \dfrac{0{,}12/5}{0{,}88/200} \approx 5{,}455$, con $5$ y $200$ grados de libertad ([[contraste-f-del-modelo]]).
+  en: $F = \dfrac{0{,}12/5}{0{,}88/200} \approx 5{,}455$, with $5$ and $200$ degrees of freedom ([[contraste-f-del-modelo|F
+    test of the model]]).

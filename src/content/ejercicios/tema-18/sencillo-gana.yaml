@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- seleccion-de-variables
+enunciado:
+  es: 'Dos modelos explican casi lo mismo: uno con 2 variables y otro con 7. ¿Con cuál te quedas?'
+  en: 'Two models explain almost the same: one with 2 variables and another with 7. Which one do you keep?'
+opciones:
+- texto:
+    es: Con el de 2
+    en: The one with 2
+  correcta: true
+  porque:
+    es: Es más fácil de entender y predice igual.
+    en: It is easier to understand and predicts as well.
+- texto:
+    es: Con la media de los dos
+    en: The mean of both
+  porque:
+    es: No hace falta complicarlo.
+    en: There is no need to complicate it.
+- texto:
+    es: Con ninguno
+    en: Neither of them
+  porque:
+    es: Los dos valen; uno es más sencillo.
+    en: Both work; one is simpler.
+- texto:
+    es: Con el de 7
+    en: The one with 7
+  porque:
+    es: Más variables no lo hacen mejor.
+    en: More variables do not make it better.
+pistas:
+- es: ¿Qué ganas con las otras cinco?
+  en: What do you gain from the other five?
+explicacion:
+  es: Además, tiene menos riesgo de sobreajuste ([[seleccion-de-variables]]).
+  en: Besides, it has less risk of overfitting ([[seleccion-de-variables|variable selection]]).

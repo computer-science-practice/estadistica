@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- variable-ficticia
+enunciado:
+  es: Una variable cualitativa tiene $2$ categorías. ¿Cuántas variables ficticias necesita en una regresión?
+  en: A categorical variable has $2$ categories. How many dummy variables does it need in a regression?
+respuesta:
+  valor: '1'
+pistas:
+- es: Una categoría es la de referencia.
+  en: One category is the reference.
+explicacion:
+  es: '$2 - 1 = 1$: la de referencia tiene todas a 0 ([[variable-ficticia]]).'
+  en: '$2 - 1 = 1$: the reference one has them all at 0 ([[variable-ficticia|dummy variable]]).'

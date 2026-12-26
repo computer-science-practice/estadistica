@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- variable-ficticia
+enunciado:
+  es: 'Con Centro de referencia, los coeficientes son: Estación, −0,33; Puerto, 3. ¿Cuál será el de la
+    Estación si la referencia pasa a ser el Puerto?'
+  en: 'With Centre as reference, the coefficients are: Station, −0,33; Harbour, 3. What will Station''s
+    be if the reference becomes Harbour?'
+respuesta:
+  valor: -3,33
+pistas:
+- es: Es la diferencia entre la Estación y el Puerto.
+  en: It is the difference between Station and Harbour.
+explicacion:
+  es: '$-0{,}33 - 3 = -3{,}33$: cambian los números, no las predicciones ([[variable-ficticia]]).'
+  en: '$-0{,}33 - 3 = -3{,}33$: the numbers change, not the predictions ([[variable-ficticia|dummy variable]]).'

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- variable-ficticia
+enunciado:
+  es: ¿Por qué no se pone una ficticia para **cada** categoría, además de la ordenada en el origen?
+  en: Why is a dummy not used for **every** category, besides the intercept?
+opciones:
+- texto:
+    es: Porque el modelo tendría demasiados datos
+    en: Because the model would have too many data
+  porque:
+    es: Los datos son los mismos.
+    en: The data are the same.
+- texto:
+    es: Porque sumarían siempre 1 y una sobraría
+    en: Because they would always add up to 1 and one would be redundant
+  correcta: true
+  porque:
+    es: Es multicolinealidad perfecta.
+    en: It is perfect multicollinearity.
+- texto:
+    es: Porque la última categoría suele tener pocos datos
+    en: Because the last category usually has few data
+  porque:
+    es: La que falta es la primera, y no por eso.
+    en: The missing one is the first, and not because of that.
+- texto:
+    es: Porque R solo admite tres ficticias
+    en: Because R only allows three dummies
+  porque:
+    es: No hay ese límite.
+    en: There is no such limit.
+pistas:
+- es: Si se saben todas menos una, ¿se sabe la que falta?
+  en: If all but one are known, is the missing one known?
+explicacion:
+  es: Con dos categorías, $f_1 + f_2 = 1$, igual que la columna de unos de $b_0$ ([[variable-ficticia]]).
+  en: With two categories, $f_1 + f_2 = 1$, the same as the column of ones of $b_0$ ([[variable-ficticia|dummy
+    variable]]).

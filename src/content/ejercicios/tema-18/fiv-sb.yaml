@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- multicolinealidad
+enunciado:
+  es: El factor de inflación de la varianza de un coeficiente es 9. ¿Cuántas veces mayor es su **error
+    estándar** por culpa de la multicolinealidad?
+  en: The variance inflation factor of a coefficient is 9. How many times larger is its **standard error**
+    because of multicollinearity?
+respuesta:
+  valor: '3'
+pistas:
+- es: El factor es de la **varianza**.
+  en: The factor is for the **variance**.
+explicacion:
+  es: '$\sqrt{9} = 3$: el intervalo es tres veces más ancho ([[multicolinealidad]]).'
+  en: '$\sqrt{9} = 3$: the interval is three times as wide ([[multicolinealidad|multicollinearity]]).'

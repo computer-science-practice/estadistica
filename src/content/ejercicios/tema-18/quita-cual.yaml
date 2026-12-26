@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- seleccion-de-variables
+enunciado:
+  es: 'En un modelo, los p-valores son: distancia, 0,001; viento, 0,62; hora, 0,18. ¿Qué se quita primero
+    en la eliminación hacia atrás?'
+  en: 'In a model, the p-values are: distance, 0,001; wind, 0,62; hour, 0,18. What is removed first in
+    backward elimination?'
+opciones:
+- texto:
+    es: La hora
+    en: The hour
+  porque:
+    es: El viento tiene un p-valor más alto.
+    en: The wind has a higher p-value.
+- texto:
+    es: Solo el viento
+    en: Only the wind
+  correcta: true
+  porque:
+    es: Tiene el p-valor más alto.
+    en: It has the highest p-value.
+- texto:
+    es: El viento y la hora a la vez
+    en: The wind and the hour at once
+  porque:
+    es: Se quitan de una en una.
+    en: They are removed one at a time.
+- texto:
+    es: La distancia
+    en: The distance
+  porque:
+    es: Es la que más aporta.
+    en: It contributes the most.
+pistas:
+- es: Una sola, la que menos aporta.
+  en: Only one, the one that contributes least.
+explicacion:
+  es: Al quitarlo, el p-valor de la hora puede cambiar ([[seleccion-de-variables]]).
+  en: Once it is removed, the p-value of the hour may change ([[seleccion-de-variables|variable selection]]).

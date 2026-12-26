@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- multicolinealidad
+enunciado:
+  es: ¿Cuándo hay multicolinealidad?
+  en: When is there multicollinearity?
+opciones:
+- texto:
+    es: Cuando unas explicativas están muy relacionadas entre sí
+    en: When some explanatory variables are closely related to each other
+  correcta: true
+  porque:
+    es: No se separa el efecto de cada una.
+    en: The effect of each one cannot be separated.
+- texto:
+    es: Cuando la relación con la respuesta es una curva
+    en: When the relation with the response is a curve
+  porque:
+    es: Eso es falta de linealidad.
+    en: That is a lack of linearity.
+- texto:
+    es: Cuando una explicativa está muy relacionada con la respuesta
+    en: When an explanatory variable is closely related to the response
+  porque:
+    es: Eso es lo que se busca.
+    en: That is what we want.
+- texto:
+    es: Cuando hay más de dos variables en el modelo
+    en: When there are over two variables in the model
+  porque:
+    es: Puede haber muchas sin problema.
+    en: There can be many without a problem.
+pistas:
+- es: Se pisan unas a otras.
+  en: They overlap.
+explicacion:
+  es: Por ejemplo, el peso en kilos y en libras ([[multicolinealidad]]).
+  en: For example, weight in kilos and in pounds ([[multicolinealidad|multicollinearity]]).

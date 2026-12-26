@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- variable-ficticia
+enunciado:
+  es: Con este modelo, ¿cuántos minutos **más** se predicen para un ocasional en bici normal que para
+    un abonado en eléctrica, con la misma distancia?
+  en: With this model, how many **more** minutes are predicted for a casual user on a regular bike than
+    for a pass holder on an electric one, for the same distance?
+figura:
+  codigo:
+    es: "> modelo <- lm(duracion ~ distancia + electrica + abono, data = viajes)\n> round(coef(modelo),\
+      \ 4)\n   (Intercept)      distancia    electricasi abonoocasional\n        2.4904         4.5921\
+      \        -2.2873         3.9061"
+    en: "> model <- lm(duration ~ distance + electric + pass, data = trips)\n> round(coef(model), 4)\n\
+      (Intercept)    distance electricyes  passcasual\n     2.4904      4.5921     -2.2873      3.9061"
+respuesta:
+  valor: 6,1934
+decimales: 2
+pistas:
+- es: La distancia y la ordenada en el origen se cancelan.
+  en: The distance and the intercept cancel out.
+explicacion:
+  es: $3{,}9061 - (-2{,}2873) = 6{,}1934$ ([[variable-ficticia]]).
+  en: $3{,}9061 - (-2{,}2873) = 6{,}1934$ ([[variable-ficticia|dummy variable]]).

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- variable-ficticia
+enunciado:
+  es: En $\hat{y} = 3 + 5x + 1f - 2xf$, con $f = 1$ en eléctrica, hay un producto. ¿Cuál es la recta de
+    las eléctricas?
+  en: In $\hat{y} = 3 + 5x + 1f - 2xf$, with $f = 1$ for electric, there is a product. What is the line
+    for electric bikes?
+opciones:
+- texto:
+    es: $\hat{y} = 2 + 5x$, con la misma pendiente
+    en: $\hat{y} = 2 + 5x$, with the same slope
+  porque:
+    es: El −2 multiplica a $x$.
+    en: The −2 multiplies $x$.
+- texto:
+    es: $\hat{y} = 3 + 3x$, con el mismo origen
+    en: $\hat{y} = 3 + 3x$, with the same intercept
+  porque:
+    es: Falta sumar el 1 de $f$.
+    en: The 1 of $f$ is missing.
+- texto:
+    es: $\hat{y} = 4 + 5x$, con la misma pendiente
+    en: $\hat{y} = 4 + 5x$, with the same slope
+  porque:
+    es: El producto también cambia la pendiente.
+    en: The product also changes the slope.
+- texto:
+    es: $\hat{y} = 4 + 3x$, con distinta pendiente
+    en: $\hat{y} = 4 + 3x$, with a different slope
+  correcta: true
+  porque:
+    es: $5x - 2x = 3x$ y $3 + 1 = 4$.
+    en: $5x - 2x = 3x$ and $3 + 1 = 4$, for them.
+pistas:
+- es: Sustituye $f = 1$.
+  en: Substitute $f = 1$.
+explicacion:
+  es: Con el producto, el efecto de la distancia es distinto en cada tipo de bici ([[variable-ficticia]]).
+  en: With the product, the effect of the distance is different for each type of bike ([[variable-ficticia|dummy
+    variable]]).

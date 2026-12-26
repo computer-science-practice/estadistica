@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- seleccion-de-variables
+enunciado:
+  es: Con dos variables muy relacionadas, los p-valores son 0,31 y 0,44. Se quitan **las dos** a la vez
+    y $R^2$ cae de 0,7 a 0,2. ¿Qué ha pasado?
+  en: With two closely related variables, the p-values are 0,31 and 0,44. **Both** are removed at once
+    and $R^2$ falls from 0,7 to 0,2. What happened?
+opciones:
+- texto:
+    es: Cada una sobraba, pero solo si estaba la otra
+    en: Each was superfluous, but only if the other was there
+  correcta: true
+  porque:
+    es: Por eso se quitan de una en una.
+    en: That is why they are removed one at a time.
+- texto:
+    es: Que los p-valores estaban mal calculados
+    en: The p-values were miscalculated
+  porque:
+    es: Estaban bien, con la otra dentro.
+    en: They were right, with the other one in.
+- texto:
+    es: Que $R^2$ siempre cae así al quitar variables
+    en: $R^2$ always falls like that when variables are removed
+  porque:
+    es: Si son inútiles, casi no cae.
+    en: If they are useless, it hardly falls.
+- texto:
+    es: Que ninguna de las dos servía
+    en: Neither of them was of use
+  porque:
+    es: Entonces $R^2$ casi no habría caído.
+    en: Then $R^2$ would hardly have fallen.
+pistas:
+- es: ¿Con qué se compara cada p-valor?
+  en: What is each p-value compared with?
+explicacion:
+  es: Al quitar una, el p-valor de la otra habría bajado mucho ([[seleccion-de-variables]]).
+  en: After removing one, the p-value of the other would have dropped a lot ([[seleccion-de-variables|variable
+    selection]]).

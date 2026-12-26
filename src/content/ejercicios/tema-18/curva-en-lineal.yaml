@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- regresion-multiple
+enunciado:
+  es: La duración crece con la distancia, pero cada vez más deprisa. ¿Se puede ajustar una parábola con
+    `lm`?
+  en: The duration grows with the distance, but faster and faster. Can a parabola be fitted with `lm`?
+opciones:
+- texto:
+    es: 'No: habría multicolinealidad perfecta'
+    en: 'No: there would be perfect multicollinearity'
+  porque:
+    es: $x^2$ no es un múltiplo de $x$.
+    en: $x^2$ is not a multiple of $x$.
+- texto:
+    es: 'Sí: añadiendo $x^2$ como otra variable'
+    en: 'Yes: adding $x^2$ as another variable'
+  correcta: true
+  porque:
+    es: $\hat{y} = b_0 + b_1x + b_2x^2$.
+    en: $\hat{y} = b_0 + b_1x + b_2x^2$, still a sum.
+- texto:
+    es: 'No: `lm` solo ajusta rectas'
+    en: 'No: `lm` only fits lines'
+  porque:
+    es: Es lineal en los **coeficientes**.
+    en: It is linear in the **coefficients**.
+- texto:
+    es: 'Sí: elevando al cuadrado los residuos'
+    en: 'Yes: squaring the residuals'
+  porque:
+    es: Los residuos salen después.
+    en: The residuals come afterwards.
+pistas:
+- es: Para el modelo, $x^2$ es una columna más.
+  en: To the model, $x^2$ is one more column.
+explicacion:
+  es: En R, `lm(y ~ x + I(x^2))` ([[regresion-multiple]]).
+  en: In R, `lm(y ~ x + I(x^2))` ([[regresion-multiple|multiple regression]]).

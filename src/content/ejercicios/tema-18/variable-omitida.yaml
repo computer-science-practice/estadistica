@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coeficiente-parcial
+enunciado:
+  es: La valoración baja con la duración. Alguien dice que habría que limitar el tiempo de los viajes
+    para subir la valoración. ¿Qué falla?
+  en: The rating goes down with the duration. Someone says that trip time should be limited to raise the
+    rating. What is wrong?
+opciones:
+- texto:
+    es: Que la regresión no vale para predecir
+    en: That regression is no good for predicting
+  porque:
+    es: Sí vale para predecir.
+    en: It is good for predicting.
+- texto:
+    es: Que hace falta un coeficiente positivo
+    en: That a positive coefficient is needed
+  porque:
+    es: El signo no tiene la culpa.
+    en: The sign is not to blame.
+- texto:
+    es: Que otra variable puede mover las dos
+    en: That another variable may move both
+  correcta: true
+  porque:
+    es: Las cuestas o el tráfico, por ejemplo.
+    en: Hills or traffic, for example.
+- texto:
+    es: 'Nada: con una regresión se controla todo'
+    en: 'Nothing: a regression controls for everything'
+  porque:
+    es: Solo lo que está en el modelo.
+    en: Only for what is in the model.
+pistas:
+- es: Es un estudio observacional.
+  en: It is an observational study.
+explicacion:
+  es: Predecir no es lo mismo que saber qué pasará al **cambiar** algo ([[coeficiente-parcial]]).
+  en: Predicting is not the same as knowing what will happen when something is **changed** ([[coeficiente-parcial|coefficient
+    in a multiple regression]]).

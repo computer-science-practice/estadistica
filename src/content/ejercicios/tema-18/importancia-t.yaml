@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coeficiente-parcial
+enunciado:
+  es: 'En una salida, los $t$ son: distancia, 28,7; tipo de bici, −5,6; abono, 9,4. ¿Cuál es la variable
+    que **menos** se echaría de menos?'
+  en: 'In an output, the $t$ are: distance, 28,7; type of bike, −5,6; pass, 9,4. Which variable would
+    be missed **least**?'
+opciones:
+- texto:
+    es: El abono, por estar en medio
+    en: The pass, for being in the middle
+  porque:
+    es: 9,4 es mayor que 5,6.
+    en: 9,4 is over 5,6.
+- texto:
+    es: El tipo de bici, por tener el $t$ negativo
+    en: The type of bike, for having a negative $t$
+  porque:
+    es: Con $t = -40$ sería la más importante.
+    en: With $t = -40$ it would be the most important.
+- texto:
+    es: La distancia, por tener el $t$ más grande
+    en: The distance, for having the largest $t$
+  porque:
+    es: Es la que más se notaría.
+    en: It would be missed most.
+- texto:
+    es: El tipo de bici, por tener el $t$ más cercano a 0
+    en: The type of bike, for having the $t$ closest to 0
+  correcta: true
+  porque:
+    es: En valor absoluto, 5,6 es el menor.
+    en: In absolute value, 5,6 is the smallest.
+pistas:
+- es: Mira $|t|$.
+  en: Look at $|t|$.
+explicacion:
+  es: Aun así, las tres son muy significativas ([[coeficiente-parcial]]).
+  en: Even so, all three are highly significant ([[coeficiente-parcial|coefficient in a multiple regression]]).

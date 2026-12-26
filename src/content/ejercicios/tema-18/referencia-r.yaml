@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- variable-ficticia
+enunciado:
+  es: La variable `barrio` tiene Centro, Estacion, Puerto y Universidad. ¿Cuál usa R como categoría de
+    referencia?
+  en: The variable `district` has Centre, Harbour, Station and University. Which one does R use as the
+    reference category?
+opciones:
+- texto:
+    es: 'Ninguna: hace cuatro ficticias'
+    en: 'None: it makes four dummies'
+  porque:
+    es: Con cuatro sobraría una.
+    en: With four there would be one too many.
+- texto:
+    es: Universidad
+    en: University
+  porque:
+    es: Es la última.
+    en: It is the last one.
+- texto:
+    es: La que tiene más datos
+    en: The one with most data
+  porque:
+    es: No mira los datos.
+    en: It does not look at the data.
+- texto:
+    es: Centro
+    en: Centre
+  correcta: true
+  porque:
+    es: Es la primera por orden alfabético.
+    en: It is the first in alphabetical order.
+pistas:
+- es: Es la que no sale en la salida.
+  en: It is the one not shown in the output.
+explicacion:
+  es: Los otros tres coeficientes son diferencias con el Centro ([[variable-ficticia]]).
+  en: The other three coefficients are differences from the Centre ([[variable-ficticia|dummy variable]]).

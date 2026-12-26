@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- multicolinealidad
+enunciado:
+  es: Si $x_1$ no tiene ninguna relación con las demás explicativas, ¿cuánto vale su factor de inflación
+    de la varianza?
+  en: If $x_1$ has no relation with the other explanatory variables, what is its variance inflation factor?
+respuesta:
+  valor: '1'
+pistas:
+- es: $R_1^2 = 0$.
+  en: $R_1^2 = 0$.
+explicacion:
+  es: $\dfrac{1}{1 - 0} = 1$ ([[multicolinealidad]]).
+  en: $\dfrac{1}{1 - 0} = 1$ ([[multicolinealidad|multicollinearity]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- seleccion-de-variables
+enunciado:
+  es: Se parte de un modelo con 5 variables. ¿En qué orden se hace la eliminación hacia atrás?
+  en: We start from a model with 5 variables. In which order is backward elimination done?
+opciones:
+- texto:
+    es: Mirar los p-valores, quitar la de la ordenada en el origen y parar
+    en: Look at the p-values, remove the intercept and stop
+  porque:
+    es: La ordenada en el origen se deja siempre.
+    en: The intercept is always kept.
+- texto:
+    es: Quitar la peor, volver a ajustar y mirar de nuevo los p-valores
+    en: Remove the worst one, fit again and look at the p-values once more
+  correcta: true
+  porque:
+    es: Los p-valores cambian en cada paso.
+    en: The p-values change at each step.
+- texto:
+    es: Quitar la mejor, volver a ajustar y mirar de nuevo los p-valores
+    en: Remove the best one, fit again and look at the p-values once more
+  porque:
+    es: Se quita la que menos aporta.
+    en: The one that contributes least is removed.
+- texto:
+    es: Quitar todas las de p-valor alto y ajustar una sola vez
+    en: Remove all those with a high p-value and fit just once
+  porque:
+    es: Dos relacionadas podrían irse juntas.
+    en: Two related ones could leave together.
+pistas:
+- es: Un paso, un ajuste.
+  en: One step, one fit.
+explicacion:
+  es: Se para cuando todas aportan algo ([[seleccion-de-variables]]).
+  en: It stops when all of them contribute something ([[seleccion-de-variables|variable selection]]).

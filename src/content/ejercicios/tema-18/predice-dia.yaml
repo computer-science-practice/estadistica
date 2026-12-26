@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regresion-multiple
+enunciado:
+  es: Con este modelo, ¿cuántos viajes se predicen para un día **festivo** de 20 °C con 4 mm de lluvia?
+  en: With this model, how many trips are predicted for a **holiday** at 20 °C with 4 mm of rain?
+figura:
+  codigo:
+    es: "> modelo <- lm(viajes ~ temperatura + lluvia + festivo, data = dias)\n> round(coef(modelo), 2)\n\
+      (Intercept) temperatura      lluvia   festivosi\n     297.29       15.31      -11.28      -95.02"
+    en: "> model <- lm(trips ~ temperature + rain + holiday, data = days)\n> round(coef(model), 2)\n(Intercept)\
+      \ temperature        rain  holidayyes\n     297.29       15.31      -11.28      -95.02"
+respuesta:
+  valor: 463,35
+etiqueta:
+  es: $\hat{y} =$
+  en: $\hat{y} =$
+decimales: 1
+pistas:
+- es: Son cuatro sumandos, dos de ellos negativos.
+  en: There are four terms, two of them negative.
+explicacion:
+  es: $297{,}29 + 15{,}31 \cdot 20 - 11{,}28 \cdot 4 - 95{,}02 = 463{,}35$ ([[regresion-multiple]]).
+  en: $297{,}29 + 15{,}31 \cdot 20 - 11{,}28 \cdot 4 - 95{,}02 = 463{,}35$ ([[regresion-multiple|multiple
+    regression]]).

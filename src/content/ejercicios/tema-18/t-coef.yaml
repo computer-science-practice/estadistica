@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contraste-f-del-modelo
+enunciado:
+  es: ¿Qué contrasta el p-valor de la **fila** de una variable en `summary`?
+  en: What does the p-value in the **row** of a variable in `summary` test?
+opciones:
+- texto:
+    es: Si esa variable aporta algo
+    en: Whether that variable adds something
+  correcta: true
+  porque:
+    es: '$H_0: \beta_j = 0$, con las otras ya dentro.'
+    en: '$H_0: \beta_j = 0$, with the others already in.'
+- texto:
+    es: Si esa variable causa la respuesta
+    en: Whether that variable causes the response
+  porque:
+    es: Ningún contraste demuestra causas.
+    en: No test proves causes.
+- texto:
+    es: Si esa variable es normal
+    en: Whether that variable is normal
+  porque:
+    es: No es una condición.
+    en: It is not a condition.
+- texto:
+    es: Si el modelo entero sirve para algo
+    en: Whether the whole model is of any use
+  porque:
+    es: Eso es el contraste F.
+    en: That is the F test.
+pistas:
+- es: Cada fila es un coeficiente.
+  en: Each row is one coefficient.
+explicacion:
+  es: Y la última línea, el F, mira todas a la vez ([[contraste-f-del-modelo]]).
+  en: And the last line, the F, looks at all of them at once ([[contraste-f-del-modelo|F test of the model]]).

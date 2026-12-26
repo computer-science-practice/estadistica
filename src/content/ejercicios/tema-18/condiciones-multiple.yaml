@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regresion-multiple
+enunciado:
+  es: ¿Verdadero o falso? Las condiciones de los errores en la regresión múltiple son las mismas que en
+    la simple.
+  en: True or false? The conditions for the errors in multiple regression are the same as in the simple
+    one.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Repasa el modelo.
+  en: Go over the model.
+explicacion:
+  es: Linealidad, independencia, normalidad y varianza constante, y se comprueban con los mismos gráficos
+    ([[regresion-multiple]]).
+  en: Linearity, independence, normality and constant variance, and they are checked with the same plots
+    ([[regresion-multiple|multiple regression]]).

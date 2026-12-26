@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- variable-ficticia
+enunciado:
+  es: La columna `zona` vale 1, 2 o 3 (tres zonas de la ciudad) y se mete tal cual en `lm`. ¿Qué supone
+    el modelo?
+  en: The column `zona` is 1, 2 or 3 (three zones of the city) and is put as it is into `lm`. What does
+    the model assume?
+opciones:
+- texto:
+    es: Que la zona 1 es la de referencia
+    en: That zone 1 is the reference
+  porque:
+    es: Eso pasaría con `factor(zona)`.
+    en: That would happen with `factor(zona)`.
+- texto:
+    es: Que hay dos ficticias, una por zona
+    en: That there are two dummies, one per zone
+  porque:
+    es: Con un número solo hay una pendiente.
+    en: With a number there is only one slope.
+- texto:
+    es: Que de la 1 a la 2 cambia lo mismo que de la 2 a la 3
+    en: That from 1 to 2 it changes as much as from 2 to 3
+  correcta: true
+  porque:
+    es: La trata como un número.
+    en: It treats it as a number.
+- texto:
+    es: Que las tres zonas tienen la misma media
+    en: That the three zones have the same mean
+  porque:
+    es: Con pendiente distinta de 0, no.
+    en: Not with a slope other than 0.
+pistas:
+- es: ¿Cuántos coeficientes salen?
+  en: How many coefficients come out?
+explicacion:
+  es: Se arregla con `factor(zona)`, que da dos ficticias ([[variable-ficticia]]).
+  en: It is fixed with `factor(zona)`, which gives two dummies ([[variable-ficticia|dummy variable]]).

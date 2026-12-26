@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-f-del-modelo
+enunciado:
+  es: Falta el valor de $t$ de la temperatura. ¿Cuánto vale?
+  en: The $t$ value of the temperature is missing. What is it?
+figura:
+  codigo:
+    es: "> modelo <- lm(viajes ~ temperatura + lluvia + festivo, data = dias)\n> round(summary(modelo)$coefficients[,\
+      \ 1:2], 4)\n            Estimate Std. Error\n(Intercept) 297.2891    20.2587\ntemperatura  15.3051\
+      \     1.0369\nlluvia      -11.2774     0.6766\nfestivosi   -95.0200     7.9010"
+    en: "> model <- lm(trips ~ temperature + rain + holiday, data = days)\n> round(summary(model)$coefficients[,\
+      \ 1:2], 4)\n            Estimate Std. Error\n(Intercept) 297.2891    20.2587\ntemperature  15.3051\
+      \     1.0369\nrain        -11.2774     0.6766\nholidayyes  -95.0200     7.9010"
+respuesta:
+  valor: 14,7602
+etiqueta:
+  es: $t =$
+  en: $t =$
+decimales: 1
+pistas:
+- es: Estimación entre error estándar.
+  en: Estimate over standard error.
+explicacion:
+  es: $\dfrac{15{,}3051}{1{,}0369} \approx 14{,}76$, con $90 - 3 - 1 = 86$ grados de libertad ([[contraste-f-del-modelo]]).
+  en: $\dfrac{15{,}3051}{1{,}0369} \approx 14{,}76$, with $90 - 3 - 1 = 86$ degrees of freedom ([[contraste-f-del-modelo|F
+    test of the model]]).

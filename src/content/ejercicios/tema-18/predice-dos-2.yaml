@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regresion-multiple
+enunciado:
+  es: Un modelo es $\hat{y} = 50 - 4x_1 + 1{,}5x_2$. ¿Qué predice para $x_1 = 6$ y $x_2 = 10$?
+  en: A model is $\hat{y} = 50 - 4x_1 + 1{,}5x_2$. What does it predict for $x_1 = 6$ and $x_2 = 10$?
+respuesta:
+  valor: '41'
+etiqueta:
+  es: $\hat{y} =$
+  en: $\hat{y} =$
+pistas:
+- es: Sustituye cada variable.
+  en: Substitute each variable.
+explicacion:
+  es: $50 - 4 \cdot 6 + 1{,}5 \cdot 10 = 41$ ([[regresion-multiple]]).
+  en: $50 - 4 \cdot 6 + 1{,}5 \cdot 10 = 41$ ([[regresion-multiple|multiple regression]]).

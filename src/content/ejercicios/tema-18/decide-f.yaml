@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-f-del-modelo
+enunciado:
+  es: Un modelo con 3 variables y 24 datos da $F = 2{,}8$. Con la [tabla de la F al 5 %](/estadistica/tablas/#f-de-fisher-005-a-la-derecha),
+    ¿es significativo?
+  en: A model with 3 variables and 24 data gives $F = 2{,}8$. With the [F table at 5 %](/estadistica/en/tablas/#fishers-f-005-on-the-right),
+    is it significant?
+opciones:
+- texto:
+    es: 'Sí: pasa de 2,3802'
+    en: 'Yes: it exceeds 2,3802'
+  porque:
+    es: Ese es el valor al 10 %.
+    en: That is the value at 10 %.
+- texto:
+    es: 'No: no llega a 3,0984'
+    en: 'No: it does not reach 3,0984'
+  correcta: true
+  porque:
+    es: Con 3 y 20 grados de libertad.
+    en: With 3 and 20 degrees of freedom.
+- texto:
+    es: 'No: no llega a 8,6602'
+    en: 'No: it does not reach 8,6602'
+  porque:
+    es: Los grados de libertad están al revés.
+    en: The degrees of freedom are the wrong way round.
+- texto:
+    es: 'Sí: pasa de 1'
+    en: 'Yes: it exceeds 1'
+  porque:
+    es: Hay que comparar con el valor crítico.
+    en: It must be compared with the critical value.
+pistas:
+- es: $p$ y $n - p - 1$ grados de libertad.
+  en: $p$ and $n - p - 1$ degrees of freedom.
+explicacion:
+  es: $24 - 3 - 1 = 20$ ([[contraste-f-del-modelo]]).
+  en: $24 - 3 - 1 = 20$ ([[contraste-f-del-modelo|F test of the model]]).

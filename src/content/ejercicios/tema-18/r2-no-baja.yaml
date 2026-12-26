@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- r-cuadrado-ajustado
+enunciado:
+  es: ¿Verdadero o falso? Al añadir una variable a un modelo, $R^2$ puede bajar.
+  en: True or false? When a variable is added to a model, $R^2$ may go down.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Con una variable más, ¿puede ajustar peor?
+  en: With one more variable, can it fit worse?
+explicacion:
+  es: En el peor caso se queda igual, con coeficiente 0. El que puede bajar es el ajustado ([[r-cuadrado-ajustado]]).
+  en: At worst it stays the same, with coefficient 0. The one that may go down is the adjusted one ([[r-cuadrado-ajustado|adjusted
+    R²]]).

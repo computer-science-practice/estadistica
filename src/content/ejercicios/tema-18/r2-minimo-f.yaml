@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-f-del-modelo
+enunciado:
+  es: Un modelo con 2 variables y 23 datos es significativo al 5 % si $F$ pasa de 3,4928. ¿Qué $R^2$ hace
+    falta, como mínimo?
+  en: A model with 2 variables and 23 data is significant at 5 % if $F$ exceeds 3,4928. What $R^2$ is
+    needed, at least?
+respuesta:
+  valor: 0,2589
+etiqueta:
+  es: $R^2 =$
+  en: $R^2 =$
+decimales: 3
+pistas:
+- es: Despeja en $F = \dfrac{R^2/2}{(1 - R^2)/20}$.
+  en: Solve in $F = \dfrac{R^2/2}{(1 - R^2)/20}$.
+explicacion:
+  es: $10 \cdot \dfrac{R^2}{1 - R^2} = 3{,}4928$ da $R^2 = \dfrac{3{,}4928}{13{,}4928} \approx 0{,}2589$
+    ([[contraste-f-del-modelo]]).
+  en: $10 \cdot \dfrac{R^2}{1 - R^2} = 3{,}4928$ gives $R^2 = \dfrac{3{,}4928}{13{,}4928} \approx 0{,}2589$
+    ([[contraste-f-del-modelo|F test of the model]]).

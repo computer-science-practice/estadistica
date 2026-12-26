@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-f-del-modelo
+enunciado:
+  es: Un modelo con **una** variable y 40 datos tiene $R^2 = 0{,}24$. ¿Cuánto vale $|t|$ de esa variable?
+  en: A model with **one** variable and 40 data has $R^2 = 0{,}24$. What is $|t|$ for that variable?
+respuesta:
+  valor: 3,4641
+etiqueta:
+  es: $|t| =$
+  en: $|t| =$
+decimales: 3
+pistas:
+- es: $F = t^2$ si $p = 1$.
+  en: $F = t^2$ if $p = 1$.
+explicacion:
+  es: $F = \dfrac{0{,}24}{0{,}76/38} = 12$ y $\sqrt{12} \approx 3{,}4641$ ([[contraste-f-del-modelo]]).
+  en: $F = \dfrac{0{,}24}{0{,}76/38} = 12$ and $\sqrt{12} \approx 3{,}4641$ ([[contraste-f-del-modelo|F
+    test of the model]]).

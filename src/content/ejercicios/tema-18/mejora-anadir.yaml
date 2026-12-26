@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- r-cuadrado-ajustado
+enunciado:
+  es: Para los viajes del día, el modelo con temperatura y lluvia tiene un $R^2$ ajustado de 0,6543. Al
+    añadir `festivo` pasa a 0,8696. ¿Qué se hace?
+  en: For the day's trips, the model with temperature and rain has an adjusted $R^2$ of 0,6543. Adding
+    `holiday` takes it to 0,8696. What is done?
+opciones:
+- texto:
+    es: Se quita, para tener un modelo más sencillo
+    en: Remove it, to have a simpler model
+  porque:
+    es: Solo si explicaran casi lo mismo.
+    en: Only if they explained almost the same.
+- texto:
+    es: Se quita, porque es cualitativa
+    en: Remove it, because it is categorical
+  porque:
+    es: Entra como ficticia.
+    en: It comes in as a dummy.
+- texto:
+    es: Se deja, porque aporta mucho
+    en: Keep it, because it contributes a lot
+  correcta: true
+  porque:
+    es: El ajustado sube 0,22.
+    en: The adjusted one goes up by 0,22.
+- texto:
+    es: Se deja, porque $R^2$ sube siempre
+    en: Keep it, because $R^2$ always goes up
+  porque:
+    es: 'El ajustado no sube siempre: esa es la buena razón.'
+    en: 'The adjusted one does not always go up: that is the good reason.'
+pistas:
+- es: Mira cuánto cambia el ajustado.
+  en: Look at how much the adjusted one changes.
+explicacion:
+  es: Los festivos hay unos 95 viajes menos ([[r-cuadrado-ajustado]]).
+  en: On holidays there are about 95 fewer trips ([[r-cuadrado-ajustado|adjusted R²]]).

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-f-del-modelo
+enunciado:
+  es: Un modelo con $4$ variables y $85$ datos tiene $R^2 = 0{,}3$. ¿Cuánto vale el estadístico $F$ del
+    modelo?
+  en: A model with $4$ variables and $85$ data has $R^2 = 0{,}3$. What is the $F$ statistic of the model?
+respuesta:
+  valor: 8,571429
+etiqueta:
+  es: $F =$
+  en: $F =$
+decimales: 3
+pistas:
+- es: $F = \dfrac{R^2/p}{(1 - R^2)/(n - p - 1)}$.
+  en: $F = \dfrac{R^2/p}{(1 - R^2)/(n - p - 1)}$.
+explicacion:
+  es: $F = \dfrac{0{,}3/4}{0{,}7/80} \approx 8{,}571$, con $4$ y $80$ grados de libertad ([[contraste-f-del-modelo]]).
+  en: $F = \dfrac{0{,}3/4}{0{,}7/80} \approx 8{,}571$, with $4$ and $80$ degrees of freedom ([[contraste-f-del-modelo|F
+    test of the model]]).

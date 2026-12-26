@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- variable-ficticia
+enunciado:
+  es: En el modelo de los viajes del día, `festivosi` vale −95,02. ¿Qué quiere decir?
+  en: In the model of the day's trips, `holidayyes` is −95,02. What does it mean?
+opciones:
+- texto:
+    es: Con el mismo tiempo, un festivo tiene 95 viajes menos que un laborable
+    en: With the same weather, a holiday has 95 fewer trips than a weekday
+  correcta: true
+  porque:
+    es: El laborable es la referencia.
+    en: The weekday is the reference.
+- texto:
+    es: Los laborables hay 95 viajes menos que los festivos
+    en: On weekdays there are 95 fewer trips than on holidays
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: Cada festivo se hacen de media 95 viajes, haga el tiempo que haga
+    en: On each holiday 95 trips are made on average, whatever the weather
+  porque:
+    es: Es una diferencia, no un total.
+    en: It is a difference, not a total.
+- texto:
+    es: Los festivos llueve más, y por eso hay 95 viajes menos
+    en: It rains more on holidays, and that is why there are 95 fewer trips
+  porque:
+    es: La lluvia ya está en el modelo.
+    en: The rain is already in the model.
+pistas:
+- es: ¿Cuál es la categoría de referencia?
+  en: What is the reference category?
+explicacion:
+  es: '"El mismo tiempo": igual temperatura y lluvia ([[variable-ficticia]]).'
+  en: '"The same weather": equal temperature and rain ([[variable-ficticia|dummy variable]]).'

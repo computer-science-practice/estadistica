@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- variable-ficticia
+enunciado:
+  es: En $\hat{y} = 3 + 5x + 2f$, $x$ es la distancia y $f$ vale 1 para los ocasionales. ¿Cómo son las
+    rectas de los dos grupos?
+  en: In $\hat{y} = 3 + 5x + 2f$, $x$ is the distance and $f$ is 1 for casual users. What are the lines
+    of both groups like?
+opciones:
+- texto:
+    es: Son la misma recta
+    en: They are the same line
+  porque:
+    es: Hay 2 minutos de diferencia.
+    en: There is a difference of 2 minutes.
+- texto:
+    es: Se cortan, porque tienen distinta pendiente
+    en: They cross, because they have different slopes
+  porque:
+    es: Las dos tienen pendiente 5.
+    en: Both have slope 5.
+- texto:
+    es: Paralelas, con la de los abonados 2 más arriba
+    en: Parallel, with that of pass holders 2 higher
+  porque:
+    es: $f = 1$ suma 2 a los ocasionales.
+    en: $f = 1$ adds 2 to casual users.
+- texto:
+    es: Paralelas, con la de los ocasionales 2 más arriba
+    en: Parallel, with that of casual users 2 higher
+  correcta: true
+  porque:
+    es: La pendiente es la misma, 5.
+    en: The slope is the same, 5.
+pistas:
+- es: Sustituye $f = 0$ y $f = 1$.
+  en: Substitute $f = 0$ and $f = 1$.
+explicacion:
+  es: $\hat{y} = 3 + 5x$ y $\hat{y} = 5 + 5x$ ([[variable-ficticia]]).
+  en: $\hat{y} = 3 + 5x$ and $\hat{y} = 5 + 5x$ ([[variable-ficticia|dummy variable]]).

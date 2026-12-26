@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- r-cuadrado-ajustado
+enunciado:
+  es: Con $24$ datos, el modelo A tiene $1$ variable y $R^2 = 0{,}8$; el B, las mismas y alguna más, $3$
+    en total, y $R^2 = 0{,}81$. ¿Cuáles son los dos $R^2$ **ajustados** (A; B)?
+  en: With $24$ data, model A has $1$ variable and $R^2 = 0{,}8$; B, the same and some more, $3$ in all,
+    and $R^2 = 0{,}81$. What are the two **adjusted** $R^2$ (A; B)?
+respuesta:
+  punto:
+  - 0,790909
+  - 0,7815
+decimales: 3
+pistas:
+- es: Aplica la fórmula a cada modelo.
+  en: Apply the formula to each model.
+explicacion:
+  es: '$1 - 0{,}2 \cdot \dfrac{23}{22} \approx 0{,}7909$ y $1 - 0{,}19 \cdot \dfrac{23}{20} \approx 0{,}7815$:
+    mejor el A ([[r-cuadrado-ajustado]]).'
+  en: '$1 - 0{,}2 \cdot \dfrac{23}{22} \approx 0{,}7909$ and $1 - 0{,}19 \cdot \dfrac{23}{20} \approx
+    0{,}7815$: A is better ([[r-cuadrado-ajustado|adjusted R²]]).'

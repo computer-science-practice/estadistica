@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-f-del-modelo
+enunciado:
+  es: Al añadir 2 variables a un modelo, $\sum e^2$ baja de 500 a 400. El modelo grande tiene 5 variables
+    y 46 datos. ¿Cuánto vale $F = \dfrac{(500 - 400)/2}{400/(n - p - 1)}$, que contrasta si las dos sobran?
+  en: When 2 variables are added to a model, $\sum e^2$ falls from 500 to 400. The larger model has 5
+    variables and 46 data. What is $F = \dfrac{(500 - 400)/2}{400/(n - p - 1)}$, which tests whether both
+    are superfluous?
+respuesta:
+  valor: '5'
+etiqueta:
+  es: $F =$
+  en: $F =$
+pistas:
+- es: $n - p - 1$ con el modelo grande.
+  en: $n - p - 1$ with the larger model.
+explicacion:
+  es: '$\dfrac{50}{400/40} = 5$. Con 2 y 40 grados de libertad, el valor crítico al 5 % es 3,2317: alguna
+    de las dos aporta ([[contraste-f-del-modelo]]).'
+  en: '$\dfrac{50}{400/40} = 5$. With 2 and 40 degrees of freedom, the critical value at 5 % is 3,2317:
+    one of the two contributes ([[contraste-f-del-modelo|F test of the model]]).'

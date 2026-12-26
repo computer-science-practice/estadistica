@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- r-cuadrado-ajustado
+enunciado:
+  es: ¿Puede ser **negativo** el $R^2$ ajustado?
+  en: Can the adjusted $R^2$ be **negative**?
+opciones:
+- texto:
+    es: Sí, si el modelo explica menos de lo que explicaría el azar
+    en: Yes, if the model explains less than chance would
+  correcta: true
+  porque:
+    es: Con $R^2 < \dfrac{p}{n - 1}$.
+    en: When $R^2 < \dfrac{p}{n - 1}$.
+- texto:
+    es: No, porque es una proporción de variación explicada
+    en: No, because it is a proportion of explained variation
+  porque:
+    es: Al ajustarlo deja de serlo.
+    en: Once adjusted it no longer is.
+- texto:
+    es: Sí, si alguna pendiente es negativa
+    en: Yes, if some slope is negative
+  porque:
+    es: El signo de las pendientes no influye.
+    en: The sign of the slopes has no influence.
+- texto:
+    es: No, porque $R^2$ no puede ser negativo
+    en: No, because $R^2$ cannot be negative
+  porque:
+    es: El descuento puede dejarlo por debajo de 0.
+    en: The discount may bring it below 0.
+pistas:
+- es: Prueba con $R^2 = 0{,}05$, $n = 21$ y $p = 4$.
+  en: Try $R^2 = 0{,}05$, $n = 21$ and $p = 4$.
+explicacion:
+  es: $1 - 0{,}95 \cdot \dfrac{20}{16} = -0{,}1875$ ([[r-cuadrado-ajustado]]).
+  en: $1 - 0{,}95 \cdot \dfrac{20}{16} = -0{,}1875$ ([[r-cuadrado-ajustado|adjusted R²]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- multicolinealidad
+enunciado:
+  es: Sola en el modelo con otras independientes de ella, una variable tendría $t = 6$. Con la misma pendiente
+    y el mismo $s_e$, pero $R_j^2 = 0{,}96$, ¿cuánto valdría $t$?
+  en: In a model with others unrelated to it, a variable would have $t = 6$. With the same slope and the
+    same $s_e$, but $R_j^2 = 0{,}96$, what would $t$ be?
+respuesta:
+  valor: 1,2
+etiqueta:
+  es: $t =$
+  en: $t =$
+pistas:
+- es: El error estándar se multiplica por $\sqrt{FIV}$.
+  en: The standard error is multiplied by $\sqrt{VIF}$.
+explicacion:
+  es: '$\dfrac{1}{1 - 0{,}96} = 25$ y $\dfrac{6}{\sqrt{25}} = 1{,}2$: deja de ser significativa ([[multicolinealidad]]).'
+  en: '$\dfrac{1}{1 - 0{,}96} = 25$ and $\dfrac{6}{\sqrt{25}} = 1{,}2$: it is no longer significant ([[multicolinealidad|multicollinearity]]).'

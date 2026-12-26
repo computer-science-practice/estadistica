@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- multicolinealidad
+enunciado:
+  es: Un factor de inflación de la varianza vale 5. ¿Qué $R_j^2$ hay entre esa variable y las demás explicativas?
+  en: A variance inflation factor is 5. What is the $R_j^2$ between that variable and the other explanatory
+    ones?
+respuesta:
+  valor: 0,8
+etiqueta:
+  es: $R_j^2 =$
+  en: $R_j^2 =$
+pistas:
+- es: $1 - \dfrac{1}{5}$.
+  en: $1 - \dfrac{1}{5}$.
+explicacion:
+  es: $\dfrac{1}{1 - R_j^2} = 5$ da $R_j^2 = 0{,}8$ ([[multicolinealidad]]).
+  en: $\dfrac{1}{1 - R_j^2} = 5$ gives $R_j^2 = 0{,}8$ ([[multicolinealidad|multicollinearity]]).

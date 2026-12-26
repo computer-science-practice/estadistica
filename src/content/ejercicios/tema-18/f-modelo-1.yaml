@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-f-del-modelo
+enunciado:
+  es: Un modelo con $3$ variables y $34$ datos tiene $R^2 = 0{,}5$. ¿Cuánto vale el estadístico $F$ del
+    modelo?
+  en: A model with $3$ variables and $34$ data has $R^2 = 0{,}5$. What is the $F$ statistic of the model?
+respuesta:
+  valor: '10'
+etiqueta:
+  es: $F =$
+  en: $F =$
+decimales: 3
+pistas:
+- es: $F = \dfrac{R^2/p}{(1 - R^2)/(n - p - 1)}$.
+  en: $F = \dfrac{R^2/p}{(1 - R^2)/(n - p - 1)}$.
+explicacion:
+  es: $F = \dfrac{0{,}5/3}{0{,}5/30} \approx 10$, con $3$ y $30$ grados de libertad ([[contraste-f-del-modelo]]).
+  en: $F = \dfrac{0{,}5/3}{0{,}5/30} \approx 10$, with $3$ and $30$ degrees of freedom ([[contraste-f-del-modelo|F
+    test of the model]]).

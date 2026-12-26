@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- r-cuadrado-ajustado
+enunciado:
+  es: Un modelo con $3$ variables y $41$ datos tiene $R^2 = 0{,}8$. ¿Cuánto vale el $R^2$ ajustado?
+  en: A model with $3$ variables and $41$ data has $R^2 = 0{,}8$. What is the adjusted $R^2$?
+respuesta:
+  valor: 0,783784
+decimales: 4
+pistas:
+- es: $1 - (1 - R^2)\dfrac{n - 1}{n - p - 1}$.
+  en: $1 - (1 - R^2)\dfrac{n - 1}{n - p - 1}$.
+explicacion:
+  es: $1 - 0{,}2 \cdot \dfrac{40}{37} \approx 0{,}7838$ ([[r-cuadrado-ajustado]]).
+  en: $1 - 0{,}2 \cdot \dfrac{40}{37} \approx 0{,}7838$ ([[r-cuadrado-ajustado|adjusted R²]]).

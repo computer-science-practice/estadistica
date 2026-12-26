@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- coeficiente-parcial
+enunciado:
+  es: $\hat{y} = 2{,}49 + 4{,}59x - 2{,}29f$, con $x$ en km y $f = 1$ en eléctrica. ¿Cuántos km **más**
+    puede hacer una eléctrica en el mismo tiempo que una normal?
+  en: $\hat{y} = 2{,}49 + 4{,}59x - 2{,}29f$, with $x$ in km and $f = 1$ for electric. How many **more**
+    km can an electric bike cover in the same time as a regular one?
+respuesta:
+  valor: 0,4989
+decimales: 3
+pistas:
+- es: Iguala las dos predicciones.
+  en: Set both predictions equal.
+explicacion:
+  es: $4{,}59(x_e - x_n) = 2{,}29$, así que $x_e - x_n = \dfrac{2{,}29}{4{,}59} \approx 0{,}4989$ ([[coeficiente-parcial]]).
+  en: $4{,}59(x_e - x_n) = 2{,}29$, so $x_e - x_n = \dfrac{2{,}29}{4{,}59} \approx 0{,}4989$ ([[coeficiente-parcial|coefficient
+    in a multiple regression]]).

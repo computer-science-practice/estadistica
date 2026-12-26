@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- variable-ficticia
+enunciado:
+  es: Con este modelo, ¿cuántos minutos se predicen para un viaje de $5$ km de un usuario ocasional en
+    bici normal?
+  en: With this model, how many minutes are predicted for a $5$ km trip by a casual user on a regular
+    bike?
+figura:
+  codigo:
+    es: "> modelo <- lm(duracion ~ distancia + electrica + abono, data = viajes)\n> round(coef(modelo),\
+      \ 4)\n   (Intercept)      distancia    electricasi abonoocasional\n        2.4904         4.5921\
+      \        -2.2873         3.9061"
+    en: "> model <- lm(duration ~ distance + electric + pass, data = trips)\n> round(coef(model), 4)\n\
+      (Intercept)    distance electricyes  passcasual\n     2.4904      4.5921     -2.2873      3.9061"
+respuesta:
+  valor: 29,357
+etiqueta:
+  es: $\hat{y} =$
+  en: $\hat{y} =$
+decimales: 2
+pistas:
+- es: Cada ficticia vale 1 o 0.
+  en: Each dummy is 1 or 0.
+explicacion:
+  es: $2{,}4904 + 4{,}5921 \cdot 5 - 2{,}2873 \cdot 0 + 3{,}9061 \cdot 1 = 29{,}357$ ([[variable-ficticia]]).
+  en: $2{,}4904 + 4{,}5921 \cdot 5 - 2{,}2873 \cdot 0 + 3{,}9061 \cdot 1 = 29{,}357$ ([[variable-ficticia|dummy
+    variable]]).

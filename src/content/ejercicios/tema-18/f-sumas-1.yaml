@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-f-del-modelo
+enunciado:
+  es: Un modelo con $4$ variables y $30$ datos tiene $\sum e^2 = 200$ y $S_{yy} = 500$. ¿Cuánto vale $F$?
+  en: A model with $4$ variables and $30$ data has $\sum e^2 = 200$ and $S_{yy} = 500$. What is $F$?
+respuesta:
+  valor: 9,375
+etiqueta:
+  es: $F =$
+  en: $F =$
+decimales: 3
+pistas:
+- es: Primero $R^2 = 1 - \dfrac{\sum e^2}{S_{yy}}$.
+  en: First $R^2 = 1 - \dfrac{\sum e^2}{S_{yy}}$.
+explicacion:
+  es: $R^2 = 1 - \dfrac{200}{500} = 0{,}6$ y $F = \dfrac{0{,}6/4}{0{,}4/25} \approx 9{,}375$ ([[contraste-f-del-modelo]]).
+  en: $R^2 = 1 - \dfrac{200}{500} = 0{,}6$ and $F = \dfrac{0{,}6/4}{0{,}4/25} \approx 9{,}375$ ([[contraste-f-del-modelo|F
+    test of the model]]).

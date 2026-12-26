@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- multicolinealidad
+enunciado:
+  es: Los factores de inflación de cuatro variables son 1,2, 14,3, 13,8 y 1,5. ¿Qué se hace?
+  en: The inflation factors of four variables are 1,2, 14,3, 13,8 and 1,5. What is done?
+opciones:
+- texto:
+    es: Quitar las dos que pasan de 10
+    en: Remove both over 10
+  porque:
+    es: Se perdería lo que aportan.
+    en: What they contribute would be lost.
+- texto:
+    es: Añadir otra variable para compensar
+    en: Add another variable to make up for it
+  porque:
+    es: No arregla que dos se pisen.
+    en: It does not fix two overlapping.
+- texto:
+    es: Quitar una de las dos que pasan de 10
+    en: Remove one of the two over 10
+  correcta: true
+  porque:
+    es: Seguramente dicen lo mismo.
+    en: They probably say the same.
+- texto:
+    es: Quitar la de 1,2, que es la más baja
+    en: Remove the 1,2 one, the lowest
+  porque:
+    es: Esa no da problemas.
+    en: That one causes no problems.
+pistas:
+- es: Dos variables se pisan.
+  en: Two variables overlap.
+explicacion:
+  es: Al quitar una, el factor de la otra bajará ([[multicolinealidad]]).
+  en: Once one is removed, the factor of the other will go down ([[multicolinealidad|multicollinearity]]).

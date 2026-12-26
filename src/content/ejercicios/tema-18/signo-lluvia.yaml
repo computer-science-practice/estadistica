@@ -1,0 +1,49 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coeficiente-parcial
+enunciado:
+  es: ¿Qué dice el coeficiente de la lluvia (en mm)?
+  en: What does the coefficient of the rain (in mm) say?
+figura:
+  codigo:
+    es: "> modelo <- lm(viajes ~ temperatura + lluvia + festivo, data = dias)\n> round(summary(modelo)$coefficients,\
+      \ 4)\n            Estimate Std. Error  t value Pr(>|t|)\n(Intercept) 297.2891    20.2587  14.6746\
+      \        0\ntemperatura  15.3051     1.0369  14.7603        0\nlluvia      -11.2774     0.6766 -16.6686\
+      \        0\nfestivosi   -95.0200     7.9010 -12.0264        0"
+    en: "> model <- lm(trips ~ temperature + rain + holiday, data = days)\n> round(summary(model)$coefficients,\
+      \ 4)\n            Estimate Std. Error  t value Pr(>|t|)\n(Intercept) 297.2891    20.2587  14.6746\
+      \        0\ntemperature  15.3051     1.0369  14.7603        0\nrain        -11.2774     0.6766 -16.6686\
+      \        0\nholidayyes  -95.0200     7.9010 -12.0264        0"
+opciones:
+- texto:
+    es: Los días que llueve hay 11 viajes menos, llueva lo que llueva
+    en: On rainy days there are 11 fewer trips, however much it rains
+  porque:
+    es: Es por cada mm.
+    en: It is for each mm.
+- texto:
+    es: Los días de lluvia se hacen 11 viajes
+    en: On rainy days 11 trips are made
+  porque:
+    es: Es lo que cambia por cada mm.
+    en: It is the change per mm.
+- texto:
+    es: La lluvia no influye, porque es negativo
+    en: Rain has no influence, because it is negative
+  porque:
+    es: El signo dice el sentido.
+    en: The sign gives the direction.
+- texto:
+    es: Cada mm más son unos 11 viajes menos, a igualdad de lo demás
+    en: Each extra mm means about 11 fewer trips, other things being equal
+  correcta: true
+  porque:
+    es: Es −11,2774.
+    en: It is −11,2774.
+pistas:
+- es: Mira las unidades.
+  en: Look at the units.
+explicacion:
+  es: A igualdad de temperatura y de día festivo o no ([[coeficiente-parcial]]).
+  en: For the same temperature and type of day ([[coeficiente-parcial|coefficient in a multiple regression]]).

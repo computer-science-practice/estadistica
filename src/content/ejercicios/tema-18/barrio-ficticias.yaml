@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- variable-ficticia
+enunciado:
+  es: ¿Cuál es la duración media de los viajes del **Puerto**, según esta salida?
+  en: What is the mean duration of the **Harbour** trips, according to this output?
+figura:
+  codigo:
+    es: "> round(coef(lm(duracion ~ barrio, data = viajes)), 4)\n      (Intercept)    barrioEstacion \
+      \     barrioPuerto barrioUniversidad\n          16.9326           -0.3300            3.0038    \
+      \       -0.2183"
+    en: "> round(coef(lm(duration ~ district, data = trips)), 4)\n       (Intercept)    districtHarbour\
+      \    districtStation districtUniversity\n           16.9326             3.0038            -0.3300\
+      \            -0.2183"
+respuesta:
+  valor: 19,9364
+decimales: 2
+pistas:
+- es: La ordenada en el origen es la media de la categoría de referencia.
+  en: The intercept is the mean of the reference category.
+explicacion:
+  es: $16{,}9326 + 3{,}0038 = 19{,}9364$. El modelo es el ANOVA del tema 15 escrito de otra manera ([[variable-ficticia]]).
+  en: $16{,}9326 + 3{,}0038 = 19{,}9364$. The model is the ANOVA of topic 15 written in another way ([[variable-ficticia|dummy
+    variable]]).

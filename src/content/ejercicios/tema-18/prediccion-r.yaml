@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- regresion-multiple
+enunciado:
+  es: ¿Cómo se predice un viaje de 3 km, en eléctrica y de un ocasional?
+  en: How is a 3 km trip, on an electric bike and by a casual user, predicted?
+opciones:
+- texto:
+    es: '`predict(modelo, c(3, "si", "ocasional"))`'
+    en: '`predict(model, c(3, "yes", "casual"))`'
+  porque:
+    es: Hace falta un data frame.
+    en: A data frame is needed.
+- texto:
+    es: '`predict(modelo, data.frame(distancia = 3, electrica = "si", abono = "ocasional"))`'
+    en: '`predict(model, data.frame(distance = 3, electric = "yes", pass = "casual"))`'
+  correcta: true
+  porque:
+    es: Se escriben las categorías como en los datos.
+    en: The categories are written as in the data.
+- texto:
+    es: '`predict(modelo, data.frame(distancia = 3))`'
+    en: '`predict(model, data.frame(distance = 3))`'
+  porque:
+    es: Faltan dos variables.
+    en: Two variables are missing.
+- texto:
+    es: '`predict(modelo, data.frame(distancia = 3, electricasi = 1, abonoocasional = 1))`'
+    en: '`predict(model, data.frame(distance = 3, electricyes = 1, passcasual = 1))`'
+  porque:
+    es: Las ficticias las crea R.
+    en: R creates the dummies.
+pistas:
+- es: Un data frame con las tres columnas originales.
+  en: A data frame with the three original columns.
+explicacion:
+  es: Con `interval = "prediction"` da además el intervalo ([[regresion-multiple]]).
+  en: With `interval = "prediction"` it also gives the interval ([[regresion-multiple|multiple regression]]).

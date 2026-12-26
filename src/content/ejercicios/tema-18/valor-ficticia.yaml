@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- variable-ficticia
+enunciado:
+  es: En R sale el coeficiente `electricasi`. ¿Cuánto vale esa variable en un viaje con bici **normal**?
+  en: R gives the coefficient `electricyes`. What is the value of that variable for a trip on a **regular**
+    bike?
+respuesta:
+  valor: '0'
+pistas:
+- es: Vale 1 en las eléctricas.
+  en: It is 1 for electric ones.
+explicacion:
+  es: '"No" es la categoría de referencia ([[variable-ficticia]]).'
+  en: '"No" is the reference category ([[variable-ficticia|dummy variable]]).'

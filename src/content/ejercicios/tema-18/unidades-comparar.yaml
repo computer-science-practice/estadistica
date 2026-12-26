@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- coeficiente-parcial
+enunciado:
+  es: En un modelo, el coeficiente de la distancia (km) es 4,6 y el de la temperatura (°C), 0,2. ¿Quiere
+    decir que la distancia es más importante?
+  en: In a model, the coefficient of the distance (km) is 4,6 and that of the temperature (°C), 0,2. Does
+    it mean that the distance is more important?
+opciones:
+- texto:
+    es: Sí, si los dos son positivos
+    en: Yes, if both are positive
+  porque:
+    es: El signo no lo arregla.
+    en: The sign does not fix it.
+- texto:
+    es: 'No: la menor siempre es la más importante'
+    en: 'No: the smallest is always the most important'
+  porque:
+    es: Tampoco.
+    en: Not that either.
+- texto:
+    es: 'Sí: es 23 veces mayor'
+    en: 'Yes: it is 23 times larger'
+  porque:
+    es: No se puede comparar un km con un grado.
+    en: A km cannot be compared with a degree.
+- texto:
+    es: 'No: están en unidades distintas'
+    en: 'No: they are in different units'
+  correcta: true
+  porque:
+    es: En metros, el de la distancia sería 0,0046.
+    en: In metres, that of the distance would be 0,0046.
+pistas:
+- es: ¿Qué pasa si la distancia se mide en metros?
+  en: What happens if the distance is measured in metres?
+explicacion:
+  es: Para comparar se mira el $t$ de cada una, que no depende de las unidades ([[coeficiente-parcial]]).
+  en: To compare, look at the $t$ of each one, which does not depend on the units ([[coeficiente-parcial|coefficient
+    in a multiple regression]]).

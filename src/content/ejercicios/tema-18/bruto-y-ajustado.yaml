@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- coeficiente-parcial
+enunciado:
+  es: En bruto, los ocasionales tardan 5,98 minutos más que los abonados; en el modelo con la distancia
+    y el tipo de bici, 3,91. ¿Por qué baja?
+  en: On the raw data, casual users take 5,98 minutes longer than pass holders; in the model with the
+    distance and the type of bike, 3,91. Why does it go down?
+opciones:
+- texto:
+    es: Porque al añadir variables los coeficientes siempre bajan
+    en: Because coefficients always go down when variables are added
+  porque:
+    es: También pueden subir.
+    en: They may also go up.
+- texto:
+    es: Porque el modelo tiene menos datos
+    en: Because the model has fewer data
+  porque:
+    es: Son los mismos 240 viajes.
+    en: They are the same 240 trips.
+- texto:
+    es: Porque también hacen viajes más largos
+    en: Because they also make longer trips
+  correcta: true
+  porque:
+    es: Parte de la diferencia era de la distancia.
+    en: Part of the difference was due to the distance.
+- texto:
+    es: Porque una de las dos cuentas está mal
+    en: Because one of the two calculations is wrong
+  porque:
+    es: Responden a preguntas distintas.
+    en: They answer different questions.
+pistas:
+- es: El modelo compara viajes de la **misma** distancia.
+  en: The model compares trips of the **same** distance.
+explicacion:
+  es: 3,91 es la diferencia a igualdad de distancia y de bici ([[coeficiente-parcial]]).
+  en: 3,91 is the difference for the same distance and bike ([[coeficiente-parcial|coefficient in a multiple
+    regression]]).

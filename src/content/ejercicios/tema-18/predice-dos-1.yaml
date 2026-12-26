@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regresion-multiple
+enunciado:
+  es: Un modelo es $\hat{y} = 10 + 2x_1 + 3x_2$. ¿Qué predice para $x_1 = 4$ y $x_2 = 5$?
+  en: A model is $\hat{y} = 10 + 2x_1 + 3x_2$. What does it predict for $x_1 = 4$ and $x_2 = 5$?
+respuesta:
+  valor: '33'
+etiqueta:
+  es: $\hat{y} =$
+  en: $\hat{y} =$
+pistas:
+- es: Sustituye cada variable.
+  en: Substitute each variable.
+explicacion:
+  es: $10 + 2 \cdot 4 + 3 \cdot 5 = 33$ ([[regresion-multiple]]).
+  en: $10 + 2 \cdot 4 + 3 \cdot 5 = 33$ ([[regresion-multiple|multiple regression]]).

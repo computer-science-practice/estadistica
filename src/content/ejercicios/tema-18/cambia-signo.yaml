@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- multicolinealidad
+enunciado:
+  es: El precio de un piso sube con el número de habitaciones. En un modelo con **metros** y **habitaciones**,
+    el coeficiente de habitaciones sale **negativo**. ¿Es un error?
+  en: The price of a flat goes up with the number of rooms. In a model with **square metres** and **rooms**,
+    the coefficient of rooms is **negative**. Is it a mistake?
+opciones:
+- texto:
+    es: 'No: con los mismos metros, más habitaciones son más pequeñas'
+    en: 'No: for the same square metres, more rooms are smaller ones'
+  correcta: true
+  porque:
+    es: El coeficiente es a igualdad de metros.
+    en: The coefficient is for the same square metres.
+- texto:
+    es: 'No: el signo de un coeficiente no significa nada'
+    en: 'No: the sign of a coefficient means nothing'
+  porque:
+    es: Dice el sentido del efecto.
+    en: It gives the direction of the effect.
+- texto:
+    es: 'Sí: las habitaciones no pueden bajar el precio'
+    en: 'Yes: rooms cannot lower the price'
+  porque:
+    es: A igualdad de metros, sí.
+    en: For the same square metres, they can.
+- texto:
+    es: 'Sí: si la relación es positiva, el coeficiente también'
+    en: 'Yes: if the relation is positive, so is the coefficient'
+  porque:
+    es: Eso solo vale con una única variable.
+    en: That only holds with a single variable.
+pistas:
+- es: ¿Qué pasa con los metros mientras suben las habitaciones?
+  en: What happens to the square metres while the rooms go up?
+explicacion:
+  es: Las dos variables están relacionadas, y cada coeficiente se lee con la otra fija ([[multicolinealidad]]).
+  en: Both variables are related, and each coefficient is read with the other fixed ([[multicolinealidad|multicollinearity]]).

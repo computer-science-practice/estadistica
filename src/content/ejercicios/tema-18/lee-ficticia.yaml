@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- variable-ficticia
+enunciado:
+  es: ¿Cuántos minutos **menos** tarda una eléctrica que una bici normal, a igualdad de distancia y abono?
+  en: How many minutes **less** does an electric bike take than a regular one, for the same distance and
+    pass?
+figura:
+  codigo:
+    es: "> modelo <- lm(duracion ~ distancia + electrica + abono, data = viajes)\n> round(summary(modelo)$coefficients,\
+      \ 4)\n               Estimate Std. Error t value Pr(>|t|)\n(Intercept)      2.4904     0.5656  4.4030\
+      \        0\ndistancia        4.5921     0.1598 28.7330        0\nelectricasi     -2.2873     0.4102\
+      \ -5.5762        0\nabonoocasional   3.9061     0.4136  9.4444        0"
+    en: "> model <- lm(duration ~ distance + electric + pass, data = trips)\n> round(summary(model)$coefficients,\
+      \ 4)\n            Estimate Std. Error t value Pr(>|t|)\n(Intercept)   2.4904     0.5656  4.4030\
+      \        0\ndistance      4.5921     0.1598 28.7330        0\nelectricyes  -2.2873     0.4102 -5.5762\
+      \        0\npasscasual    3.9061     0.4136  9.4444        0"
+respuesta:
+  valor: 2,2873
+decimales: 2
+pistas:
+- es: Busca `electricasi`.
+  en: Look for `electricyes`.
+explicacion:
+  es: 'El coeficiente es −2,2873: la de referencia es "no" ([[variable-ficticia]]).'
+  en: 'The coefficient is −2,2873: the reference is "no" ([[variable-ficticia|dummy variable]]).'

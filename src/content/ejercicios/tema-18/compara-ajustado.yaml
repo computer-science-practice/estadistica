@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- r-cuadrado-ajustado
+enunciado:
+  es: El modelo A tiene 2 variables y $R^2$ ajustado de 0,71; el B, 5 variables y 0,69. ¿Cuál se prefiere?
+  en: Model A has 2 variables and an adjusted $R^2$ of 0,71; B, 5 variables and 0,69. Which one is preferred?
+opciones:
+- texto:
+    es: 'El A: más sencillo y con mejor ajustado'
+    en: 'A: simpler and with a better adjusted one'
+  correcta: true
+  porque:
+    es: Gana en las dos cosas.
+    en: It wins on both counts.
+- texto:
+    es: Son iguales
+    en: They are equal
+  porque:
+    es: 0,71 y 0,69 no son iguales, y el A es más sencillo.
+    en: 0,71 and 0,69 are not equal, and A is simpler.
+- texto:
+    es: 'El B: su $R^2$ sin ajustar será mayor'
+    en: 'B: its unadjusted $R^2$ will be larger'
+  porque:
+    es: Ese siempre favorece al que tiene más variables.
+    en: That one always favours the one with more variables.
+- texto:
+    es: 'El B: con más variables se explica más'
+    en: 'B: with more variables more is explained'
+  porque:
+    es: No lo bastante para compensar.
+    en: Not enough to make up for it.
+pistas:
+- es: Mira el ajustado y el número de variables.
+  en: Look at the adjusted one and the number of variables.
+explicacion:
+  es: A igualdad de explicación, siempre el más sencillo ([[r-cuadrado-ajustado]]).
+  en: With equal explanation, always the simpler one ([[r-cuadrado-ajustado|adjusted R²]]).

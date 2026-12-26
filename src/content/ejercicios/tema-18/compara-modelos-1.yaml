@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- r-cuadrado-ajustado
+enunciado:
+  es: Con $30$ datos, el modelo A tiene $2$ variables y $R^2 = 0{,}72$; el B, las mismas y alguna más,
+    $5$ en total, y $R^2 = 0{,}74$. ¿Cuáles son los dos $R^2$ **ajustados** (A; B)?
+  en: With $30$ data, model A has $2$ variables and $R^2 = 0{,}72$; B, the same and some more, $5$ in
+    all, and $R^2 = 0{,}74$. What are the two **adjusted** $R^2$ (A; B)?
+respuesta:
+  punto:
+  - 0,699259
+  - 0,685833
+decimales: 3
+pistas:
+- es: Aplica la fórmula a cada modelo.
+  en: Apply the formula to each model.
+explicacion:
+  es: '$1 - 0{,}28 \cdot \dfrac{29}{27} \approx 0{,}6993$ y $1 - 0{,}26 \cdot \dfrac{29}{24} \approx 0{,}6858$:
+    mejor el A ([[r-cuadrado-ajustado]]).'
+  en: '$1 - 0{,}28 \cdot \dfrac{29}{27} \approx 0{,}6993$ and $1 - 0{,}26 \cdot \dfrac{29}{24} \approx
+    0{,}6858$: A is better ([[r-cuadrado-ajustado|adjusted R²]]).'

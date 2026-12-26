@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- r-cuadrado-ajustado
+enunciado:
+  es: Un modelo con 21 datos y 4 variables tiene un $R^2$ ajustado de 0. ¿Cuánto vale $R^2$?
+  en: A model with 21 data and 4 variables has an adjusted $R^2$ of 0. What is $R^2$?
+respuesta:
+  valor: 0,2
+etiqueta:
+  es: $R^2 =$
+  en: $R^2 =$
+pistas:
+- es: $(1 - R^2) \cdot \dfrac{20}{16} = 1$.
+  en: $(1 - R^2) \cdot \dfrac{20}{16} = 1$.
+explicacion:
+  es: '$1 - R^2 = 0{,}8$: es lo que se espera, de media, con 4 variables inútiles ([[r-cuadrado-ajustado]]).'
+  en: '$1 - R^2 = 0{,}8$: it is what is expected, on average, with 4 useless variables ([[r-cuadrado-ajustado|adjusted
+    R²]]).'

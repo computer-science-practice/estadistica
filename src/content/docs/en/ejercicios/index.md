@@ -38,3 +38,4 @@ the page and the [tables](../tablas/).
 
 16. [Correlation and simple linear regression](tema-16/) · [exam](tema-16/examen/)
 17. [Inference and diagnostics in regression](tema-17/) · [exam](tema-17/examen/)
+18. [Multiple linear regression](tema-18/) · [exam](tema-18/examen/)

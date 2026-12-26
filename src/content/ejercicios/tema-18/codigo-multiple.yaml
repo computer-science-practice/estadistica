@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regresion-multiple
+enunciado:
+  es: ¿Cómo se ajusta en R la duración según la distancia y el tipo de bici?
+  en: How is the duration by the distance and the type of bike fitted in R?
+opciones:
+- texto:
+    es: '`lm(duracion ~ distancia + electrica, data = viajes)`'
+    en: '`lm(duration ~ distance + electric, data = trips)`'
+  correcta: true
+  porque:
+    es: Las explicativas se suman.
+    en: The explanatory ones are added.
+- texto:
+    es: '`lm(duracion, distancia, electrica, data = viajes)`'
+    en: '`lm(duration, distance, electric, data = trips)`'
+  porque:
+    es: Falta la fórmula con `~`.
+    en: The formula with `~` is missing.
+- texto:
+    es: '`lm(duracion ~ distancia, electrica, data = viajes)`'
+    en: '`lm(duration ~ distance, electric, data = trips)`'
+  porque:
+    es: Las variables van unidas con `+`.
+    en: The variables are joined with `+`.
+- texto:
+    es: '`lm(distancia + electrica ~ duracion, data = viajes)`'
+    en: '`lm(distance + electric ~ duration, data = trips)`'
+  porque:
+    es: La respuesta va a la izquierda.
+    en: The response goes on the left.
+pistas:
+- es: Respuesta `~` una `+` otra.
+  en: Response `~` one `+` another.
+explicacion:
+  es: R crea solo la ficticia de `electrica` ([[regresion-multiple]]).
+  en: R creates the dummy for `electric` by itself ([[regresion-multiple|multiple regression]]).

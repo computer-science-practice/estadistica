@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- seleccion-de-variables
+enunciado:
+  es: Un modelo con 25 variables y 30 datos tiene $R^2 = 0{,}98$, pero predice muy mal los datos nuevos.
+    ¿Qué ha pasado?
+  en: A model with 25 variables and 30 data has $R^2 = 0{,}98$, but it predicts new data very badly. What
+    has happened?
+opciones:
+- texto:
+    es: Los datos nuevos están mal, porque $R^2$ es casi 1
+    en: The new data are wrong, because $R^2$ is almost 1
+  porque:
+    es: $R^2$ solo habla de los datos usados.
+    en: $R^2$ only speaks of the data used.
+- texto:
+    es: 'Hay sobreajuste: ha aprendido el azar de esos 30 datos'
+    en: 'It is overfitted: it has learnt the chance of those 30 data'
+  correcta: true
+  porque:
+    es: Casi hay una variable por dato.
+    en: There is almost one variable per datum.
+- texto:
+    es: Hay que cambiar $R^2$ por $r$ y volver a predecir
+    en: $R^2$ must be replaced by $r$, and then predict again
+  porque:
+    es: Las predicciones no dependen de eso.
+    en: The predictions do not depend on that.
+- texto:
+    es: 'Faltan variables: con más de 25 predeciría mejor los nuevos'
+    en: 'Variables are missing: with more than 25 it would predict better'
+  porque:
+    es: Sería todavía peor.
+    en: It would be even worse.
+pistas:
+- es: Compara el número de variables con el de datos.
+  en: Compare the number of variables with the number of data.
+explicacion:
+  es: Con 30 datos conviene usar una o dos variables ([[seleccion-de-variables]]).
+  en: With 30 data it is best to use one or two variables ([[seleccion-de-variables|variable selection]]).
