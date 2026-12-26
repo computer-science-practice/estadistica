@@ -1,0 +1,12 @@
+nombre: { es: "Regla del 68, 95 y 99,7 %", en: "68, 95 and 99,7 % rule" }
+tipo: regla
+definicion:
+  es: "En una normal, el 68 % está a menos de una desviación típica de la media; el 95 %, a menos de dos; y el 99,7 %, a menos de tres."
+  en: "In a normal, 68 % is within one standard deviation of the mean; 95 %, within two; and 99,7 %, within three."
+ejemplo:
+  es: "En $N(18, 4)$, el 95 % está más o menos entre 10 y 26."
+  en: "In $N(18, 4)$, 95 % is roughly between 10 and 26."
+relacionados: [distribucion-normal, desigualdad-de-chebyshev, valor-tipificado]
+errores:
+  - es: "Usarla con datos que no tienen forma de campana."
+    en: "Using it with data that are not bell-shaped."

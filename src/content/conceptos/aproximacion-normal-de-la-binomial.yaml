@@ -1,0 +1,14 @@
+nombre: { es: "Aproximación normal de la binomial", en: "Normal approximation to the binomial" }
+tipo: regla
+definicion:
+  es: "Si $np \\ge 5$ y $n(1 - p) \\ge 5$, la binomial se parece a una normal con su media y su desviación típica."
+  en: "If $np \\ge 5$ and $n(1 - p) \\ge 5$, the binomial is close to a normal with its mean and its standard deviation."
+formula: "B(n, p) \\approx N\\left(np,\\ \\sqrt{np(1 - p)}\\right)"
+ejemplo:
+  es: "$P(X \\le 35)$ en $B(100,\\ 0{,}3)$: 0,8839 exacta y 0,8850 con la normal."
+  en: "$P(X \\le 35)$ in $B(100,\\ 0{,}3)$: 0,8839 exact and 0,8850 with the normal."
+alias: { es: ["corrección por continuidad", "medio punto"], en: ["continuity correction", "half a point"] }
+relacionados: [distribucion-binomial, distribucion-normal, aproximacion-de-poisson]
+errores:
+  - es: "Olvidar el medio punto."
+    en: "Forgetting the half point."

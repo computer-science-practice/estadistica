@@ -21,7 +21,7 @@ A condensed version of each topic, for revision.
 6. [Conditional probability and Bayes' theorem](tema-6/)
 7. [Random variables: expectation and variance](tema-7/)
 8. [Discrete models: binomial, geometric and Poisson](tema-8/)
-9. Continuous models: uniform, exponential and normal
+9. [Continuous models: uniform, exponential and normal](tema-9/)
 
 ## Inference
 

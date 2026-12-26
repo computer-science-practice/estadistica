@@ -1,0 +1,221 @@
+---
+title: 'Topic 9. Continuous models: uniform, exponential and normal'
+description: 'The three basic continuous distributions: uniform (everything equally likely), exponential (how long the wait is) and normal (the bell), by hand, with the table and in R.'
+sidebar:
+  label: '9. Continuous models: uniform, exponential and normal'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+In a continuous variable, probabilities are **areas** under the density. Here are the three most used models. With the first two the areas have a formula; with the normal a table or R is needed.
+
+In all three, a single value has probability 0, so it does not matter whether we write $P(X \le 5)$ or $P(X < 5)$.
+
+## Uniform: everything equally likely
+
+<Explica concepto="distribucion-uniforme">
+
+$X$ follows a **uniform** distribution on the interval $[a, b]$, $X \sim U(a, b)$, if the density is the same over the whole interval:
+
+$$
+f(x) = \dfrac{1}{b - a} \qquad P(X \le x) = \dfrac{x - a}{b - a} \qquad a \le x \le b
+$$
+
+$$
+E(X) = \dfrac{a + b}{2} \qquad V(X) = \dfrac{(b - a)^2}{12}
+$$
+
+</Explica>
+
+The probability of a piece is its part of the total: the length of the piece over the length of the interval.
+
+**Example.** The van that delivers bikes passes by a station every 20 minutes. If we arrive at any moment, the wait is $X \sim U(0, 20)$. The probability of waiting less than 5 minutes is $\dfrac{5}{20} = 0{,}25$; the mean wait, 10 minutes; and the standard deviation, $\dfrac{20}{\sqrt{12}} \approx 5{,}7735$.
+
+## Exponential: how long the wait is
+
+<Explica concepto="distribucion-exponencial">
+
+If something happens at random at a constant mean rate of $\lambda$ times per unit of time (a [[distribucion-de-poisson|Poisson distribution]]), the **time until the next occurrence** follows an **exponential** distribution, $X \sim Exp(\lambda)$:
+
+$$
+f(x) = \lambda e^{-\lambda x} \qquad P(X \le x) = 1 - e^{-\lambda x} \qquad P(X > x) = e^{-\lambda x} \qquad x \ge 0
+$$
+
+$$
+E(X) = \dfrac{1}{\lambda} \qquad V(X) = \dfrac{1}{\lambda^2}
+$$
+
+</Explica>
+
+<Grafica
+	x={[-2, 45]}
+	y={[-0.01, 0.11]}
+	curvas={[{ f: '0.1*exp(-0.1x)', desde: 0, hasta: 45 }]}
+	areas={[{ f: '0.1*exp(-0.1x)', desde: 15, hasta: 45 }]}
+	paso={[5, 0.02]}
+	ejes={['min', '']}
+	descripcion="Exponential density with λ = 0,1: it starts at 0,1 and falls more and more slowly. The area from 15 on is shaded."
+	pie="Exponential with mean 10 minutes. The shaded area is P(X > 15) ≈ 0,2231."
+/>
+
+**Example.** On average 6 users per hour arrive at a station, that is, $\lambda = \dfrac{6}{60} = 0{,}1$ per minute. The time until the next one has mean $\dfrac{1}{0{,}1} = 10$ minutes. The probability that it takes more than 15 minutes is $e^{-0{,}1 \cdot 15} = e^{-1{,}5} \approx 0{,}2231$, and that it takes 5 or less, $1 - e^{-0{,}5} \approx 0{,}3935$.
+
+The units of $\lambda$ and $x$ must be the same: if $\lambda$ is per minute, $x$ is in minutes.
+
+Like the geometric, the exponential **has no memory**: if we have already waited a quarter of an hour, the remaining time still has mean 10 minutes. That is why it does not work for things that wear out, which fail more the older they are.
+
+```r
+punif(5, min = 0, max = 20)       # waiting 5 or less
+pexp(5, rate = 0.1)               # taking 5 or less
+1 - pexp(15, rate = 0.1)          # more than 15
+```
+
+```text
+[1] 0.25
+[1] 0.3934693
+[1] 0.2231302
+```
+
+## Normal: the bell
+
+<Explica concepto="distribucion-normal">
+
+$X$ follows a **normal** distribution with mean $\mu$ and standard deviation $\sigma$, $X \sim N(\mu, \sigma)$, if its density is
+
+$$
+f(x) = \dfrac{1}{\sigma\sqrt{2\pi}}\, e^{-\frac{(x - \mu)^2}{2\sigma^2}}
+$$
+
+It is a symmetric bell around $\mu$, wider the larger $\sigma$ is.
+
+</Explica>
+
+It appears when a value is the **sum of many small causes**: measurement errors, heights, times of the same route. The next topic will show that it also appears when computing means, and that is why it is the most important one in the subject.
+
+Here the second parameter is the **standard deviation**, as in R. Some books write the variance, $N(\mu, \sigma^2)$: pay attention to it.
+
+<Explica concepto="regla-68-95-99">
+
+In any normal, within 1, 2 and 3 standard deviations of the mean there is approximately **68 %**, **95 %** and **99,7 %** of the probability:
+
+$$
+\begin{aligned}
+P(\mu - \sigma \le X \le \mu + \sigma) &\approx 0{,}6827 \\
+P(\mu - 2\sigma \le X \le \mu + 2\sigma) &\approx 0{,}9545 \\
+P(\mu - 3\sigma \le X \le \mu + 3\sigma) &\approx 0{,}9973
+\end{aligned}
+$$
+
+</Explica>
+
+It is much more precise than [[desigualdad-de-chebyshev|Chebyshev's inequality]], which only guarantees 75 % within 2 deviations, but it only works for the normal.
+
+## Standardising and using the table
+
+The area of the normal has no exact formula. It is computed for a single one, the standard normal, and the others are converted to it.
+
+<Explica concepto="normal-estandar">
+
+The **standard normal** is $Z \sim N(0, 1)$. Any $X \sim N(\mu, \sigma)$ becomes it when **standardised**:
+
+$$
+Z = \dfrac{X - \mu}{\sigma} \qquad P(X \le x) = P\left(Z \le \dfrac{x - \mu}{\sigma}\right)
+$$
+
+</Explica>
+
+The [normal table](/estadistica/en/tablas/#standard-normal) gives $P(Z \le z)$ for $z \ge 0$. The rest comes from the symmetry:
+
+$$
+P(Z > z) = 1 - P(Z \le z) \qquad P(Z \le -z) = 1 - P(Z \le z)
+$$
+
+$$
+P(z_1 \le Z \le z_2) = P(Z \le z_2) - P(Z \le z_1)
+$$
+
+**Example.** The journey from home to work of a user lasts $X \sim N(18, 4)$ minutes.
+
+- **Less than 23 minutes:** $z = \dfrac{23 - 18}{4} = 1{,}25$, and in the table, $P(Z \le 1{,}25) = 0{,}8944$.
+- **More than 23:** $1 - 0{,}8944 = 0{,}1056$.
+- **Between 14 and 23:** 14 gives $z = -1$, and $P(Z \le -1) = 1 - 0{,}8413 = 0{,}1587$. The probability is $0{,}8944 - 0{,}1587 = 0{,}7357$.
+
+<Grafica
+	x={[-3.6, 3.6]}
+	y={[0, 0.45]}
+	curvas={[{ f: 'exp(-x^2/2)/raiz(2pi)' }]}
+	areas={[{ f: 'exp(-x^2/2)/raiz(2pi)', desde: -1, hasta: 1.25 }]}
+	verticales={[-1, 1.25]}
+	paso={[1, 0.1]}
+	ejes={['z', '']}
+	descripcion="The standard normal with the area between z = −1 and z = 1,25 shaded."
+	pie="Between 14 and 23 minutes is, standardised, between −1 and 1,25."
+/>
+
+**The other way round: from the probability to the value.** What time is exceeded on only 5 % of the days? We look for $z$ with $P(Z \le z) = 0{,}95$, which is $z \approx 1{,}645$, and undo the standardisation:
+
+$$
+x = \mu + z\sigma = 18 + 1{,}645 \cdot 4 = 24{,}58 \text{ min}
+$$
+
+In R there is no need to standardise:
+
+```r
+pnorm(23, mean = 18, sd = 4)
+pnorm(23, mean = 18, sd = 4) - pnorm(14, mean = 18, sd = 4)
+qnorm(0.95, mean = 18, sd = 4)
+```
+
+```text
+[1] 0.8943502
+[1] 0.735695
+[1] 24.57941
+```
+
+`dnorm` gives the height of the curve, which is not a probability: it is hardly ever needed.
+
+## Adding normals
+
+<Explica concepto="suma-de-normales">
+
+If $X \sim N(\mu_1, \sigma_1)$ and $Y \sim N(\mu_2, \sigma_2)$ are **independent**, their sum and their difference are also normal:
+
+$$
+X \pm Y \sim N\left(\mu_1 \pm \mu_2,\ \sqrt{\sigma_1^2 + \sigma_2^2}\right)
+$$
+
+</Explica>
+
+The **variances** are added, also in the difference, not the standard deviations. And with a change of scale, $aX + b \sim N(a\mu + b,\ |a|\sigma)$.
+
+**Example.** If the outward journey is $N(18, 4)$ and the return, independent, $N(12, 3)$, the total is $N(30, 5)$, because $\sqrt{4^2 + 3^2} = 5$. The probability of going over 40 minutes is $P\left(Z > \dfrac{40 - 30}{5}\right) = P(Z > 2) = 1 - 0{,}9772 = 0{,}0228$.
+
+## Normal instead of binomial
+
+<Explica concepto="aproximacion-normal-de-la-binomial">
+
+If $np \ge 5$ and $n(1 - p) \ge 5$, the binomial $B(n, p)$ is close to a normal with its same mean and its same standard deviation:
+
+$$
+B(n, p) \approx N\left(np,\ \sqrt{np(1 - p)}\right)
+$$
+
+Since a discrete variable is replaced by a continuous one, half a point is added (**continuity correction**): $P(X \le k) \approx P(Y \le k + 0{,}5)$ and $P(X \ge k) \approx P(Y \ge k - 0{,}5)$.
+
+</Explica>
+
+**Example.** Of 100 trips with probability 0,3 of being on electric bikes, what is the probability that 35 or fewer are? The mean is 30 and the standard deviation, $\sqrt{100 \cdot 0{,}3 \cdot 0{,}7} \approx 4{,}5826$, so $z = \dfrac{35{,}5 - 30}{4{,}5826} \approx 1{,}2$ and the table gives 0,8849. The exact binomial is almost the same:
+
+```r
+pbinom(35, size = 100, prob = 0.3)
+pnorm(35.5, mean = 30, sd = sqrt(100 * 0.3 * 0.7))
+```
+
+```text
+[1] 0.8839214
+[1] 0.8849689
+```
+
+With R we just use the binomial. The approximation matters because it is the basis of the intervals and tests about a proportion, from topic 11 on.

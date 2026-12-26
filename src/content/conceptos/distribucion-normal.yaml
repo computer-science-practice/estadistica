@@ -1,0 +1,14 @@
+nombre: { es: "Distribución normal", en: "Normal distribution" }
+tipo: definicion
+definicion:
+  es: "Distribución continua con forma de campana simétrica alrededor de la media $\\mu$, con desviación típica $\\sigma$."
+  en: "Continuous distribution with the shape of a symmetric bell around the mean $\\mu$, with standard deviation $\\sigma$."
+formula: "f(x) = \\dfrac{1}{\\sigma\\sqrt{2\\pi}}\\, e^{-\\frac{(x - \\mu)^2}{2\\sigma^2}}"
+ejemplo:
+  es: "Lo que dura cada día un mismo trayecto."
+  en: "How long the same journey lasts each day."
+alias: { es: ["N(μ, σ)", "campana de Gauss", "gaussiana", "pnorm", "qnorm"], en: ["N(μ, σ)", "bell curve", "Gaussian", "pnorm", "qnorm"] }
+relacionados: [normal-estandar, regla-68-95-99, suma-de-normales]
+errores:
+  - es: "Usar la varianza donde R pide la desviación típica."
+    en: "Using the variance where R asks for the standard deviation."

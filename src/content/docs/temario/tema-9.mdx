@@ -1,0 +1,221 @@
+---
+title: 'Tema 9. Modelos continuos: uniforme, exponencial y normal'
+description: 'Las tres distribuciones continuas básicas: uniforme (todo igual de fácil), exponencial (cuánto se espera) y normal (la campana), a mano, con la tabla y en R.'
+sidebar:
+  label: '9. Modelos continuos: uniforme, exponencial y normal'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+En una variable continua, las probabilidades son **áreas** bajo la densidad. Aquí están los tres modelos que más se usan. Con los dos primeros las áreas tienen una fórmula; con la normal hace falta una tabla o R.
+
+En los tres, un valor suelto tiene probabilidad 0, así que da igual escribir $P(X \le 5)$ que $P(X < 5)$.
+
+## Uniforme: todo igual de fácil
+
+<Explica concepto="distribucion-uniforme">
+
+$X$ sigue una distribución **uniforme** en el intervalo $[a, b]$, $X \sim U(a, b)$, si la densidad es la misma en todo el intervalo:
+
+$$
+f(x) = \dfrac{1}{b - a} \qquad P(X \le x) = \dfrac{x - a}{b - a} \qquad a \le x \le b
+$$
+
+$$
+E(X) = \dfrac{a + b}{2} \qquad V(X) = \dfrac{(b - a)^2}{12}
+$$
+
+</Explica>
+
+La probabilidad de un trozo es su parte del total: lo que mide el trozo entre lo que mide el intervalo.
+
+**Ejemplo.** La furgoneta que reparte bicis pasa cada 20 minutos por una estación. Si se llega en un momento cualquiera, la espera es $X \sim U(0, 20)$. La probabilidad de esperar menos de 5 minutos es $\dfrac{5}{20} = 0{,}25$; la espera media, 10 minutos; y la desviación típica, $\dfrac{20}{\sqrt{12}} \approx 5{,}7735$.
+
+## Exponencial: cuánto se espera
+
+<Explica concepto="distribucion-exponencial">
+
+Si algo ocurre al azar con un ritmo medio constante de $\lambda$ veces por unidad de tiempo (una [[distribucion-de-poisson]]), el **tiempo hasta la siguiente vez** sigue una distribución **exponencial**, $X \sim Exp(\lambda)$:
+
+$$
+f(x) = \lambda e^{-\lambda x} \qquad P(X \le x) = 1 - e^{-\lambda x} \qquad P(X > x) = e^{-\lambda x} \qquad x \ge 0
+$$
+
+$$
+E(X) = \dfrac{1}{\lambda} \qquad V(X) = \dfrac{1}{\lambda^2}
+$$
+
+</Explica>
+
+<Grafica
+	x={[-2, 45]}
+	y={[-0.01, 0.11]}
+	curvas={[{ f: '0.1*exp(-0.1x)', desde: 0, hasta: 45 }]}
+	areas={[{ f: '0.1*exp(-0.1x)', desde: 15, hasta: 45 }]}
+	paso={[5, 0.02]}
+	ejes={['min', '']}
+	descripcion="Densidad exponencial con λ = 0,1: empieza en 0,1 y baja cada vez más despacio. El área a partir de 15 está sombreada."
+	pie="Exponencial de media 10 minutos. El área sombreada es P(X > 15) ≈ 0,2231."
+/>
+
+**Ejemplo.** A una estación llegan de media 6 usuarios por hora, es decir, $\lambda = \dfrac{6}{60} = 0{,}1$ por minuto. El tiempo hasta el siguiente tiene media $\dfrac{1}{0{,}1} = 10$ minutos. La probabilidad de que tarde más de 15 minutos es $e^{-0{,}1 \cdot 15} = e^{-1{,}5} \approx 0{,}2231$, y la de que tarde 5 o menos, $1 - e^{-0{,}5} \approx 0{,}3935$.
+
+Las unidades de $\lambda$ y de $x$ tienen que ser las mismas: si $\lambda$ va por minuto, $x$ va en minutos.
+
+Como la geométrica, la exponencial **no tiene memoria**: si ya se ha esperado un cuarto de hora, lo que falta sigue teniendo media 10 minutos. Por eso no sirve para cosas que se desgastan, que fallan más cuanto más viejas son.
+
+```r
+punif(5, min = 0, max = 20)       # esperar 5 o menos
+pexp(5, rate = 0.1)               # tardar 5 o menos
+1 - pexp(15, rate = 0.1)          # más de 15
+```
+
+```text
+[1] 0.25
+[1] 0.3934693
+[1] 0.2231302
+```
+
+## Normal: la campana
+
+<Explica concepto="distribucion-normal">
+
+$X$ sigue una distribución **normal** de media $\mu$ y desviación típica $\sigma$, $X \sim N(\mu, \sigma)$, si su densidad es
+
+$$
+f(x) = \dfrac{1}{\sigma\sqrt{2\pi}}\, e^{-\frac{(x - \mu)^2}{2\sigma^2}}
+$$
+
+Es una campana simétrica alrededor de $\mu$, más ancha cuanto mayor es $\sigma$.
+
+</Explica>
+
+Aparece cuando un valor es la **suma de muchas causas pequeñas**: errores de medida, alturas, tiempos de un mismo trayecto. En el tema siguiente se verá que también aparece al calcular medias, y por eso es la más importante de la asignatura.
+
+Aquí el segundo parámetro es la **desviación típica**, como en R. Algunos libros ponen la varianza, $N(\mu, \sigma^2)$: hay que fijarse.
+
+<Explica concepto="regla-68-95-99">
+
+En cualquier normal, a menos de 1, 2 y 3 desviaciones típicas de la media está aproximadamente el **68 %**, el **95 %** y el **99,7 %** de la probabilidad:
+
+$$
+\begin{aligned}
+P(\mu - \sigma \le X \le \mu + \sigma) &\approx 0{,}6827 \\
+P(\mu - 2\sigma \le X \le \mu + 2\sigma) &\approx 0{,}9545 \\
+P(\mu - 3\sigma \le X \le \mu + 3\sigma) &\approx 0{,}9973
+\end{aligned}
+$$
+
+</Explica>
+
+Es mucho más preciso que la [[desigualdad-de-chebyshev]], que solo asegura el 75 % a menos de 2 desviaciones, pero solo vale para la normal.
+
+## Tipificar y usar la tabla
+
+El área de la normal no tiene una fórmula exacta. Se calcula para una sola, la estándar, y las demás se pasan a ella.
+
+<Explica concepto="normal-estandar">
+
+La **normal estándar** es $Z \sim N(0, 1)$. Cualquier $X \sim N(\mu, \sigma)$ se convierte en ella al **tipificar**:
+
+$$
+Z = \dfrac{X - \mu}{\sigma} \qquad P(X \le x) = P\left(Z \le \dfrac{x - \mu}{\sigma}\right)
+$$
+
+</Explica>
+
+La [tabla de la normal](/estadistica/tablas/#normal-estándar) da $P(Z \le z)$ para $z \ge 0$. El resto sale de la simetría:
+
+$$
+P(Z > z) = 1 - P(Z \le z) \qquad P(Z \le -z) = 1 - P(Z \le z)
+$$
+
+$$
+P(z_1 \le Z \le z_2) = P(Z \le z_2) - P(Z \le z_1)
+$$
+
+**Ejemplo.** El trayecto de casa al trabajo de una usuaria dura $X \sim N(18, 4)$ minutos.
+
+- **Menos de 23 minutos:** $z = \dfrac{23 - 18}{4} = 1{,}25$, y en la tabla, $P(Z \le 1{,}25) = 0{,}8944$.
+- **Más de 23:** $1 - 0{,}8944 = 0{,}1056$.
+- **Entre 14 y 23:** 14 da $z = -1$, y $P(Z \le -1) = 1 - 0{,}8413 = 0{,}1587$. La probabilidad es $0{,}8944 - 0{,}1587 = 0{,}7357$.
+
+<Grafica
+	x={[-3.6, 3.6]}
+	y={[0, 0.45]}
+	curvas={[{ f: 'exp(-x^2/2)/raiz(2pi)' }]}
+	areas={[{ f: 'exp(-x^2/2)/raiz(2pi)', desde: -1, hasta: 1.25 }]}
+	verticales={[-1, 1.25]}
+	paso={[1, 0.1]}
+	ejes={['z', '']}
+	descripcion="La normal estándar con el área entre z = −1 y z = 1,25 sombreada."
+	pie="Entre 14 y 23 minutos es, tipificado, entre −1 y 1,25."
+/>
+
+**Al revés: de la probabilidad al valor.** ¿Qué tiempo se supera solo el 5 % de los días? Se busca $z$ con $P(Z \le z) = 0{,}95$, que es $z \approx 1{,}645$, y se deshace la tipificación:
+
+$$
+x = \mu + z\sigma = 18 + 1{,}645 \cdot 4 = 24{,}58 \text{ min}
+$$
+
+En R no hace falta tipificar:
+
+```r
+pnorm(23, mean = 18, sd = 4)
+pnorm(23, mean = 18, sd = 4) - pnorm(14, mean = 18, sd = 4)
+qnorm(0.95, mean = 18, sd = 4)
+```
+
+```text
+[1] 0.8943502
+[1] 0.735695
+[1] 24.57941
+```
+
+`dnorm` da la altura de la curva, que no es una probabilidad: casi nunca hace falta.
+
+## Sumar normales
+
+<Explica concepto="suma-de-normales">
+
+Si $X \sim N(\mu_1, \sigma_1)$ e $Y \sim N(\mu_2, \sigma_2)$ son **independientes**, su suma y su resta también son normales:
+
+$$
+X \pm Y \sim N\left(\mu_1 \pm \mu_2,\ \sqrt{\sigma_1^2 + \sigma_2^2}\right)
+$$
+
+</Explica>
+
+Se suman las **varianzas**, también en la resta, no las desviaciones típicas. Y si se cambia de escala, $aX + b \sim N(a\mu + b,\ |a|\sigma)$.
+
+**Ejemplo.** Si la ida es $N(18, 4)$ y la vuelta, independiente, $N(12, 3)$, el total es $N(30, 5)$, porque $\sqrt{4^2 + 3^2} = 5$. La probabilidad de pasar de 40 minutos es $P\left(Z > \dfrac{40 - 30}{5}\right) = P(Z > 2) = 1 - 0{,}9772 = 0{,}0228$.
+
+## Normal en lugar de binomial
+
+<Explica concepto="aproximacion-normal-de-la-binomial">
+
+Si $np \ge 5$ y $n(1 - p) \ge 5$, la binomial $B(n, p)$ se parece a una normal con su misma media y su misma desviación típica:
+
+$$
+B(n, p) \approx N\left(np,\ \sqrt{np(1 - p)}\right)
+$$
+
+Como se cambia una variable discreta por una continua, se añade medio punto (**corrección por continuidad**): $P(X \le k) \approx P(Y \le k + 0{,}5)$ y $P(X \ge k) \approx P(Y \ge k - 0{,}5)$.
+
+</Explica>
+
+**Ejemplo.** De 100 viajes con probabilidad 0,3 de ser en eléctrica, ¿cuál es la probabilidad de que lo sean 35 o menos? La media es 30 y la desviación típica, $\sqrt{100 \cdot 0{,}3 \cdot 0{,}7} \approx 4{,}5826$, así que $z = \dfrac{35{,}5 - 30}{4{,}5826} \approx 1{,}2$ y la tabla da 0,8849. La binomial exacta es casi igual:
+
+```r
+pbinom(35, size = 100, prob = 0.3)
+pnorm(35.5, mean = 30, sd = sqrt(100 * 0.3 * 0.7))
+```
+
+```text
+[1] 0.8839214
+[1] 0.8849689
+```
+
+Con R se usa la binomial y ya está. La aproximación importa porque es la base de los intervalos y contrastes sobre una proporción, a partir del tema 11.

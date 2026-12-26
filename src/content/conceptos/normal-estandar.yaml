@@ -1,0 +1,14 @@
+nombre: { es: "Normal estándar", en: "Standard normal" }
+tipo: definicion
+definicion:
+  es: "La normal de media 0 y desviación típica 1. Las demás se convierten en ella al tipificar."
+  en: "The normal with mean 0 and standard deviation 1. The others become it when standardised."
+formula: "Z = \\dfrac{X - \\mu}{\\sigma}"
+ejemplo:
+  es: "En $N(18, 4)$, $P(X \\le 23) = P(Z \\le 1{,}25) \\approx 0{,}8944$."
+  en: "In $N(18, 4)$, $P(X \\le 23) = P(Z \\le 1{,}25) \\approx 0{,}8944$."
+alias: { es: ["N(0, 1)", "Z", "tipificar", "tabla de la normal"], en: ["N(0, 1)", "Z", "standardise", "normal table"] }
+relacionados: [distribucion-normal, valor-tipificado]
+errores:
+  - es: "Leer la tabla para $z$ negativo sin cambiar a $1 - P(Z \\le z)$."
+    en: "Reading the table for negative $z$ without changing to $1 - P(Z \\le z)$."

@@ -1,0 +1,13 @@
+nombre: { es: "Suma de normales", en: "Sum of normals" }
+tipo: regla
+definicion:
+  es: "La suma y la resta de normales independientes son normales, y sus varianzas se suman."
+  en: "The sum and the difference of independent normals are normal, and their variances are added."
+formula: "X \\pm Y \\sim N\\left(\\mu_1 \\pm \\mu_2,\\ \\sqrt{\\sigma_1^2 + \\sigma_2^2}\\right)"
+ejemplo:
+  es: "$N(18, 4)$ más $N(12, 3)$ es $N(30, 5)$."
+  en: "$N(18, 4)$ plus $N(12, 3)$ is $N(30, 5)$."
+relacionados: [distribucion-normal, suma-de-variables, transformaciones-lineales]
+errores:
+  - es: "Sumar las desviaciones típicas, o restarlas en la resta."
+    en: "Adding the standard deviations, or subtracting them in the difference."

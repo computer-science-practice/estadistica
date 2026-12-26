@@ -1,0 +1,14 @@
+nombre: { es: "Distribución exponencial", en: "Exponential distribution" }
+tipo: definicion
+definicion:
+  es: "Tiempo hasta la siguiente vez que ocurre algo que pasa al azar con un ritmo medio $\\lambda$."
+  en: "Time until the next occurrence of something that happens at random at a mean rate $\\lambda$."
+formula: "P(X > x) = e^{-\\lambda x} \\qquad E(X) = \\dfrac{1}{\\lambda}"
+ejemplo:
+  es: "Con 6 llegadas por hora, $P(X > 15 \\text{ min}) = e^{-1{,}5} \\approx 0{,}2231$."
+  en: "With 6 arrivals per hour, $P(X > 15 \\text{ min}) = e^{-1{,}5} \\approx 0{,}2231$."
+alias: { es: ["Exp(λ)", "pexp", "tiempo de espera"], en: ["Exp(λ)", "pexp", "waiting time"] }
+relacionados: [distribucion-de-poisson, distribucion-geometrica, distribucion-uniforme]
+errores:
+  - es: "Mezclar unidades: $\\lambda$ por hora y el tiempo en minutos."
+    en: "Mixing units: $\\lambda$ per hour and the time in minutes."

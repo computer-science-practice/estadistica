@@ -21,7 +21,7 @@ Explicación completa de cada tema de la asignatura.
 6. [Probabilidad condicionada y teorema de Bayes](tema-6/)
 7. [Variables aleatorias: esperanza y varianza](tema-7/)
 8. [Modelos discretos: binomial, geométrica y Poisson](tema-8/)
-9. Modelos continuos: uniforme, exponencial y normal
+9. [Modelos continuos: uniforme, exponencial y normal](tema-9/)
 
 ## Inferencia
 

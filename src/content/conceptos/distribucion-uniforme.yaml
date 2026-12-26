@@ -1,0 +1,11 @@
+nombre: { es: "Distribución uniforme", en: "Uniform distribution" }
+tipo: definicion
+definicion:
+  es: "Variable continua con la misma densidad en todo un intervalo."
+  en: "Continuous variable with the same density over a whole interval."
+formula: "P(X \\le x) = \\dfrac{x - a}{b - a}"
+ejemplo:
+  es: "En $U(0, 20)$, $P(X \\le 5) = 0{,}25$."
+  en: "In $U(0, 20)$, $P(X \\le 5) = 0{,}25$."
+alias: { es: ["U(a, b)", "punif", "runif"], en: ["U(a, b)", "punif", "runif"] }
+relacionados: [funcion-de-densidad, distribucion-exponencial, distribucion-normal]
