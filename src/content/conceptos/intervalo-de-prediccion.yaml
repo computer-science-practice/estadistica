@@ -1,0 +1,13 @@
+nombre: { es: "Intervalo de predicción", en: "Prediction interval" }
+tipo: definicion
+definicion:
+  es: "Intervalo para un caso nuevo. Es más ancho que el de la media, porque cada caso tiene su propio error."
+  en: "Interval for a new case. It is wider than that of the mean, because each case has its own error."
+ejemplo:
+  es: "Los viajes de 4 km duran de media entre 21,2 y 22,4 minutos; uno solo, entre 14,3 y 29,2."
+  en: "4 km trips last on average between 21,2 and 22,4 minutes; a single one, between 14,3 and 29,2."
+alias: { es: ["intervalo para la media", "predict"], en: ["interval for the mean", "predict"] }
+relacionados: [recta-de-regresion, intervalo-de-confianza, extrapolacion]
+errores:
+  - es: "Usar el intervalo de la media para un caso suelto."
+    en: "Using the interval of the mean for a single case."

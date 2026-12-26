@@ -1,0 +1,11 @@
+nombre: { es: "Modelo de regresión lineal", en: "Linear regression model" }
+tipo: definicion
+definicion:
+  es: "Cada dato es la recta verdadera más un error al azar, normal, independiente y con la misma varianza."
+  en: "Each value is the true line plus a random error that is normal, independent and has the same variance."
+formula: "y = \\beta_0 + \\beta_1x + \\varepsilon"
+ejemplo:
+  es: "$a$ y $b$ estiman $\\beta_0$ y $\\beta_1$."
+  en: "$a$ and $b$ estimate $\\beta_0$ and $\\beta_1$."
+alias: { es: ["linealidad", "homocedasticidad", "errores"], en: ["linearity", "homoscedasticity", "errors"] }
+relacionados: [recta-de-regresion, grafico-de-residuos, error-estandar-residual]

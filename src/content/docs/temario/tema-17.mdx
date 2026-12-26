@@ -1,0 +1,245 @@
+---
+title: 'Tema 17. Inferencia y diagnóstico en la regresión'
+description: 'De la muestra a la población en la regresión: el modelo, el contraste y el intervalo de la pendiente, los intervalos para predecir y cómo comprobar las condiciones con los residuos.'
+sidebar:
+  label: '17. Inferencia y diagnóstico en la regresión'
+  order: 17
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+La recta del tema 16 sale de **una muestra**. Con otra muestra saldría otra recta. ¿Hay de verdad relación en la población o la pendiente es cosa del azar? ¿Cuánto se puede equivocar una predicción?
+
+## El modelo
+
+<Explica concepto="modelo-de-regresion">
+
+En la población, cada dato sigue la recta verdadera más un error al azar:
+
+$$
+y = \beta_0 + \beta_1x + \varepsilon
+$$
+
+$\beta_0$ y $\beta_1$ son **parámetros** desconocidos; la $a$ y la $b$ del tema 16 los estiman. Los errores $\varepsilon$ cumplen cuatro condiciones:
+
+- **Linealidad:** su media es 0 para cualquier $x$, es decir, la relación es una recta.
+- **Independencia:** unos no dependen de otros.
+- **Normalidad:** siguen una normal.
+- **Varianza constante:** la misma dispersión $\sigma$ para cualquier $x$.
+
+</Explica>
+
+<Explica concepto="error-estandar-residual">
+
+La dispersión de los puntos alrededor de la recta, $\sigma$, se estima con los residuos:
+
+$$
+s_e = \sqrt{\dfrac{SC_R}{n - 2}}
+$$
+
+Se divide entre $n - 2$ porque la recta ya ha gastado dos grados de libertad, uno por $a$ y otro por $b$. En R se llama *residual standard error*.
+
+</Explica>
+
+Con los cinco viajes del tema 16, $SC_R = 5{,}6$ y
+
+$$
+s_e = \sqrt{\dfrac{5{,}6}{3}} \approx 1{,}3663
+$$
+
+Una predicción de esa recta se suele equivocar en algo más de un minuto.
+
+## ¿Hay relación? El contraste de la pendiente
+
+Si $\beta_1 = 0$, la $x$ no sirve para nada: la recta es horizontal. Esa es la hipótesis nula.
+
+<Explica concepto="contraste-de-la-pendiente">
+
+Para $H_0: \beta_1 = 0$ y $H_1: \beta_1 \ne 0$:
+
+$$
+t = \dfrac{b}{s_b} \qquad s_b = \dfrac{s_e}{\sqrt{S_{xx}}} \qquad n - 2 \text{ grados de libertad}
+$$
+
+$s_b$ es el error estándar de la pendiente. El intervalo de confianza para $\beta_1$ es
+
+$$
+b \pm t_{\alpha/2} \cdot s_b
+$$
+
+</Explica>
+
+$S_{xx}$ está en el denominador: la pendiente se estima mejor cuantos más datos hay y cuanto más separadas están las $x$. En el ejemplo, con $b = 4{,}8$ y $S_{xx} = 10$:
+
+$$
+s_b = \dfrac{1{,}3663}{\sqrt{10}} \approx 0{,}4321 \qquad t = \dfrac{4{,}8}{0{,}4321} \approx 11{,}11
+$$
+
+Con 3 grados de libertad, el valor crítico al 5 % es 3,1824: se rechaza $H_0$, hay relación. El intervalo del 95 % es $4{,}8 \pm 3{,}1824 \cdot 0{,}4321$: más o menos, entre 3,4 y 6,2 minutos por kilómetro.
+
+**Con R**, todo está en `summary`:
+
+```r
+modelo <- lm(duracion ~ distancia, data = viajes)
+summary(modelo)
+```
+
+```text
+Call:
+lm(formula = duracion ~ distancia, data = viajes)
+
+Residuals:
+     Min       1Q   Median       3Q      Max
+-11.7802  -2.4516  -0.1802   2.3324   9.2954
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)
+(Intercept)   2.0833     0.6430    3.24  0.00137 **
+distancia     4.9223     0.1938   25.40  < 2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 3.771 on 238 degrees of freedom
+Multiple R-squared:  0.7306,	Adjusted R-squared:  0.7294
+F-statistic: 645.4 on 1 and 238 DF,  p-value: < 2.2e-16
+```
+
+Se lee así:
+
+- `Estimate`: la $a$ y la $b$.
+- `Std. Error`: sus errores estándar. El de la pendiente es $s_b$.
+- `t value` y `Pr(>|t|)`: el contraste de que ese coeficiente es 0, bilateral.
+- `Residual standard error`: $s_e$, con sus $n - 2$ grados de libertad.
+- `Multiple R-squared`: el $R^2$ del tema 16. El ajustado (`Adjusted`) es del tema 18.
+- `F-statistic`: el contraste del modelo entero. Con una sola $x$, $F = t^2$ y dice lo mismo.
+
+`< 2e-16` quiere decir "menor que $2 \cdot 10^{-16}$", prácticamente 0. Y con `confint` salen los intervalos:
+
+```r
+confint(modelo)
+```
+
+```text
+                2.5 %   97.5 %
+(Intercept) 0.8166218 3.350040
+distancia   4.5405756 5.303973
+```
+
+Un p-valor muy pequeño dice que hay relación, no que sea fuerte: eso lo dice $R^2$. La valoración de los viajes baja con la distancia con un p-valor de $1{,}4 \cdot 10^{-5}$, pero $R^2$ es solo 0,077.
+
+## Predecir con intervalos
+
+Hay dos preguntas distintas para un viaje de 4 km:
+
+- ¿Cuánto duran **de media** los viajes de 4 km?
+- ¿Cuánto durará **mi** viaje de 4 km?
+
+La media se sabe bastante bien. Un viaje suelto tiene, además, su propio error $\varepsilon$.
+
+<Explica concepto="intervalo-de-prediccion">
+
+Para un valor $x_0$, con $\hat{y}_0 = a + bx_0$ y $n - 2$ grados de libertad:
+
+- **Intervalo de confianza para la media** de los que tienen $x = x_0$:
+
+$$
+\hat{y}_0 \pm t_{\alpha/2} \cdot s_e\sqrt{\dfrac{1}{n} + \dfrac{(x_0 - \bar{x})^2}{S_{xx}}}
+$$
+
+- **Intervalo de predicción** para **un caso** nuevo:
+
+$$
+\hat{y}_0 \pm t_{\alpha/2} \cdot s_e\sqrt{1 + \dfrac{1}{n} + \dfrac{(x_0 - \bar{x})^2}{S_{xx}}}
+$$
+
+El de predicción es siempre más ancho. Los dos crecen al alejarse de $\bar{x}$.
+
+</Explica>
+
+En el ejemplo, para $x_0 = 4$, $\hat{y}_0 = 19{,}8$ y la media está entre
+
+$$
+19{,}8 \pm 3{,}1824 \cdot 1{,}3663\sqrt{\dfrac{1}{5} + \dfrac{(4 - 3)^2}{10}} \approx 19{,}8 \pm 2{,}38
+$$
+
+Con R y los 240 viajes:
+
+```r
+nuevo <- data.frame(distancia = 4)
+predict(modelo, nuevo, interval = "confidence")
+predict(modelo, nuevo, interval = "prediction")
+```
+
+```text
+       fit      lwr      upr
+1 21.77243 21.17622 22.36864
+       fit      lwr      upr
+1 21.77243 14.32033 29.22452
+```
+
+Los viajes de 4 km duran de media entre 21,2 y 22,4 minutos; uno cualquiera, entre 14,3 y 29,2. Con más datos el primer intervalo se estrecha cuanto se quiera; el segundo no, porque los viajes son distintos unos de otros.
+
+## Comprobar las condiciones: los residuos
+
+Las condiciones hablan de los errores, que no se ven. Sus estimaciones, los **residuos**, sí.
+
+<Explica concepto="grafico-de-residuos">
+
+El **gráfico de residuos** pone los valores ajustados $\hat{y}$ en horizontal y los residuos en vertical. Si el modelo es bueno, es una nube **sin forma** alrededor del 0. Señales de alarma:
+
+- **Curva** (primero por debajo, luego por encima...): la relación no es una recta.
+- **Embudo** (cada vez más abierto): la varianza no es constante.
+- **Un punto muy lejos:** un caso raro, que hay que revisar.
+
+</Explica>
+
+Este es el de 36 de los viajes, sin ninguna forma:
+
+<Grafica
+	x={[0, 36]}
+	y={[-9, 9]}
+	curvas={[]}
+	horizontales={[0]}
+	puntos={[{ x: 19.3, y: 2.9 }, { x: 19.8, y: -2.9 }, { x: 27.2, y: -2.8 }, { x: 15.9, y: -0.2 }, { x: 12.4, y: -1.4 }, { x: 6.5, y: 6.6 }, { x: 13.9, y: -1.1 }, { x: 11.4, y: -6 }, { x: 11.9, y: 0.9 }, { x: 15.4, y: 2.5 }, { x: 5, y: -2 }, { x: 16.9, y: 2.7 }, { x: 24.7, y: -2.4 }, { x: 34.1, y: -0.3 }, { x: 21.3, y: 6.3 }, { x: 10, y: 3.5 }, { x: 14.9, y: 4.5 }, { x: 14.4, y: 5.7 }, { x: 13.4, y: 3.4 }, { x: 25.2, y: -0.7 }, { x: 26.7, y: -0.2 }, { x: 21.8, y: 2.4 }, { x: 11.4, y: -3.3 }, { x: 19.3, y: -1.5 }, { x: 13.4, y: -1.7 }, { x: 18.8, y: -3.2 }, { x: 11.4, y: 1.4 }, { x: 21.8, y: 1.4 }, { x: 20.8, y: -6.6 }, { x: 15.9, y: -2.9 }, { x: 17.3, y: -3.7 }, { x: 13.9, y: 4.4 }, { x: 11.9, y: -1.9 }, { x: 10, y: 4.3 }, { x: 11.9, y: 0 }, { x: 25.7, y: -2.4 }]}
+	paso={[5, 3]}
+	ejes={['ajustado', 'residuo']}
+	descripcion="Gráfico de residuos de 36 viajes: los puntos se reparten por encima y por debajo del 0, entre −7 y 7, sin curva ni embudo."
+	pie="Residuos sin forma: buena señal."
+/>
+
+En cambio, esto es un embudo: los viajes largos se predicen mucho peor que los cortos.
+
+<Grafica
+	x={[0, 36]}
+	y={[-12, 12]}
+	curvas={[{ f: '0.3x', discontinua: true }, { f: '-0.3x', discontinua: true }]}
+	horizontales={[0]}
+	puntos={[{ x: 3, y: 0.5 }, { x: 4, y: -0.8 }, { x: 5, y: 1 }, { x: 7, y: -1.5 }, { x: 8, y: 0.8 }, { x: 9, y: 2.2 }, { x: 11, y: -2.9 }, { x: 12, y: 1.3 }, { x: 13, y: 3.5 }, { x: 15, y: -1.9 }, { x: 16, y: -4.2 }, { x: 17, y: 4.6 }, { x: 19, y: 2.1 }, { x: 20, y: -5.5 }, { x: 21, y: 5.8 }, { x: 23, y: -2.6 }, { x: 24, y: 6.7 }, { x: 25, y: -6.9 }, { x: 27, y: 3.2 }, { x: 28, y: 7.9 }, { x: 29, y: -8.1 }, { x: 31, y: -3.7 }, { x: 32, y: 9 }, { x: 33, y: -9.2 }, { x: 34, y: 4.4 }]}
+	paso={[5, 3]}
+	ejes={['ajustado', 'residuo']}
+	descripcion="Gráfico de residuos en forma de embudo: a la izquierda los puntos están pegados al 0 y hacia la derecha se separan cada vez más, hasta ±9."
+	pie="Un embudo: la varianza crece con la predicción."
+/>
+
+<Explica concepto="grafico-cuantil-cuantil">
+
+El **gráfico cuantil-cuantil** (Q-Q) compara los residuos ordenados con los que daría una normal. Si son normales, los puntos caen **sobre una recta**. Si se separan por los extremos, hay colas más largas o asimetría.
+
+</Explica>
+
+En R, `qqnorm(resid(modelo))` lo dibuja y `qqline(resid(modelo))` añade la recta. Este es el de los viajes (18 de los 240 puntos), con los residuos divididos entre su error estándar:
+
+<Grafica
+	x={[-3.2, 3.2]}
+	y={[-3.5, 3.5]}
+	curvas={[{ f: 'x', discontinua: true }]}
+	puntos={[{ x: -2.87, y: -3.13 }, { x: -2.31, y: -2.4 }, { x: -1.86, y: -1.83 }, { x: -1.52, y: -1.47 }, { x: -1.16, y: -1.11 }, { x: -0.82, y: -0.78 }, { x: -0.55, y: -0.55 }, { x: -0.32, y: -0.38 }, { x: -0.11, y: -0.17 }, { x: 0.1, y: 0.12 }, { x: 0.31, y: 0.32 }, { x: 0.54, y: 0.52 }, { x: 0.8, y: 0.7 }, { x: 1.14, y: 1.16 }, { x: 1.52, y: 1.59 }, { x: 1.86, y: 2.1 }, { x: 2.31, y: 2.38 }, { x: 2.87, y: 2.47 }]}
+	paso={[1, 1]}
+	descripcion="Gráfico cuantil-cuantil: los puntos están prácticamente sobre la diagonal; solo los de los extremos se separan un poco."
+	pie="Los puntos siguen la recta: los residuos son normales."
+/>
+
+La independencia no se ve en un dibujo: depende de cómo se tomaron los datos. Si son días seguidos, por ejemplo, un día se suele parecer al anterior.
+
+Si una condición falla, los p-valores y los intervalos dejan de ser de fiar. La que menos importa es la normalidad, si hay muchos datos (teorema del límite central); la que más, la linealidad.

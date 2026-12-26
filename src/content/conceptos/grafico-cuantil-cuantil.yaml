@@ -1,0 +1,10 @@
+nombre: { es: "Gráfico cuantil-cuantil (Q-Q)", en: "Quantile-quantile plot (Q-Q)" }
+tipo: definicion
+definicion:
+  es: "Compara unos datos ordenados con los que daría una normal: si son normales, los puntos caen en una recta."
+  en: "It compares sorted data with those a normal would give: if they are normal, the points fall on a line."
+ejemplo:
+  es: "`qqnorm(resid(modelo))`"
+  en: "`qqnorm(resid(model))`"
+alias: { es: ["qqnorm", "qqline", "normalidad"], en: ["qqnorm", "qqline", "normality"] }
+relacionados: [distribucion-normal, grafico-de-residuos, cuartiles-y-percentiles]

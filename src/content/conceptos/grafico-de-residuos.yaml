@@ -1,0 +1,10 @@
+nombre: { es: "Gráfico de residuos", en: "Residual plot" }
+tipo: definicion
+definicion:
+  es: "Residuos frente a valores ajustados. Sin forma, bien; con curva o embudo, falla alguna condición."
+  en: "Residuals against fitted values. Shapeless, fine; with a curve or a funnel, some condition fails."
+ejemplo:
+  es: "Un embudo dice que la varianza no es constante."
+  en: "A funnel says that the variance is not constant."
+alias: { es: ["diagnóstico", "embudo"], en: ["diagnostics", "funnel"] }
+relacionados: [residuo-de-regresion, modelo-de-regresion, grafico-cuantil-cuantil]

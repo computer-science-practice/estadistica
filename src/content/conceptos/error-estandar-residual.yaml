@@ -1,0 +1,14 @@
+nombre: { es: "Error estándar residual", en: "Residual standard error" }
+tipo: definicion
+definicion:
+  es: "Estima cuánto se separan los puntos de la recta."
+  en: "It estimates how far the points are from the line."
+formula: "s_e = \\sqrt{\\dfrac{SC_R}{n - 2}}"
+ejemplo:
+  es: "Con $SC_R = 5{,}6$ y 5 datos, $s_e \\approx 1{,}3663$."
+  en: "With $SC_R = 5{,}6$ and 5 values, $s_e \\approx 1{,}3663$."
+alias: { es: ["residual standard error", "sigma"], en: ["residual standard error", "sigma"] }
+relacionados: [residuo-de-regresion, grados-de-libertad, contraste-de-la-pendiente]
+errores:
+  - es: "Dividir entre $n$ o entre $n - 1$."
+    en: "Dividing by $n$ or by $n - 1$."

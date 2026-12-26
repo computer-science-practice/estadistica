@@ -1,0 +1,14 @@
+nombre: { es: "Contraste de la pendiente", en: "Test for the slope" }
+tipo: metodo
+definicion:
+  es: "Contrasta si $x$ e $y$ tienen relación lineal en la población, con $H_0: \\beta_1 = 0$."
+  en: "It tests whether $x$ and $y$ have a linear relation in the population, with $H_0: \\beta_1 = 0$."
+formula: "t = \\dfrac{b}{s_b}"
+ejemplo:
+  es: "Con $b = 4{,}8$ y $s_b = 0{,}4321$, $t \\approx 11{,}11$."
+  en: "With $b = 4{,}8$ and $s_b = 0{,}4321$, $t \\approx 11{,}11$."
+alias: { es: ["confint", "error estándar de la pendiente"], en: ["confint", "standard error of the slope"] }
+relacionados: [recta-de-regresion, error-estandar-residual, contraste-de-hipotesis, intervalo-de-confianza]
+errores:
+  - es: "Creer que un p-valor pequeño quiere decir que la relación es fuerte."
+    en: "Believing that a small p-value means that the relation is strong."

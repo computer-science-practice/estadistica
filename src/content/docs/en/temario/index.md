@@ -35,5 +35,5 @@ A full explanation of each topic in the subject.
 ## Regression
 
 16. [Correlation and simple linear regression](tema-16/)
-17. Inference and diagnostics in regression
+17. [Inference and diagnostics in regression](tema-17/)
 18. Multiple linear regression

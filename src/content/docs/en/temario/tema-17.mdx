@@ -1,0 +1,245 @@
+---
+title: 'Topic 17. Inference and diagnostics in regression'
+description: 'From the sample to the population in regression: the model, the test and the interval for the slope, the intervals for predicting and how to check the conditions with the residuals.'
+sidebar:
+  label: '17. Inference and diagnostics in regression'
+  order: 17
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+The line of topic 16 comes from **one sample**. Another sample would give another line. Is there really a relation in the population or is the slope due to chance? How wrong can a prediction be?
+
+## The model
+
+<Explica concepto="modelo-de-regresion">
+
+In the population, each value follows the true line plus a random error:
+
+$$
+y = \beta_0 + \beta_1x + \varepsilon
+$$
+
+$\beta_0$ and $\beta_1$ are unknown **parameters**; the $a$ and $b$ of topic 16 estimate them. The errors $\varepsilon$ meet four conditions:
+
+- **Linearity:** their mean is 0 for any $x$, that is, the relation is a line.
+- **Independence:** they do not depend on each other.
+- **Normality:** they follow a normal.
+- **Constant variance:** the same spread $\sigma$ for any $x$.
+
+</Explica>
+
+<Explica concepto="error-estandar-residual">
+
+The spread of the points around the line, $\sigma$, is estimated with the residuals:
+
+$$
+s_e = \sqrt{\dfrac{SC_R}{n - 2}}
+$$
+
+We divide by $n - 2$ because the line has already used up two degrees of freedom, one for $a$ and one for $b$. In R it is called *residual standard error*.
+
+</Explica>
+
+With the five trips of topic 16, $SC_R = 5{,}6$ and
+
+$$
+s_e = \sqrt{\dfrac{5{,}6}{3}} \approx 1{,}3663
+$$
+
+A prediction from that line is usually off by a little over a minute.
+
+## Is there a relation? The test for the slope
+
+If $\beta_1 = 0$, the $x$ is of no use: the line is horizontal. That is the null hypothesis.
+
+<Explica concepto="contraste-de-la-pendiente">
+
+For $H_0: \beta_1 = 0$ and $H_1: \beta_1 \ne 0$:
+
+$$
+t = \dfrac{b}{s_b} \qquad s_b = \dfrac{s_e}{\sqrt{S_{xx}}} \qquad n - 2 \text{ degrees of freedom}
+$$
+
+$s_b$ is the standard error of the slope. The confidence interval for $\beta_1$ is
+
+$$
+b \pm t_{\alpha/2} \cdot s_b
+$$
+
+</Explica>
+
+$S_{xx}$ is in the denominator: the slope is estimated better the more data there are and the further apart the $x$ are. In the example, with $b = 4{,}8$ and $S_{xx} = 10$:
+
+$$
+s_b = \dfrac{1{,}3663}{\sqrt{10}} \approx 0{,}4321 \qquad t = \dfrac{4{,}8}{0{,}4321} \approx 11{,}11
+$$
+
+With 3 degrees of freedom, the critical value at 5 % is 3,1824: $H_0$ is rejected, there is a relation. The 95 % interval is $4{,}8 \pm 3{,}1824 \cdot 0{,}4321$: roughly between 3,4 and 6,2 minutes per kilometre.
+
+**With R**, everything is in `summary`:
+
+```r
+model <- lm(duration ~ distance, data = trips)
+summary(model)
+```
+
+```text
+Call:
+lm(formula = duration ~ distance, data = trips)
+
+Residuals:
+     Min       1Q   Median       3Q      Max
+-11.7802  -2.4516  -0.1802   2.3324   9.2954
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)
+(Intercept)   2.0833     0.6430    3.24  0.00137 **
+distance      4.9223     0.1938   25.40  < 2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 3.771 on 238 degrees of freedom
+Multiple R-squared:  0.7306,	Adjusted R-squared:  0.7294
+F-statistic: 645.4 on 1 and 238 DF,  p-value: < 2.2e-16
+```
+
+It is read like this:
+
+- `Estimate`: $a$ and $b$.
+- `Std. Error`: their standard errors. That of the slope is $s_b$.
+- `t value` and `Pr(>|t|)`: the test of that coefficient being 0, two-sided.
+- `Residual standard error`: $s_e$, with its $n - 2$ degrees of freedom.
+- `Multiple R-squared`: the $R^2$ of topic 16. The adjusted one belongs to topic 18.
+- `F-statistic`: the test of the whole model. With a single $x$, $F = t^2$ and it says the same.
+
+`< 2e-16` means "less than $2 \cdot 10^{-16}$", practically 0. And `confint` gives the intervals:
+
+```r
+confint(model)
+```
+
+```text
+                2.5 %   97.5 %
+(Intercept) 0.8166218 3.350040
+distance    4.5405756 5.303973
+```
+
+A very small p-value says that there is a relation, not that it is strong: $R^2$ says that. The rating of the trips goes down with the distance with a p-value of $1{,}4 \cdot 10^{-5}$, but $R^2$ is only 0,077.
+
+## Predicting with intervals
+
+There are two different questions for a 4 km trip:
+
+- How long do 4 km trips last **on average**?
+- How long will **my** 4 km trip last?
+
+The average is known quite well. A single trip also has its own error $\varepsilon$.
+
+<Explica concepto="intervalo-de-prediccion">
+
+For a value $x_0$, with $\hat{y}_0 = a + bx_0$ and $n - 2$ degrees of freedom:
+
+- **Confidence interval for the mean** of those with $x = x_0$:
+
+$$
+\hat{y}_0 \pm t_{\alpha/2} \cdot s_e\sqrt{\dfrac{1}{n} + \dfrac{(x_0 - \bar{x})^2}{S_{xx}}}
+$$
+
+- **Prediction interval** for **one** new case:
+
+$$
+\hat{y}_0 \pm t_{\alpha/2} \cdot s_e\sqrt{1 + \dfrac{1}{n} + \dfrac{(x_0 - \bar{x})^2}{S_{xx}}}
+$$
+
+The prediction one is always wider. Both grow away from $\bar{x}$.
+
+</Explica>
+
+In the example, for $x_0 = 4$, $\hat{y}_0 = 19{,}8$ and the mean is between
+
+$$
+19{,}8 \pm 3{,}1824 \cdot 1{,}3663\sqrt{\dfrac{1}{5} + \dfrac{(4 - 3)^2}{10}} \approx 19{,}8 \pm 2{,}38
+$$
+
+With R and the 240 trips:
+
+```r
+nuevo <- data.frame(distance = 4)
+predict(model, nuevo, interval = "confidence")
+predict(model, nuevo, interval = "prediction")
+```
+
+```text
+       fit      lwr      upr
+1 21.77243 21.17622 22.36864
+       fit      lwr      upr
+1 21.77243 14.32033 29.22452
+```
+
+4 km trips last on average between 21,2 and 22,4 minutes; any single one, between 14,3 and 29,2. With more data the first interval narrows as much as we like; the second does not, because trips differ from one another.
+
+## Checking the conditions: the residuals
+
+The conditions are about the errors, which cannot be seen. Their estimates, the **residuals**, can.
+
+<Explica concepto="grafico-de-residuos">
+
+The **residual plot** puts the fitted values $\hat{y}$ on the horizontal axis and the residuals on the vertical one. If the model is good, it is a **shapeless** cloud around 0. Warning signs:
+
+- **Curve** (first below, then above...): the relation is not a line.
+- **Funnel** (opening up more and more): the variance is not constant.
+- **A point very far away:** an odd case, which must be checked.
+
+</Explica>
+
+This is that of 36 of the trips, with no pattern:
+
+<Grafica
+	x={[0, 36]}
+	y={[-9, 9]}
+	curvas={[]}
+	horizontales={[0]}
+	puntos={[{ x: 19.3, y: 2.9 }, { x: 19.8, y: -2.9 }, { x: 27.2, y: -2.8 }, { x: 15.9, y: -0.2 }, { x: 12.4, y: -1.4 }, { x: 6.5, y: 6.6 }, { x: 13.9, y: -1.1 }, { x: 11.4, y: -6 }, { x: 11.9, y: 0.9 }, { x: 15.4, y: 2.5 }, { x: 5, y: -2 }, { x: 16.9, y: 2.7 }, { x: 24.7, y: -2.4 }, { x: 34.1, y: -0.3 }, { x: 21.3, y: 6.3 }, { x: 10, y: 3.5 }, { x: 14.9, y: 4.5 }, { x: 14.4, y: 5.7 }, { x: 13.4, y: 3.4 }, { x: 25.2, y: -0.7 }, { x: 26.7, y: -0.2 }, { x: 21.8, y: 2.4 }, { x: 11.4, y: -3.3 }, { x: 19.3, y: -1.5 }, { x: 13.4, y: -1.7 }, { x: 18.8, y: -3.2 }, { x: 11.4, y: 1.4 }, { x: 21.8, y: 1.4 }, { x: 20.8, y: -6.6 }, { x: 15.9, y: -2.9 }, { x: 17.3, y: -3.7 }, { x: 13.9, y: 4.4 }, { x: 11.9, y: -1.9 }, { x: 10, y: 4.3 }, { x: 11.9, y: 0 }, { x: 25.7, y: -2.4 }]}
+	paso={[5, 3]}
+	ejes={['fitted', 'residual']}
+	descripcion="Residual plot of 36 trips: the points are spread above and below 0, between −7 and 7, with no curve or funnel."
+	pie="Residuals with no pattern: a good sign."
+/>
+
+This, however, is a funnel: long trips are predicted much worse than short ones.
+
+<Grafica
+	x={[0, 36]}
+	y={[-12, 12]}
+	curvas={[{ f: '0.3x', discontinua: true }, { f: '-0.3x', discontinua: true }]}
+	horizontales={[0]}
+	puntos={[{ x: 3, y: 0.5 }, { x: 4, y: -0.8 }, { x: 5, y: 1 }, { x: 7, y: -1.5 }, { x: 8, y: 0.8 }, { x: 9, y: 2.2 }, { x: 11, y: -2.9 }, { x: 12, y: 1.3 }, { x: 13, y: 3.5 }, { x: 15, y: -1.9 }, { x: 16, y: -4.2 }, { x: 17, y: 4.6 }, { x: 19, y: 2.1 }, { x: 20, y: -5.5 }, { x: 21, y: 5.8 }, { x: 23, y: -2.6 }, { x: 24, y: 6.7 }, { x: 25, y: -6.9 }, { x: 27, y: 3.2 }, { x: 28, y: 7.9 }, { x: 29, y: -8.1 }, { x: 31, y: -3.7 }, { x: 32, y: 9 }, { x: 33, y: -9.2 }, { x: 34, y: 4.4 }]}
+	paso={[5, 3]}
+	ejes={['fitted', 'residual']}
+	descripcion="Funnel-shaped residual plot: on the left the points are close to 0 and towards the right they spread out more and more, up to ±9."
+	pie="A funnel: the variance grows with the prediction."
+/>
+
+<Explica concepto="grafico-cuantil-cuantil">
+
+The **quantile-quantile plot** (Q-Q) compares the sorted residuals with those a normal would give. If they are normal, the points fall **on a line**. If they stray at the ends, there are longer tails or skewness.
+
+</Explica>
+
+In R, `qqnorm(resid(model))` draws it and `qqline(resid(model))` adds the line. This is that of the trips (18 of the 240 points), with the residuals divided by their standard error:
+
+<Grafica
+	x={[-3.2, 3.2]}
+	y={[-3.5, 3.5]}
+	curvas={[{ f: 'x', discontinua: true }]}
+	puntos={[{ x: -2.87, y: -3.13 }, { x: -2.31, y: -2.4 }, { x: -1.86, y: -1.83 }, { x: -1.52, y: -1.47 }, { x: -1.16, y: -1.11 }, { x: -0.82, y: -0.78 }, { x: -0.55, y: -0.55 }, { x: -0.32, y: -0.38 }, { x: -0.11, y: -0.17 }, { x: 0.1, y: 0.12 }, { x: 0.31, y: 0.32 }, { x: 0.54, y: 0.52 }, { x: 0.8, y: 0.7 }, { x: 1.14, y: 1.16 }, { x: 1.52, y: 1.59 }, { x: 1.86, y: 2.1 }, { x: 2.31, y: 2.38 }, { x: 2.87, y: 2.47 }]}
+	paso={[1, 1]}
+	descripcion="Quantile-quantile plot: the points are practically on the diagonal; only those at the ends stray a little."
+	pie="The points follow the line: the residuals are normal."
+/>
+
+Independence cannot be seen in a plot: it depends on how the data were taken. If they are consecutive days, for example, one day is usually similar to the previous one.
+
+If a condition fails, the p-values and the intervals are no longer reliable. The least important one is normality, if there are many data (central limit theorem); the most important, linearity.

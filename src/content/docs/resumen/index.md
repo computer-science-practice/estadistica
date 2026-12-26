@@ -35,5 +35,5 @@ Versión condensada de cada tema, pensada para repasar.
 ## Regresión
 
 16. [Correlación y regresión lineal simple](tema-16/)
-17. Inferencia y diagnóstico en la regresión
+17. [Inferencia y diagnóstico en la regresión](tema-17/)
 18. Regresión lineal múltiple
