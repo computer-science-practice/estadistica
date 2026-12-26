@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- desigualdad-de-chebyshev
+enunciado:
+  es: Unos datos tienen media $15$ y desviación típica $2$. ¿Cuál es el extremo **superior** del intervalo
+    centrado en la media que, según Chebyshev, contiene al menos el $93{,}75$ % de los datos?
+  en: Some data have mean $15$ and standard deviation $2$. What is the **upper** end of the interval centred
+    at the mean that, by Chebyshev, contains at least $93{,}75$ % of the data?
+respuesta:
+  valor: '23'
+pistas:
+- es: Iguala $1 - \dfrac{1}{k^2}$ a esa parte y despeja $k$.
+  en: Set $1 - \dfrac{1}{k^2}$ equal to that part and solve for $k$.
+explicacion:
+  es: $\dfrac{1}{k^2} = 0{,}0625$, así que $k = 4$ y el extremo es $15 + 4 \cdot 2 = 23$ ([[desigualdad-de-chebyshev|Chebyshev]]).
+  en: $\dfrac{1}{k^2} = 0{,}0625$, so $k = 4$ and the end is $15 + 4 \cdot 2 = 23$ ([[desigualdad-de-chebyshev|Chebyshev]]).

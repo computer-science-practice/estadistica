@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- varianza-y-desviacion-tipica
+- datos-agrupados-en-intervalos
+enunciado:
+  es: Calcula la desviación típica (entre $n$) de estos datos agrupados, con las marcas de clase.
+  en: Compute the standard deviation (dividing by $n$) of these grouped data, using the class marks.
+figura:
+  codigo:
+    es: 'duración  [0, 10)  [10, 20)  [20, 30)
+
+      viajes          6        10         4'
+    en: 'duration  [0, 10)  [10, 20)  [20, 30)
+
+      trips           6        10         4'
+respuesta:
+  valor: '7'
+etiqueta:
+  es: $\sigma =$
+  en: $\sigma =$
+decimales: 4
+pistas:
+- es: Cada intervalo se cambia por su punto medio.
+  en: Each interval is replaced by its midpoint.
+explicacion:
+  es: Las marcas son $5;\ 15;\ 25$. La media es $14$, la varianza, $49$ y su raíz, $7$ ([[varianza-y-desviacion-tipica|desviación
+    típica]]).
+  en: The marks are $5;\ 15;\ 25$. The mean is $14$, the variance, $49$ and its root, $7$ ([[varianza-y-desviacion-tipica|standard
+    deviation]]).

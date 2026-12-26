@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diagrama-de-caja
+enunciado:
+  es: ¿Qué enseña un histograma que un diagrama de caja **no** puede enseñar?
+  en: What does a histogram show that a box plot can **not** show?
+opciones:
+- texto:
+    es: Si los datos son asimétricos
+    en: Whether the data are skewed
+  porque:
+    es: Se ve en cómo se estiran la caja y los bigotes.
+    en: It shows in how the box and whiskers stretch.
+- texto:
+    es: Si hay datos atípicos
+    en: Whether there are outliers
+  porque:
+    es: La caja los marca uno a uno.
+    en: The box marks them one by one.
+- texto:
+    es: Que los datos tienen dos picos
+    en: That the data have two peaks
+  correcta: true
+  porque:
+    es: La caja solo da cinco números.
+    en: The box only gives five numbers.
+- texto:
+    es: Dónde está la mediana
+    en: Where the median is
+  porque:
+    es: Es la línea de la caja.
+    en: It is the line in the box.
+pistas:
+- es: ¿Qué se pierde al resumir en cuartiles?
+  en: What is lost when summarising in quartiles?
+explicacion:
+  es: Dos grupos mezclados pueden dar una caja normal ([[diagrama-de-caja|diagrama de caja]]).
+  en: Two mixed groups can give an ordinary box ([[diagrama-de-caja|box plot]]).

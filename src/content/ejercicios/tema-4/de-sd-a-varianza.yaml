@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cuasivarianza
+- varianza-y-desviacion-tipica
+enunciado:
+  es: R da `sd(x)` igual a 6 con 9 datos. ¿Cuál es la varianza que divide entre $n$?
+  en: R gives `sd(x)` equal to 6 with 9 values. What is the variance that divides by $n$?
+respuesta:
+  valor: '32'
+etiqueta:
+  es: $\sigma^2 =$
+  en: $\sigma^2 =$
+pistas:
+- es: '`sd` divide entre $n - 1$: recupera primero la suma de cuadrados.'
+  en: '`sd` divides by $n - 1$: recover the sum of squares first.'
+explicacion:
+  es: Los cuadrados de las distancias suman $6^2 \cdot 8 = 288$, y $\dfrac{288}{9} = 32$ ([[cuasivarianza]]).
+  en: The squared distances add up to $6^2 \cdot 8 = 288$, and $\dfrac{288}{9} = 32$ ([[cuasivarianza|sample
+    variance]]).

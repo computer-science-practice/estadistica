@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- desigualdad-de-chebyshev
+enunciado:
+  es: Unos tiempos tienen media 20 y desviación típica 4. ¿Qué se puede **asegurar** de los que pasan
+    de 32?
+  en: Some times have mean 20 and standard deviation 4. What can be **guaranteed** about those above 32?
+opciones:
+- texto:
+    es: Que son exactamente un 11,1 %
+    en: That they are exactly 11,1 %
+  porque:
+    es: Es un máximo, no un valor exacto.
+    en: It is a maximum, not an exact value.
+- texto:
+    es: Que son al menos un 88,9 %
+    en: That they are at least 88,9 %
+  porque:
+    es: Esos son los de dentro.
+    en: Those are the ones inside.
+- texto:
+    es: Que son como mucho un 11,1 %
+    en: That they are at most 11,1 %
+  correcta: true
+  porque:
+    es: Fuera de 3 desviaciones típicas, por los dos lados, hay como mucho $\dfrac{1}{9}$.
+    en: Beyond 3 standard deviations, on both sides, there is at most $\dfrac{1}{9}$.
+- texto:
+    es: Que son un 5,6 %, la mitad
+    en: That they are 5,6 %, one half
+  porque:
+    es: Podrían estar todos al mismo lado.
+    en: They could all be on the same side.
+pistas:
+- es: ¿A cuántas desviaciones típicas está el 32?
+  en: How many standard deviations away is 32?
+explicacion:
+  es: $k = \dfrac{32 - 20}{4} = 3$ y fuera queda como mucho $\dfrac{1}{9} \approx 0{,}1111$ ([[desigualdad-de-chebyshev|Chebyshev]]).
+  en: $k = \dfrac{32 - 20}{4} = 3$ and at most $\dfrac{1}{9} \approx 0{,}1111$ is left outside ([[desigualdad-de-chebyshev|Chebyshev]]).

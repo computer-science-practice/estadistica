@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- mediana
+enunciado:
+  es: 'En 9 datos ordenados, el mayor estaba mal escrito: ponía 60 y era 600. Al corregirlo, ¿qué medida
+    **no** cambia?'
+  en: 'In 9 sorted values, the largest was written wrongly: it said 60 and it was 600. After correcting
+    it, which measure does **not** change?'
+opciones:
+- texto:
+    es: La mediana
+    en: The median
+  correcta: true
+  porque:
+    es: El quinto dato sigue siendo el mismo.
+    en: The fifth value is still the same.
+- texto:
+    es: La desviación típica
+    en: The standard deviation
+  porque:
+    es: El 600 queda lejísimos de los demás.
+    en: 600 is very far from the rest.
+- texto:
+    es: La media
+    en: The mean
+  porque:
+    es: Sube $\dfrac{540}{9} = 60$.
+    en: It rises by $\dfrac{540}{9} = 60$.
+- texto:
+    es: El rango
+    en: The range
+  porque:
+    es: Cambia el máximo.
+    en: The maximum changes.
+pistas:
+- es: ¿Cuál mira solo el centro?
+  en: Which one only looks at the centre?
+explicacion:
+  es: La [[mediana]] es robusta.
+  en: The [[mediana|median]] is robust.

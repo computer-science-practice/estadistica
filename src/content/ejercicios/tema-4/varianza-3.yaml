@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- varianza-y-desviacion-tipica
+enunciado:
+  es: Calcula la varianza de $10;\ 14;\ 11;\ 9$, dividiendo entre $n$.
+  en: Compute the variance of $10;\ 14;\ 11;\ 9$, dividing by $n$.
+respuesta:
+  valor: 3,5
+etiqueta:
+  es: $\sigma^2 =$
+  en: $\sigma^2 =$
+decimales: 4
+pistas:
+- es: Calcula la media y después la media de los cuadrados.
+  en: Compute the mean and then the mean of the squares.
+explicacion:
+  es: $\overline{x} = 11$ y $\sigma^2 = \dfrac{10^2 + 14^2 + 11^2 + 9^2}{4} - 11^2 = 3{,}5$ ([[varianza-y-desviacion-tipica|varianza]]).
+  en: $\overline{x} = 11$ and $\sigma^2 = \dfrac{10^2 + 14^2 + 11^2 + 9^2}{4} - 11^2 = 3{,}5$ ([[varianza-y-desviacion-tipica|variance]]).

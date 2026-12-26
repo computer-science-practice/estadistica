@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- media-aritmetica
+enunciado:
+  es: 'Calcula la media de estos datos: $2{,}5;\ 3;\ 4{,}5;\ 6$.'
+  en: 'Compute the mean of these data: $2{,}5;\ 3;\ 4{,}5;\ 6$.'
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $\overline{x} =$
+  en: $\overline{x} =$
+decimales: 4
+pistas:
+- es: Suma y divide entre cuántos hay.
+  en: Add and divide by how many there are.
+explicacion:
+  es: $\overline{x} = \dfrac{16}{4} = 4$ ([[media-aritmetica|media]]).
+  en: $\overline{x} = \dfrac{16}{4} = 4$ ([[media-aritmetica|mean]]).

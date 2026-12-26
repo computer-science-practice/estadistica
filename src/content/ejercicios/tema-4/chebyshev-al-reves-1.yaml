@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- desigualdad-de-chebyshev
+enunciado:
+  es: Unos datos tienen media $50$ y desviación típica $5$. ¿Cuál es el extremo **superior** del intervalo
+    centrado en la media que, según Chebyshev, contiene al menos el $84$ % de los datos?
+  en: Some data have mean $50$ and standard deviation $5$. What is the **upper** end of the interval centred
+    at the mean that, by Chebyshev, contains at least $84$ % of the data?
+respuesta:
+  valor: 62,5
+pistas:
+- es: Iguala $1 - \dfrac{1}{k^2}$ a esa parte y despeja $k$.
+  en: Set $1 - \dfrac{1}{k^2}$ equal to that part and solve for $k$.
+explicacion:
+  es: $\dfrac{1}{k^2} = 0{,}16$, así que $k = 2{,}5$ y el extremo es $50 + 2{,}5 \cdot 5 = 62{,}5$ ([[desigualdad-de-chebyshev|Chebyshev]]).
+  en: $\dfrac{1}{k^2} = 0{,}16$, so $k = 2{,}5$ and the end is $50 + 2{,}5 \cdot 5 = 62{,}5$ ([[desigualdad-de-chebyshev|Chebyshev]]).

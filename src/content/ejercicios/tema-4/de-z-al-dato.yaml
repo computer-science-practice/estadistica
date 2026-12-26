@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- valor-tipificado
+enunciado:
+  es: En unos datos, el valor 74 tiene $z = 1{,}2$ y el valor 50 tiene $z = -0{,}8$. ¿Cuál es la **desviación
+    típica**?
+  en: In some data, the value 74 has $z = 1{,}2$ and the value 50 has $z = -0{,}8$. What is the **standard
+    deviation**?
+respuesta:
+  valor: '12'
+etiqueta:
+  es: $\sigma =$
+  en: $\sigma =$
+pistas:
+- es: Entre los dos hay 2 desviaciones típicas.
+  en: There are 2 standard deviations between them.
+explicacion:
+  es: '$74 - 50 = 24$ son $1{,}2 + 0{,}8 = 2$ desviaciones típicas: $\sigma = \dfrac{24}{2} = 12$ ([[valor-tipificado|valor
+    tipificado]]).'
+  en: '$74 - 50 = 24$ is $1{,}2 + 0{,}8 = 2$ standard deviations: $\sigma = \dfrac{24}{2} = 12$ ([[valor-tipificado|standardised
+    value]]).'

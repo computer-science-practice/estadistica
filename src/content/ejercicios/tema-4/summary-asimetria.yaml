@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- cuartiles-y-percentiles
+enunciado:
+  es: Según esta salida de R, ¿qué es correcto?
+  en: According to this R output, what is correct?
+figura:
+  codigo:
+    es: "> summary(viajes$duracion)\n   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.\n   3.00   11.97\
+      \   16.80   17.20   22.20   39.10"
+    en: "> summary(trips$duration)\n   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.\n   3.00   11.97 \
+      \  16.80   17.20   22.20   39.10"
+opciones:
+- texto:
+    es: Una cuarta parte de los viajes dura 22,2 minutos o más
+    en: A quarter of the trips last 22,2 minutes or more
+  correcta: true
+  porque:
+    es: Es el tercer cuartil, `3rd Qu.`
+    en: It is the third quartile, `3rd Qu.`
+- texto:
+    es: La mitad de los viajes dura 17,2 minutos o más
+    en: Half of the trips last 17,2 minutes or more
+  porque:
+    es: 17,2 es la media; la mitad la marca la mediana, 16,8.
+    en: 17,2 is the mean; the half is marked by the median, 16,8.
+- texto:
+    es: La desviación típica es 17,2 minutos
+    en: The standard deviation is 17,2 minutes
+  porque:
+    es: '`summary` no la da.'
+    en: '`summary` does not give it.'
+- texto:
+    es: Ningún viaje dura menos de 11,97 minutos
+    en: No trip lasts less than 11,97 minutes
+  porque:
+    es: Es el primer cuartil; el mínimo es 3.
+    en: It is the first quartile; the minimum is 3.
+pistas:
+- es: '`3rd Qu.` es $Q_3$.'
+  en: '`3rd Qu.` is $Q_3$.'
+explicacion:
+  es: Por encima de $Q_3$ queda el 25 % de los datos ([[cuartiles-y-percentiles|cuartiles]]).
+  en: 25 % of the data lie above $Q_3$ ([[cuartiles-y-percentiles|quartiles]]).

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- varianza-y-desviacion-tipica
+enunciado:
+  es: Un grupo tiene $12$ datos con media $40$ y otro, $8$ con media $30$. Los dos tienen desviación típica
+    $3$ (entre $n$). ¿Cuál es la **varianza** de todos los datos juntos?
+  en: One group has $12$ values with mean $40$ and another, $8$ with mean $30$. Both have standard deviation
+    $3$ (dividing by $n$). What is the **variance** of all the data together?
+respuesta:
+  valor: '33'
+etiqueta:
+  es: $\sigma^2 =$
+  en: $\sigma^2 =$
+decimales: 4
+pistas:
+- es: 'De cada grupo se recupera la media de los cuadrados: $\sigma^2 + \overline{x}^2$.'
+  en: 'From each group we recover the mean of the squares: $\sigma^2 + \overline{x}^2$.'
+explicacion:
+  es: Las medias de los cuadrados son $1609$ y $909$; juntas, $\dfrac{12 \cdot 1609 + 8 \cdot 909}{20}
+    = 1329$. La media común es $36$, y al restar su cuadrado queda $33$ ([[varianza-y-desviacion-tipica|varianza]]).
+  en: The means of the squares are $1609$ and $909$; together, $\dfrac{12 \cdot 1609 + 8 \cdot 909}{20}
+    = 1329$. The common mean is $36$, and subtracting its square gives $33$ ([[varianza-y-desviacion-tipica|variance]]).

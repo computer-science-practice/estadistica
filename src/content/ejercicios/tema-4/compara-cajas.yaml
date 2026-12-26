@@ -1,0 +1,67 @@
+tipo: test
+dificultad: media
+conceptos:
+- diagrama-de-caja
+enunciado:
+  es: ¿Qué afirmación es correcta según el dibujo?
+  en: Which statement is correct according to the drawing?
+figura:
+  datos:
+    tipo: caja
+    descripcion:
+      es: 'Diagramas de caja (mínimo, cuartiles y máximo). mañana: 4, 8, 10, 13, 19; tarde: 5, 10, 15,
+        22, 34.'
+      en: 'Box plots (minimum, quartiles and maximum). morning: 4, 8, 10, 13, 19; afternoon: 5, 10, 15,
+        22, 34.'
+    cajas:
+    - nombre:
+        es: mañana
+        en: morning
+      min: 4
+      q1: 8
+      mediana: 10
+      q3: 13
+      max: 19
+    - nombre:
+        es: tarde
+        en: afternoon
+      min: 5
+      q1: 10
+      mediana: 15
+      q3: 22
+      max: 34
+    eje:
+      es: duración (min)
+      en: duration (min)
+opciones:
+- texto:
+    es: La mitad de los viajes de mañana dura más de 13 minutos
+    en: Half of the morning trips last more than 13 minutes
+  porque:
+    es: '13 es el tercer cuartil: solo un 25 % lo pasa.'
+    en: '13 is the third quartile: only 25 % exceed it.'
+- texto:
+    es: Los viajes de mañana varían más que los de tarde
+    en: Morning trips vary more than afternoon ones
+  porque:
+    es: Su caja y sus bigotes son más cortos.
+    en: Their box and whiskers are shorter.
+- texto:
+    es: Todos los viajes de tarde son más largos que los de mañana
+    en: All the afternoon trips are longer than the morning ones
+  porque:
+    es: Las dos cajas se solapan.
+    en: The two boxes overlap.
+- texto:
+    es: La mitad de los viajes de tarde dura más de 15 minutos
+    en: Half of the afternoon trips last more than 15 minutes
+  correcta: true
+  porque:
+    es: 15 es la mediana de la tarde.
+    en: 15 is the median of the afternoon.
+pistas:
+- es: Fíjate en la línea de cada caja.
+  en: Look at the line in each box.
+explicacion:
+  es: La línea de la caja es la mediana ([[diagrama-de-caja|diagrama de caja]]).
+  en: The line in the box is the median ([[diagrama-de-caja|box plot]]).

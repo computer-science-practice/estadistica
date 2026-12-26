@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- varianza-y-desviacion-tipica
+enunciado:
+  es: De 20 datos se sabe que $\sum x_i = 160$ y $\sum x_i^2 = 1460$. ¿Cuál es su varianza (entre $n$)?
+  en: For 20 values we know that $\sum x_i = 160$ and $\sum x_i^2 = 1460$. What is their variance (dividing
+    by $n$)?
+respuesta:
+  valor: '9'
+etiqueta:
+  es: $\sigma^2 =$
+  en: $\sigma^2 =$
+pistas:
+- es: La media de los cuadrados menos el cuadrado de la media.
+  en: The mean of the squares minus the square of the mean.
+explicacion:
+  es: $\overline{x} = \dfrac{160}{20} = 8$ y $\sigma^2 = \dfrac{1460}{20} - 8^2 = 73 - 64 = 9$ ([[varianza-y-desviacion-tipica|varianza]]).
+  en: $\overline{x} = \dfrac{160}{20} = 8$ and $\sigma^2 = \dfrac{1460}{20} - 8^2 = 73 - 64 = 9$ ([[varianza-y-desviacion-tipica|variance]]).

@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- cuasivarianza
+enunciado:
+  es: ¿Entre qué número divide `var(x)` de R si `x` tiene 10 datos?
+  en: By what number does `var(x)` in R divide if `x` has 10 values?
+respuesta:
+  valor: '9'
+pistas:
+- es: R calcula la cuasivarianza.
+  en: R computes the sample variance.
+explicacion:
+  es: Divide entre $n - 1 = 9$ ([[cuasivarianza]]).
+  en: It divides by $n - 1 = 9$ ([[cuasivarianza|sample variance]]).

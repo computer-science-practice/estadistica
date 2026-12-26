@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coeficiente-de-variacion
+enunciado:
+  es: ¿Por qué no tiene sentido el coeficiente de variación de unas temperaturas en grados centígrados?
+  en: Why does the coefficient of variation of temperatures in degrees Celsius make no sense?
+opciones:
+- texto:
+    es: Porque no se puede calcular su desviación típica
+    en: Because their standard deviation cannot be computed
+  porque:
+    es: Sí se puede.
+    en: It can.
+- texto:
+    es: Porque la temperatura es una variable cualitativa
+    en: Because temperature is a qualitative variable
+  porque:
+    es: Es cuantitativa continua.
+    en: It is continuous quantitative.
+- texto:
+    es: Porque hay temperaturas con decimales
+    en: Because some temperatures have decimals
+  porque:
+    es: Los decimales no importan.
+    en: Decimals do not matter.
+- texto:
+    es: Porque el 0 no es "nada de temperatura"
+    en: Because 0 is not "no temperature"
+  correcta: true
+  porque:
+    es: Al cambiar de escala, la media cambia y el cociente también.
+    en: When the scale changes, the mean changes and so does the quotient.
+pistas:
+- es: Piensa en pasar a grados Fahrenheit.
+  en: Think of converting to degrees Fahrenheit.
+explicacion:
+  es: El [[coeficiente-de-variacion|coeficiente de variación]] pide un cero que signifique "nada".
+  en: The [[coeficiente-de-variacion|coefficient of variation]] needs a zero that means "nothing".

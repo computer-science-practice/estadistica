@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- valor-tipificado
+enunciado:
+  es: Se tipifican unos datos con media 40 y desviación típica 5. ¿Qué forma tiene el histograma de los
+    valores tipificados?
+  en: Some data with mean 40 and standard deviation 5 are standardised. What shape does the histogram
+    of the standardised values have?
+opciones:
+- texto:
+    es: Siempre con un solo pico
+    en: Always with a single peak
+  porque:
+    es: Si había dos, sigue habiendo dos.
+    en: If there were two, there are still two.
+- texto:
+    es: La misma que el de los datos
+    en: The same as that of the data
+  correcta: true
+  porque:
+    es: Solo cambian el origen y la escala del eje.
+    en: Only the origin and the scale of the axis change.
+- texto:
+    es: La misma, pero al revés
+    en: The same, but reversed
+  porque:
+    es: Se divide entre un número positivo.
+    en: We divide by a positive number.
+- texto:
+    es: Siempre simétrica
+    en: Always symmetric
+  porque:
+    es: Tipificar no quita la asimetría.
+    en: Standardising does not remove skewness.
+pistas:
+- es: Es un cambio $y = a + bx$ con $b > 0$.
+  en: It is a change $y = a + bx$ with $b > 0$.
+explicacion:
+  es: Cambian la media, que pasa a 0, y la desviación típica, que pasa a 1; la forma, no ([[valor-tipificado|valor
+    tipificado]]).
+  en: The mean becomes 0 and the standard deviation 1; the shape does not change ([[valor-tipificado|standardised
+    value]]).

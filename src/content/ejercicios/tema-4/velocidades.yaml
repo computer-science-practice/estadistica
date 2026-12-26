@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- media-aritmetica
+enunciado:
+  es: Una bici va del Centro al Puerto a 10 km/h y vuelve por el mismo camino a 15 km/h. ¿Cuál es su velocidad
+    media, en km/h?
+  en: A bike goes from the Centre to the Harbour at 10 km/h and comes back the same way at 15 km/h. What
+    is its average speed, in km/h?
+respuesta:
+  valor: '12'
+pistas:
+- es: Divide la distancia total entre el tiempo total.
+  en: Divide the total distance by the total time.
+explicacion:
+  es: 'Con 30 km de camino, tarda 3 h y 2 h: $\dfrac{60}{5} = 12$. No es 12,5: pasa más tiempo yendo despacio
+    ([[media-aritmetica|media]]).'
+  en: 'With a 30 km route, it takes 3 h and 2 h: $\dfrac{60}{5} = 12$. It is not 12,5: it spends more
+    time going slowly ([[media-aritmetica|mean]]).'

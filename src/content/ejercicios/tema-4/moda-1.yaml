@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- moda
+enunciado:
+  es: ¿Cuál es la moda de $3;\ 5;\ 3;\ 8;\ 5;\ 3$?
+  en: What is the mode of $3;\ 5;\ 3;\ 8;\ 5;\ 3$?
+respuesta:
+  valor: '3'
+pistas:
+- es: Es el que más se repite.
+  en: It is the one repeated most.
+explicacion:
+  es: El $3$ sale 3 veces, más que ningún otro ([[moda]]).
+  en: $3$ appears 3 times, more than any other ([[moda|mode]]).

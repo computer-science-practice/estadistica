@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cuasivarianza
+enunciado:
+  es: Se copian los 10 datos de una muestra y se juntan con los originales. ¿Qué pasa?
+  en: The 10 values of a sample are copied and joined to the originals. What happens?
+opciones:
+- texto:
+    es: Las dos se quedan igual que antes
+    en: Both stay the same as before
+  porque:
+    es: $\dfrac{2S}{19}$ no es $\dfrac{S}{9}$.
+    en: $\dfrac{2S}{19}$ is not $\dfrac{S}{9}$.
+- texto:
+    es: Las dos se multiplican por 2, como los datos
+    en: Both are multiplied by 2, like the data
+  porque:
+    es: También se dobla el número de datos.
+    en: The number of data doubles too.
+- texto:
+    es: La varianza entre $n$ no cambia y la cuasivarianza baja
+    en: The variance dividing by $n$ does not change and the sample variance falls
+  correcta: true
+  porque:
+    es: La suma se dobla, y se divide entre 20 o entre 19.
+    en: The sum doubles, and is divided by 20 or by 19.
+- texto:
+    es: La varianza entre $n$ baja y la cuasivarianza no cambia
+    en: The variance dividing by $n$ falls and the sample variance does not change
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+pistas:
+- es: Escribe cada una con la suma de cuadrados $S$.
+  en: Write each one with the sum of squares $S$.
+explicacion:
+  es: $\dfrac{2S}{20} = \dfrac{S}{10}$, pero $\dfrac{2S}{19}$ es menor que $\dfrac{S}{9}$ ([[cuasivarianza]]).
+  en: $\dfrac{2S}{20} = \dfrac{S}{10}$, but $\dfrac{2S}{19}$ is less than $\dfrac{S}{9}$ ([[cuasivarianza|sample
+    variance]]).

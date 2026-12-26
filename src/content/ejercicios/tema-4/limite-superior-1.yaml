@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- valores-atipicos
+enunciado:
+  es: Con $Q_1 = 12$ y $Q_3 = 20$, ¿a partir de qué valor es atípico un dato por ser **grande**?
+  en: With $Q_1 = 12$ and $Q_3 = 20$, above what value is a datum an outlier for being **large**?
+respuesta:
+  valor: '32'
+pistas:
+- es: Suma a $Q_3$ una vez y media el rango intercuartílico.
+  en: Add one and a half times the interquartile range to $Q_3$.
+explicacion:
+  es: $RI = 8$ y $20 + 1{,}5 \cdot 8 = 32$ ([[valores-atipicos|atípicos]]).
+  en: $RI = 8$ and $20 + 1{,}5 \cdot 8 = 32$ ([[valores-atipicos|outliers]]).

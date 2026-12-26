@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- coeficiente-de-variacion
+enunciado:
+  es: Los pesos de las bicis tienen media 20 kg y desviación típica 1 kg; sus precios, media 400 € y desviación
+    típica 60 €. ¿Qué varía más, en proporción?
+  en: The weights of the bikes have mean 20 kg and standard deviation 1 kg; their prices, mean 400 € and
+    standard deviation 60 €. Which varies more, in proportion?
+opciones:
+- texto:
+    es: 'El precio: 0,15 frente a 0,05'
+    en: 'The price: 0,15 against 0,05'
+  correcta: true
+  porque:
+    es: Se comparan los coeficientes de variación.
+    en: The coefficients of variation are compared.
+- texto:
+    es: 'El peso: 1 es menos que 60'
+    en: 'The weight: 1 is less than 60'
+  porque:
+    es: Son unidades distintas, y además iría al revés.
+    en: The units differ, and it would be the other way round anyway.
+- texto:
+    es: 'El peso: 0,05 frente a 0,15'
+    en: 'The weight: 0,05 against 0,15'
+  porque:
+    es: Varía más el que tiene mayor coeficiente.
+    en: The one with the larger coefficient varies more.
+- texto:
+    es: No se puede saber
+    en: It cannot be known
+  porque:
+    es: El coeficiente de variación no tiene unidades.
+    en: The coefficient of variation has no units.
+pistas:
+- es: Divide cada desviación entre su media.
+  en: Divide each deviation by its mean.
+explicacion:
+  es: $\dfrac{60}{400} = 0{,}15$ y $\dfrac{1}{20} = 0{,}05$ ([[coeficiente-de-variacion|coeficiente de
+    variación]]).
+  en: $\dfrac{60}{400} = 0{,}15$ and $\dfrac{1}{20} = 0{,}05$ ([[coeficiente-de-variacion|coefficient
+    of variation]]).

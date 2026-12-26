@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- moda
+enunciado:
+  es: ¿Cuál es la moda de $12;\ 10;\ 12;\ 11;\ 10;\ 12;\ 9$?
+  en: What is the mode of $12;\ 10;\ 12;\ 11;\ 10;\ 12;\ 9$?
+respuesta:
+  valor: '12'
+pistas:
+- es: Es el que más se repite.
+  en: It is the one repeated most.
+explicacion:
+  es: El $12$ sale 3 veces, más que ningún otro ([[moda]]).
+  en: $12$ appears 3 times, more than any other ([[moda|mode]]).

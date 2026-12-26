@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- desigualdad-de-chebyshev
+enunciado:
+  es: Unos datos tienen media $18$ y desviación típica $2$. ¿Qué parte está, como mínimo, entre $13$ y
+    $23$?
+  en: Some data have mean $18$ and standard deviation $2$. What part lies, at least, between $13$ and
+    $23$?
+respuesta:
+  valor: 0,84
+decimales: 4
+pistas:
+- es: ¿A cuántas desviaciones típicas están los extremos?
+  en: How many standard deviations away are the ends?
+explicacion:
+  es: $k = \dfrac{23 - 18}{2} = 2{,}5$ y $1 - \dfrac{1}{2{,}5^2} \approx 0{,}84$ ([[desigualdad-de-chebyshev|Chebyshev]]).
+  en: $k = \dfrac{23 - 18}{2} = 2{,}5$ and $1 - \dfrac{1}{2{,}5^2} \approx 0{,}84$ ([[desigualdad-de-chebyshev|Chebyshev]]).

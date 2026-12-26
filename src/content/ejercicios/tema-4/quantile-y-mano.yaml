@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- cuartiles-y-percentiles
+enunciado:
+  es: A mano sale $Q_1 = 10$ y `quantile(x)` de R da `10.5`. ¿Quién se equivoca?
+  en: By hand $Q_1 = 10$ and `quantile(x)` in R gives `10.5`. Who is wrong?
+opciones:
+- texto:
+    es: El cálculo a mano, siempre
+    en: The hand calculation, always
+  porque:
+    es: Es un criterio tan válido como el otro.
+    en: It is as valid a criterion as the other.
+- texto:
+    es: R, porque los datos no estaban ordenados
+    en: R, because the data were not sorted
+  porque:
+    es: '`quantile` los ordena solo.'
+    en: '`quantile` sorts them itself.'
+- texto:
+    es: R, que redondea mal
+    en: R, which rounds badly
+  porque:
+    es: 'No redondea: calcula de otra forma.'
+    en: 'It does not round: it computes in another way.'
+- texto:
+    es: 'Nadie: usan criterios distintos'
+    en: 'Nobody: they use different criteria'
+  correcta: true
+  porque:
+    es: R interpola entre dos datos.
+    en: R interpolates between two values.
+pistas:
+- es: Hay varios criterios para los cuartiles.
+  en: There are several criteria for quartiles.
+explicacion:
+  es: Con pocos datos no coinciden; con muchos, casi ([[cuartiles-y-percentiles|cuartiles]]).
+  en: With few data they do not agree; with many, nearly ([[cuartiles-y-percentiles|quartiles]]).

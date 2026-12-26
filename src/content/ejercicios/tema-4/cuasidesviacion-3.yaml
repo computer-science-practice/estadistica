@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cuasivarianza
+enunciado:
+  es: 'Estos datos son una muestra: $6;\ 6;\ 9;\ 11;\ 13$. Calcula la cuasidesviación típica $s$.'
+  en: 'These data are a sample: $6;\ 6;\ 9;\ 11;\ 13$. Compute the sample standard deviation $s$.'
+respuesta:
+  valor: 3,0822
+etiqueta:
+  es: $s =$
+  en: $s =$
+decimales: 4
+pistas:
+- es: Divide entre $n - 1$ y haz la raíz.
+  en: Divide by $n - 1$ and take the root.
+explicacion:
+  es: 'La media es $9$ y los cuadrados de las distancias suman $38$: $s = \sqrt{\dfrac{38}{4}} \approx
+    3{,}0822$ ([[cuasivarianza]]).'
+  en: 'The mean is $9$ and the squared distances add up to $38$: $s = \sqrt{\dfrac{38}{4}} \approx 3{,}0822$
+    ([[cuasivarianza|sample variance]]).'

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- valor-tipificado
+enunciado:
+  es: Unos datos tienen media $30$ y desviación típica $5$. ¿Cuál es el valor tipificado de $20$?
+  en: Some data have mean $30$ and standard deviation $5$. What is the standardised value of $20$?
+respuesta:
+  valor: '-2'
+etiqueta:
+  es: $z =$
+  en: $z =$
+decimales: 4
+pistas:
+- es: Resta la media y divide entre la desviación típica.
+  en: Subtract the mean and divide by the standard deviation.
+explicacion:
+  es: $z = \dfrac{20 - 30}{5} = -2$ ([[valor-tipificado|tipificar]]).
+  en: $z = \dfrac{20 - 30}{5} = -2$ ([[valor-tipificado|standardising]]).

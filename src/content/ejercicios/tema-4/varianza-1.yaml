@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- varianza-y-desviacion-tipica
+enunciado:
+  es: Calcula la varianza de $2;\ 4;\ 6;\ 8$, dividiendo entre $n$.
+  en: Compute the variance of $2;\ 4;\ 6;\ 8$, dividing by $n$.
+respuesta:
+  valor: '5'
+etiqueta:
+  es: $\sigma^2 =$
+  en: $\sigma^2 =$
+decimales: 4
+pistas:
+- es: Calcula la media y después la media de los cuadrados.
+  en: Compute the mean and then the mean of the squares.
+explicacion:
+  es: $\overline{x} = 5$ y $\sigma^2 = \dfrac{2^2 + 4^2 + 6^2 + 8^2}{4} - 5^2 = 5$ ([[varianza-y-desviacion-tipica|varianza]]).
+  en: $\overline{x} = 5$ and $\sigma^2 = \dfrac{2^2 + 4^2 + 6^2 + 8^2}{4} - 5^2 = 5$ ([[varianza-y-desviacion-tipica|variance]]).

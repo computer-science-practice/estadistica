@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- coeficiente-de-variacion
+enunciado:
+  es: Unos datos tienen media $40$ y desviación típica $6$. ¿Cuál es su coeficiente de variación?
+  en: Some data have mean $40$ and standard deviation $6$. What is their coefficient of variation?
+respuesta:
+  valor: 3/20
+etiqueta:
+  es: $CV =$
+  en: $CV =$
+decimales: 4
+pistas:
+- es: Compara la desviación con la media.
+  en: Compare the deviation with the mean.
+explicacion:
+  es: $CV = \dfrac{6}{40} = 0{,}15$ ([[coeficiente-de-variacion|coeficiente de variación]]).
+  en: $CV = \dfrac{6}{40} = 0{,}15$ ([[coeficiente-de-variacion|coefficient of variation]]).

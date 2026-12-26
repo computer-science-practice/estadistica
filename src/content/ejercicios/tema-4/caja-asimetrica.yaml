@@ -1,0 +1,54 @@
+tipo: test
+dificultad: media
+conceptos:
+- diagrama-de-caja
+enunciado:
+  es: ¿Qué se puede decir de la forma de estos datos?
+  en: What can be said about the shape of these data?
+figura:
+  datos:
+    tipo: caja
+    descripcion:
+      es: 'Diagrama de caja: mínimo 2, primer cuartil 5, mediana 7, tercer cuartil 14 y máximo 28'
+      en: 'Box plot: minimum 2, first quartile 5, median 7, third quartile 14 and maximum 28'
+    cajas:
+    - min: 2
+      q1: 5
+      mediana: 7
+      q3: 14
+      max: 28
+    eje:
+      es: duración (min)
+      en: duration (min)
+opciones:
+- texto:
+    es: Son asimétricos a la izquierda
+    en: They are skewed to the left
+  porque:
+    es: La parte larga está a la derecha.
+    en: The long part is on the right.
+- texto:
+    es: Son simétricos
+    en: They are symmetric
+  porque:
+    es: La mediana no está centrada.
+    en: The median is not centred.
+- texto:
+    es: Son asimétricos a la derecha
+    en: They are skewed to the right
+  correcta: true
+  porque:
+    es: La parte derecha de la caja y su bigote son mucho más largos.
+    en: The right part of the box and its whisker are much longer.
+- texto:
+    es: Hay más datos por encima de la mediana
+    en: There are more data above the median
+  porque:
+    es: A cada lado está siempre la mitad.
+    en: There is always a half on each side.
+pistas:
+- es: ¿Hacia qué lado se estira el dibujo?
+  en: To which side does the drawing stretch?
+explicacion:
+  es: Lo largo indica datos más separados, no más datos ([[diagrama-de-caja|diagrama de caja]]).
+  en: Longer means data more spread out, not more data ([[diagrama-de-caja|box plot]]).

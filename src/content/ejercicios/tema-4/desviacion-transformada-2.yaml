@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cambio-de-escala
+enunciado:
+  es: Unos datos $x$ tienen media $40$ y desviación típica $8$. ¿Qué desviación típica tiene $y = -10
+    + 1{,}5x$?
+  en: Some data $x$ have mean $40$ and standard deviation $8$. What is the standard deviation of $y =
+    -10 + 1{,}5x$?
+respuesta:
+  valor: '12'
+etiqueta:
+  es: $\sigma_y =$
+  en: $\sigma_y =$
+decimales: 4
+pistas:
+- es: Lo que se suma no cuenta.
+  en: What is added does not count.
+explicacion:
+  es: $\sigma_y = 1{,}5 \cdot 8 = 12$; el $-10$ solo mueve la media ([[cambio-de-escala|cambio de escala]]).
+  en: $\sigma_y = 1{,}5 \cdot 8 = 12$; the $-10$ only moves the mean ([[cambio-de-escala|change of scale]]).

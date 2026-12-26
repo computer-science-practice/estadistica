@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- cambio-de-escala
+enunciado:
+  es: A todos los precios se les aplica un 20 % de descuento y después se les suman 3 € de envío. Si la
+    varianza era 25, ¿cuál es ahora?
+  en: All the prices get a 20 % discount and then 3 € of delivery are added. If the variance was 25, what
+    is it now?
+respuesta:
+  valor: '16'
+etiqueta:
+  es: $\sigma_y^2 =$
+  en: $\sigma_y^2 =$
+pistas:
+- es: El descuento multiplica por 0,8.
+  en: The discount multiplies by 0,8.
+explicacion:
+  es: $y = 3 + 0{,}8x$, así que $\sigma_y^2 = 0{,}8^2 \cdot 25 = 16$ ([[cambio-de-escala|cambio de escala]]).
+  en: $y = 3 + 0{,}8x$, so $\sigma_y^2 = 0{,}8^2 \cdot 25 = 16$ ([[cambio-de-escala|change of scale]]).

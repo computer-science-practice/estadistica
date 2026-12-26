@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- valores-atipicos
+enunciado:
+  es: ¿Cuántos datos atípicos hay en $15;\ 21;\ 22;\ 24;\ 25;\ 26;\ 28;\ 29;\ 41$? Calcula los cuartiles
+    a mano.
+  en: How many outliers are there in $15;\ 21;\ 22;\ 24;\ 25;\ 26;\ 28;\ 29;\ 41$? Compute the quartiles
+    by hand.
+respuesta:
+  valor: '1'
+pistas:
+- es: Busca los cuartiles, el rango intercuartílico y los dos límites.
+  en: Find the quartiles, the interquartile range and the two limits.
+explicacion:
+  es: '$Q_1 = 21{,}5$, $Q_3 = 28{,}5$ y $RI = 7$: los límites son $11$ y $39$. Se cuentan los que quedan
+    fuera ([[valores-atipicos|atípicos]]).'
+  en: '$Q_1 = 21{,}5$, $Q_3 = 28{,}5$ and $RI = 7$: the limits are $11$ and $39$. Count those that lie
+    outside ([[valores-atipicos|outliers]]).'

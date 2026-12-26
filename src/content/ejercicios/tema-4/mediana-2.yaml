@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- mediana
+enunciado:
+  es: ¿Cuál es la mediana de $20;\ 3;\ 11;\ 8$?
+  en: What is the median of $20;\ 3;\ 11;\ 8$?
+respuesta:
+  valor: 9,5
+pistas:
+- es: Ordénalos primero.
+  en: Sort them first.
+explicacion:
+  es: 'Ordenados: $3;\ 8;\ 11;\ 20$. Los dos del centro son $8$ y $11$, y su media, $9{,}5$ ([[mediana]]).'
+  en: 'Sorted: $3;\ 8;\ 11;\ 20$. The two central ones are $8$ and $11$, and their mean, $9{,}5$ ([[mediana|median]]).'

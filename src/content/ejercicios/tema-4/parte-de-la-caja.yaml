@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diagrama-de-caja
+enunciado:
+  es: ¿Qué parte de los datos está dentro de la caja de un diagrama de caja?
+  en: What part of the data lies inside the box of a box plot?
+opciones:
+- texto:
+    es: Todos menos los atípicos
+    en: All but the outliers
+  porque:
+    es: Fuera están también los de los bigotes.
+    en: Those in the whiskers are also outside.
+- texto:
+    es: Aproximadamente la mitad
+    en: About a half
+  correcta: true
+  porque:
+    es: Va del 25 % al 75 %.
+    en: It goes from 25 % to 75 %.
+- texto:
+    es: Tres cuartas partes
+    en: Three quarters
+  porque:
+    es: Eso queda por debajo de $Q_3$.
+    en: That is what lies below $Q_3$.
+- texto:
+    es: Aproximadamente un cuarto
+    en: About a quarter
+  porque:
+    es: Eso hay en cada una de sus dos partes.
+    en: That is what each of its two parts has.
+pistas:
+- es: La caja va de $Q_1$ a $Q_3$.
+  en: The box goes from $Q_1$ to $Q_3$.
+explicacion:
+  es: $75 - 25 = 50$ % ([[diagrama-de-caja|diagrama de caja]]).
+  en: $75 - 25 = 50$ % ([[diagrama-de-caja|box plot]]).

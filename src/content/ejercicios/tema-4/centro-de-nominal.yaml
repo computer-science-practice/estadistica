@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- moda
+enunciado:
+  es: ¿Qué medida de centro se puede usar con el barrio de salida de los viajes?
+  en: Which measure of centre can be used with the starting district of the trips?
+opciones:
+- texto:
+    es: La media
+    en: The mean
+  porque:
+    es: No se pueden sumar barrios.
+    en: Districts cannot be added.
+- texto:
+    es: La moda
+    en: The mode
+  correcta: true
+  porque:
+    es: Solo hace falta contar.
+    en: Counting is all it takes.
+- texto:
+    es: La varianza
+    en: The variance
+  porque:
+    es: No mide el centro y necesita números.
+    en: It does not measure the centre and it needs numbers.
+- texto:
+    es: La mediana
+    en: The median
+  porque:
+    es: No se pueden ordenar.
+    en: They cannot be put in order.
+pistas:
+- es: ¿Se pueden sumar u ordenar los barrios?
+  en: Can districts be added or put in order?
+explicacion:
+  es: Con variables nominales solo vale la [[moda]].
+  en: With nominal variables only the [[moda|mode]] works.

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- media-aritmetica
+enunciado:
+  es: 'Calcula la media de estos datos: $-3;\ 1;\ 0;\ 4;\ 2;\ 5$.'
+  en: 'Compute the mean of these data: $-3;\ 1;\ 0;\ 4;\ 2;\ 5$.'
+respuesta:
+  valor: 1,5
+etiqueta:
+  es: $\overline{x} =$
+  en: $\overline{x} =$
+decimales: 4
+pistas:
+- es: Suma y divide entre cuántos hay.
+  en: Add and divide by how many there are.
+explicacion:
+  es: $\overline{x} = \dfrac{9}{6} = 1{,}5$ ([[media-aritmetica|media]]).
+  en: $\overline{x} = \dfrac{9}{6} = 1{,}5$ ([[media-aritmetica|mean]]).

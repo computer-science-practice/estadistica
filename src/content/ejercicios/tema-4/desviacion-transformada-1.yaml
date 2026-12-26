@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cambio-de-escala
+enunciado:
+  es: Unos datos $x$ tienen media $12$ y desviación típica $3$. ¿Qué desviación típica tiene $y = 2 +
+    0{,}5x$?
+  en: Some data $x$ have mean $12$ and standard deviation $3$. What is the standard deviation of $y =
+    2 + 0{,}5x$?
+respuesta:
+  valor: 1,5
+etiqueta:
+  es: $\sigma_y =$
+  en: $\sigma_y =$
+decimales: 4
+pistas:
+- es: Lo que se suma no cuenta.
+  en: What is added does not count.
+explicacion:
+  es: $\sigma_y = 0{,}5 \cdot 3 = 1{,}5$; el $2$ solo mueve la media ([[cambio-de-escala|cambio de escala]]).
+  en: $\sigma_y = 0{,}5 \cdot 3 = 1{,}5$; the $2$ only moves the mean ([[cambio-de-escala|change of scale]]).

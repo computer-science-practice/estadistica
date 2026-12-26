@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- desigualdad-de-chebyshev
+enunciado:
+  es: Sin saber nada de la forma de unos datos, ¿qué parte está **como mínimo** a menos de $2$ desviaciones
+    típicas de la media?
+  en: Knowing nothing about the shape of some data, what part lies **at least** within $2$ standard deviations
+    of the mean?
+respuesta:
+  valor: 0,75
+decimales: 4
+pistas:
+- es: Usa $1 - \dfrac{1}{k^2}$.
+  en: Use $1 - \dfrac{1}{k^2}$.
+explicacion:
+  es: $1 - \dfrac{1}{2^2} = 0{,}75$ ([[desigualdad-de-chebyshev|Chebyshev]]).
+  en: $1 - \dfrac{1}{2^2} = 0{,}75$ ([[desigualdad-de-chebyshev|Chebyshev]]).

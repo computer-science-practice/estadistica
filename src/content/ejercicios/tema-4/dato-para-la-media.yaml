@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- media-aritmetica
+enunciado:
+  es: Cuatro viajes duraron 11, 14, 9 y 16 minutos. ¿Cuánto tiene que durar el quinto para que la media
+    sea 13?
+  en: Four trips lasted 11, 14, 9 and 16 minutes. How long must the fifth last for the mean to be 13?
+respuesta:
+  valor: '15'
+pistas:
+- es: ¿Cuánto tienen que sumar los cinco?
+  en: What must the five add up to?
+explicacion:
+  es: 'Tienen que sumar $5 \cdot 13 = 65$ y ya suman $50$: $65 - 50 = 15$ ([[media-aritmetica|media]]).'
+  en: 'They must add up to $5 \cdot 13 = 65$ and already add up to $50$: $65 - 50 = 15$ ([[media-aritmetica|mean]]).'

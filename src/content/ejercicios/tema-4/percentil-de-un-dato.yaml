@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cuartiles-y-percentiles
+enunciado:
+  es: ¿Qué calcula `mean(viajes$duracion <= 30)`?
+  en: What does `mean(trips$duration <= 30)` compute?
+opciones:
+- texto:
+    es: Qué parte de los viajes dura 30 minutos o menos
+    en: What part of the trips last 30 minutes or less
+  correcta: true
+  porque:
+    es: Es la media de unos y ceros.
+    en: It is the mean of ones and zeros.
+- texto:
+    es: Cuántos viajes duran 30 minutos o menos
+    en: How many trips last 30 minutes or less
+  porque:
+    es: Eso sería `sum`.
+    en: That would be `sum`.
+- texto:
+    es: La media de los viajes de 30 minutos o menos
+    en: The mean of the trips of 30 minutes or less
+  porque:
+    es: Para eso hay que elegirlos con corchetes.
+    en: For that they must be chosen with brackets.
+- texto:
+    es: El percentil 30 de la duración
+    en: The 30th percentile of the duration
+  porque:
+    es: Sería `quantile(viajes$duracion, 0.3)`.
+    en: It would be `quantile(trips$duration, 0.3)`.
+pistas:
+- es: '`TRUE` cuenta como 1.'
+  en: '`TRUE` counts as 1.'
+explicacion:
+  es: 'Es la frecuencia relativa acumulada de 30 minutos: dice en qué [[cuartiles-y-percentiles|percentil]]
+    está ese dato.'
+  en: 'It is the cumulative relative frequency at 30 minutes: it says at which [[cuartiles-y-percentiles|percentile]]
+    that value is.'

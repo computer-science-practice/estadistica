@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- mediana
+enunciado:
+  es: ¿Cuál es la mediana de $6;\ 1;\ 6;\ 9;\ 2;\ 14;\ 5$?
+  en: What is the median of $6;\ 1;\ 6;\ 9;\ 2;\ 14;\ 5$?
+respuesta:
+  valor: '6'
+pistas:
+- es: Ordénalos primero.
+  en: Sort them first.
+explicacion:
+  es: 'Ordenados: $1;\ 2;\ 5;\ 6;\ 6;\ 9;\ 14$. Hay 7 datos y el del centro es $6$ ([[mediana]]).'
+  en: 'Sorted: $1;\ 2;\ 5;\ 6;\ 6;\ 9;\ 14$. There are 7 values and the central one is $6$ ([[mediana|median]]).'

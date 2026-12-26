@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- valor-tipificado
+enunciado:
+  es: Unos datos tienen media $50$ y desviación típica $4$. ¿Cuál es el valor tipificado de $58$?
+  en: Some data have mean $50$ and standard deviation $4$. What is the standardised value of $58$?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $z =$
+  en: $z =$
+decimales: 4
+pistas:
+- es: Resta la media y divide entre la desviación típica.
+  en: Subtract the mean and divide by the standard deviation.
+explicacion:
+  es: $z = \dfrac{58 - 50}{4} = 2$ ([[valor-tipificado|tipificar]]).
+  en: $z = \dfrac{58 - 50}{4} = 2$ ([[valor-tipificado|standardising]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- valores-atipicos
+enunciado:
+  es: En unos datos sale atípico un viaje de 95 minutos. ¿Qué hay que hacer?
+  en: A trip of 95 minutes turns out to be an outlier in some data. What must be done?
+opciones:
+- texto:
+    es: Cambiarlo por la media
+    en: Replace it by the mean
+  porque:
+    es: Eso es inventar un dato.
+    en: That is making up a value.
+- texto:
+    es: Borrarlo siempre
+    en: Always delete it
+  porque:
+    es: Se perdería información real.
+    en: Real information would be lost.
+- texto:
+    es: Usar solo la media y no la mediana
+    en: Use only the mean and not the median
+  porque:
+    es: La media es justo a la que más le afecta.
+    en: The mean is precisely what it affects most.
+- texto:
+    es: Averiguar si es un error antes de decidir
+    en: Find out whether it is an error before deciding
+  correcta: true
+  porque:
+    es: Puede ser un viaje real muy largo.
+    en: It may be a real, very long trip.
+pistas:
+- es: Atípico no significa equivocado.
+  en: Outlier does not mean wrong.
+explicacion:
+  es: La regla solo señala los datos que conviene mirar ([[valores-atipicos|atípicos]]).
+  en: The rule only points at the values worth checking ([[valores-atipicos|outliers]]).

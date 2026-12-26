@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cambio-de-escala
+enunciado:
+  es: Unos datos $x$ tienen media $12$ y desviación típica $3$. ¿Qué media tiene $y = 2 + 0{,}5x$?
+  en: Some data $x$ have mean $12$ and standard deviation $3$. What is the mean of $y = 2 + 0{,}5x$?
+respuesta:
+  valor: '8'
+etiqueta:
+  es: $\overline{y} =$
+  en: $\overline{y} =$
+pistas:
+- es: A la media le pasa lo mismo que a los datos.
+  en: The mean changes just like the data.
+explicacion:
+  es: $\overline{y} = 2 + 0{,}5 \cdot 12 = 8$ ([[cambio-de-escala|cambio de escala]]).
+  en: $\overline{y} = 2 + 0{,}5 \cdot 12 = 8$ ([[cambio-de-escala|change of scale]]).

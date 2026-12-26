@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- valores-atipicos
+enunciado:
+  es: Con $Q_1 = 35$ y $Q_3 = 41$, ¿cuánto vale el rango intercuartílico?
+  en: With $Q_1 = 35$ and $Q_3 = 41$, what is the interquartile range?
+respuesta:
+  valor: '6'
+etiqueta:
+  es: $RI =$
+  en: $RI =$
+pistas:
+- es: Es lo que ocupa la caja.
+  en: It is what the box takes up.
+explicacion:
+  es: $RI = 41 - 35 = 6$ ([[valores-atipicos|rango intercuartílico]]).
+  en: $RI = 41 - 35 = 6$ ([[valores-atipicos|interquartile range]]).

@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cuasivarianza
+enunciado:
+  es: Según esta salida, ¿qué abono tiene duraciones más dispersas **en proporción a su media**?
+  en: According to this output, which pass has more spread-out durations **relative to its mean**?
+figura:
+  codigo:
+    es: "> tapply(viajes$duracion, viajes$abono, mean)\n> tapply(viajes$duracion, viajes$abono, sd)\n\
+      \    anual ocasional\n 14.96000  20.94111\n    anual ocasional\n 6.694012  6.595110"
+    en: "> tapply(trips$duration, trips$pass, mean)\n> tapply(trips$duration, trips$pass, sd)\n  annual\
+      \   casual\n14.96000 20.94111\n  annual   casual\n6.694012 6.595110"
+opciones:
+- texto:
+    es: El ocasional
+    en: The casual one
+  porque:
+    es: Su desviación se reparte entre una media mucho mayor.
+    en: Its deviation is divided by a much larger mean.
+- texto:
+    es: El anual
+    en: The annual one
+  correcta: true
+  porque:
+    es: Su cociente entre desviación y media es mayor.
+    en: Its quotient of deviation and mean is larger.
+- texto:
+    es: No se puede saber con esta salida
+    en: It cannot be known from this output
+  porque:
+    es: Están la media y la desviación de cada uno.
+    en: The mean and the deviation of each one are there.
+- texto:
+    es: Los dos igual
+    en: Both the same
+  porque:
+    es: Los cocientes son distintos.
+    en: The quotients are different.
+pistas:
+- es: Divide cada desviación entre su media.
+  en: Divide each deviation by its mean.
+explicacion:
+  es: Hay que comparar los coeficientes de variación, no las desviaciones ([[coeficiente-de-variacion|coeficiente
+    de variación]]).
+  en: We must compare the coefficients of variation, not the deviations ([[coeficiente-de-variacion|coefficient
+    of variation]]).

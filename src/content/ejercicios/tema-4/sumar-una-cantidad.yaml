@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cambio-de-escala
+enunciado:
+  es: A todos los tiempos se les suman 2 minutos. ¿Qué pasa con la desviación típica?
+  en: 2 minutes are added to all the times. What happens to the standard deviation?
+opciones:
+- texto:
+    es: Aumenta en 4
+    en: It increases by 4
+  porque:
+    es: Sumar no cambia las distancias.
+    en: Adding does not change the distances.
+- texto:
+    es: Se multiplica por 2
+    en: It is multiplied by 2
+  porque:
+    es: Solo pasaría si se multiplicaran los datos.
+    en: That would only happen if the data were multiplied.
+- texto:
+    es: No cambia
+    en: It does not change
+  correcta: true
+  porque:
+    es: Todos se mueven lo mismo, también la media.
+    en: They all move the same, and so does the mean.
+- texto:
+    es: Aumenta en 2
+    en: It increases by 2
+  porque:
+    es: Eso le pasa a la media.
+    en: That is what happens to the mean.
+pistas:
+- es: ¿Cambian las distancias a la media?
+  en: Do the distances to the mean change?
+explicacion:
+  es: Sumar no cambia la dispersión ([[cambio-de-escala|cambio de escala]]).
+  en: Adding does not change the spread ([[cambio-de-escala|change of scale]]).

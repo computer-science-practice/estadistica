@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- diagrama-de-caja
+enunciado:
+  es: ¿Cuál es la mediana de estos datos?
+  en: What is the median of these data?
+figura:
+  datos:
+    tipo: caja
+    descripcion:
+      es: 'Diagrama de caja: mínimo 4, primer cuartil 9, mediana 12, tercer cuartil 18 y máximo 30'
+      en: 'Box plot: minimum 4, first quartile 9, median 12, third quartile 18 and maximum 30'
+    cajas:
+    - min: 4
+      q1: 9
+      mediana: 12
+      q3: 18
+      max: 30
+    eje:
+      es: duración (min)
+      en: duration (min)
+respuesta:
+  valor: '12'
+pistas:
+- es: Es la línea de dentro de la caja.
+  en: It is the line inside the box.
+explicacion:
+  es: La línea de la caja está en el 12 ([[diagrama-de-caja|diagrama de caja]]).
+  en: The line of the box is at 12 ([[diagrama-de-caja|box plot]]).

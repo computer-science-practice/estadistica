@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- valores-atipicos
+enunciado:
+  es: Con $Q_1 = 5{,}5$ y $Q_3 = 8{,}5$, ¿a partir de qué valor es atípico un dato por ser **grande**?
+  en: With $Q_1 = 5{,}5$ and $Q_3 = 8{,}5$, above what value is a datum an outlier for being **large**?
+respuesta:
+  valor: '13'
+pistas:
+- es: Suma a $Q_3$ una vez y media el rango intercuartílico.
+  en: Add one and a half times the interquartile range to $Q_3$.
+explicacion:
+  es: $RI = 3$ y $8{,}5 + 1{,}5 \cdot 3 = 13$ ([[valores-atipicos|atípicos]]).
+  en: $RI = 3$ and $8{,}5 + 1{,}5 \cdot 3 = 13$ ([[valores-atipicos|outliers]]).

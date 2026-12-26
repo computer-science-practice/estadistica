@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cuartiles-y-percentiles
+enunciado:
+  es: Calcula a mano el cuartil $Q_{1}$ de $3;\ 5;\ 6;\ 8;\ 9;\ 11;\ 14;\ 20$ (la mediana de su mitad).
+  en: Compute by hand the quartile $Q_{1}$ of $3;\ 5;\ 6;\ 8;\ 9;\ 11;\ 14;\ 20$ (the median of its half).
+respuesta:
+  valor: 5,5
+etiqueta:
+  es: $Q_{1} =$
+  en: $Q_{1} =$
+pistas:
+- es: Parte los datos en dos mitades; si son impares, sin el central.
+  en: Split the data into two halves; if they are odd, without the central one.
+explicacion:
+  es: La mitad inferior es $3;\ 5;\ 6;\ 8$, y su mediana, $5{,}5$ ([[cuartiles-y-percentiles|cuartiles]]).
+  en: The lower half is $3;\ 5;\ 6;\ 8$, and its median, $5{,}5$ ([[cuartiles-y-percentiles|quartiles]]).

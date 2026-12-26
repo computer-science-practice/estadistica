@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- valor-tipificado
+enunciado:
+  es: En Redes la media fue 6 y la desviación típica, 1,5; en Cálculo, 5 y 0,8. Una estudiante sacó 7,5
+    en Redes y 6,6 en Cálculo. ¿En cuál destacó más respecto a su grupo?
+  en: In Networks the mean was 6 and the standard deviation 1,5; in Calculus, 5 and 0,8. A student got
+    7,5 in Networks and 6,6 in Calculus. In which did they stand out more from their group?
+opciones:
+- texto:
+    es: En Redes
+    en: In Networks
+  porque:
+    es: '$z = \dfrac{1{,}5}{1{,}5} = 1$: una desviación típica.'
+    en: '$z = \dfrac{1{,}5}{1{,}5} = 1$: one standard deviation.'
+- texto:
+    es: En las dos igual
+    en: The same in both
+  porque:
+    es: Los valores tipificados son distintos.
+    en: The standardised values are different.
+- texto:
+    es: En Cálculo
+    en: In Calculus
+  correcta: true
+  porque:
+    es: $z = \dfrac{1{,}6}{0{,}8} = 2$, frente a 1 en Redes.
+    en: $z = \dfrac{1{,}6}{0{,}8} = 2$, against 1 in Networks.
+- texto:
+    es: No se puede comparar
+    en: They cannot be compared
+  porque:
+    es: Para eso se tipifica.
+    en: That is what standardising is for.
+pistas:
+- es: Tipifica las dos notas.
+  en: Standardise both marks.
+explicacion:
+  es: Comparar datos de grupos distintos pide el [[valor-tipificado|valor tipificado]].
+  en: Comparing data from different groups calls for the [[valor-tipificado|standardised value]].

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- media-aritmetica
+- mediana
+enunciado:
+  es: En un barrio, el alquiler medio es de 1100 € y la mediana, de 850 €. ¿Qué es lo más probable?
+  en: In a district, the mean rent is 1100 € and the median 850 €. What is most likely?
+opciones:
+- texto:
+    es: Hay unos pocos alquileres muy bajos
+    en: There are a few very low rents
+  porque:
+    es: Eso bajaría la media por debajo de la mediana.
+    en: That would bring the mean below the median.
+- texto:
+    es: Los alquileres son simétricos
+    en: The rents are symmetric
+  porque:
+    es: Entonces se parecerían la media y la mediana.
+    en: Then the mean and the median would be similar.
+- texto:
+    es: Hay unos pocos alquileres muy altos
+    en: There are a few very high rents
+  correcta: true
+  porque:
+    es: Tiran de la media, pero no de la mediana.
+    en: They pull the mean, but not the median.
+- texto:
+    es: Más de la mitad paga 1100 € o más
+    en: More than half pay 1100 € or more
+  porque:
+    es: La mitad paga 850 € o menos.
+    en: Half pay 850 € or less.
+pistas:
+- es: ¿Qué datos arrastran la media hacia arriba?
+  en: Which values drag the mean upwards?
+explicacion:
+  es: Una cola a la derecha sube la media ([[media-aritmetica|media]] y [[mediana]]).
+  en: A tail on the right raises the mean ([[media-aritmetica|mean]] and [[mediana|median]]).

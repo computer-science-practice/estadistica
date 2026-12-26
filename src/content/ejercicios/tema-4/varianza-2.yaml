@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- varianza-y-desviacion-tipica
+enunciado:
+  es: Calcula la varianza de $5;\ 7;\ 7;\ 9;\ 12$, dividiendo entre $n$.
+  en: Compute the variance of $5;\ 7;\ 7;\ 9;\ 12$, dividing by $n$.
+respuesta:
+  valor: 5,6
+etiqueta:
+  es: $\sigma^2 =$
+  en: $\sigma^2 =$
+decimales: 4
+pistas:
+- es: Calcula la media y después la media de los cuadrados.
+  en: Compute the mean and then the mean of the squares.
+explicacion:
+  es: $\overline{x} = 8$ y $\sigma^2 = \dfrac{5^2 + 7^2 + 7^2 + 9^2 + 12^2}{5} - 8^2 = 5{,}6$ ([[varianza-y-desviacion-tipica|varianza]]).
+  en: $\overline{x} = 8$ and $\sigma^2 = \dfrac{5^2 + 7^2 + 7^2 + 9^2 + 12^2}{5} - 8^2 = 5{,}6$ ([[varianza-y-desviacion-tipica|variance]]).

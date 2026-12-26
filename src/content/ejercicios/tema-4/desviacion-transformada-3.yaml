@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cambio-de-escala
+enunciado:
+  es: Unos datos $x$ tienen media $25$ y desviación típica $4$. ¿Qué desviación típica tiene $y = 32 +
+    1{,}8x$?
+  en: Some data $x$ have mean $25$ and standard deviation $4$. What is the standard deviation of $y =
+    32 + 1{,}8x$?
+respuesta:
+  valor: 7,2
+etiqueta:
+  es: $\sigma_y =$
+  en: $\sigma_y =$
+decimales: 4
+pistas:
+- es: Lo que se suma no cuenta.
+  en: What is added does not count.
+explicacion:
+  es: $\sigma_y = 1{,}8 \cdot 4 = 7{,}2$; el $32$ solo mueve la media ([[cambio-de-escala|cambio de escala]]).
+  en: $\sigma_y = 1{,}8 \cdot 4 = 7{,}2$; the $32$ only moves the mean ([[cambio-de-escala|change of scale]]).

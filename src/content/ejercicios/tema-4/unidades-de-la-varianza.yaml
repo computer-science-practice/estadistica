@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- varianza-y-desviacion-tipica
+enunciado:
+  es: ¿Verdadero o falso? Si los datos están en minutos, la desviación típica está en minutos y la varianza,
+    en minutos al cuadrado.
+  en: True or false? If the data are in minutes, the standard deviation is in minutes and the variance
+    in minutes squared.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Qué se hace con las distancias a la media?
+  en: What is done with the distances to the mean?
+explicacion:
+  es: Se elevan al cuadrado, y la raíz devuelve las unidades de los datos ([[varianza-y-desviacion-tipica|varianza]]).
+  en: They are squared, and the root returns to the units of the data ([[varianza-y-desviacion-tipica|variance]]).

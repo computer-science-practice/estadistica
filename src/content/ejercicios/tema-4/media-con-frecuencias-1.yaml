@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- media-aritmetica
+enunciado:
+  es: Calcula la media de estos datos.
+  en: Compute the mean of these data.
+figura:
+  codigo:
+    es: 'valor       0   1  2  3  4
+
+      frecuencia  4  10  8  5  3'
+    en: 'value      0   1  2  3  4
+
+      frequency  4  10  8  5  3'
+respuesta:
+  valor: 1,7667
+etiqueta:
+  es: $\overline{x} =$
+  en: $\overline{x} =$
+decimales: 4
+pistas:
+- es: Multiplica cada valor por su frecuencia.
+  en: Multiply each value by its frequency.
+explicacion:
+  es: $\overline{x} = \dfrac{0 \cdot 4 + 1 \cdot 10 + 2 \cdot 8 + 3 \cdot 5 + 4 \cdot 3}{30} = \dfrac{53}{30}
+    \approx 1{,}7667$ ([[media-aritmetica|media]]).
+  en: $\overline{x} = \dfrac{0 \cdot 4 + 1 \cdot 10 + 2 \cdot 8 + 3 \cdot 5 + 4 \cdot 3}{30} = \dfrac{53}{30}
+    \approx 1{,}7667$ ([[media-aritmetica|mean]]).

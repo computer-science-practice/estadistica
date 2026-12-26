@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- cambio-de-escala
+enunciado:
+  es: Unas puntuaciones tienen media $60$ y desviación típica $12$. Se cambian con $y = a + bx$, $b >
+    0$, para que tengan media $5$ y desviación típica $2$. ¿Cuánto vale $a$?
+  en: Some scores have mean $60$ and standard deviation $12$. They are changed with $y = a + bx$, $b >
+    0$, so that they have mean $5$ and standard deviation $2$. What is $a$?
+respuesta:
+  valor: '-5'
+etiqueta:
+  es: $a =$
+  en: $a =$
+decimales: 4
+pistas:
+- es: Saca $b$ de la desviación típica y $a$ de la media.
+  en: Get $b$ from the standard deviation and $a$ from the mean.
+explicacion:
+  es: $b = \dfrac{2}{12}$ y $a = 5 - \dfrac{2}{12} \cdot 60 = -5$ ([[cambio-de-escala|cambio de escala]]).
+  en: $b = \dfrac{2}{12}$ and $a = 5 - \dfrac{2}{12} \cdot 60 = -5$ ([[cambio-de-escala|change of scale]]).

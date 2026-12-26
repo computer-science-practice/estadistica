@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cambio-de-escala
+enunciado:
+  es: Unos datos $x$ tienen media $40$ y desviación típica $8$. ¿Qué media tiene $y = -10 + 1{,}5x$?
+  en: Some data $x$ have mean $40$ and standard deviation $8$. What is the mean of $y = -10 + 1{,}5x$?
+respuesta:
+  valor: '50'
+etiqueta:
+  es: $\overline{y} =$
+  en: $\overline{y} =$
+pistas:
+- es: A la media le pasa lo mismo que a los datos.
+  en: The mean changes just like the data.
+explicacion:
+  es: $\overline{y} = -10 + 1{,}5 \cdot 40 = 50$ ([[cambio-de-escala|cambio de escala]]).
+  en: $\overline{y} = -10 + 1{,}5 \cdot 40 = 50$ ([[cambio-de-escala|change of scale]]).

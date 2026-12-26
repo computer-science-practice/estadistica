@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- media-aritmetica
+enunciado:
+  es: Los 30 viajes de la mañana duran de media 12 minutos y los 10 de la tarde, 20. ¿Cuál es la duración
+    media de los 40?
+  en: The 30 morning trips last 12 minutes on average and the 10 afternoon ones, 20. What is the mean
+    duration of all 40?
+respuesta:
+  valor: '14'
+pistas:
+- es: Calcula los minutos totales de cada grupo.
+  en: Work out the total minutes of each group.
+explicacion:
+  es: '$\dfrac{30 \cdot 12 + 10 \cdot 20}{40} = \dfrac{560}{40} = 14$. No es 16: el grupo de la mañana
+    pesa más ([[media-aritmetica|media]]).'
+  en: '$\dfrac{30 \cdot 12 + 10 \cdot 20}{40} = \dfrac{560}{40} = 14$. It is not 16: the morning group
+    weighs more ([[media-aritmetica|mean]]).'

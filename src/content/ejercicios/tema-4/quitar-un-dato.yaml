@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- varianza-y-desviacion-tipica
+enunciado:
+  es: Cinco datos tienen media 10 y varianza 8 (entre $n$). Se quita uno que valía justo 10. ¿Cuál es
+    la varianza de los otros cuatro?
+  en: Five values have mean 10 and variance 8 (dividing by $n$). One that was exactly 10 is removed. What
+    is the variance of the other four?
+respuesta:
+  valor: '10'
+etiqueta:
+  es: $\sigma^2 =$
+  en: $\sigma^2 =$
+pistas:
+- es: ¿Cambia la suma de los cuadrados de las distancias?
+  en: Does the sum of the squared distances change?
+explicacion:
+  es: 'La media no cambia y ese dato aportaba 0. La suma sigue siendo $5 \cdot 8 = 40$, ahora entre 4:
+    $\dfrac{40}{4} = 10$ ([[varianza-y-desviacion-tipica|varianza]]).'
+  en: 'The mean does not change and that value contributed 0. The sum is still $5 \cdot 8 = 40$, now over
+    4: $\dfrac{40}{4} = 10$ ([[varianza-y-desviacion-tipica|variance]]).'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mediana
+- media-aritmetica
+enunciado:
+  es: En una oficina ganan 1500, 1600, 1600, 1700 y 9000 €. ¿Qué medida describe mejor lo que gana un
+    empleado normal?
+  en: In an office they earn 1500, 1600, 1600, 1700 and 9000 €. Which measure best describes what a normal
+    employee earns?
+opciones:
+- texto:
+    es: El rango, 7500 €
+    en: The range, 7500 €
+  porque:
+    es: Mide la dispersión, no el centro.
+    en: It measures spread, not the centre.
+- texto:
+    es: El máximo, 9000 €
+    en: The maximum, 9000 €
+  porque:
+    es: Es el dato más raro de todos.
+    en: It is the most unusual value of all.
+- texto:
+    es: La media, 3080 €
+    en: The mean, 3080 €
+  porque:
+    es: Cuatro de los cinco ganan casi la mitad de eso.
+    en: Four of the five earn about half of that.
+- texto:
+    es: La mediana, 1600 €
+    en: The median, 1600 €
+  correcta: true
+  porque:
+    es: No le afecta el sueldo de 9000.
+    en: The 9000 salary does not affect it.
+pistas:
+- es: Hay un dato muy distinto de los demás.
+  en: One value is very different from the rest.
+explicacion:
+  es: 'La [[mediana]] es robusta: un dato extremo no la mueve.'
+  en: 'The [[mediana|median]] is robust: an extreme value does not move it.'

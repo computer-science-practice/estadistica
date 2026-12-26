@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- media-aritmetica
+enunciado:
+  es: 'Calcula la media de estos datos: $4;\ 7;\ 9;\ 12$.'
+  en: 'Compute the mean of these data: $4;\ 7;\ 9;\ 12$.'
+respuesta:
+  valor: '8'
+etiqueta:
+  es: $\overline{x} =$
+  en: $\overline{x} =$
+decimales: 4
+pistas:
+- es: Suma y divide entre cuántos hay.
+  en: Add and divide by how many there are.
+explicacion:
+  es: $\overline{x} = \dfrac{32}{4} = 8$ ([[media-aritmetica|media]]).
+  en: $\overline{x} = \dfrac{32}{4} = 8$ ([[media-aritmetica|mean]]).

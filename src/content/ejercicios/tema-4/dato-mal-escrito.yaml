@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- media-aritmetica
+enunciado:
+  es: La media de 25 datos era 18, pero uno se apuntó como 53 y era 35. ¿Cuál es la media correcta?
+  en: The mean of 25 values was 18, but one was recorded as 53 and it was 35. What is the correct mean?
+respuesta:
+  valor: 17,28
+decimales: 4
+pistas:
+- es: Corrige la suma, no la media.
+  en: Correct the sum, not the mean.
+explicacion:
+  es: La suma era $25 \cdot 18 = 450$; corregida, $450 - 53 + 35 = 432$, y $\dfrac{432}{25} = 17{,}28$
+    ([[media-aritmetica|media]]).
+  en: The sum was $25 \cdot 18 = 450$; corrected, $450 - 53 + 35 = 432$, and $\dfrac{432}{25} = 17{,}28$
+    ([[media-aritmetica|mean]]).

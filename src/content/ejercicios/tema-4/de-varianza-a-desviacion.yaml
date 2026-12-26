@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- varianza-y-desviacion-tipica
+enunciado:
+  es: La varianza de unos datos es 49. ¿Cuál es la desviación típica?
+  en: The variance of some data is 49. What is the standard deviation?
+respuesta:
+  valor: '7'
+etiqueta:
+  es: $\sigma =$
+  en: $\sigma =$
+pistas:
+- es: Haz la raíz cuadrada.
+  en: Take the square root.
+explicacion:
+  es: $\sigma = \sqrt{49} = 7$ ([[varianza-y-desviacion-tipica|desviación típica]]).
+  en: $\sigma = \sqrt{49} = 7$ ([[varianza-y-desviacion-tipica|standard deviation]]).

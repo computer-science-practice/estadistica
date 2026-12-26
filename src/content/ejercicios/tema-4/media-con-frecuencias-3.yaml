@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- media-aritmetica
+enunciado:
+  es: Calcula la media de estos datos.
+  en: Compute the mean of these data.
+figura:
+  codigo:
+    es: 'valor       5  10  15  20
+
+      frecuencia  3   9   6   2'
+    en: 'value      5  10  15  20
+
+      frequency  3   9   6   2'
+respuesta:
+  valor: 11,75
+etiqueta:
+  es: $\overline{x} =$
+  en: $\overline{x} =$
+decimales: 4
+pistas:
+- es: Multiplica cada valor por su frecuencia.
+  en: Multiply each value by its frequency.
+explicacion:
+  es: $\overline{x} = \dfrac{5 \cdot 3 + 10 \cdot 9 + 15 \cdot 6 + 20 \cdot 2}{20} = \dfrac{235}{20} \approx
+    11{,}75$ ([[media-aritmetica|media]]).
+  en: $\overline{x} = \dfrac{5 \cdot 3 + 10 \cdot 9 + 15 \cdot 6 + 20 \cdot 2}{20} = \dfrac{235}{20} \approx
+    11{,}75$ ([[media-aritmetica|mean]]).

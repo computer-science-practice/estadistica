@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- varianza-y-desviacion-tipica
+enunciado:
+  es: Un grupo tiene $50$ datos con media $10$ y otro, $25$ con media $16$. Los dos tienen desviación
+    típica $2$ (entre $n$). ¿Cuál es la **varianza** de todos los datos juntos?
+  en: One group has $50$ values with mean $10$ and another, $25$ with mean $16$. Both have standard deviation
+    $2$ (dividing by $n$). What is the **variance** of all the data together?
+respuesta:
+  valor: '12'
+etiqueta:
+  es: $\sigma^2 =$
+  en: $\sigma^2 =$
+decimales: 4
+pistas:
+- es: 'De cada grupo se recupera la media de los cuadrados: $\sigma^2 + \overline{x}^2$.'
+  en: 'From each group we recover the mean of the squares: $\sigma^2 + \overline{x}^2$.'
+explicacion:
+  es: Las medias de los cuadrados son $104$ y $260$; juntas, $\dfrac{50 \cdot 104 + 25 \cdot 260}{75}
+    = 156$. La media común es $12$, y al restar su cuadrado queda $12$ ([[varianza-y-desviacion-tipica|varianza]]).
+  en: The means of the squares are $104$ and $260$; together, $\dfrac{50 \cdot 104 + 25 \cdot 260}{75}
+    = 156$. The common mean is $12$, and subtracting its square gives $12$ ([[varianza-y-desviacion-tipica|variance]]).

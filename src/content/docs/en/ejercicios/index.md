@@ -15,3 +15,4 @@ the page and the [tables](../tablas/).
 1. [Population, sample and types of sampling](tema-1/) · [exam](tema-1/examen/)
 2. [First steps with R](tema-2/) · [exam](tema-2/examen/)
 3. [Tables and charts](tema-3/) · [exam](tema-3/examen/)
+4. [Measures of centre, spread and position](tema-4/) · [exam](tema-4/examen/)

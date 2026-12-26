@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- mediana
+enunciado:
+  es: ¿Cuál es la mediana de $9;\ 4;\ 15;\ 7;\ 12$?
+  en: What is the median of $9;\ 4;\ 15;\ 7;\ 12$?
+respuesta:
+  valor: '9'
+pistas:
+- es: Ordénalos primero.
+  en: Sort them first.
+explicacion:
+  es: 'Ordenados: $4;\ 7;\ 9;\ 12;\ 15$. Hay 5 datos y el del centro es $9$ ([[mediana]]).'
+  en: 'Sorted: $4;\ 7;\ 9;\ 12;\ 15$. There are 5 values and the central one is $9$ ([[mediana|median]]).'

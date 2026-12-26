@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- varianza-y-desviacion-tipica
+enunciado:
+  es: La desviación típica de unos datos es 0. ¿Qué significa?
+  en: The standard deviation of some data is 0. What does it mean?
+opciones:
+- texto:
+    es: Que hay tantos positivos como negativos
+    en: That there are as many positives as negatives
+  porque:
+    es: Entonces habría dispersión.
+    en: Then there would be spread.
+- texto:
+    es: Que no hay suficientes datos
+    en: That there are not enough data
+  porque:
+    es: No depende de cuántos haya.
+    en: It does not depend on how many there are.
+- texto:
+    es: Que todos los datos son iguales
+    en: That all the values are equal
+  correcta: true
+  porque:
+    es: Ninguno se aleja de la media.
+    en: None of them is away from the mean.
+- texto:
+    es: Que la media de los datos es 0
+    en: That the mean of the data is 0
+  porque:
+    es: Pueden ser todos 25.
+    en: They may all be 25.
+pistas:
+- es: ¿Cuándo es 0 una suma de cuadrados?
+  en: When is a sum of squares 0?
+explicacion:
+  es: Una suma de cuadrados solo es 0 si lo son todos ([[varianza-y-desviacion-tipica|varianza]]).
+  en: A sum of squares is 0 only if all of them are ([[varianza-y-desviacion-tipica|variance]]).

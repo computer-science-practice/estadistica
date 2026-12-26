@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- media-aritmetica
+enunciado:
+  es: Calcula la media de estos datos.
+  en: Compute the mean of these data.
+figura:
+  codigo:
+    es: 'valor       2   4  6
+
+      frecuencia  5  11  9'
+    en: 'value      2   4  6
+
+      frequency  5  11  9'
+respuesta:
+  valor: 4,32
+etiqueta:
+  es: $\overline{x} =$
+  en: $\overline{x} =$
+decimales: 4
+pistas:
+- es: Multiplica cada valor por su frecuencia.
+  en: Multiply each value by its frequency.
+explicacion:
+  es: $\overline{x} = \dfrac{2 \cdot 5 + 4 \cdot 11 + 6 \cdot 9}{25} = \dfrac{108}{25} \approx 4{,}32$
+    ([[media-aritmetica|media]]).
+  en: $\overline{x} = \dfrac{2 \cdot 5 + 4 \cdot 11 + 6 \cdot 9}{25} = \dfrac{108}{25} \approx 4{,}32$
+    ([[media-aritmetica|mean]]).

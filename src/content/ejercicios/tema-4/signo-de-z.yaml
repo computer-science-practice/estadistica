@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- valor-tipificado
+enunciado:
+  es: El valor tipificado de un dato es $-1{,}5$. ¿Qué significa?
+  en: The standardised value of a datum is $-1{,}5$. What does it mean?
+opciones:
+- texto:
+    es: Está 1,5 unidades por debajo de la media
+    en: It is 1,5 units below the mean
+  porque:
+    es: Se mide en desviaciones típicas.
+    en: It is measured in standard deviations.
+- texto:
+    es: El dato vale 1,5 veces menos que la media
+    en: The value is 1,5 times smaller than the mean
+  porque:
+    es: No es un cociente entre el dato y la media.
+    en: It is not a quotient of the value and the mean.
+- texto:
+    es: Queda 1,5 desviaciones por debajo de la media
+    en: It lies 1,5 deviations below the mean
+  correcta: true
+  porque:
+    es: El signo dice el lado.
+    en: The sign tells the side.
+- texto:
+    es: 'Hay un error: no puede ser negativo'
+    en: 'There is a mistake: it cannot be negative'
+  porque:
+    es: Es negativo siempre que el dato es menor que la media.
+    en: It is negative whenever the value is below the mean.
+pistas:
+- es: ¿En qué unidades se mide $z$?
+  en: In what units is $z$ measured?
+explicacion:
+  es: El signo menos indica "por debajo de la media" ([[valor-tipificado|valor tipificado]]).
+  en: The minus sign means "below the mean" ([[valor-tipificado|standardised value]]).
