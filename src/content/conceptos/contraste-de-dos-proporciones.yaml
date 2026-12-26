@@ -1,0 +1,14 @@
+nombre: { es: "Contraste de dos proporciones", en: "Test for two proportions" }
+tipo: metodo
+definicion:
+  es: "Usa la normal y una proporción común a las dos muestras."
+  en: "It uses the normal and a proportion common to both samples."
+formula: "z = \\dfrac{\\hat{p}_1 - \\hat{p}_2}{\\sqrt{\\hat{p}(1 - \\hat{p})\\left(\\dfrac{1}{n_1} + \\dfrac{1}{n_2}\\right)}}"
+ejemplo:
+  es: "60 de 150 frente a 30 de 90: $z \\approx 1{,}0328$."
+  en: "60 out of 150 against 30 out of 90: $z \\approx 1{,}0328$."
+alias: { es: ["prop.test", "prueba A/B"], en: ["prop.test", "A/B test"] }
+relacionados: [contraste-para-una-proporcion, intervalo-para-la-diferencia]
+errores:
+  - es: "Hacer la media de las dos proporciones cuando las muestras tienen tamaños distintos."
+    en: "Averaging the two proportions when the samples have different sizes."

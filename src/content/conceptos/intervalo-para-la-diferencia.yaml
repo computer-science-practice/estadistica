@@ -1,0 +1,12 @@
+nombre: { es: "Intervalo para la diferencia", en: "Interval for the difference" }
+tipo: metodo
+definicion:
+  es: "Diferencia de medias o de proporciones con su margen de error. Si contiene el 0, no hay pruebas de diferencia."
+  en: "Difference of means or of proportions with its margin of error. If it contains 0, there is no evidence of a difference."
+ejemplo:
+  es: "De −7,7 a −4,2 minutos: el 0 queda fuera y las medias son distintas."
+  en: "From −7,7 to −4,2 minutes: 0 is outside and the means are different."
+relacionados: [intervalo-de-confianza, contraste-de-dos-medias, contraste-de-dos-proporciones, contraste-e-intervalo]
+errores:
+  - es: "Mirar si se cortan los intervalos de cada grupo por separado: no es lo mismo."
+    en: "Checking whether the separate intervals of each group overlap: it is not the same."

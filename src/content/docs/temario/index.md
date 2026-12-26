@@ -28,7 +28,7 @@ Explicación completa de cada tema de la asignatura.
 10. [Distribución de la media y teorema del límite central](tema-10/)
 11. [Intervalos de confianza](tema-11/)
 12. [Contraste de hipótesis](tema-12/)
-13. Contrastes con dos muestras
+13. [Contrastes con dos muestras](tema-13/)
 14. Tablas de contingencia y prueba chi-cuadrado
 15. Análisis de la varianza (ANOVA)
 

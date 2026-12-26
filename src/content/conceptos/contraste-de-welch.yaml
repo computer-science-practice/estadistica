@@ -1,0 +1,11 @@
+nombre: { es: "Contraste de Welch", en: "Welch's test" }
+tipo: metodo
+definicion:
+  es: "Contraste de dos medias que no supone que las varianzas sean iguales. Es el que hace R por defecto."
+  en: "Test for two means that does not assume equal variances. It is the one R does by default."
+formula: "t = \\dfrac{\\bar{x}_1 - \\bar{x}_2}{\\sqrt{\\dfrac{s_1^2}{n_1} + \\dfrac{s_2^2}{n_2}}}"
+ejemplo:
+  es: "`t.test(duracion ~ abono, data = viajes)`"
+  en: "`t.test(duration ~ pass, data = trips)`"
+alias: { es: ["varianzas distintas"], en: ["unequal variances"] }
+relacionados: [contraste-de-dos-medias, contraste-de-dos-varianzas]

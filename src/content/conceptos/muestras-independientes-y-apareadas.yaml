@@ -1,0 +1,13 @@
+nombre: { es: "Muestras independientes y apareadas", en: "Independent and paired samples" }
+tipo: definicion
+definicion:
+  es: "Apareadas: cada dato va unido a uno concreto del otro grupo. Independientes: no hay relación entre los grupos."
+  en: "Paired: each value is linked to a specific one in the other group. Independent: there is no relation between the groups."
+ejemplo:
+  es: "Las mismas 6 personas con dos bicis, apareadas; abonados y ocasionales, independientes."
+  en: "The same 6 people with two bikes, paired; pass holders and casual users, independent."
+alias: { es: ["emparejadas", "pareadas", "relacionadas"], en: ["matched", "related"] }
+relacionados: [contraste-de-datos-apareados, contraste-de-dos-medias]
+errores:
+  - es: "Tratar como independientes dos medidas de la misma persona."
+    en: "Treating two measurements of the same person as independent."

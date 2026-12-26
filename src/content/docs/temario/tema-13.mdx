@@ -1,0 +1,229 @@
+---
+title: 'Tema 13. Contrastes con dos muestras'
+description: 'Comparar dos grupos: datos apareados, dos medias con varianzas iguales o distintas, dos proporciones, y el intervalo para la diferencia.'
+sidebar:
+  label: '13. Contrastes con dos muestras'
+  order: 13
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+¿Tardan más los viajes de los usuarios ocasionales que los de los abonados? ¿Se llega antes en una bici eléctrica? Casi todas las preguntas interesantes **comparan dos grupos**. La idea es la misma del tema 12: a cuántos errores estándar está la diferencia de lo que dice $H_0$, que suele ser "no hay diferencia".
+
+## Antes de nada: ¿apareados o independientes?
+
+<Explica concepto="muestras-independientes-y-apareadas">
+
+Dos muestras son **apareadas** si cada dato de una va unido a uno concreto de la otra: la misma persona antes y después, la misma ruta con dos bicis. Son **independientes** si los dos grupos no tienen nada que ver entre sí.
+
+</Explica>
+
+Para distinguirlas, una prueba: si se desordenan los datos de un grupo, ¿se pierde algo? Si se pierde, son apareados.
+
+## Datos apareados
+
+<Explica concepto="contraste-de-datos-apareados">
+
+Con datos apareados se restan, pareja a pareja: $d_i = x_i - y_i$. Queda **una sola muestra**, la de las diferencias, y se contrasta $H_0: \mu_d = 0$ como en el tema 12:
+
+$$
+t = \dfrac{\bar{d}}{s_d/\sqrt{n}} \qquad n - 1 \text{ grados de libertad}
+$$
+
+Aquí $n$ es el número de **parejas**. Hace falta que las diferencias sean normales o que haya 30 parejas o más.
+
+</Explica>
+
+**Ejemplo.** Seis personas hacen la misma ruta en una bici normal y en una eléctrica (minutos):
+
+| Persona | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---:|---:|---:|---:|---:|---:|
+| Normal | 24 | 31 | 19 | 28 | 35 | 25 |
+| Eléctrica | 20 | 26 | 18 | 23 | 28 | 23 |
+| Diferencia | 4 | 5 | 1 | 5 | 7 | 2 |
+
+¿Se tarda menos con la eléctrica? $H_0: \mu_d = 0$ y $H_1: \mu_d > 0$. La media de las diferencias es $\bar{d} = 4$, su desviación típica, $s_d = \sqrt{\dfrac{24}{5}} \approx 2{,}1909$, y
+
+$$
+t = \dfrac{4}{2{,}1909/\sqrt{6}} \approx 4{,}4721
+$$
+
+```r
+normal <- c(24, 31, 19, 28, 35, 25)
+electrica <- c(20, 26, 18, 23, 28, 23)
+t.test(normal, electrica, paired = TRUE, alternative = "greater")
+```
+
+```text
+	Paired t-test
+
+data:  normal and electrica
+t = 4.4721, df = 5, p-value = 0.003283
+alternative hypothesis: true mean difference is greater than 0
+95 percent confidence interval:
+ 2.197686      Inf
+sample estimates:
+mean difference
+              4
+```
+
+El p-valor es 0,0033: con la eléctrica se tarda menos. (En un contraste unilateral, el intervalo de R también tiene un solo lado: por eso acaba en `Inf`, infinito).
+
+Emparejar tiene premio. Unas personas son mucho más rápidas que otras, y eso mete mucho ruido; al restar, desaparece. Si se tratan estos mismos datos como independientes, la diferencia no sale significativa (p-valor bilateral de 0,18).
+
+## Dos medias con muestras independientes
+
+Se contrasta $H_0: \mu_1 = \mu_2$. El error estándar de $\bar{x}_1 - \bar{x}_2$ sale de **sumar las varianzas** de las dos medias (tema 10). Hay dos maneras, según si las dos poblaciones están igual de dispersas.
+
+<Explica concepto="contraste-de-dos-medias">
+
+**Varianzas iguales.** Las dos muestras estiman la misma $\sigma^2$, así que se juntan en una **varianza común**, que pesa cada una por sus grados de libertad:
+
+$$
+s_p^2 = \dfrac{(n_1 - 1)s_1^2 + (n_2 - 1)s_2^2}{n_1 + n_2 - 2}
+$$
+
+$$
+t = \dfrac{\bar{x}_1 - \bar{x}_2}{s_p\sqrt{\dfrac{1}{n_1} + \dfrac{1}{n_2}}} \qquad n_1 + n_2 - 2 \text{ grados de libertad}
+$$
+
+</Explica>
+
+<Explica concepto="contraste-de-welch">
+
+**Varianzas distintas (Welch).** Cada muestra pone la suya:
+
+$$
+t = \dfrac{\bar{x}_1 - \bar{x}_2}{\sqrt{\dfrac{s_1^2}{n_1} + \dfrac{s_2^2}{n_2}}}
+$$
+
+Sigue aproximadamente una t, con unos grados de libertad que calcula R y que suelen tener decimales.
+
+</Explica>
+
+En los dos casos, las poblaciones tienen que ser normales o cada muestra tener 30 datos o más.
+
+**Ejemplo con varianzas iguales.** Se mide lo que tarda en cargar una app con dos versiones:
+
+| | Datos | Media | $s$ |
+|---|---:|---:|---:|
+| Versión A | 10 | 24 | 4 |
+| Versión B | 15 | 20 | 5 |
+
+¿Son distintas las medias? $H_0: \mu_1 = \mu_2$ y $H_1: \mu_1 \ne \mu_2$.
+
+$$
+s_p^2 = \dfrac{9 \cdot 4^2 + 14 \cdot 5^2}{23} \approx 21{,}4783 \qquad s_p \approx 4{,}6345
+$$
+
+$$
+4{,}6345\sqrt{\dfrac{1}{10} + \dfrac{1}{15}} \approx 1{,}8920 \qquad t = \dfrac{24 - 20}{1{,}8920} \approx 2{,}1142
+$$
+
+```r
+2 * pt(-2.1142, df = 23)
+```
+
+```text
+[1] 0.04554958
+```
+
+Con $\alpha = 0{,}05$ se rechaza $H_0$ por poco: la versión B carga antes.
+
+**Con R.** Por defecto, `t.test` usa **Welch**, que vale siempre y casi no pierde nada si las varianzas son iguales. Con `var.equal = TRUE` usa la varianza común. La fórmula `duracion ~ abono` se lee "la duración según el abono":
+
+```r
+t.test(duracion ~ abono, data = viajes)
+```
+
+```text
+	Welch Two Sample t-test
+
+data:  duracion by abono
+t = -6.7635, df = 189.73, p-value = 1.621e-10
+alternative hypothesis: true difference in means between group anual and group ocasional is not equal to 0
+95 percent confidence interval:
+ -7.725466 -4.236757
+sample estimates:
+    mean in group anual mean in group ocasional
+               14.96000                20.94111
+```
+
+El p-valor, $1{,}6 \cdot 10^{-10}$, es casi 0: los ocasionales hacen viajes más largos. El intervalo dice cuánto: entre 4,2 y 7,7 minutos más.
+
+## ¿Son iguales las varianzas?
+
+<Explica concepto="contraste-de-dos-varianzas">
+
+Para $H_0: \sigma_1^2 = \sigma_2^2$, con poblaciones **normales**, se divide la cuasivarianza mayor entre la menor:
+
+$$
+F = \dfrac{s_1^2}{s_2^2} \qquad \text{F de Fisher con } n_1 - 1 \text{ y } n_2 - 1 \text{ grados de libertad}
+$$
+
+Si las varianzas son iguales, $F$ estará cerca de 1. El p-valor bilateral es el **doble** de la cola derecha.
+
+</Explica>
+
+La **F de Fisher** es la distribución del cociente de dos varianzas. Tiene dos grados de libertad, el del numerador y el del denominador, en ese orden.
+
+En el ejemplo de la app, $F = \dfrac{5^2}{4^2} = 1{,}5625$, con 14 y 9 grados de libertad:
+
+```r
+2 * (1 - pf(1.5625, 14, 9))
+```
+
+```text
+[1] 0.5065891
+```
+
+No hay pruebas de que las varianzas sean distintas. Con los datos, `var.test(x, y)` lo hace todo.
+
+## Dos proporciones
+
+<Explica concepto="contraste-de-dos-proporciones">
+
+Para $H_0: p_1 = p_2$, si es cierta las dos muestras estiman la misma $p$, así que se juntan: $\hat{p} = \dfrac{x_1 + x_2}{n_1 + n_2}$, donde $x_1$ y $x_2$ son los que lo cumplen.
+
+$$
+z = \dfrac{\hat{p}_1 - \hat{p}_2}{\sqrt{\hat{p}(1 - \hat{p})\left(\dfrac{1}{n_1} + \dfrac{1}{n_2}\right)}} \qquad \text{normal estándar}
+$$
+
+Hacen falta al menos 5 que lo cumplan y 5 que no en cada muestra.
+
+</Explica>
+
+**Ejemplo.** Cogen una eléctrica 60 de los 150 viajes de abonados (40 %) y 30 de los 90 de ocasionales (33,3 %). ¿Es distinta la proporción? Juntas, $\hat{p} = \dfrac{90}{240} = 0{,}375$, y
+
+$$
+z = \dfrac{0{,}4 - 0{,}3333}{\sqrt{0{,}375 \cdot 0{,}625\left(\dfrac{1}{150} + \dfrac{1}{90}\right)}} \approx 1{,}0328
+$$
+
+```r
+prop.test(c(60, 30), c(150, 90), correct = FALSE)$p.value
+```
+
+```text
+[1] 0.3016996
+```
+
+El p-valor es 0,3017: esa diferencia del 6,7 % puede ser del azar.
+
+## El intervalo para la diferencia
+
+<Explica concepto="intervalo-para-la-diferencia">
+
+Un intervalo de confianza para una diferencia tiene la forma de siempre:
+
+$$
+\text{diferencia} \pm \text{valor crítico} \cdot \text{error estándar}
+$$
+
+- **Dos medias:** el error estándar del contraste (con varianza común o de Welch) y el valor crítico de su t.
+- **Dos proporciones:** $\sqrt{\dfrac{\hat{p}_1(1 - \hat{p}_1)}{n_1} + \dfrac{\hat{p}_2(1 - \hat{p}_2)}{n_2}}$ y el valor crítico de la normal.
+
+</Explica>
+
+Si el intervalo **contiene el 0**, no hay pruebas de que haya diferencia. En las versiones de la app, el del 95 % es $4 \pm 2{,}0687 \cdot 1{,}8920$, es decir, de 0,09 a 7,91: el 0 queda fuera, por los pelos.
+
+En las proporciones no se junta $\hat{p}$, porque aquí no se supone que sean iguales.

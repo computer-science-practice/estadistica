@@ -1,0 +1,229 @@
+---
+title: 'Topic 13. Two-sample tests'
+description: 'Comparing two groups: paired data, two means with equal or different variances, two proportions, and the interval for the difference.'
+sidebar:
+  label: '13. Two-sample tests'
+  order: 13
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Do the trips of casual users take longer than those of pass holders? Do we arrive sooner on an electric bike? Almost all the interesting questions **compare two groups**. The idea is the same as in topic 12: how many standard errors the difference is away from what $H_0$ says, which is usually "there is no difference".
+
+## First of all: paired or independent?
+
+<Explica concepto="muestras-independientes-y-apareadas">
+
+Two samples are **paired** if each value of one is linked to a specific one of the other: the same person before and after, the same route with two bikes. They are **independent** if the two groups have nothing to do with each other.
+
+</Explica>
+
+To tell them apart, a check: if the data of one group are shuffled, is anything lost? If so, they are paired.
+
+## Paired data
+
+<Explica concepto="contraste-de-datos-apareados">
+
+With paired data we subtract, pair by pair: $d_i = x_i - y_i$. That leaves **a single sample**, that of the differences, and $H_0: \mu_d = 0$ is tested as in topic 12:
+
+$$
+t = \dfrac{\bar{d}}{s_d/\sqrt{n}} \qquad n - 1 \text{ degrees of freedom}
+$$
+
+Here $n$ is the number of **pairs**. The differences must be normal or there must be 30 pairs or more.
+
+</Explica>
+
+**Example.** Six people do the same route on a regular bike and on an electric one (minutes):
+
+| Person | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---:|---:|---:|---:|---:|---:|
+| Regular | 24 | 31 | 19 | 28 | 35 | 25 |
+| Electric | 20 | 26 | 18 | 23 | 28 | 23 |
+| Difference | 4 | 5 | 1 | 5 | 7 | 2 |
+
+Does it take less time on the electric one? $H_0: \mu_d = 0$ and $H_1: \mu_d > 0$. The mean of the differences is $\bar{d} = 4$, their standard deviation, $s_d = \sqrt{\dfrac{24}{5}} \approx 2{,}1909$, and
+
+$$
+t = \dfrac{4}{2{,}1909/\sqrt{6}} \approx 4{,}4721
+$$
+
+```r
+normal <- c(24, 31, 19, 28, 35, 25)
+electric <- c(20, 26, 18, 23, 28, 23)
+t.test(normal, electric, paired = TRUE, alternative = "greater")
+```
+
+```text
+	Paired t-test
+
+data:  normal and electric
+t = 4.4721, df = 5, p-value = 0.003283
+alternative hypothesis: true mean difference is greater than 0
+95 percent confidence interval:
+ 2.197686      Inf
+sample estimates:
+mean difference
+              4
+```
+
+The p-value is 0,0033: it takes less time on the electric one. (In a one-sided test, R's interval also has a single side: that is why it ends in `Inf`, infinity).
+
+Pairing pays off. Some people are much faster than others, and that adds a lot of noise; subtracting removes it. If these same data are treated as independent, the difference is not significant (two-sided p-value of 0,18).
+
+## Two means with independent samples
+
+We test $H_0: \mu_1 = \mu_2$. The standard error of $\bar{x}_1 - \bar{x}_2$ comes from **adding the variances** of the two means (topic 10). There are two ways, depending on whether the two populations are equally spread out.
+
+<Explica concepto="contraste-de-dos-medias">
+
+**Equal variances.** Both samples estimate the same $\sigma^2$, so they are pooled into a **common variance**, which weighs each one by its degrees of freedom:
+
+$$
+s_p^2 = \dfrac{(n_1 - 1)s_1^2 + (n_2 - 1)s_2^2}{n_1 + n_2 - 2}
+$$
+
+$$
+t = \dfrac{\bar{x}_1 - \bar{x}_2}{s_p\sqrt{\dfrac{1}{n_1} + \dfrac{1}{n_2}}} \qquad n_1 + n_2 - 2 \text{ degrees of freedom}
+$$
+
+</Explica>
+
+<Explica concepto="contraste-de-welch">
+
+**Different variances (Welch).** Each sample contributes its own:
+
+$$
+t = \dfrac{\bar{x}_1 - \bar{x}_2}{\sqrt{\dfrac{s_1^2}{n_1} + \dfrac{s_2^2}{n_2}}}
+$$
+
+It approximately follows a t, with degrees of freedom that R computes and that usually have decimals.
+
+</Explica>
+
+In both cases, the populations must be normal or each sample must have 30 data or more.
+
+**Example with equal variances.** We measure how long an app takes to load with two versions:
+
+| | Data | Mean | $s$ |
+|---|---:|---:|---:|
+| Version A | 10 | 24 | 4 |
+| Version B | 15 | 20 | 5 |
+
+Are the means different? $H_0: \mu_1 = \mu_2$ and $H_1: \mu_1 \ne \mu_2$.
+
+$$
+s_p^2 = \dfrac{9 \cdot 4^2 + 14 \cdot 5^2}{23} \approx 21{,}4783 \qquad s_p \approx 4{,}6345
+$$
+
+$$
+4{,}6345\sqrt{\dfrac{1}{10} + \dfrac{1}{15}} \approx 1{,}8920 \qquad t = \dfrac{24 - 20}{1{,}8920} \approx 2{,}1142
+$$
+
+```r
+2 * pt(-2.1142, df = 23)
+```
+
+```text
+[1] 0.04554958
+```
+
+With $\alpha = 0{,}05$ $H_0$ is rejected by a narrow margin: version B loads faster.
+
+**With R.** By default, `t.test` uses **Welch**, which always works and loses almost nothing if the variances are equal. With `var.equal = TRUE` it uses the common variance. The formula `duration ~ pass` reads "duration by pass":
+
+```r
+t.test(duration ~ pass, data = trips)
+```
+
+```text
+	Welch Two Sample t-test
+
+data:  duration by pass
+t = -6.7635, df = 189.73, p-value = 1.621e-10
+alternative hypothesis: true difference in means between group annual and group casual is not equal to 0
+95 percent confidence interval:
+ -7.725466 -4.236757
+sample estimates:
+mean in group annual mean in group casual
+            14.96000             20.94111
+```
+
+The p-value, $1{,}6 \cdot 10^{-10}$, is almost 0: casual users make longer trips. The interval says how much: between 4,2 and 7,7 minutes longer.
+
+## Are the variances equal?
+
+<Explica concepto="contraste-de-dos-varianzas">
+
+For $H_0: \sigma_1^2 = \sigma_2^2$, with **normal** populations, the larger sample variance is divided by the smaller one:
+
+$$
+F = \dfrac{s_1^2}{s_2^2} \qquad \text{Fisher's F with } n_1 - 1 \text{ and } n_2 - 1 \text{ degrees of freedom}
+$$
+
+If the variances are equal, $F$ will be close to 1. The two-sided p-value is **twice** the right tail.
+
+</Explica>
+
+**Fisher's F** is the distribution of the quotient of two variances. It has two degrees of freedom, that of the numerator and that of the denominator, in that order.
+
+In the example of the app, $F = \dfrac{5^2}{4^2} = 1{,}5625$, with 14 and 9 degrees of freedom:
+
+```r
+2 * (1 - pf(1.5625, 14, 9))
+```
+
+```text
+[1] 0.5065891
+```
+
+There is no evidence that the variances are different. With the data, `var.test(x, y)` does it all.
+
+## Two proportions
+
+<Explica concepto="contraste-de-dos-proporciones">
+
+For $H_0: p_1 = p_2$, if it is true both samples estimate the same $p$, so they are pooled: $\hat{p} = \dfrac{x_1 + x_2}{n_1 + n_2}$, where $x_1$ and $x_2$ are those that meet the condition.
+
+$$
+z = \dfrac{\hat{p}_1 - \hat{p}_2}{\sqrt{\hat{p}(1 - \hat{p})\left(\dfrac{1}{n_1} + \dfrac{1}{n_2}\right)}} \qquad \text{standard normal}
+$$
+
+There must be at least 5 that meet it and 5 that do not in each sample.
+
+</Explica>
+
+**Example.** 60 of the 150 trips by pass holders (40 %) and 30 of the 90 by casual users (33,3 %) are on electric bikes. Is the proportion different? Pooled, $\hat{p} = \dfrac{90}{240} = 0{,}375$, and
+
+$$
+z = \dfrac{0{,}4 - 0{,}3333}{\sqrt{0{,}375 \cdot 0{,}625\left(\dfrac{1}{150} + \dfrac{1}{90}\right)}} \approx 1{,}0328
+$$
+
+```r
+prop.test(c(60, 30), c(150, 90), correct = FALSE)$p.value
+```
+
+```text
+[1] 0.3016996
+```
+
+The p-value is 0,3017: that 6,7 % difference may be due to chance.
+
+## The interval for the difference
+
+<Explica concepto="intervalo-para-la-diferencia">
+
+A confidence interval for a difference has the usual form:
+
+$$
+\text{difference} \pm \text{critical value} \cdot \text{standard error}
+$$
+
+- **Two means:** the standard error of the test (with common variance or Welch's) and the critical value of its t.
+- **Two proportions:** $\sqrt{\dfrac{\hat{p}_1(1 - \hat{p}_1)}{n_1} + \dfrac{\hat{p}_2(1 - \hat{p}_2)}{n_2}}$ and the critical value of the normal.
+
+</Explica>
+
+If the interval **contains 0**, there is no evidence of a difference. For the versions of the app, the 95 % one is $4 \pm 2{,}0687 \cdot 1{,}8920$, that is, from 0,09 to 7,91: 0 is outside, but only just.
+
+With proportions $\hat{p}$ is not pooled, because here we do not assume that they are equal.

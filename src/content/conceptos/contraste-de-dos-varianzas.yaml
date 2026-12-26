@@ -1,0 +1,14 @@
+nombre: { es: "Contraste de dos varianzas", en: "Test for two variances" }
+tipo: metodo
+definicion:
+  es: "Compara las varianzas de dos poblaciones normales con su cociente, que sigue una F de Fisher."
+  en: "Compares the variances of two normal populations with their quotient, which follows a Fisher's F."
+formula: "F = \\dfrac{s_1^2}{s_2^2}"
+ejemplo:
+  es: "$F = \\dfrac{25}{16} = 1{,}5625$ con 14 y 9 grados de libertad."
+  en: "$F = \\dfrac{25}{16} = 1{,}5625$ with 14 and 9 degrees of freedom."
+alias: { es: ["F de Fisher", "var.test", "pf"], en: ["Fisher's F", "F-test", "var.test", "pf"] }
+relacionados: [contraste-de-dos-medias, cuasivarianza, grados-de-libertad]
+errores:
+  - es: "Dividir las desviaciones típicas en lugar de las varianzas."
+    en: "Dividing the standard deviations instead of the variances."

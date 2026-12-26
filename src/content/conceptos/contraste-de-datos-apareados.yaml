@@ -1,0 +1,14 @@
+nombre: { es: "Contraste de datos apareados", en: "Paired test" }
+tipo: metodo
+definicion:
+  es: "Se restan los datos de cada pareja y se contrasta si la media de las diferencias es 0."
+  en: "The data of each pair are subtracted and we test whether the mean of the differences is 0."
+formula: "t = \\dfrac{\\bar{d}}{s_d/\\sqrt{n}}"
+ejemplo:
+  es: "Con diferencias 4, 5, 1, 5, 7 y 2, $t \\approx 4{,}4721$ con 5 grados de libertad."
+  en: "With differences 4, 5, 1, 5, 7 and 2, $t \\approx 4{,}4721$ with 5 degrees of freedom."
+alias: { es: ["paired = TRUE"], en: ["paired = TRUE"] }
+relacionados: [muestras-independientes-y-apareadas, contraste-para-la-media]
+errores:
+  - es: "Contar los datos en lugar de las parejas."
+    en: "Counting the data instead of the pairs."

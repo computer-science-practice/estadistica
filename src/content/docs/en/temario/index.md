@@ -28,7 +28,7 @@ A full explanation of each topic in the subject.
 10. [Distribution of the mean and the central limit theorem](tema-10/)
 11. [Confidence intervals](tema-11/)
 12. [Hypothesis testing](tema-12/)
-13. Two-sample tests
+13. [Two-sample tests](tema-13/)
 14. Contingency tables and the chi-squared test
 15. Analysis of variance (ANOVA)
 

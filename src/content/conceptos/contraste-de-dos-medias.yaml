@@ -1,0 +1,14 @@
+nombre: { es: "Contraste de dos medias", en: "Test for two means" }
+tipo: metodo
+definicion:
+  es: "Con muestras independientes y varianzas iguales, usa una varianza común y la t con $n_1 + n_2 - 2$ grados de libertad."
+  en: "With independent samples and equal variances, it uses a common variance and the t with $n_1 + n_2 - 2$ degrees of freedom."
+formula: "t = \\dfrac{\\bar{x}_1 - \\bar{x}_2}{s_p\\sqrt{\\dfrac{1}{n_1} + \\dfrac{1}{n_2}}}"
+ejemplo:
+  es: "Con $n = 10$ y 15, medias 24 y 20, y $s = 4$ y 5: $t \\approx 2{,}1142$."
+  en: "With $n = 10$ and 15, means 24 and 20, and $s = 4$ and 5: $t \\approx 2{,}1142$."
+alias: { es: ["varianza común", "varianza ponderada", "var.equal"], en: ["pooled variance", "var.equal"] }
+relacionados: [contraste-de-welch, contraste-de-dos-varianzas, intervalo-para-la-diferencia]
+errores:
+  - es: "Hacer la media de $s_1$ y $s_2$ en lugar de la de las varianzas con sus pesos."
+    en: "Averaging $s_1$ and $s_2$ instead of the weighted variances."
