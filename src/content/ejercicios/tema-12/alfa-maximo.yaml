@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- nivel-de-significacion
+enunciado:
+  es: El p-valor es 0,038. ¿Con cuál de estos niveles **no** se rechaza $H_0$?
+  en: The p-value is 0,038. With which of these levels is $H_0$ **not** rejected?
+opciones:
+- texto:
+    es: $\alpha$ del 5 %
+    en: $\alpha$ of 5 %
+  porque:
+    es: '$0{,}038 < 0{,}05$: se rechaza.'
+    en: '$0{,}038 < 0{,}05$: it is rejected.'
+- texto:
+    es: $\alpha$ del 1 %
+    en: $\alpha$ of 1 %
+  correcta: true
+  porque:
+    es: $0{,}038 > 0{,}01$.
+    en: $0{,}038 > 0{,}01$.
+- texto:
+    es: $\alpha$ del 10 %
+    en: $\alpha$ of 10 %
+  porque:
+    es: '$0{,}038 < 0{,}1$: se rechaza.'
+    en: '$0{,}038 < 0{,}1$: it is rejected.'
+- texto:
+    es: $\alpha$ del 4 %
+    en: $\alpha$ of 4 %
+  porque:
+    es: '$0{,}038 < 0{,}04$: se rechaza.'
+    en: '$0{,}038 < 0{,}04$: it is rejected.'
+pistas:
+- es: No se rechaza si el p-valor es mayor.
+  en: It is not rejected if the p-value is larger.
+explicacion:
+  es: El p-valor es el $\alpha$ más pequeño con el que se rechazaría ([[nivel-de-significacion]]).
+  en: The p-value is the smallest $\alpha$ with which it would be rejected ([[nivel-de-significacion|significance
+    level]]).

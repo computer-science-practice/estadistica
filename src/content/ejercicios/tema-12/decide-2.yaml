@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nivel-de-significacion
+enunciado:
+  es: El p-valor de un contraste es $0{,}21$ y $\alpha = 0{,}05$. ¿Qué se decide?
+  en: The p-value of a test is $0{,}21$ and $\alpha = 0{,}05$. What is decided?
+opciones:
+- texto:
+    es: No se rechaza $H_0$
+    en: $H_0$ is not rejected
+  correcta: true
+  porque:
+    es: No hay pruebas suficientes en contra.
+    en: There is not enough evidence against it.
+- texto:
+    es: Se rechaza $H_1$
+    en: $H_1$ is rejected
+  porque:
+    es: La decisión es siempre sobre $H_0$.
+    en: The decision is always about $H_0$.
+- texto:
+    es: Se rechaza $H_0$
+    en: $H_0$ is rejected
+  porque:
+    es: El p-valor es mayor que $\alpha$.
+    en: The p-value is larger than $\alpha$.
+- texto:
+    es: Se demuestra que $H_0$ es cierta
+    en: $H_0$ is proved to be true
+  porque:
+    es: Un contraste nunca demuestra $H_0$.
+    en: A test never proves $H_0$.
+pistas:
+- es: Compara el p-valor con $\alpha$.
+  en: Compare the p-value with $\alpha$.
+explicacion:
+  es: $0{,}21 > 0{,}05$ ([[nivel-de-significacion]]).
+  en: $0{,}21 > 0{,}05$ ([[nivel-de-significacion|significance level]]).

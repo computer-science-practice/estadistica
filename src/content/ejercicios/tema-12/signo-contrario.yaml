@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- p-valor
+enunciado:
+  es: '$H_1: \mu > 20$ y la media de la muestra es **19**. ¿Cómo es el p-valor?'
+  en: '$H_1: \mu > 20$ and the sample mean is **19**. What is the p-value like?'
+opciones:
+- texto:
+    es: Menor que 0,05
+    en: Less than 0,05
+  porque:
+    es: Para eso la media tendría que ser mucho mayor que 20.
+    en: For that the mean would have to be much larger than 20.
+- texto:
+    es: Mayor que 0,5
+    en: Greater than 0,5
+  correcta: true
+  porque:
+    es: Los datos van en contra de $H_1$.
+    en: The data go against $H_1$.
+- texto:
+    es: Igual a 0,5
+    en: Equal to 0,5
+  porque:
+    es: Solo si la media fuera justo 20.
+    en: Only if the mean were exactly 20.
+- texto:
+    es: Negativo, porque $z$ lo es
+    en: Negative, because $z$ is
+  porque:
+    es: Una probabilidad no es negativa.
+    en: A probability is not negative.
+pistas:
+- es: El p-valor es la cola derecha y $z$ es negativo.
+  en: The p-value is the right tail and $z$ is negative.
+explicacion:
+  es: Con $z < 0$, a la derecha queda más de la mitad ([[p-valor]]).
+  en: With $z < 0$, more than half is on the right ([[p-valor|p-value]]).

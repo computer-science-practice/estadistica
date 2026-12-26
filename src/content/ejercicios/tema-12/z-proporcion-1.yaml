@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-para-una-proporcion
+enunciado:
+  es: '$H_0: p = 0{,}5$ y $H_1: p > 0{,}5$. En una muestra de $100$ lo cumplen $65$. ¿Cuánto vale el estadístico
+    $z$?'
+  en: '$H_0: p = 0{,}5$ and $H_1: p > 0{,}5$. In a sample of $100$, $65$ meet it. What is the statistic
+    $z$?'
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $z =$
+  en: $z =$
+decimales: 4
+pistas:
+- es: En el error estándar va $p_0$.
+  en: The standard error uses $p_0$.
+explicacion:
+  es: $z = \dfrac{0{,}65 - 0{,}5}{\sqrt{0{,}5 \cdot 0{,}5/100}} \approx 3$ ([[contraste-para-una-proporcion]]).
+  en: $z = \dfrac{0{,}65 - 0{,}5}{\sqrt{0{,}5 \cdot 0{,}5/100}} \approx 3$ ([[contraste-para-una-proporcion|test
+    for a proportion]]).

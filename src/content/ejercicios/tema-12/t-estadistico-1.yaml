@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-para-la-media
+enunciado:
+  es: 'Se contrasta $H_0: \mu = 25$. En $16$ datos de una población normal, $\bar{x} = 27$ y $s = 4$.
+    ¿Cuánto vale el estadístico $t$?'
+  en: '$H_0: \mu = 25$ is tested. In $16$ data from a normal population, $\bar{x} = 27$ and $s = 4$. What
+    is the statistic $t$?'
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $t =$
+  en: $t =$
+decimales: 4
+pistas:
+- es: El error estándar es $\dfrac{s}{\sqrt{n}}$.
+  en: The standard error is $\dfrac{s}{\sqrt{n}}$.
+explicacion:
+  es: $t = \dfrac{27 - 25}{4/4} = \dfrac{2}{1} = 2$, con $15$ grados de libertad ([[contraste-para-la-media]]).
+  en: $t = \dfrac{27 - 25}{4/4} = \dfrac{2}{1} = 2$, with $15$ degrees of freedom ([[contraste-para-la-media|test
+    for the mean]]).

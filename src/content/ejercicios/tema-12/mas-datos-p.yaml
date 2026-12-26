@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- estadistico-de-contraste
+enunciado:
+  es: Con 25 datos sale $z = 1$. Con 100 datos salen la misma $\bar{x}$ y la misma $\sigma$. ¿Cuánto vale
+    ahora $z$?
+  en: With 25 data we get $z = 1$. With 100 data we get the same $\bar{x}$ and the same $\sigma$. What
+    is $z$ now?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $z =$
+  en: $z =$
+pistas:
+- es: El error estándar baja a la mitad.
+  en: The standard error halves.
+explicacion:
+  es: '$z$ se multiplica por $\sqrt{\dfrac{100}{25}} = 2$: la misma diferencia es ahora más creíble ([[estadistico-de-contraste]]).'
+  en: '$z$ is multiplied by $\sqrt{\dfrac{100}{25}} = 2$: the same difference is now more credible ([[estadistico-de-contraste|test
+    statistic]]).'

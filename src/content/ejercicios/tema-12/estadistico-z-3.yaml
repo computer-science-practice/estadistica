@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- estadistico-de-contraste
+enunciado:
+  es: '$H_0: \mu = 300$. Con $\sigma = 21$ conocida, una muestra de $36$ da $\bar{x} = 307$. ¿Cuánto vale
+    el estadístico $z$?'
+  en: '$H_0: \mu = 300$. With known $\sigma = 21$, a sample of $36$ gives $\bar{x} = 307$. What is the
+    statistic $z$?'
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $z =$
+  en: $z =$
+pistas:
+- es: Diferencia entre error estándar.
+  en: Difference over standard error.
+explicacion:
+  es: $z = \dfrac{307 - 300}{21/6} = 2$ ([[estadistico-de-contraste]]).
+  en: $z = \dfrac{307 - 300}{21/6} = 2$ ([[estadistico-de-contraste|test statistic]]).

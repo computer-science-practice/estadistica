@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- p-valor
+enunciado:
+  es: 'Con $15$ datos y $H_1: \mu > 50$ sale $t = 2{,}1$. Con la salida de R, ¿cuál es el p-valor?'
+  en: 'With $15$ data and $H_1: \mu > 50$ we get $t = 2{,}1$. With the R output, what is the p-value?'
+figura:
+  codigo:
+    es: '> round(pt(2.1, df = 14), 4)
+
+      [1] 0.9728'
+    en: '> round(pt(2.1, df = 14), 4)
+
+      [1] 0.9728'
+respuesta:
+  valor: 0,0272
+decimales: 3
+pistas:
+- es: '`pt` da la cola izquierda.'
+  en: '`pt` gives the left tail.'
+explicacion:
+  es: 'Es la cola derecha: 1 menos lo que da `pt`, $0{,}0272$ ([[p-valor]]).'
+  en: 'It is the right tail: 1 minus what `pt` gives, $0{,}0272$ ([[p-valor|p-value]]).'

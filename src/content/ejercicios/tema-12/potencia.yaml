@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- errores-tipo-i-y-ii
+enunciado:
+  es: La probabilidad de error de tipo II es 0,15. ¿Cuál es la potencia del contraste?
+  en: The probability of a type II error is 0,15. What is the power of the test?
+respuesta:
+  valor: 0,85
+pistas:
+- es: Es la probabilidad de detectar el problema.
+  en: It is the probability of detecting the problem.
+explicacion:
+  es: $1 - \beta = 1 - 0{,}15 = 0{,}85$ ([[errores-tipo-i-y-ii]]).
+  en: $1 - \beta = 1 - 0{,}15 = 0{,}85$ ([[errores-tipo-i-y-ii|type I and II errors]]).

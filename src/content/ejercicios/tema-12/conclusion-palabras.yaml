@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-de-hipotesis
+enunciado:
+  es: '$H_0$: la espera media es de 5 minutos. $H_1$: es mayor. El p-valor es 0,02 y $\alpha = 0{,}05$.
+    ¿Cuál es la mejor conclusión?'
+  en: '$H_0$: the mean wait is 5 minutes. $H_1$: it is longer. The p-value is 0,02 and $\alpha = 0{,}05$.
+    What is the best conclusion?'
+opciones:
+- texto:
+    es: El 98 % de las esperas pasa de 5 minutos
+    en: 98 % of the waits are over 5 minutes
+  porque:
+    es: Habla de la media, no de cada espera.
+    en: It is about the mean, not each wait.
+- texto:
+    es: La espera media es un 2 % mayor que 5
+    en: The mean wait is 2 % longer than 5
+  porque:
+    es: El p-valor no mide cuánto.
+    en: The p-value does not measure how much.
+- texto:
+    es: Hay un 2 % de probabilidad de que la media sea 5
+    en: There is a 2 % probability that the mean is 5
+  porque:
+    es: El p-valor no es eso.
+    en: That is not what the p-value is.
+- texto:
+    es: Hay pruebas de que la espera media pasa de 5 minutos
+    en: There is evidence that the mean wait is over 5 minutes
+  correcta: true
+  porque:
+    es: Se rechaza $H_0$ a favor de $H_1$.
+    en: $H_0$ is rejected in favour of $H_1$.
+pistas:
+- es: $0{,}02 < 0{,}05$.
+  en: $0{,}02 < 0{,}05$.
+explicacion:
+  es: Se decide y se explica con las palabras del problema ([[contraste-de-hipotesis]]).
+  en: We decide and explain it in the words of the problem ([[contraste-de-hipotesis|hypothesis test]]).

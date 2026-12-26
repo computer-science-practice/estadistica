@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nivel-de-significacion
+enunciado:
+  es: Con esta salida y $\alpha = 0{,}05$, ¿qué se concluye?
+  en: With this output and $\alpha = 0{,}05$, what is the conclusion?
+figura:
+  codigo:
+    es: "\tOne Sample t-test\n\ndata:  viajes$distancia\nt = 0.88198, df = 239, p-value = 0.3787\nalternative\
+      \ hypothesis: true mean is not equal to 3\n95 percent confidence interval:\n 2.911596 3.231737\n\
+      sample estimates:\nmean of x\n 3.071667"
+    en: "\tOne Sample t-test\n\ndata:  trips$distance\nt = 0.88198, df = 239, p-value = 0.3787\nalternative\
+      \ hypothesis: true mean is not equal to 3\n95 percent confidence interval:\n 2.911596 3.231737\n\
+      sample estimates:\nmean of x\n 3.071667"
+opciones:
+- texto:
+    es: Se ha demostrado que la media es 3
+    en: It has been proved that the mean is 3
+  porque:
+    es: No rechazar no es demostrar.
+    en: Not rejecting is not proving.
+- texto:
+    es: La media es mayor que 3, porque $t$ es positivo
+    en: The mean is larger than 3, because $t$ is positive
+  porque:
+    es: $t$ es menor que un error estándar.
+    en: $t$ is less than one standard error.
+- texto:
+    es: No hay pruebas de que la media sea distinta de 3
+    en: There is no evidence that the mean is different from 3
+  correcta: true
+  porque:
+    es: El p-valor es mayor que 0,05.
+    en: The p-value is larger than 0,05.
+- texto:
+    es: La media es distinta de 3, porque sale 3,07
+    en: The mean is different from 3, because it is 3,07
+  porque:
+    es: La diferencia puede ser del azar.
+    en: The difference may be due to chance.
+pistas:
+- es: Busca `p-value`.
+  en: Look for `p-value`.
+explicacion:
+  es: El p-valor, $0{,}3787$, es mucho mayor que $0{,}05$ ([[nivel-de-significacion]]).
+  en: The p-value, $0{,}3787$, is much larger than $0{,}05$ ([[nivel-de-significacion|significance level]]).

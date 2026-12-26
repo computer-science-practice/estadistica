@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- p-valor
+enunciado:
+  es: 'En un contraste con $H_1: \mu \ne 8$ sale $z = 2{,}3$. ¿Cuál es el p-valor?'
+  en: 'In a test with $H_1: \mu \ne 8$ we get $z = 2{,}3$. What is the p-value?'
+respuesta:
+  valor: 0,021448
+decimales: 4
+pistas:
+- es: Son las dos colas.
+  en: It is both tails.
+explicacion:
+  es: $2 \cdot P(Z > 2{,}3) \approx 0{,}0214$ ([[p-valor]]).
+  en: $2 \cdot P(Z > 2{,}3) \approx 0{,}0214$ ([[p-valor|p-value]]).

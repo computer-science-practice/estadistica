@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- p-valor
+enunciado:
+  es: ¿Qué es el p-valor?
+  en: What is the p-value?
+opciones:
+- texto:
+    es: El límite que se fija antes de ver los datos
+    en: The limit that is set before seeing the data
+  porque:
+    es: Eso es $\alpha$.
+    en: That is $\alpha$.
+- texto:
+    es: La probabilidad de equivocarse al rechazar $H_1$
+    en: The probability of being wrong when rejecting $H_1$
+  porque:
+    es: No se rechaza $H_1$.
+    en: $H_1$ is not rejected.
+- texto:
+    es: La probabilidad de que $H_0$ sea cierta con estos datos
+    en: The probability that $H_0$ is true given these data
+  porque:
+    es: $H_0$ es cierta o no; no tiene probabilidad.
+    en: $H_0$ is true or not; it has no probability.
+- texto:
+    es: La probabilidad de datos así o más extremos si $H_0$ es cierta
+    en: The probability of data like these or more extreme if $H_0$ is true
+  correcta: true
+  porque:
+    es: Se calcula suponiendo $H_0$.
+    en: It is computed assuming $H_0$.
+pistas:
+- es: ¿Qué se da por cierto al calcularlo?
+  en: What is taken as true when computing it?
+explicacion:
+  es: Pequeño quiere decir que los datos encajan mal con $H_0$ ([[p-valor]]).
+  en: Small means that the data do not fit $H_0$ well ([[p-valor|p-value]]).

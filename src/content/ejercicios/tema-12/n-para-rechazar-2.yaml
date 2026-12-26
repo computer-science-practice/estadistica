@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- estadistico-de-contraste
+enunciado:
+  es: 'La media de la muestra sale $1$ por encima de $\mu_0$, y $\sigma = 6$ es conocida. ¿A partir de
+    qué $n$ se rechazaría $H_0$ con $H_1: \mu > \mu_0$ y $\alpha = 0{,}05$? Usa 1,645.'
+  en: 'The sample mean is $1$ above $\mu_0$, and $\sigma = 6$ is known. From which $n$ on would $H_0$
+    be rejected with $H_1: \mu > \mu_0$ and $\alpha = 0{,}05$? Use 1,645.'
+respuesta:
+  valor: '98'
+etiqueta:
+  es: $n \ge$
+  en: $n \ge$
+pistas:
+- es: $\dfrac{1}{6/\sqrt{n}} \ge 1{,}645$.
+  en: $\dfrac{1}{6/\sqrt{n}} \ge 1{,}645$.
+explicacion:
+  es: '$n \ge \left(\dfrac{1{,}645 \cdot 6}{1}\right)^2 \approx 97{,}42$: $98$ datos ([[estadistico-de-contraste]]).'
+  en: '$n \ge \left(\dfrac{1{,}645 \cdot 6}{1}\right)^2 \approx 97{,}42$: $98$ data ([[estadistico-de-contraste|test
+    statistic]]).'

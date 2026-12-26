@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- p-valor
+enunciado:
+  es: 'En un contraste con $H_1: \mu \ne 100$ sale $z = -0{,}6$. ¿Cuál es el p-valor?'
+  en: 'In a test with $H_1: \mu \ne 100$ we get $z = -0{,}6$. What is the p-value?'
+respuesta:
+  valor: 0,548506
+decimales: 4
+pistas:
+- es: Son las dos colas.
+  en: It is both tails.
+explicacion:
+  es: $2 \cdot P(Z > 0{,}6) \approx 0{,}5485$ ([[p-valor]]).
+  en: $2 \cdot P(Z > 0{,}6) \approx 0{,}5485$ ([[p-valor|p-value]]).

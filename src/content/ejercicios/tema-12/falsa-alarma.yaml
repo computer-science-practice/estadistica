@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- errores-tipo-i-y-ii
+enunciado:
+  es: Se para una máquina porque el contraste rechaza que esté bien, y resulta que **estaba bien**. ¿Qué
+    ha pasado?
+  en: A machine is stopped because the test rejects that it works well, and it turns out that it **was
+    fine**. What has happened?
+opciones:
+- texto:
+    es: Un error de tipo II
+    en: A type II error
+  porque:
+    es: Eso sería no parar una máquina estropeada.
+    en: That would be not stopping a broken machine.
+- texto:
+    es: Un error de cálculo
+    en: A calculation mistake
+  porque:
+    es: Pasa aunque las cuentas estén bien.
+    en: It happens even if the calculations are right.
+- texto:
+    es: Un error de tipo I
+    en: A type I error
+  correcta: true
+  porque:
+    es: Se rechaza $H_0$ siendo cierta.
+    en: $H_0$ is rejected when it is true.
+- texto:
+    es: Una decisión acertada
+    en: A right decision
+  porque:
+    es: La máquina estaba bien.
+    en: The machine was fine.
+pistas:
+- es: Es una falsa alarma.
+  en: It is a false alarm.
+explicacion:
+  es: Ocurre con probabilidad $\alpha$ cuando $H_0$ es cierta ([[errores-tipo-i-y-ii]]).
+  en: It happens with probability $\alpha$ when $H_0$ is true ([[errores-tipo-i-y-ii|type I and II errors]]).

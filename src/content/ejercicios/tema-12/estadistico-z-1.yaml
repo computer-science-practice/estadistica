@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- estadistico-de-contraste
+enunciado:
+  es: '$H_0: \mu = 50$. Con $\sigma = 8$ conocida, una muestra de $64$ da $\bar{x} = 52$. ¿Cuánto vale
+    el estadístico $z$?'
+  en: '$H_0: \mu = 50$. With known $\sigma = 8$, a sample of $64$ gives $\bar{x} = 52$. What is the statistic
+    $z$?'
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $z =$
+  en: $z =$
+pistas:
+- es: Diferencia entre error estándar.
+  en: Difference over standard error.
+explicacion:
+  es: $z = \dfrac{52 - 50}{8/8} = 2$ ([[estadistico-de-contraste]]).
+  en: $z = \dfrac{52 - 50}{8/8} = 2$ ([[estadistico-de-contraste|test statistic]]).

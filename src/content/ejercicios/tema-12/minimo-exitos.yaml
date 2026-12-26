@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- region-critica
+enunciado:
+  es: 'Con $H_0: p = 0{,}5$, $H_1: p > 0{,}5$, $n = 100$ y $\alpha = 0{,}05$, ¿cuántos éxitos hacen falta,
+    como mínimo, para rechazar? (Normal, sin corrección).'
+  en: 'With $H_0: p = 0{,}5$, $H_1: p > 0{,}5$, $n = 100$ and $\alpha = 0{,}05$, how many successes are
+    needed, at least, to reject? (Normal, without correction).'
+respuesta:
+  valor: '59'
+pistas:
+- es: $z \ge 1{,}645$ y el error estándar es 0,05.
+  en: $z \ge 1{,}645$ and the standard error is 0,05.
+explicacion:
+  es: '$\hat{p} \ge 0{,}5 + 1{,}645 \cdot 0{,}05 = 0{,}58225$: con 58 no llega y con 59 sí ([[region-critica]]).'
+  en: '$\hat{p} \ge 0{,}5 + 1{,}645 \cdot 0{,}05 = 0{,}58225$: 58 is not enough and 59 is ([[region-critica|critical
+    region]]).'

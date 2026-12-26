@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-para-la-media
+enunciado:
+  es: Esta salida es bilateral. Si $H_1$ fuera $\mu > 2{,}9$, ¿cuál sería el p-valor?
+  en: This output is two-sided. If $H_1$ were $\mu > 2{,}9$, what would the p-value be?
+figura:
+  codigo:
+    es: "\tOne Sample t-test\n\ndata:  viajes$distancia\nt = 2.1126, df = 239, p-value = 0.03567\nalternative\
+      \ hypothesis: true mean is not equal to 2.9\n95 percent confidence interval:\n 2.911596 3.231737\n\
+      sample estimates:\nmean of x\n 3.071667"
+    en: "\tOne Sample t-test\n\ndata:  trips$distance\nt = 2.1126, df = 239, p-value = 0.03567\nalternative\
+      \ hypothesis: true mean is not equal to 2.9\n95 percent confidence interval:\n 2.911596 3.231737\n\
+      sample estimates:\nmean of x\n 3.071667"
+respuesta:
+  valor: 0,017834
+decimales: 4
+pistas:
+- es: $t$ es positivo, a favor de $H_1$.
+  en: $t$ is positive, in favour of $H_1$.
+explicacion:
+  es: 'Una sola cola: la mitad del bilateral ([[contraste-para-la-media]]).'
+  en: 'A single tail: half of the two-sided one ([[contraste-para-la-media|test for the mean]]).'

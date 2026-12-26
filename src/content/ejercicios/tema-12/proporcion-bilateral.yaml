@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-para-una-proporcion
+enunciado:
+  es: 'Una moneda sale cara 230 de 400 veces. ¿Cuál es el p-valor **bilateral** de $H_0: p = 0{,}5$?'
+  en: 'A coin comes up heads 230 out of 400 times. What is the **two-sided** p-value of $H_0: p = 0{,}5$?'
+respuesta:
+  valor: 0,0027
+decimales: 4
+pistas:
+- es: El error estándar es 0,025.
+  en: The standard error is 0,025.
+explicacion:
+  es: '$z = \dfrac{0{,}575 - 0{,}5}{0{,}025} = 3$ y $2 \cdot P(Z > 3) \approx 0{,}0027$: la moneda no
+    parece equilibrada ([[contraste-para-una-proporcion]]).'
+  en: '$z = \dfrac{0{,}575 - 0{,}5}{0{,}025} = 3$ and $2 \cdot P(Z > 3) \approx 0{,}0027$: the coin does
+    not seem fair ([[contraste-para-una-proporcion|test for a proportion]]).'

@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- p-valor
+enunciado:
+  es: 'Con $12$ datos y $H_1: \mu \ne 7$ sale $t = 2{,}4$. Con la salida de R, ¿cuál es el p-valor?'
+  en: 'With $12$ data and $H_1: \mu \ne 7$ we get $t = 2{,}4$. With the R output, what is the p-value?'
+figura:
+  codigo:
+    es: '> round(pt(2.4, df = 11), 4)
+
+      [1] 0.9824'
+    en: '> round(pt(2.4, df = 11), 4)
+
+      [1] 0.9824'
+respuesta:
+  valor: 0,0352
+decimales: 3
+pistas:
+- es: '`pt` da la cola izquierda.'
+  en: '`pt` gives the left tail.'
+explicacion:
+  es: 'Son dos colas: el doble de la que queda más allá de $t$, $0{,}0352$ ([[p-valor]]).'
+  en: 'It is two tails: twice the one beyond $t$, $0{,}0352$ ([[p-valor|p-value]]).'

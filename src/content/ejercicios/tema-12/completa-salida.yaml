@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-para-la-media
+enunciado:
+  es: Falta el valor de `t` en la salida. ¿Cuál es, si $s = 6$?
+  en: The value of `t` is missing in the output. What is it, if $s = 6$?
+figura:
+  codigo:
+    es: "\tOne Sample t-test\n\ndata:  tiempos\nt = ?, df = 35, p-value = 0.01726\nalternative hypothesis:\
+      \ true mean is not equal to 20\n95 percent confidence interval:\n 20.46989 24.53011\nsample estimates:\n\
+      mean of x\n     22.5"
+    en: "\tOne Sample t-test\n\ndata:  times\nt = ?, df = 35, p-value = 0.01726\nalternative hypothesis:\
+      \ true mean is not equal to 20\n95 percent confidence interval:\n 20.46989 24.53011\nsample estimates:\n\
+      mean of x\n     22.5"
+respuesta:
+  valor: 2,5
+etiqueta:
+  es: $t =$
+  en: $t =$
+pistas:
+- es: $n = df + 1$.
+  en: $n = df + 1$.
+explicacion:
+  es: $n = 36$ y $t = \dfrac{22{,}5 - 20}{6/6} = 2{,}5$ ([[contraste-para-la-media]]).
+  en: $n = 36$ and $t = \dfrac{22{,}5 - 20}{6/6} = 2{,}5$ ([[contraste-para-la-media|test for the mean]]).

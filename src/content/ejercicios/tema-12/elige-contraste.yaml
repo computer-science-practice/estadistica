@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contraste-de-hipotesis
+enunciado:
+  es: Se tienen los minutos de espera de 45 llamadas y se quiere saber si **más de la cuarta parte** de
+    todas las llamadas espera más de 10 minutos. ¿Qué contraste se hace?
+  en: We have the waiting minutes of 45 calls and want to know whether **more than a quarter** of all
+    the calls wait over 10 minutes. Which test is done?
+opciones:
+- texto:
+    es: 'El de una media, con $H_1: \mu > 10$'
+    en: 'The one for a mean, with $H_1: \mu > 10$'
+  porque:
+    es: No se pregunta por la espera media.
+    en: The question is not about the mean wait.
+- texto:
+    es: 'El de una proporción, con $H_1: p > 0{,}25$'
+    en: 'The one for a proportion, with $H_1: p > 0{,}25$'
+  correcta: true
+  porque:
+    es: Se cuentan las que pasan de 10.
+    en: Those over 10 are counted.
+- texto:
+    es: 'El de una proporción, con $H_1: p > 10$'
+    en: 'The one for a proportion, with $H_1: p > 10$'
+  porque:
+    es: Una proporción no pasa de 1.
+    en: A proportion does not exceed 1.
+- texto:
+    es: 'El de una media, con $H_1: \mu > 0{,}25$'
+    en: 'The one for a mean, with $H_1: \mu > 0{,}25$'
+  porque:
+    es: 0,25 es una parte, no unos minutos.
+    en: 0,25 is a part, not some minutes.
+pistas:
+- es: ¿La pregunta es sobre cuánto o sobre qué parte?
+  en: Is the question about how much or what part?
+explicacion:
+  es: $\hat{p}$ es la parte de las 45 que espera más de 10 minutos ([[contraste-de-hipotesis]]).
+  en: $\hat{p}$ is the part of the 45 that waits over 10 minutes ([[contraste-de-hipotesis|hypothesis
+    test]]).

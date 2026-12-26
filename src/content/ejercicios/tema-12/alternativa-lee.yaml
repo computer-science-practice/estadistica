@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- hipotesis-nula-y-alternativa
+enunciado:
+  es: ¿Qué hipótesis se están contrastando?
+  en: Which hypotheses are being tested?
+figura:
+  codigo:
+    es: '> t.test(viajes$duracion, mu = 18, alternative = "less")$p.value'
+    en: '> t.test(trips$duration, mu = 18, alternative = "less")$p.value'
+opciones:
+- texto:
+    es: $\mu = 18$ frente a que $\mu > 18$
+    en: $\mu = 18$ against $\mu > 18$
+  porque:
+    es: Sería `"greater"`.
+    en: It would be `"greater"`.
+- texto:
+    es: $\mu = 18$ frente a que $\mu < 18$
+    en: $\mu = 18$ against $\mu < 18$
+  correcta: true
+  porque:
+    es: '`mu` va en $H_0$ y `alternative` es $H_1$.'
+    en: '`mu` goes in $H_0$ and `alternative` is $H_1$.'
+- texto:
+    es: $\mu < 18$ frente a que $\mu = 18$
+    en: $\mu < 18$ against $\mu = 18$
+  porque:
+    es: El igual va siempre en $H_0$.
+    en: The equals sign always goes in $H_0$.
+- texto:
+    es: $\mu = 18$ frente a que $\mu \ne 18$
+    en: $\mu = 18$ against $\mu \ne 18$
+  porque:
+    es: Sería sin `alternative`.
+    en: It would be without `alternative`.
+pistas:
+- es: '`less` es "menor".'
+  en: '`less` means smaller.'
+explicacion:
+  es: '$H_0: \mu = 18$ y $H_1: \mu < 18$ ([[hipotesis-nula-y-alternativa]]).'
+  en: '$H_0: \mu = 18$ and $H_1: \mu < 18$ ([[hipotesis-nula-y-alternativa|null and alternative hypotheses]]).'

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-para-la-media
+enunciado:
+  es: '$H_0: \mu = 205$ y $H_1: \mu \ne 205$, con $\sigma = 35$ conocida. En $100$ datos, $\bar{x} = 212$.
+    ¿Cuál es el p-valor?'
+  en: '$H_0: \mu = 205$ and $H_1: \mu \ne 205$, with known $\sigma = 35$. In $100$ data, $\bar{x} = 212$.
+    What is the p-value?'
+respuesta:
+  valor: 0,0455
+decimales: 3
+pistas:
+- es: Primero $z$ y después la cola (o las dos).
+  en: First $z$ and then the tail (or both).
+explicacion:
+  es: $z = \dfrac{212 - 205}{35/10} = 2$ y el p-valor es $2 \cdot P(Z > 2) \approx 0{,}0455$ ([[contraste-para-la-media]]).
+  en: $z = \dfrac{212 - 205}{35/10} = 2$ and the p-value is $2 \cdot P(Z > 2) \approx 0{,}0455$ ([[contraste-para-la-media|test
+    for the mean]]).

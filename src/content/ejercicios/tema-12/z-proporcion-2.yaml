@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-para-una-proporcion
+enunciado:
+  es: '$H_0: p = 0{,}16$ y $H_1: p < 0{,}16$. En una muestra de $400$ lo cumplen $52$. ¿Cuánto vale el
+    estadístico $z$?'
+  en: '$H_0: p = 0{,}16$ and $H_1: p < 0{,}16$. In a sample of $400$, $52$ meet it. What is the statistic
+    $z$?'
+respuesta:
+  valor: -1,636634
+etiqueta:
+  es: $z =$
+  en: $z =$
+decimales: 4
+pistas:
+- es: En el error estándar va $p_0$.
+  en: The standard error uses $p_0$.
+explicacion:
+  es: $z = \dfrac{0{,}13 - 0{,}16}{\sqrt{0{,}16 \cdot 0{,}84/400}} \approx -1{,}6366$ ([[contraste-para-una-proporcion]]).
+  en: $z = \dfrac{0{,}13 - 0{,}16}{\sqrt{0{,}16 \cdot 0{,}84/400}} \approx -1{,}6366$ ([[contraste-para-una-proporcion|test
+    for a proportion]]).

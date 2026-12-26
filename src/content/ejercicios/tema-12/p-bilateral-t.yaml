@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- p-valor
+enunciado:
+  es: ¿Qué instrucción da el p-valor **bilateral** para $t = -2{,}1$ con 30 datos?
+  en: Which instruction gives the **two-sided** p-value for $t = -2{,}1$ with 30 data?
+opciones:
+- texto:
+    es: '`1 - pt(-2.1, df = 30)`'
+    en: '`1 - pt(-2.1, df = 30)`'
+  porque:
+    es: Ni es la cola ni son los grados de libertad.
+    en: It is neither the tail nor the degrees of freedom.
+- texto:
+    es: '`2 * pt(-2.1, df = 29)`'
+    en: '`2 * pt(-2.1, df = 29)`'
+  correcta: true
+  porque:
+    es: Dos veces la cola izquierda.
+    en: Twice the left tail.
+- texto:
+    es: '`2 * pt(2.1, df = 29)`'
+    en: '`2 * pt(2.1, df = 29)`'
+  porque:
+    es: 'Da más de 1: hay que usar el negativo.'
+    en: 'It gives more than 1: the negative must be used.'
+- texto:
+    es: '`pt(-2.1, df = 29)`'
+    en: '`pt(-2.1, df = 29)`'
+  porque:
+    es: Es una sola cola.
+    en: It is a single tail.
+pistas:
+- es: '`pt` da lo que queda a la izquierda.'
+  en: '`pt` gives what is on the left.'
+explicacion:
+  es: $2 \cdot P(T_{29} \le -2{,}1) \approx 0{,}0445$ ([[p-valor]]).
+  en: $2 \cdot P(T_{29} \le -2{,}1) \approx 0{,}0445$ ([[p-valor|p-value]]).

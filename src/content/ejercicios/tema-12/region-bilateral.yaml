@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- region-critica
+enunciado:
+  es: Con la normal, contraste bilateral y $\alpha = 0{,}05$, ¿con cuál de estos valores de $z$ se rechaza
+    $H_0$?
+  en: With the normal, a two-sided test and $\alpha = 0{,}05$, with which of these values of $z$ is $H_0$
+    rejected?
+opciones:
+- texto:
+    es: Con $z = -1{,}7$
+    en: With $z = -1{,}7$
+  porque:
+    es: No llega a −1,96.
+    en: It does not reach −1,96.
+- texto:
+    es: Con $z = 0{,}05$
+    en: With $z = 0{,}05$
+  porque:
+    es: $\alpha$ no es un valor de $z$.
+    en: $\alpha$ is not a value of $z$.
+- texto:
+    es: Con $z = 1{,}8$
+    en: With $z = 1{,}8$
+  porque:
+    es: Solo bastaría en un unilateral.
+    en: It would only be enough in a one-sided test.
+- texto:
+    es: Con $z = -2{,}1$
+    en: With $z = -2{,}1$
+  correcta: true
+  porque:
+    es: $2{,}1 > 1{,}96$.
+    en: $2{,}1 > 1{,}96$.
+pistas:
+- es: La región es $|z| \ge 1{,}96$.
+  en: The region is $|z| \ge 1{,}96$.
+explicacion:
+  es: Cuentan las dos colas ([[region-critica]]).
+  en: Both tails count ([[region-critica|critical region]]).

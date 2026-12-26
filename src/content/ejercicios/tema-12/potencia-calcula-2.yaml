@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- errores-tipo-i-y-ii
+enunciado:
+  es: '$H_0: \mu = 20$, $H_1: \mu < 20$, $\sigma = 5$, $n = 25$ y $\alpha = 0{,}05$ (valor crítico 1,645).
+    Si la media real es $18$, ¿cuál es la **potencia**?'
+  en: '$H_0: \mu = 20$, $H_1: \mu < 20$, $\sigma = 5$, $n = 25$ and $\alpha = 0{,}05$ (critical value
+    1,645). If the real mean is $18$, what is the **power**?'
+respuesta:
+  valor: 0,638705
+decimales: 2
+pistas:
+- es: Halla la media a partir de la que se rechaza y calcula la probabilidad de pasarla con la media real.
+  en: Find the mean from which it is rejected and compute the probability of going beyond it with the
+    real mean.
+explicacion:
+  es: Se rechaza si $\bar{x} \le 20 - 1{,}645 \cdot 1 = 18{,}355$. Con $\mu = 18$, $z = \dfrac{18{,}355
+    - 18}{1} \approx 0{,}355$ y la potencia es $0{,}639$ ([[errores-tipo-i-y-ii]]).
+  en: It is rejected if $\bar{x} \le 20 - 1{,}645 \cdot 1 = 18{,}355$. With $\mu = 18$, $z = \dfrac{18{,}355
+    - 18}{1} \approx 0{,}355$ and the power is $0{,}639$ ([[errores-tipo-i-y-ii|type I and II errors]]).

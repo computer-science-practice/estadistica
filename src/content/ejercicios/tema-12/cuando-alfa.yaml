@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nivel-de-significacion
+enunciado:
+  es: ¿Cuándo se elige $\alpha$?
+  en: When is $\alpha$ chosen?
+opciones:
+- texto:
+    es: Antes de ver los datos
+    en: Before seeing the data
+  correcta: true
+  porque:
+    es: Así no se adapta al resultado.
+    en: That way it is not adapted to the result.
+- texto:
+    es: Lo calcula R con los datos
+    en: R computes it from the data
+  porque:
+    es: R calcula el p-valor.
+    en: R computes the p-value.
+- texto:
+    es: Después de calcular el p-valor
+    en: After computing the p-value
+  porque:
+    es: Se podría elegir para que salga lo que se quiere.
+    en: It could be chosen to get what we want.
+- texto:
+    es: Cuando no se rechaza $H_0$
+    en: When $H_0$ is not rejected
+  porque:
+    es: Subirlo entonces es hacer trampa.
+    en: Raising it then is cheating.
+pistas:
+- es: Es la regla del juego.
+  en: It is the rule of the game.
+explicacion:
+  es: Es la probabilidad de falsa alarma que se está dispuesto a aceptar ([[nivel-de-significacion]]).
+  en: It is the probability of a false alarm we are willing to accept ([[nivel-de-significacion|significance
+    level]]).

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contraste-para-una-proporcion
+enunciado:
+  es: En una encuesta a 900 personas, 477 apoyan la peatonalización. ¿Hay pruebas de que la apoya **más
+    de la mitad**, con $\alpha = 0{,}05$?
+  en: In a survey of 900 people, 477 support pedestrianisation. Is there evidence that **more than half**
+    support it, with $\alpha = 0{,}05$?
+opciones:
+- texto:
+    es: 'Sí: $z = 1{,}8$ y el p-valor es 0,036'
+    en: 'Yes: $z = 1{,}8$ and the p-value is 0,036'
+  correcta: true
+  porque:
+    es: El contraste es unilateral.
+    en: The test is one-sided.
+- texto:
+    es: 'No: el 53 % es casi la mitad'
+    en: 'No: 53 % is almost half'
+  porque:
+    es: Con 900 personas, 3 puntos ya dicen algo.
+    en: With 900 people, 3 points do say something.
+- texto:
+    es: Sí, porque 477 es más que 450
+    en: Yes, because 477 is more than 450
+  porque:
+    es: Eso solo se sabe de la muestra.
+    en: That is only known for the sample.
+- texto:
+    es: 'No: $z = 1{,}8$ y el p-valor es 0,072'
+    en: 'No: $z = 1{,}8$ and the p-value is 0,072'
+  porque:
+    es: Eso es el bilateral, y se pregunta "más de".
+    en: That is the two-sided one, and the question is "more than".
+pistas:
+- es: El error estándar es $\dfrac{0{,}5}{30}$.
+  en: The standard error is $\dfrac{0{,}5}{30}$.
+explicacion:
+  es: $z = \dfrac{0{,}53 - 0{,}5}{0{,}5/30} = 1{,}8$ y $P(Z > 1{,}8) = 0{,}0359$ ([[contraste-para-una-proporcion]]).
+  en: $z = \dfrac{0{,}53 - 0{,}5}{0{,}5/30} = 1{,}8$ and $P(Z > 1{,}8) = 0{,}0359$ ([[contraste-para-una-proporcion|test
+    for a proportion]]).

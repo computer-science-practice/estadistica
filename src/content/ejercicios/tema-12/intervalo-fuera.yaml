@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contraste-e-intervalo
+enunciado:
+  es: 'El intervalo del 95 % para $\mu$ es $(16{,}3;\ 18{,}1)$. En el contraste bilateral de $H_0: \mu
+    = 19$ con $\alpha = 0{,}05$, ¿qué pasa?'
+  en: 'The 95 % interval for $\mu$ is $(16{,}3;\ 18{,}1)$. In the two-sided test of $H_0: \mu = 19$ with
+    $\alpha = 0{,}05$, what happens?'
+opciones:
+- texto:
+    es: No se sabe sin el p-valor
+    en: It is unknown without the p-value
+  porque:
+    es: El intervalo ya lo dice.
+    en: The interval already tells it.
+- texto:
+    es: No se rechaza, porque está cerca
+    en: It is not rejected, because it is close
+  porque:
+    es: Solo importa si está dentro o fuera.
+    en: It only matters whether it is inside or outside.
+- texto:
+    es: Se rechaza, porque 19 está fuera
+    en: It is rejected, because 19 is outside
+  correcta: true
+  porque:
+    es: Es la misma decisión.
+    en: It is the same decision.
+- texto:
+    es: Se rechaza que la media esté en el intervalo
+    en: It is rejected that the mean is in the interval
+  porque:
+    es: Se rechaza el 19.
+    en: What is rejected is 19.
+pistas:
+- es: ¿Está dentro?
+  en: Is it inside?
+explicacion:
+  es: Con $\alpha = 0{,}05$, bilateral, coincide con el intervalo del 95 % ([[contraste-e-intervalo]]).
+  en: With $\alpha = 0{,}05$, two-sided, it matches the 95 % interval ([[contraste-e-intervalo|test and
+    interval]]).

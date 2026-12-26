@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-para-la-media
+enunciado:
+  es: 'Los tiempos de respuesta de una web, en segundos, son 3, 5, 4, 6 y 7 (población normal). Para $H_0:
+    \mu = 4$ y $H_1: \mu > 4$, ¿cuánto vale $t$?'
+  en: 'The response times of a website, in seconds, are 3, 5, 4, 6 and 7 (normal population). For $H_0:
+    \mu = 4$ and $H_1: \mu > 4$, what is $t$?'
+respuesta:
+  valor: 1,4142
+etiqueta:
+  es: $t =$
+  en: $t =$
+decimales: 4
+pistas:
+- es: $\bar{x} = 5$; calcula $s$ entre $n - 1$.
+  en: $\bar{x} = 5$; compute $s$ over $n - 1$.
+explicacion:
+  es: $s = \sqrt{\dfrac{4 + 0 + 1 + 1 + 4}{4}} \approx 1{,}5811$ y $t = \dfrac{5 - 4}{1{,}5811/\sqrt{5}}
+    \approx 1{,}4142$ ([[contraste-para-la-media]]).
+  en: $s = \sqrt{\dfrac{4 + 0 + 1 + 1 + 4}{4}} \approx 1{,}5811$ and $t = \dfrac{5 - 4}{1{,}5811/\sqrt{5}}
+    \approx 1{,}4142$ ([[contraste-para-la-media|test for the mean]]).

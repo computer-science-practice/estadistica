@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- errores-tipo-i-y-ii
+enunciado:
+  es: Se acepta un envío si, de 20 luces revisadas, falla **como mucho una**. Si el envío es malo (falla
+    el 15 %), ¿cuál es la probabilidad de **aceptarlo** (error de tipo II)?
+  en: A shipment is accepted if, out of 20 lights checked, **at most one** fails. If the shipment is bad
+    (15 % fail), what is the probability of **accepting it** (type II error)?
+respuesta:
+  valor: 0,1756
+decimales: 4
+pistas:
+- es: 'Es una binomial: 0 o 1 fallos.'
+  en: 'It is a binomial: 0 or 1 failures.'
+explicacion:
+  es: $0{,}85^{20} + 20 \cdot 0{,}15 \cdot 0{,}85^{19} \approx 0{,}0388 + 0{,}1368 = 0{,}1756$ ([[errores-tipo-i-y-ii]]).
+  en: $0{,}85^{20} + 20 \cdot 0{,}15 \cdot 0{,}85^{19} \approx 0{,}0388 + 0{,}1368 = 0{,}1756$ ([[errores-tipo-i-y-ii|type
+    I and II errors]]).

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-para-una-proporcion
+enunciado:
+  es: 'Un servicio promete que falla como mucho el 10 %. De 100 usos, fallan 16. Con $H_1: p > 0{,}1$,
+    ¿cuál es el p-valor?'
+  en: 'A service promises that at most 10 % fail. Out of 100 uses, 16 fail. With $H_1: p > 0{,}1$, what
+    is the p-value?'
+respuesta:
+  valor: 0,0228
+decimales: 4
+pistas:
+- es: El error estándar es 0,03.
+  en: The standard error is 0,03.
+explicacion:
+  es: $z = \dfrac{0{,}16 - 0{,}1}{0{,}03} = 2$ y $P(Z > 2) = 0{,}0228$ ([[contraste-para-una-proporcion]]).
+  en: $z = \dfrac{0{,}16 - 0{,}1}{0{,}03} = 2$ and $P(Z > 2) = 0{,}0228$ ([[contraste-para-una-proporcion|test
+    for a proportion]]).

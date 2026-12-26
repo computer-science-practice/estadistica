@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- nivel-de-significacion
+enunciado:
+  es: Alguien mira el p-valor cada día y para **en cuanto baja de 0,05**. ¿Qué pasa con las falsas alarmas?
+  en: Someone looks at the p-value every day and stops **as soon as it falls below 0,05**. What happens
+    to false alarms?
+opciones:
+- texto:
+    es: Son muchas más del 5 %, porque hay muchas oportunidades
+    en: They are far more than 5 %, because there are many chances
+  correcta: true
+  porque:
+    es: Cada mirada es otra ocasión de fallar.
+    en: Each look is another chance to fail.
+- texto:
+    es: No hay, porque el p-valor siempre acaba subiendo
+    en: There are none, because the p-value always ends up rising
+  porque:
+    es: Se para cuando está abajo.
+    en: They stop when it is low.
+- texto:
+    es: Son menos del 5 %, porque hay más datos cada día
+    en: They are less than 5 %, because there are more data each day
+  porque:
+    es: Si $H_0$ es cierta, más datos no bajan las falsas alarmas.
+    en: If $H_0$ is true, more data do not reduce false alarms.
+- texto:
+    es: Son justo el 5 %, porque $\alpha$ no ha cambiado
+    en: They are exactly 5 %, because $\alpha$ has not changed
+  porque:
+    es: $\alpha$ vale para un solo contraste.
+    en: $\alpha$ is for a single test.
+pistas:
+- es: ¿Cuántas veces se puede cruzar el límite?
+  en: How many times can the limit be crossed?
+explicacion:
+  es: El número de datos se fija antes, como $\alpha$ ([[nivel-de-significacion]]).
+  en: The number of data is set beforehand, like $\alpha$ ([[nivel-de-significacion|significance level]]).

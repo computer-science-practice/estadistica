@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- errores-tipo-i-y-ii
+enunciado:
+  es: ¿Qué hace que un contraste tenga **más potencia**?
+  en: What gives a test **more power**?
+opciones:
+- texto:
+    es: Que los datos estén más dispersos
+    en: The data being more spread out
+  porque:
+    es: Sube el error estándar y cuesta más.
+    en: The standard error rises and it is harder.
+- texto:
+    es: Tomar una muestra más pequeña
+    en: Taking a smaller sample
+  porque:
+    es: Menos datos, menos potencia.
+    en: Fewer data, less power.
+- texto:
+    es: Usar un $\alpha$ más pequeño
+    en: Using a smaller $\alpha$
+  porque:
+    es: 'Se pide más para rechazar: menos potencia.'
+    en: 'More is required to reject: less power.'
+- texto:
+    es: Que la media real esté más lejos de $\mu_0$
+    en: The real mean being further from $\mu_0$
+  correcta: true
+  porque:
+    es: Las diferencias grandes se detectan mejor.
+    en: Large differences are detected better.
+pistas:
+- es: ¿Cuándo es más fácil rechazar una $H_0$ falsa?
+  en: When is it easier to reject a false $H_0$?
+explicacion:
+  es: Depende de la diferencia, de $\sigma$, de $n$ y de $\alpha$ ([[errores-tipo-i-y-ii]]).
+  en: It depends on the difference, on $\sigma$, on $n$ and on $\alpha$ ([[errores-tipo-i-y-ii|type I
+    and II errors]]).

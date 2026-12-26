@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- errores-tipo-i-y-ii
+enunciado:
+  es: Se hacen 60 contrastes con $\alpha = 0{,}05$ y en todos $H_0$ es cierta. ¿Cuántos rechazos se esperan?
+  en: 60 tests are done with $\alpha = 0{,}05$ and $H_0$ is true in all of them. How many rejections are
+    expected?
+respuesta:
+  valor: '3'
+pistas:
+- es: $\alpha$ es la probabilidad de falsa alarma.
+  en: $\alpha$ is the probability of a false alarm.
+explicacion:
+  es: $60 \cdot 0{,}05 = 3$ falsas alarmas ([[errores-tipo-i-y-ii]]).
+  en: $60 \cdot 0{,}05 = 3$ false alarms ([[errores-tipo-i-y-ii|type I and II errors]]).

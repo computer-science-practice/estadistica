@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- region-critica
+enunciado:
+  es: Con 10 datos, contraste bilateral y $\alpha = 0{,}05$, sale $t = 2{,}1$. El valor crítico es `qt(0.975,
+    9)`, 2,2622. ¿Qué se decide?
+  en: With 10 data, a two-sided test and $\alpha = 0{,}05$, we get $t = 2{,}1$. The critical value is
+    `qt(0.975, 9)`, 2,2622. What is decided?
+opciones:
+- texto:
+    es: 'No se rechaza: 2,1 es positivo'
+    en: 'It is not rejected: 2,1 is positive'
+  porque:
+    es: En el bilateral cuentan los dos lados.
+    en: In the two-sided test both sides count.
+- texto:
+    es: 'Se rechaza: 2,1 pasa de 0,05'
+    en: 'It is rejected: 2,1 is over 0,05'
+  porque:
+    es: $\alpha$ se compara con el p-valor.
+    en: $\alpha$ is compared with the p-value.
+- texto:
+    es: 'No se rechaza: 2,1 no llega a 2,2622'
+    en: 'It is not rejected: 2,1 does not reach 2,2622'
+  correcta: true
+  porque:
+    es: Está fuera de la región crítica.
+    en: It is outside the critical region.
+- texto:
+    es: 'Se rechaza: 2,1 pasa de 1,96'
+    en: 'It is rejected: 2,1 is over 1,96'
+  porque:
+    es: Ese es el valor de la normal.
+    en: That is the value of the normal.
+pistas:
+- es: Compara $|t|$ con el valor crítico de la t.
+  en: Compare $|t|$ with the critical value of the t.
+explicacion:
+  es: Con la normal se habría rechazado sin deber ([[region-critica]]).
+  en: With the normal it would have been wrongly rejected ([[region-critica|critical region]]).

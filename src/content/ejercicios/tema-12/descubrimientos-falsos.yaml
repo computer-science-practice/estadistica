@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- errores-tipo-i-y-ii
+enunciado:
+  es: De 1000 ideas, solo 100 funcionan. Todas se contrastan con $\alpha = 0{,}05$ y potencia 0,8. De
+    las que salen **significativas**, ¿qué parte no funciona en realidad?
+  en: Of 1000 ideas, only 100 work. All are tested with $\alpha = 0{,}05$ and power 0,8. Of those that
+    come out **significant**, what part does not really work?
+respuesta:
+  valor: 0,36
+pistas:
+- es: Cuenta con 1000 ideas, como en los falsos positivos del tema 6.
+  en: Count with 1000 ideas, as in the false positives of topic 6.
+explicacion:
+  es: 'Falsas alarmas: $900 \cdot 0{,}05 = 45$; aciertos: $100 \cdot 0{,}8 = 80$; $\dfrac{45}{125} = 0{,}36$
+    ([[errores-tipo-i-y-ii]]).'
+  en: 'False alarms: $900 \cdot 0{,}05 = 45$; hits: $100 \cdot 0{,}8 = 80$; $\dfrac{45}{125} = 0{,}36$
+    ([[errores-tipo-i-y-ii|type I and II errors]]).'

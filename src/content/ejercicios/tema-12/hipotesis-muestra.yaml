@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- hipotesis-nula-y-alternativa
+enunciado:
+  es: '¿Qué hay mal en "$H_0: \bar{x} = 35$; $H_1: \bar{x} < 35$"?'
+  en: 'What is wrong with "$H_0: \bar{x} = 35$; $H_1: \bar{x} < 35$"?'
+opciones:
+- texto:
+    es: Falta el nivel de significación
+    en: The significance level is missing
+  porque:
+    es: No forma parte de las hipótesis.
+    en: It is not part of the hypotheses.
+- texto:
+    es: El igual tiene que ir en $H_1$
+    en: The equals sign must go in $H_1$
+  porque:
+    es: Va siempre en $H_0$.
+    en: It always goes in $H_0$.
+- texto:
+    es: Las hipótesis tienen que ser sobre $\mu$
+    en: The hypotheses must be about $\mu$
+  correcta: true
+  porque:
+    es: '$\bar{x}$ ya se conoce: no hay nada que contrastar.'
+    en: '$\bar{x}$ is already known: there is nothing to test.'
+- texto:
+    es: $H_1$ tiene que ser bilateral
+    en: $H_1$ must be two-sided
+  porque:
+    es: Puede ser unilateral.
+    en: It can be one-sided.
+pistas:
+- es: ¿Qué es lo desconocido?
+  en: What is unknown?
+explicacion:
+  es: '$H_0: \mu = 35$ y $H_1: \mu < 35$ ([[hipotesis-nula-y-alternativa]]).'
+  en: '$H_0: \mu = 35$ and $H_1: \mu < 35$ ([[hipotesis-nula-y-alternativa|null and alternative hypotheses]]).'

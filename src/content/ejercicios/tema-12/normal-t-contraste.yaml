@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contraste-para-la-media
+enunciado:
+  es: Se contrasta una media con 18 datos de una población normal y $\sigma$ desconocida. ¿Qué distribución
+    se usa?
+  en: A mean is tested with 18 data from a normal population and unknown $\sigma$. Which distribution
+    is used?
+opciones:
+- texto:
+    es: La normal estándar
+    en: The standard normal
+  porque:
+    es: Haría falta $\sigma$.
+    en: $\sigma$ would be needed.
+- texto:
+    es: La t con 18 grados de libertad
+    en: The t with 18 degrees of freedom
+  porque:
+    es: Es $n - 1$.
+    en: It is $n - 1$.
+- texto:
+    es: La binomial con $n = 18$
+    en: The binomial with $n = 18$
+  porque:
+    es: Se mide, no se cuenta.
+    en: It is measured, not counted.
+- texto:
+    es: La t con 17 grados de libertad
+    en: The t with 17 degrees of freedom
+  correcta: true
+  porque:
+    es: Se usa $s$.
+    en: $s$ is used.
+pistas:
+- es: Igual que en el intervalo.
+  en: The same as in the interval.
+explicacion:
+  es: $t = \dfrac{\bar{x} - \mu_0}{s/\sqrt{18}}$ ([[contraste-para-la-media]]).
+  en: $t = \dfrac{\bar{x} - \mu_0}{s/\sqrt{18}}$ ([[contraste-para-la-media|test for the mean]]).

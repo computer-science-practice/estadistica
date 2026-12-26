@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-para-la-media
+enunciado:
+  es: Se quiere saber si la duración media ha **bajado** de 18 minutos. ¿Qué instrucción se usa?
+  en: We want to know whether the mean duration has **fallen** below 18 minutes. Which instruction is
+    used?
+opciones:
+- texto:
+    es: '`t.test(x, mu = 18, alternative = "less")`'
+    en: '`t.test(x, mu = 18, alternative = "less")`'
+  correcta: true
+  porque:
+    es: '$H_1: \mu < 18$.'
+    en: '$H_1: \mu < 18$.'
+- texto:
+    es: '`t.test(x, mu = 18, alternative = "greater")`'
+    en: '`t.test(x, mu = 18, alternative = "greater")`'
+  porque:
+    es: Es para "ha subido".
+    en: It is for "it has gone up".
+- texto:
+    es: '`t.test(x, mu = 18)`'
+    en: '`t.test(x, mu = 18)`'
+  porque:
+    es: 'Es bilateral: "ha cambiado".'
+    en: 'It is two-sided: "it has changed".'
+- texto:
+    es: '`t.test(x < 18, alternative = "less")`'
+    en: '`t.test(x < 18, alternative = "less")`'
+  porque:
+    es: Falta `mu`, y se contrastan verdaderos y falsos.
+    en: '`mu` is missing, and trues and falses are tested.'
+pistas:
+- es: '`alternative` es $H_1$.'
+  en: '`alternative` is $H_1$.'
+explicacion:
+  es: Sin `alternative`, R hace el bilateral ([[contraste-para-la-media]]).
+  en: Without `alternative`, R does the two-sided one ([[contraste-para-la-media|test for the mean]]).

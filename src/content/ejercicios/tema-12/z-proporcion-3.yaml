@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-para-una-proporcion
+enunciado:
+  es: '$H_0: p = 0{,}36$ y $H_1: p \ne 0{,}36$. En una muestra de $100$ lo cumplen $45$. ¿Cuánto vale
+    el estadístico $z$?'
+  en: '$H_0: p = 0{,}36$ and $H_1: p \ne 0{,}36$. In a sample of $100$, $45$ meet it. What is the statistic
+    $z$?'
+respuesta:
+  valor: 1,875
+etiqueta:
+  es: $z =$
+  en: $z =$
+decimales: 4
+pistas:
+- es: En el error estándar va $p_0$.
+  en: The standard error uses $p_0$.
+explicacion:
+  es: $z = \dfrac{0{,}45 - 0{,}36}{\sqrt{0{,}36 \cdot 0{,}64/100}} \approx 1{,}875$ ([[contraste-para-una-proporcion]]).
+  en: $z = \dfrac{0{,}45 - 0{,}36}{\sqrt{0{,}36 \cdot 0{,}64/100}} \approx 1{,}875$ ([[contraste-para-una-proporcion|test
+    for a proportion]]).

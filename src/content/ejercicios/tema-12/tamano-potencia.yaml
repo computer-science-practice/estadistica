@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- errores-tipo-i-y-ii
+enunciado:
+  es: '$H_1: \mu > \mu_0$, $\sigma = 10$ y $\alpha = 0{,}05$ (1,645). Se quiere detectar un aumento de
+    4 con potencia 0,9 ($z = 1{,}2816$). ¿Cuántos datos hacen falta, como mínimo?'
+  en: '$H_1: \mu > \mu_0$, $\sigma = 10$ and $\alpha = 0{,}05$ (1,645). We want to detect an increase
+    of 4 with power 0,9 ($z = 1{,}2816$). How many data are needed, at least?'
+respuesta:
+  valor: '54'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: El aumento, en errores estándar, tiene que ser $1{,}645 + 1{,}2816$.
+  en: The increase, in standard errors, must be $1{,}645 + 1{,}2816$.
+explicacion:
+  es: $\dfrac{4}{10/\sqrt{n}} \ge 2{,}9266$, así que $n \ge \left(\dfrac{2{,}9266 \cdot 10}{4}\right)^2
+    \approx 53{,}53$ ([[errores-tipo-i-y-ii]]).
+  en: $\dfrac{4}{10/\sqrt{n}} \ge 2{,}9266$, so $n \ge \left(\dfrac{2{,}9266 \cdot 10}{4}\right)^2 \approx
+    53{,}53$ ([[errores-tipo-i-y-ii|type I and II errors]]).

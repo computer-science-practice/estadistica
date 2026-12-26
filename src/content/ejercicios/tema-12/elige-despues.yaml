@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- hipotesis-nula-y-alternativa
+enunciado:
+  es: 'Alguien ve que la media de la muestra ha **bajado**, y entonces elige $H_1: \mu < \mu_0$. ¿Qué
+    consigue?'
+  en: 'Someone sees that the sample mean has **fallen**, and then chooses $H_1: \mu < \mu_0$. What do
+    they achieve?'
+opciones:
+- texto:
+    es: Un p-valor el doble del que toca
+    en: A p-value twice the right one
+  porque:
+    es: 'Es al revés: una cola en vez de dos.'
+    en: 'It is the other way round: one tail instead of two.'
+- texto:
+    es: Un p-valor que es la mitad del que toca
+    en: A p-value that is half of the right one
+  correcta: true
+  porque:
+    es: Falsa alarma con probabilidad doble.
+    en: False alarms with twice the probability.
+- texto:
+    es: 'Nada: el p-valor no depende de $H_1$'
+    en: 'Nothing: the p-value does not depend on $H_1$'
+  porque:
+    es: 'Sí depende: dice qué colas cuentan.'
+    en: 'It does: it says which tails count.'
+- texto:
+    es: Un contraste con más datos
+    en: A test with more data
+  porque:
+    es: Los datos son los mismos.
+    en: The data are the same.
+pistas:
+- es: Si hubiera subido, habría elegido la otra.
+  en: If it had gone up, they would have chosen the other one.
+explicacion:
+  es: La pregunta real era "¿ha cambiado?", bilateral ([[hipotesis-nula-y-alternativa]]).
+  en: The real question was "has it changed?", two-sided ([[hipotesis-nula-y-alternativa|null and alternative
+    hypotheses]]).

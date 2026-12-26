@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-para-la-media
+enunciado:
+  es: 'Se contrasta $H_0: \mu = 12$. En $9$ datos de una población normal, $\bar{x} = 11{,}2$ y $s = 1{,}5$.
+    ¿Cuánto vale el estadístico $t$?'
+  en: '$H_0: \mu = 12$ is tested. In $9$ data from a normal population, $\bar{x} = 11{,}2$ and $s = 1{,}5$.
+    What is the statistic $t$?'
+respuesta:
+  valor: -1,6
+etiqueta:
+  es: $t =$
+  en: $t =$
+decimales: 4
+pistas:
+- es: El error estándar es $\dfrac{s}{\sqrt{n}}$.
+  en: The standard error is $\dfrac{s}{\sqrt{n}}$.
+explicacion:
+  es: $t = \dfrac{11{,}2 - 12}{1{,}5/3} = \dfrac{-0{,}8}{0{,}5} = -1{,}6$, con $8$ grados de libertad
+    ([[contraste-para-la-media]]).
+  en: $t = \dfrac{11{,}2 - 12}{1{,}5/3} = \dfrac{-0{,}8}{0{,}5} = -1{,}6$, with $8$ degrees of freedom
+    ([[contraste-para-la-media|test for the mean]]).

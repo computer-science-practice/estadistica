@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- estadistico-de-contraste
+enunciado:
+  es: '$H_0: \mu = 20$. Con $\sigma = 6$ conocida, una muestra de $100$ da $\bar{x} = 19{,}1$. ¿Cuánto
+    vale el estadístico $z$?'
+  en: '$H_0: \mu = 20$. With known $\sigma = 6$, a sample of $100$ gives $\bar{x} = 19{,}1$. What is the
+    statistic $z$?'
+respuesta:
+  valor: -1,5
+etiqueta:
+  es: $z =$
+  en: $z =$
+pistas:
+- es: Diferencia entre error estándar.
+  en: Difference over standard error.
+explicacion:
+  es: $z = \dfrac{19{,}1 - 20}{6/10} = -1{,}5$ ([[estadistico-de-contraste]]).
+  en: $z = \dfrac{19{,}1 - 20}{6/10} = -1{,}5$ ([[estadistico-de-contraste|test statistic]]).

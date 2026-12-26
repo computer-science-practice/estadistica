@@ -29,3 +29,4 @@ página y las [tablas](../tablas/).
 
 10. [Distribución de la media y teorema del límite central](tema-10/) · [examen](tema-10/examen/)
 11. [Intervalos de confianza](tema-11/) · [examen](tema-11/examen/)
+12. [Contraste de hipótesis](tema-12/) · [examen](tema-12/examen/)

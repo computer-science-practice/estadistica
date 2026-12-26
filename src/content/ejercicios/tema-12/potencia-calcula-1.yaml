@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- errores-tipo-i-y-ii
+enunciado:
+  es: '$H_0: \mu = 50$, $H_1: \mu > 50$, $\sigma = 12$, $n = 36$ y $\alpha = 0{,}05$ (valor crítico 1,645).
+    Si la media real es $55$, ¿cuál es la **potencia**?'
+  en: '$H_0: \mu = 50$, $H_1: \mu > 50$, $\sigma = 12$, $n = 36$ and $\alpha = 0{,}05$ (critical value
+    1,645). If the real mean is $55$, what is the **power**?'
+respuesta:
+  valor: 0,803724
+decimales: 2
+pistas:
+- es: Halla la media a partir de la que se rechaza y calcula la probabilidad de pasarla con la media real.
+  en: Find the mean from which it is rejected and compute the probability of going beyond it with the
+    real mean.
+explicacion:
+  es: Se rechaza si $\bar{x} \ge 50 + 1{,}645 \cdot 2 = 53{,}29$. Con $\mu = 55$, $z = \dfrac{53{,}29
+    - 55}{2} \approx -0{,}855$ y la potencia es $0{,}804$ ([[errores-tipo-i-y-ii]]).
+  en: It is rejected if $\bar{x} \ge 50 + 1{,}645 \cdot 2 = 53{,}29$. With $\mu = 55$, $z = \dfrac{53{,}29
+    - 55}{2} \approx -0{,}855$ and the power is $0{,}804$ ([[errores-tipo-i-y-ii|type I and II errors]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- region-critica
+enunciado:
+  es: 'Con la normal, $H_1: \mu > \mu_0$ y $\alpha = 0{,}05$, ¿desde qué valor de $z$ se rechaza $H_0$?'
+  en: 'With the normal, $H_1: \mu > \mu_0$ and $\alpha = 0{,}05$, from which value of $z$ on is $H_0$
+    rejected?'
+respuesta:
+  valor: 1,6449
+decimales: 2
+pistas:
+- es: Todo el 5 % está en la cola derecha.
+  en: All of the 5 % is in the right tail.
+explicacion:
+  es: $P(Z > 1{,}645) \approx 0{,}05$ ([[region-critica]]).
+  en: $P(Z > 1{,}645) \approx 0{,}05$ ([[region-critica|critical region]]).

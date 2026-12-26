@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- p-valor
+enunciado:
+  es: 'Con $20$ datos y $H_1: \mu < 30$ sale $t = -1{,}6$. Con la salida de R, ¿cuál es el p-valor?'
+  en: 'With $20$ data and $H_1: \mu < 30$ we get $t = -1{,}6$. With the R output, what is the p-value?'
+figura:
+  codigo:
+    es: '> round(pt(-1.6, df = 19), 4)
+
+      [1] 0.063'
+    en: '> round(pt(-1.6, df = 19), 4)
+
+      [1] 0.063'
+respuesta:
+  valor: 0,063
+decimales: 3
+pistas:
+- es: '`pt` da la cola izquierda.'
+  en: '`pt` gives the left tail.'
+explicacion:
+  es: Es la cola izquierda, tal como sale, $0{,}063$ ([[p-valor]]).
+  en: It is the left tail, just as it comes, $0{,}063$ ([[p-valor|p-value]]).

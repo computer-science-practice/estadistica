@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- errores-tipo-i-y-ii
+enunciado:
+  es: En un contraste **se ha rechazado** $H_0$. ¿Qué error se ha podido cometer?
+  en: In a test $H_0$ **has been rejected**. Which error may have been made?
+opciones:
+- texto:
+    es: Cualquiera de los dos
+    en: Either of them
+  porque:
+    es: Depende de la decisión, y ya se conoce.
+    en: It depends on the decision, which is already known.
+- texto:
+    es: Ninguno, si el p-valor es pequeño
+    en: None, if the p-value is small
+  porque:
+    es: Siempre puede ser una falsa alarma.
+    en: It can always be a false alarm.
+- texto:
+    es: Solo el de tipo I
+    en: Only type I
+  correcta: true
+  porque:
+    es: Si se rechaza, el fallo posible es que fuera cierta.
+    en: If it is rejected, the possible mistake is that it was true.
+- texto:
+    es: Solo el de tipo II
+    en: Only type II
+  porque:
+    es: Ese es de cuando no se rechaza.
+    en: That one is for when it is not rejected.
+pistas:
+- es: Mira la fila "se rechaza" de la tabla.
+  en: Look at the "rejected" row of the table.
+explicacion:
+  es: 'Tipo I: rechazar siendo cierta ([[errores-tipo-i-y-ii]]).'
+  en: 'Type I: rejecting it when it is true ([[errores-tipo-i-y-ii|type I and II errors]]).'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contraste-de-hipotesis
+enunciado:
+  es: Con 2 millones de viajes, un cambio en la app reduce la media en 0,3 segundos, con p-valor 0,001.
+    ¿Qué se puede decir?
+  en: With 2 million trips, a change in the app reduces the mean by 0,3 seconds, with p-value 0,001. What
+    can be said?
+opciones:
+- texto:
+    es: Es fruto del azar, porque la diferencia es pequeña
+    en: It is due to chance, because the difference is small
+  porque:
+    es: Con tantos datos, el azar no da ni eso.
+    en: With so many data, chance does not give even that.
+- texto:
+    es: Hay una diferencia, pero es tan pequeña que no importa
+    en: There is a difference, but it is so small that it does not matter
+  correcta: true
+  porque:
+    es: Significativo no es importante.
+    en: Significant is not important.
+- texto:
+    es: Se ha rechazado que la app funcione
+    en: It has been rejected that the app works
+  porque:
+    es: No era la hipótesis.
+    en: That was not the hypothesis.
+- texto:
+    es: Es un gran avance, porque el p-valor es muy bajo
+    en: It is great progress, because the p-value is very low
+  porque:
+    es: El p-valor no mide el tamaño del cambio.
+    en: The p-value does not measure the size of the change.
+pistas:
+- es: Separa "existe" de "importa".
+  en: Tell "it exists" from "it matters".
+explicacion:
+  es: Con muchos datos se detecta hasta lo más pequeño ([[contraste-de-hipotesis]]).
+  en: With many data even the tiniest thing is detected ([[contraste-de-hipotesis|hypothesis test]]).

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-para-la-media
+enunciado:
+  es: ¿Con cuántos **datos** se ha hecho este contraste?
+  en: With how many **data** was this test done?
+figura:
+  codigo:
+    es: "\tOne Sample t-test\n\ndata:  tiempos\nt = 5.3738, df = 21, p-value = 1.247e-05\nalternative\
+      \ hypothesis: true mean is greater than 20\n95 percent confidence interval:\n 22.50596      Inf\n\
+      sample estimates:\nmean of x\n 23.68636"
+    en: "\tOne Sample t-test\n\ndata:  times\nt = 5.3738, df = 21, p-value = 1.247e-05\nalternative hypothesis:\
+      \ true mean is greater than 20\n95 percent confidence interval:\n 22.50596      Inf\nsample estimates:\n\
+      mean of x\n 23.68636"
+respuesta:
+  valor: '22'
+pistas:
+- es: '`df` es $n - 1$.'
+  en: '`df` is $n - 1$.'
+explicacion:
+  es: $df = 21$, así que $n = 22$ ([[contraste-para-la-media]]).
+  en: $df = 21$, so $n = 22$ ([[contraste-para-la-media|test for the mean]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-para-la-media
+enunciado:
+  es: En R sale un p-valor bilateral de 0,06 con $t = -1{,}95$. La pregunta era si la media había **subido**.
+    ¿Cuál es el p-valor correcto?
+  en: R gives a two-sided p-value of 0,06 with $t = -1{,}95$. The question was whether the mean had **gone
+    up**. What is the correct p-value?
+respuesta:
+  valor: 0,97
+pistas:
+- es: '$t$ es negativo: los datos van en contra de $H_1$.'
+  en: '$t$ is negative: the data go against $H_1$.'
+explicacion:
+  es: La cola izquierda es $\dfrac{0{,}06}{2} = 0{,}03$ y la derecha, $1 - 0{,}03 = 0{,}97$ ([[contraste-para-la-media]]).
+  en: The left tail is $\dfrac{0{,}06}{2} = 0{,}03$ and the right one, $1 - 0{,}03 = 0{,}97$ ([[contraste-para-la-media|test
+    for the mean]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-para-una-proporcion
+enunciado:
+  es: 'De 100 personas, 30 van en bici. ¿Cuál es el error estándar para **contrastar** $H_0: p = 0{,}2$?'
+  en: 'Of 100 people, 30 ride a bike. What is the standard error to **test** $H_0: p = 0{,}2$?'
+respuesta:
+  valor: 0,04
+pistas:
+- es: Se supone que $H_0$ es cierta.
+  en: $H_0$ is assumed to be true.
+explicacion:
+  es: $\sqrt{\dfrac{0{,}2 \cdot 0{,}8}{100}} = 0{,}04$. Con $\hat{p}$ sería el del intervalo, $0{,}0458$
+    ([[contraste-para-una-proporcion]]).
+  en: $\sqrt{\dfrac{0{,}2 \cdot 0{,}8}{100}} = 0{,}04$. With $\hat{p}$ it would be that of the interval,
+    $0{,}0458$ ([[contraste-para-una-proporcion|test for a proportion]]).

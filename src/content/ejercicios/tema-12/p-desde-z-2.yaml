@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- p-valor
+enunciado:
+  es: 'En un contraste con $H_1: \mu < 12$ sale $z = -1{,}4$. ¿Cuál es el p-valor?'
+  en: 'In a test with $H_1: \mu < 12$ we get $z = -1{,}4$. What is the p-value?'
+respuesta:
+  valor: 0,080757
+decimales: 4
+pistas:
+- es: Es la cola izquierda.
+  en: It is the left tail.
+explicacion:
+  es: $P(Z < -1{,}4) \approx 0{,}0808$ ([[p-valor]]).
+  en: $P(Z < -1{,}4) \approx 0{,}0808$ ([[p-valor|p-value]]).

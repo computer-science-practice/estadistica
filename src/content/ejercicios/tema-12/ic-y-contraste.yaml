@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-e-intervalo
+enunciado:
+  es: 'En un contraste bilateral de $H_0: \mu = 50$, el p-valor es 0,03. ¿Qué intervalos contienen el
+    50?'
+  en: 'In a two-sided test of $H_0: \mu = 50$, the p-value is 0,03. Which intervals contain 50?'
+opciones:
+- texto:
+    es: Los dos
+    en: Both
+  porque:
+    es: '$0{,}03 < 0{,}05$: el del 95 % lo deja fuera.'
+    en: '$0{,}03 < 0{,}05$: the 95 % one leaves it out.'
+- texto:
+    es: El del 99 %, pero no el del 95 %
+    en: The 99 % one, but not the 95 % one
+  correcta: true
+  porque:
+    es: Se rechaza con 0,05 y no con 0,01.
+    en: It is rejected with 0,05 and not with 0,01.
+- texto:
+    es: Ninguno de los dos
+    en: Neither of them
+  porque:
+    es: '$0{,}03 > 0{,}01$: el del 99 % lo contiene.'
+    en: '$0{,}03 > 0{,}01$: the 99 % one contains it.'
+- texto:
+    es: El del 95 %, pero no el del 99 %
+    en: The 95 % one, but not the 99 % one
+  porque:
+    es: El del 99 % es más ancho y contiene al otro.
+    en: The 99 % one is wider and contains the other.
+pistas:
+- es: Compara el p-valor con 0,05 y con 0,01.
+  en: Compare the p-value with 0,05 and with 0,01.
+explicacion:
+  es: Fuera del intervalo de nivel $1 - \alpha$ equivale a p-valor menor que $\alpha$ ([[contraste-e-intervalo]]).
+  en: Outside the interval of level $1 - \alpha$ is equivalent to a p-value less than $\alpha$ ([[contraste-e-intervalo|test
+    and interval]]).

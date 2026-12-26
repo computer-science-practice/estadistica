@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-para-la-media
+enunciado:
+  es: 'De $16$ datos de una población normal, $\sum x_i = 304$ y $\sum x_i^2 = 5836$. Para $H_0: \mu =
+    20$, ¿cuánto vale el estadístico $t$?'
+  en: 'Of $16$ data from a normal population, $\sum x_i = 304$ and $\sum x_i^2 = 5836$. For $H_0: \mu
+    = 20$, what is the statistic $t$?'
+respuesta:
+  valor: '-2'
+etiqueta:
+  es: $t =$
+  en: $t =$
+decimales: 4
+pistas:
+- es: $s^2 = \dfrac{\sum x_i^2 - n\bar{x}^2}{n - 1}$.
+  en: $s^2 = \dfrac{\sum x_i^2 - n\bar{x}^2}{n - 1}$.
+explicacion:
+  es: $\bar{x} = 19$, $s^2 = \dfrac{5836 - 16 \cdot 19^2}{15} \approx 4$ y $t = \dfrac{19 - 20}{\sqrt{4/16}}
+    \approx -2$ ([[contraste-para-la-media]]).
+  en: $\bar{x} = 19$, $s^2 = \dfrac{5836 - 16 \cdot 19^2}{15} \approx 4$ and $t = \dfrac{19 - 20}{\sqrt{4/16}}
+    \approx -2$ ([[contraste-para-la-media|test for the mean]]).

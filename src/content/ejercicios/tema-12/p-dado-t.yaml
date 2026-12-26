@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- p-valor
+enunciado:
+  es: En un contraste unilateral a la derecha con la normal, el p-valor es 0,0668. ¿Cuánto vale $z$?
+  en: In a right-tailed test with the normal, the p-value is 0,0668. What is $z$?
+respuesta:
+  valor: 1,5
+etiqueta:
+  es: $z =$
+  en: $z =$
+decimales: 2
+pistas:
+- es: Busca 0,9332 dentro de la tabla.
+  en: Look for 0,9332 inside the table.
+explicacion:
+  es: $P(Z \le z) = 1 - 0{,}0668 = 0{,}9332$, y en la tabla $z = 1{,}5$ ([[p-valor]]).
+  en: $P(Z \le z) = 1 - 0{,}0668 = 0{,}9332$, and in the table $z = 1{,}5$ ([[p-valor|p-value]]).

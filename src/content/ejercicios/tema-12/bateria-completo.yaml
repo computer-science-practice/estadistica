@@ -1,0 +1,49 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-para-la-media
+enunciado:
+  es: 'Una marca dice que su cadena dura 3000 km de media. En 16 cadenas (población normal), $\bar{x}
+    = 2880$ y $s = 200$. Con $H_1: \mu < 3000$, ¿qué se decide con $\alpha = 0{,}05$?'
+  en: 'A brand says that its chain lasts 3000 km on average. In 16 chains (normal population), $\bar{x}
+    = 2880$ and $s = 200$. With $H_1: \mu < 3000$, what is decided with $\alpha = 0{,}05$?'
+figura:
+  codigo:
+    es: '> round(pt(-2.4, df = 15), 4)
+
+      [1] 0.0149'
+    en: '> round(pt(-2.4, df = 15), 4)
+
+      [1] 0.0149'
+opciones:
+- texto:
+    es: 'Se rechaza $H_0$: hay pruebas de que duran menos'
+    en: '$H_0$ is rejected: there is evidence that they last less'
+  correcta: true
+  porque:
+    es: $t = -2{,}4$ y el p-valor es 0,0149.
+    en: $t = -2{,}4$ and the p-value is 0,0149.
+- texto:
+    es: 'Se rechaza $H_0$: la marca miente en todas las cadenas'
+    en: '$H_0$ is rejected: the brand lies about every chain'
+  porque:
+    es: El contraste habla de la media.
+    en: The test is about the mean.
+- texto:
+    es: 'No se rechaza $H_0$: 2880 está cerca de 3000'
+    en: '$H_0$ is not rejected: 2880 is close to 3000'
+  porque:
+    es: Está a 2,4 errores estándar.
+    en: It is 2,4 standard errors away.
+- texto:
+    es: 'No se rechaza $H_0$: el p-valor es 0,9851'
+    en: '$H_0$ is not rejected: the p-value is 0,9851'
+  porque:
+    es: Esa es la otra cola.
+    en: That is the other tail.
+pistas:
+- es: Comprueba primero $t$.
+  en: Check $t$ first.
+explicacion:
+  es: $t = \dfrac{2880 - 3000}{200/4} = -2{,}4$ ([[contraste-para-la-media]]).
+  en: $t = \dfrac{2880 - 3000}{200/4} = -2{,}4$ ([[contraste-para-la-media|test for the mean]]).

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-para-una-proporcion
+enunciado:
+  es: '$H_0: p = 0{,}5$ y $H_1: p \ne 0{,}5$. En una muestra de $225$ lo cumplen $99$. ¿Cuánto vale el
+    estadístico $z$?'
+  en: '$H_0: p = 0{,}5$ and $H_1: p \ne 0{,}5$. In a sample of $225$, $99$ meet it. What is the statistic
+    $z$?'
+respuesta:
+  valor: -1,8
+etiqueta:
+  es: $z =$
+  en: $z =$
+decimales: 4
+pistas:
+- es: En el error estándar va $p_0$.
+  en: The standard error uses $p_0$.
+explicacion:
+  es: $z = \dfrac{0{,}44 - 0{,}5}{\sqrt{0{,}5 \cdot 0{,}5/225}} \approx -1{,}8$ ([[contraste-para-una-proporcion]]).
+  en: $z = \dfrac{0{,}44 - 0{,}5}{\sqrt{0{,}5 \cdot 0{,}5/225}} \approx -1{,}8$ ([[contraste-para-una-proporcion|test
+    for a proportion]]).

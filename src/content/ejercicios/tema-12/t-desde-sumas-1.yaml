@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-para-la-media
+enunciado:
+  es: 'De $10$ datos de una población normal, $\sum x_i = 520$ y $\sum x_i^2 = 27202$. Para $H_0: \mu
+    = 50$, ¿cuánto vale el estadístico $t$?'
+  en: 'Of $10$ data from a normal population, $\sum x_i = 520$ and $\sum x_i^2 = 27202$. For $H_0: \mu
+    = 50$, what is the statistic $t$?'
+respuesta:
+  valor: 1,490712
+etiqueta:
+  es: $t =$
+  en: $t =$
+decimales: 4
+pistas:
+- es: $s^2 = \dfrac{\sum x_i^2 - n\bar{x}^2}{n - 1}$.
+  en: $s^2 = \dfrac{\sum x_i^2 - n\bar{x}^2}{n - 1}$.
+explicacion:
+  es: $\bar{x} = 52$, $s^2 = \dfrac{27202 - 10 \cdot 52^2}{9} \approx 18$ y $t = \dfrac{52 - 50}{\sqrt{18/10}}
+    \approx 1{,}4907$ ([[contraste-para-la-media]]).
+  en: $\bar{x} = 52$, $s^2 = \dfrac{27202 - 10 \cdot 52^2}{9} \approx 18$ and $t = \dfrac{52 - 50}{\sqrt{18/10}}
+    \approx 1{,}4907$ ([[contraste-para-la-media|test for the mean]]).

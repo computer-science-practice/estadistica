@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contraste-de-hipotesis
+enunciado:
+  es: ¿Qué se hace **primero** en un contraste?
+  en: What is done **first** in a test?
+opciones:
+- texto:
+    es: Decidir si se rechaza
+    en: Deciding whether to reject
+  porque:
+    es: Es lo último.
+    en: It is the last thing.
+- texto:
+    es: Calcular el p-valor
+    en: Computing the p-value
+  porque:
+    es: Sale del estadístico.
+    en: It comes from the statistic.
+- texto:
+    es: Calcular el estadístico
+    en: Computing the statistic
+  porque:
+    es: Hace falta $\mu_0$, que está en $H_0$.
+    en: It needs $\mu_0$, which is in $H_0$.
+- texto:
+    es: Escribir las hipótesis
+    en: Writing the hypotheses
+  correcta: true
+  porque:
+    es: Salen de la pregunta, no de los datos.
+    en: They come from the question, not from the data.
+pistas:
+- es: ¿Qué se quiere probar?
+  en: What do we want to prove?
+explicacion:
+  es: Hipótesis, $\alpha$, estadístico, p-valor y conclusión ([[contraste-de-hipotesis]]).
+  en: Hypotheses, $\alpha$, statistic, p-value and conclusion ([[contraste-de-hipotesis|hypothesis test]]).

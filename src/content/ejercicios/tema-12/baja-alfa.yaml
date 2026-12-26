@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- errores-tipo-i-y-ii
+enunciado:
+  es: Con los mismos datos se baja $\alpha$ de 0,05 a 0,01. ¿Qué pasa?
+  en: With the same data $\alpha$ is lowered from 0,05 to 0,01. What happens?
+opciones:
+- texto:
+    es: El p-valor baja también
+    en: The p-value falls too
+  porque:
+    es: El p-valor no depende de $\alpha$.
+    en: The p-value does not depend on $\alpha$.
+- texto:
+    es: Hay menos errores de los dos tipos
+    en: There are fewer errors of both types
+  porque:
+    es: Eso solo se consigue con más datos.
+    en: That is only achieved with more data.
+- texto:
+    es: Menos falsas alarmas y más problemas sin ver
+    en: Fewer false alarms and more problems unseen
+  correcta: true
+  porque:
+    es: Baja el tipo I y sube el tipo II.
+    en: Type I falls and type II rises.
+- texto:
+    es: Hay más falsas alarmas y más potencia
+    en: There are more false alarms and more power
+  porque:
+    es: Es lo contrario.
+    en: It is the opposite.
+pistas:
+- es: Se pide más para rechazar.
+  en: More is required to reject.
+explicacion:
+  es: Los dos errores tiran en sentidos opuestos ([[errores-tipo-i-y-ii]]).
+  en: The two errors pull in opposite directions ([[errores-tipo-i-y-ii|type I and II errors]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- region-critica
+enunciado:
+  es: '$H_0: \mu = 60$, $H_1: \mu > 60$, $\sigma = 12$ y $n = 36$. Con $\alpha = 0{,}05$, ¿a partir de
+    qué media de la muestra se rechaza?'
+  en: '$H_0: \mu = 60$, $H_1: \mu > 60$, $\sigma = 12$ and $n = 36$. With $\alpha = 0{,}05$, from which
+    sample mean on is it rejected?'
+respuesta:
+  valor: 63,29
+decimales: 2
+pistas:
+- es: El valor crítico de la normal es 1,645.
+  en: The critical value of the normal is 1,645.
+explicacion:
+  es: $60 + 1{,}645 \cdot \dfrac{12}{6} = 63{,}29$ ([[region-critica]]).
+  en: $60 + 1{,}645 \cdot \dfrac{12}{6} = 63{,}29$ ([[region-critica|critical region]]).

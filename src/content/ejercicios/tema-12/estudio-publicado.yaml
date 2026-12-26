@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- p-valor
+enunciado:
+  es: 'Un estudio con 12 personas da un p-valor de 0,30. El titular dice: "Demostrado: el casco no cambia
+    la velocidad". ¿Qué falla?'
+  en: 'A study with 12 people gives a p-value of 0,30. The headline says: "Proved: helmets do not change
+    speed". What is wrong?'
+opciones:
+- texto:
+    es: Con 12 personas casi no se puede detectar nada
+    en: With 12 people hardly anything can be detected
+  correcta: true
+  porque:
+    es: No rechazar no demuestra $H_0$.
+    en: Not rejecting does not prove $H_0$.
+- texto:
+    es: Un p-valor de 0,30 demuestra que sí la cambia
+    en: A p-value of 0,30 proves that they do change it
+  porque:
+    es: 'Tampoco: no hay pruebas en ningún sentido.'
+    en: 'Neither: there is no evidence either way.'
+- texto:
+    es: 'Nada: es justo lo que significa no rechazar'
+    en: 'Nothing: it is exactly what not rejecting means'
+  porque:
+    es: No rechazar es "faltan pruebas".
+    en: Not rejecting is "not enough evidence".
+- texto:
+    es: Hay un 30 % de probabilidad de que no la cambie
+    en: There is a 30 % probability that they do not change it
+  porque:
+    es: El p-valor no es la probabilidad de $H_0$.
+    en: The p-value is not the probability of $H_0$.
+pistas:
+- es: Piensa en la potencia.
+  en: Think of the power.
+explicacion:
+  es: 'Haría falta un intervalo: seguramente será muy ancho ([[p-valor]]).'
+  en: 'An interval would be needed: it is probably very wide ([[p-valor|p-value]]).'

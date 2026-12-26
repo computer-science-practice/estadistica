@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-para-la-media
+enunciado:
+  es: 'Un contraste de $H_0: \mu = 40$ con 25 datos da $\bar{x} = 43$ y $t = 2{,}5$. ¿Cuánto vale la desviación
+    típica $s$ de la muestra?'
+  en: 'A test of $H_0: \mu = 40$ with 25 data gives $\bar{x} = 43$ and $t = 2{,}5$. What is the standard
+    deviation $s$ of the sample?'
+respuesta:
+  valor: '6'
+etiqueta:
+  es: $s =$
+  en: $s =$
+pistas:
+- es: Despeja $s$ del estadístico.
+  en: Solve the statistic for $s$.
+explicacion:
+  es: $\dfrac{s}{5} = \dfrac{3}{2{,}5} = 1{,}2$ y $s = 6$ ([[contraste-para-la-media]]).
+  en: $\dfrac{s}{5} = \dfrac{3}{2{,}5} = 1{,}2$ and $s = 6$ ([[contraste-para-la-media|test for the mean]]).

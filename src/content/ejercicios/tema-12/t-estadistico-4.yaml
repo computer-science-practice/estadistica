@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-para-la-media
+enunciado:
+  es: 'Se contrasta $H_0: \mu = 156$. En $36$ datos de una población normal, $\bar{x} = 150$ y $s = 24$.
+    ¿Cuánto vale el estadístico $t$?'
+  en: '$H_0: \mu = 156$ is tested. In $36$ data from a normal population, $\bar{x} = 150$ and $s = 24$.
+    What is the statistic $t$?'
+respuesta:
+  valor: -1,5
+etiqueta:
+  es: $t =$
+  en: $t =$
+decimales: 4
+pistas:
+- es: El error estándar es $\dfrac{s}{\sqrt{n}}$.
+  en: The standard error is $\dfrac{s}{\sqrt{n}}$.
+explicacion:
+  es: $t = \dfrac{150 - 156}{24/6} = \dfrac{-6}{4} = -1{,}5$, con $35$ grados de libertad ([[contraste-para-la-media]]).
+  en: $t = \dfrac{150 - 156}{24/6} = \dfrac{-6}{4} = -1{,}5$, with $35$ degrees of freedom ([[contraste-para-la-media|test
+    for the mean]]).

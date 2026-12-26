@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- contraste-para-una-proporcion
+enunciado:
+  es: 'Se contrasta $H_0: p = 0{,}5$ con 400 personas, de las que 220 dicen que sí. ¿Qué **error estándar**
+    se usa?'
+  en: '$H_0: p = 0{,}5$ is tested with 400 people, of whom 220 say yes. Which **standard error** is used?'
+respuesta:
+  valor: 0,025
+pistas:
+- es: En el contraste se pone $p_0$.
+  en: In the test $p_0$ is used.
+explicacion:
+  es: $\sqrt{\dfrac{0{,}5 \cdot 0{,}5}{400}} = 0{,}025$ ([[contraste-para-una-proporcion]]).
+  en: $\sqrt{\dfrac{0{,}5 \cdot 0{,}5}{400}} = 0{,}025$ ([[contraste-para-una-proporcion|test for a proportion]]).

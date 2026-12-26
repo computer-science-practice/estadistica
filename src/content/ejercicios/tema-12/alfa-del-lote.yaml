@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- errores-tipo-i-y-ii
+enunciado:
+  es: Se rechaza un envío si, de 20 luces revisadas, fallan **2 o más**. Si el envío es bueno (falla el
+    2 %), ¿cuál es la probabilidad de **rechazarlo** (error de tipo I)?
+  en: A shipment is rejected if, out of 20 lights checked, **2 or more** fail. If the shipment is good
+    (2 % fail), what is the probability of **rejecting it** (type I error)?
+respuesta:
+  valor: 0,0599
+decimales: 4
+pistas:
+- es: $1 - P(X \le 1)$ con $B(20,\ 0{,}02)$.
+  en: $1 - P(X \le 1)$ with $B(20,\ 0{,}02)$.
+explicacion:
+  es: $1 - 0{,}98^{20} - 20 \cdot 0{,}02 \cdot 0{,}98^{19} \approx 1 - 0{,}6676 - 0{,}2725 = 0{,}0599$
+    ([[errores-tipo-i-y-ii]]).
+  en: $1 - 0{,}98^{20} - 20 \cdot 0{,}02 \cdot 0{,}98^{19} \approx 1 - 0{,}6676 - 0{,}2725 = 0{,}0599$
+    ([[errores-tipo-i-y-ii|type I and II errors]]).

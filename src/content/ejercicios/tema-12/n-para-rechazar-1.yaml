@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- estadistico-de-contraste
+enunciado:
+  es: 'La media de la muestra sale $2$ por encima de $\mu_0$, y $\sigma = 10$ es conocida. ¿A partir de
+    qué $n$ se rechazaría $H_0$ con $H_1: \mu > \mu_0$ y $\alpha = 0{,}05$? Usa 1,645.'
+  en: 'The sample mean is $2$ above $\mu_0$, and $\sigma = 10$ is known. From which $n$ on would $H_0$
+    be rejected with $H_1: \mu > \mu_0$ and $\alpha = 0{,}05$? Use 1,645.'
+respuesta:
+  valor: '68'
+etiqueta:
+  es: $n \ge$
+  en: $n \ge$
+pistas:
+- es: $\dfrac{2}{10/\sqrt{n}} \ge 1{,}645$.
+  en: $\dfrac{2}{10/\sqrt{n}} \ge 1{,}645$.
+explicacion:
+  es: '$n \ge \left(\dfrac{1{,}645 \cdot 10}{2}\right)^2 \approx 67{,}65$: $68$ datos ([[estadistico-de-contraste]]).'
+  en: '$n \ge \left(\dfrac{1{,}645 \cdot 10}{2}\right)^2 \approx 67{,}65$: $68$ data ([[estadistico-de-contraste|test
+    statistic]]).'

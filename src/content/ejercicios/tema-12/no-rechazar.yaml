@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contraste-de-hipotesis
+enunciado:
+  es: '¿Verdadero o falso? No se rechaza $H_0: \mu = 35$. Entonces queda demostrado que la media es 35.'
+  en: 'True or false? $H_0: \mu = 35$ is not rejected. So it is proved that the mean is 35.'
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Piensa en un juicio sin pruebas suficientes.
+  en: Think of a trial without enough evidence.
+explicacion:
+  es: Solo faltan pruebas en contra. También podría ser 34,8 ([[contraste-de-hipotesis]]).
+  en: There is just not enough evidence against it. It could also be 34,8 ([[contraste-de-hipotesis|hypothesis
+    test]]).

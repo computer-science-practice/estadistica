@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- errores-tipo-i-y-ii
+enunciado:
+  es: Las baterías duran menos de lo anunciado, pero el contraste **no rechaza** $H_0$. ¿Qué error es?
+  en: The batteries last less than advertised, but the test **does not reject** $H_0$. Which error is
+    it?
+opciones:
+- texto:
+    es: De tipo I
+    en: Type I
+  porque:
+    es: Sería rechazarla siendo cierta.
+    en: That would be rejecting it when it is true.
+- texto:
+    es: De tipo II
+    en: Type II
+  correcta: true
+  porque:
+    es: $H_0$ es falsa y no se rechaza.
+    en: $H_0$ is false and it is not rejected.
+- texto:
+    es: De muestreo no probabilístico
+    en: Of non-random sampling
+  porque:
+    es: No se dice nada del muestreo.
+    en: Nothing is said about the sampling.
+- texto:
+    es: 'Ninguno: el contraste acierta'
+    en: 'None: the test is right'
+  porque:
+    es: $H_0$ es falsa.
+    en: $H_0$ is false.
+pistas:
+- es: El problema existe y se escapa.
+  en: The problem exists and goes unnoticed.
+explicacion:
+  es: Su probabilidad es $\beta$ ([[errores-tipo-i-y-ii]]).
+  en: Its probability is $\beta$ ([[errores-tipo-i-y-ii|type I and II errors]]).

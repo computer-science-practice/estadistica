@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- p-valor
+enunciado:
+  es: 'En un contraste con $H_1: \mu > 40$ sale $z = 1{,}75$. ¿Cuál es el p-valor?'
+  en: 'In a test with $H_1: \mu > 40$ we get $z = 1{,}75$. What is the p-value?'
+respuesta:
+  valor: 0,040059
+decimales: 4
+pistas:
+- es: Es la cola derecha.
+  en: It is the right tail.
+explicacion:
+  es: $P(Z > 1{,}75) \approx 0{,}0401$ ([[p-valor]]).
+  en: $P(Z > 1{,}75) \approx 0{,}0401$ ([[p-valor|p-value]]).

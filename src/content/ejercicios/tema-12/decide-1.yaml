@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nivel-de-significacion
+enunciado:
+  es: El p-valor de un contraste es $0{,}032$ y $\alpha = 0{,}05$. ¿Qué se decide?
+  en: The p-value of a test is $0{,}032$ and $\alpha = 0{,}05$. What is decided?
+opciones:
+- texto:
+    es: Se demuestra que $H_0$ es cierta
+    en: $H_0$ is proved to be true
+  porque:
+    es: Un contraste nunca demuestra $H_0$.
+    en: A test never proves $H_0$.
+- texto:
+    es: Se rechaza $H_1$
+    en: $H_1$ is rejected
+  porque:
+    es: La decisión es siempre sobre $H_0$.
+    en: The decision is always about $H_0$.
+- texto:
+    es: Se rechaza $H_0$
+    en: $H_0$ is rejected
+  correcta: true
+  porque:
+    es: El p-valor no llega a $\alpha$.
+    en: The p-value is below $\alpha$.
+- texto:
+    es: No se rechaza $H_0$
+    en: $H_0$ is not rejected
+  porque:
+    es: El p-valor es menor que $\alpha$.
+    en: The p-value is less than $\alpha$.
+pistas:
+- es: Compara el p-valor con $\alpha$.
+  en: Compare the p-value with $\alpha$.
+explicacion:
+  es: $0{,}032 < 0{,}05$ ([[nivel-de-significacion]]).
+  en: $0{,}032 < 0{,}05$ ([[nivel-de-significacion|significance level]]).

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-para-la-media
+enunciado:
+  es: 'Se contrasta $H_0: \mu = 84$. En $25$ datos de una población normal, $\bar{x} = 88$ y $s = 10$.
+    ¿Cuánto vale el estadístico $t$?'
+  en: '$H_0: \mu = 84$ is tested. In $25$ data from a normal population, $\bar{x} = 88$ and $s = 10$.
+    What is the statistic $t$?'
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $t =$
+  en: $t =$
+decimales: 4
+pistas:
+- es: El error estándar es $\dfrac{s}{\sqrt{n}}$.
+  en: The standard error is $\dfrac{s}{\sqrt{n}}$.
+explicacion:
+  es: $t = \dfrac{88 - 84}{10/5} = \dfrac{4}{2} = 2$, con $24$ grados de libertad ([[contraste-para-la-media]]).
+  en: $t = \dfrac{88 - 84}{10/5} = \dfrac{4}{2} = 2$, with $24$ degrees of freedom ([[contraste-para-la-media|test
+    for the mean]]).

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- errores-tipo-i-y-ii
+enunciado:
+  es: Se prueban 14 cambios que no sirven para nada, cada uno con $\alpha = 0{,}05$. ¿Cuál es la probabilidad
+    de que **alguno** salga significativo?
+  en: 14 useless changes are tested, each with $\alpha = 0{,}05$. What is the probability that **at least
+    one** is significant?
+respuesta:
+  valor: 0,5123
+decimales: 4
+pistas:
+- es: Calcula la de que no salga ninguno.
+  en: Compute that of none being significant.
+explicacion:
+  es: '$1 - 0{,}95^{14} \approx 0{,}5123$: más de la mitad de las veces se "descubre" algo falso ([[errores-tipo-i-y-ii]]).'
+  en: '$1 - 0{,}95^{14} \approx 0{,}5123$: more than half of the time something false is "discovered"
+    ([[errores-tipo-i-y-ii|type I and II errors]]).'

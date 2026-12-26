@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- hipotesis-nula-y-alternativa
+enunciado:
+  es: ¿Tarda la nueva app **menos** de 4 segundos en abrir, de media? ¿Qué hipótesis alternativa se plantea?
+  en: Does the new app take **less** than 4 seconds to open, on average? Which alternative hypothesis
+    is stated?
+opciones:
+- texto:
+    es: La de $\mu > 4$
+    en: That $\mu > 4$
+  porque:
+    es: No es lo que se pregunta.
+    en: It is not what is being asked.
+- texto:
+    es: La de $\mu = 4$
+    en: That $\mu = 4$
+  porque:
+    es: El igual va en $H_0$.
+    en: The equals sign goes in $H_0$.
+- texto:
+    es: La de $\bar{x} < 4$
+    en: That $\bar{x} < 4$
+  porque:
+    es: Las hipótesis hablan de la población, no de la muestra.
+    en: Hypotheses are about the population, not the sample.
+- texto:
+    es: La de $\mu < 4$
+    en: That $\mu < 4$
+  correcta: true
+  porque:
+    es: Es lo que se quiere probar.
+    en: It is what we want to prove.
+pistas:
+- es: La alternativa sale de la pregunta.
+  en: The alternative comes from the question.
+explicacion:
+  es: '$H_0: \mu = 4$ y $H_1: \mu < 4$ ([[hipotesis-nula-y-alternativa]]).'
+  en: '$H_0: \mu = 4$ and $H_1: \mu < 4$ ([[hipotesis-nula-y-alternativa|null and alternative hypotheses]]).'

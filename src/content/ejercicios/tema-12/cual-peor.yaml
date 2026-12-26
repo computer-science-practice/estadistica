@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- errores-tipo-i-y-ii
+enunciado:
+  es: '$H_0$: "el freno de la bici funciona". Se revisa cada bici con un contraste. ¿Qué error es más
+    **peligroso** y qué se hace?'
+  en: '$H_0$: "the brake of the bike works". Each bike is checked with a test. Which error is more **dangerous**
+    and what do we do?'
+opciones:
+- texto:
+    es: El de tipo I, y se toman menos datos
+    en: Type I, and fewer data are taken
+  porque:
+    es: Menos datos empeoran las cosas.
+    en: Fewer data make things worse.
+- texto:
+    es: El de tipo I, y se baja $\alpha$
+    en: Type I, and $\alpha$ is lowered
+  porque:
+    es: Ese error solo hace perder tiempo.
+    en: That error only wastes time.
+- texto:
+    es: El de tipo II, y se sube $\alpha$
+    en: Type II, and $\alpha$ is raised
+  correcta: true
+  porque:
+    es: Más vale revisar bicis buenas que dejar pasar un freno roto.
+    en: Better to check good bikes than let a broken brake through.
+- texto:
+    es: El de tipo II, y se baja $\alpha$
+    en: Type II, and $\alpha$ is lowered
+  porque:
+    es: Bajar $\alpha$ aumenta los errores de tipo II.
+    en: Lowering $\alpha$ increases type II errors.
+pistas:
+- es: ¿Qué pasa si el freno está roto y no se detecta?
+  en: What happens if the brake is broken and it is not detected?
+explicacion:
+  es: $\alpha$ se elige según lo que cueste cada error ([[errores-tipo-i-y-ii]]).
+  en: $\alpha$ is chosen according to the cost of each error ([[errores-tipo-i-y-ii|type I and II errors]]).

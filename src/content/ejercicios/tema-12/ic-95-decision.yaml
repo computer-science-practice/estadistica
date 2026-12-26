@@ -1,0 +1,49 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-e-intervalo
+enunciado:
+  es: ¿Para qué valor de $\mu_0$ **no** se rechazaría $H_0$ en el contraste bilateral con $\alpha = 0{,}05$?
+  en: For which value of $\mu_0$ would $H_0$ **not** be rejected in the two-sided test with $\alpha =
+    0{,}05$?
+figura:
+  codigo:
+    es: '> round(t.test(viajes$distancia)$conf.int[1:2], 2)
+
+      [1] 2.91 3.23'
+    en: '> round(t.test(trips$distance)$conf.int[1:2], 2)
+
+      [1] 2.91 3.23'
+opciones:
+- texto:
+    es: Para 3,3
+    en: For 3,3
+  porque:
+    es: Queda por encima.
+    en: It is above.
+- texto:
+    es: Para 2,8
+    en: For 2,8
+  porque:
+    es: Queda por debajo.
+    en: It is below.
+- texto:
+    es: Para 3,5
+    en: For 3,5
+  porque:
+    es: Queda por encima.
+    en: It is above.
+- texto:
+    es: Para 3,1
+    en: For 3,1
+  correcta: true
+  porque:
+    es: Está dentro del intervalo.
+    en: It is inside the interval.
+pistas:
+- es: Dentro del intervalo no se rechaza.
+  en: Inside the interval it is not rejected.
+explicacion:
+  es: El intervalo reúne todos los valores de $\mu_0$ que no se rechazan ([[contraste-e-intervalo]]).
+  en: The interval gathers all the values of $\mu_0$ that are not rejected ([[contraste-e-intervalo|test
+    and interval]]).

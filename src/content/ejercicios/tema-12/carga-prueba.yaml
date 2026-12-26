@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-de-hipotesis
+enunciado:
+  es: Una empresa quiere **convencer** de que su nuevo cierre tarda menos de 2 segundos. ¿Qué se pone
+    en $H_0$?
+  en: A company wants to **convince** people that its new lock takes less than 2 seconds. What goes in
+    $H_0$?
+opciones:
+- texto:
+    es: Que tarda menos de 2 segundos
+    en: That it takes less than 2 seconds
+  porque:
+    es: Así no haría falta ninguna prueba para darlo por bueno.
+    en: That way no evidence would be needed to accept it.
+- texto:
+    es: Que tarda 2 segundos
+    en: That it takes 2 seconds
+  correcta: true
+  porque:
+    es: Lo que se quiere demostrar va en $H_1$.
+    en: What we want to prove goes in $H_1$.
+- texto:
+    es: Que es mejor que el anterior
+    en: That it is better than the previous one
+  porque:
+    es: No se compara con otro cierre.
+    en: It is not compared with another lock.
+- texto:
+    es: Que tarda lo que diga la muestra
+    en: That it takes whatever the sample says
+  porque:
+    es: $H_0$ se fija antes de medir.
+    en: $H_0$ is set before measuring.
+pistas:
+- es: ¿Quién tiene que aportar pruebas?
+  en: Who has to provide evidence?
+explicacion:
+  es: '$H_0: \mu = 2$ y $H_1: \mu < 2$ ([[contraste-de-hipotesis]]).'
+  en: '$H_0: \mu = 2$ and $H_1: \mu < 2$ ([[contraste-de-hipotesis|hypothesis test]]).'

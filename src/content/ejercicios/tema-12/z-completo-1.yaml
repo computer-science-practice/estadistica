@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-para-la-media
+enunciado:
+  es: '$H_0: \mu = 100$ y $H_1: \mu > 100$, con $\sigma = 12$ conocida. En $36$ datos, $\bar{x} = 103$.
+    ¿Cuál es el p-valor?'
+  en: '$H_0: \mu = 100$ and $H_1: \mu > 100$, with known $\sigma = 12$. In $36$ data, $\bar{x} = 103$.
+    What is the p-value?'
+respuesta:
+  valor: 0,066807
+decimales: 3
+pistas:
+- es: Primero $z$ y después la cola (o las dos).
+  en: First $z$ and then the tail (or both).
+explicacion:
+  es: $z = \dfrac{103 - 100}{12/6} = 1{,}5$ y el p-valor es $P(Z > 1{,}5) \approx 0{,}0668$ ([[contraste-para-la-media]]).
+  en: $z = \dfrac{103 - 100}{12/6} = 1{,}5$ and the p-value is $P(Z > 1{,}5) \approx 0{,}0668$ ([[contraste-para-la-media|test
+    for the mean]]).

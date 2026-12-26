@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- hipotesis-nula-y-alternativa
+enunciado:
+  es: ¿Cuál de estas puede ser una **hipótesis nula**?
+  en: Which of these can be a **null hypothesis**?
+opciones:
+- texto:
+    es: La espera media es menor que 6 minutos
+    en: The mean wait is less than 6 minutes
+  porque:
+    es: Es una alternativa unilateral.
+    en: It is a one-sided alternative.
+- texto:
+    es: La espera media es igual a 6 minutos
+    en: The mean wait is equal to 6 minutes
+  correcta: true
+  porque:
+    es: Lleva el igual y habla de la población.
+    en: It has the equals sign and is about the population.
+- texto:
+    es: La espera media es distinta de 6 minutos
+    en: The mean wait is different from 6 minutes
+  porque:
+    es: Es una alternativa bilateral.
+    en: It is a two-sided alternative.
+- texto:
+    es: La media de la muestra es igual a 6 minutos
+    en: The sample mean is equal to 6 minutes
+  porque:
+    es: Eso se comprueba mirando los datos.
+    en: That is checked by looking at the data.
+pistas:
+- es: Lleva siempre el igual.
+  en: It always has the equals sign.
+explicacion:
+  es: '$H_0: \mu = 6$ ([[hipotesis-nula-y-alternativa]]).'
+  en: '$H_0: \mu = 6$ ([[hipotesis-nula-y-alternativa|null and alternative hypotheses]]).'

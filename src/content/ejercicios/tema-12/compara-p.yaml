@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- p-valor
+enunciado:
+  es: Dos contrastes iguales con muestras distintas dan p-valores 0,04 y 0,0004. ¿Qué indica el segundo?
+  en: Two equal tests with different samples give p-values 0,04 and 0,0004. What does the second one indicate?
+opciones:
+- texto:
+    es: Que se ha cometido un error de tipo I
+    en: That a type I error has been made
+  porque:
+    es: No se puede saber.
+    en: It cannot be known.
+- texto:
+    es: Que sus datos encajan mucho peor con $H_0$
+    en: That its data fit $H_0$ much worse
+  correcta: true
+  porque:
+    es: Son más raros si $H_0$ es cierta.
+    en: They are rarer if $H_0$ is true.
+- texto:
+    es: Que $H_0$ es cien veces menos probable
+    en: That $H_0$ is a hundred times less likely
+  porque:
+    es: No es la probabilidad de $H_0$.
+    en: It is not the probability of $H_0$.
+- texto:
+    es: Que la diferencia es cien veces mayor
+    en: That the difference is a hundred times larger
+  porque:
+    es: El p-valor no mide el tamaño.
+    en: The p-value does not measure the size.
+pistas:
+- es: ¿De qué es probabilidad el p-valor?
+  en: What is the p-value a probability of?
+explicacion:
+  es: Puede ser por una diferencia mayor o por tener más datos ([[p-valor]]).
+  en: It may be due to a larger difference or to having more data ([[p-valor|p-value]]).
