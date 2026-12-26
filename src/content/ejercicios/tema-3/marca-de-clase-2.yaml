@@ -6,7 +6,7 @@ enunciado:
   es: ¿Cuál es la marca de clase del intervalo $[25, 40)$?
   en: What is the class mark of the interval $[25, 40)$?
 respuesta:
-  valor: 65/2
+  valor: 32,5
 etiqueta:
   es: $c_i =$
   en: $c_i =$

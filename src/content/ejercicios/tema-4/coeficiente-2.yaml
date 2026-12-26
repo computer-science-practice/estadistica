@@ -6,7 +6,7 @@ enunciado:
   es: Unos datos tienen media $25$ y desviación típica $3{,}5$. ¿Cuál es su coeficiente de variación?
   en: Some data have mean $25$ and standard deviation $3{,}5$. What is their coefficient of variation?
 respuesta:
-  valor: 7/50
+  valor: 0,14
 etiqueta:
   es: $CV =$
   en: $CV =$

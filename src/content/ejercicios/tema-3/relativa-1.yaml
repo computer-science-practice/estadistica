@@ -6,7 +6,7 @@ enunciado:
   es: De $40$ viajes, $12$ acabaron en el Puerto. ¿Cuál es la frecuencia relativa de ese destino?
   en: Of $40$ trips, $12$ ended in the Harbour. What is the relative frequency of that destination?
 respuesta:
-  valor: 3/10
+  valor: 0,3
 etiqueta:
   es: $f_i =$
   en: $f_i =$

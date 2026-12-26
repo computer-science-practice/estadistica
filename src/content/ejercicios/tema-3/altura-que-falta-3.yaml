@@ -8,7 +8,7 @@ enunciado:
   en: In a density histogram with intervals $[20, 30)$, $[30, 50)$ and $[50, 60)$, the first two heights
     are $0{,}02$ and $0{,}03$. What is the third?
 respuesta:
-  valor: 1/50
+  valor: 0,02
 etiqueta:
   es: $h_3 =$
   en: $h_3 =$

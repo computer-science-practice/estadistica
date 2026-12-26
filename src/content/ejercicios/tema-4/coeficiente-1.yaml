@@ -6,7 +6,7 @@ enunciado:
   es: Unos datos tienen media $40$ y desviación típica $6$. ¿Cuál es su coeficiente de variación?
   en: Some data have mean $40$ and standard deviation $6$. What is their coefficient of variation?
 respuesta:
-  valor: 3/20
+  valor: 0,15
 etiqueta:
   es: $CV =$
   en: $CV =$

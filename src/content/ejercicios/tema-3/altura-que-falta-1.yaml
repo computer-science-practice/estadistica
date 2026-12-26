@@ -8,7 +8,7 @@ enunciado:
   en: In a density histogram with intervals $[0, 10)$, $[10, 20)$ and $[20, 40)$, the first two heights
     are $0{,}04$ and $0{,}035$. What is the third?
 respuesta:
-  valor: 1/80
+  valor: 0,0125
 etiqueta:
   es: $h_3 =$
   en: $h_3 =$

@@ -8,7 +8,7 @@ enunciado:
   en: In a histogram with unequal intervals, $30$ % of the data lie in $[0, 5)$. How tall must that rectangle
     be for the total area to be 1?
 respuesta:
-  valor: 3/50
+  valor: 0,06
 etiqueta:
   es: $h_i =$
   en: $h_i =$

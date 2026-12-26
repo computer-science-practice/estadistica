@@ -6,7 +6,7 @@ enunciado:
   es: De $200$ viajes, $7$ acabaron en el Puerto. ¿Cuál es la frecuencia relativa de ese destino?
   en: Of $200$ trips, $7$ ended in the Harbour. What is the relative frequency of that destination?
 respuesta:
-  valor: 7/200
+  valor: 0,035
 etiqueta:
   es: $f_i =$
   en: $f_i =$
