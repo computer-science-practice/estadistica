@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- residuos-de-una-tabla
+enunciado:
+  es: ¿Qué se ve en estos residuos?
+  en: What can be seen in these residuals?
+figura:
+  codigo:
+    es: "> round(chisq.test(table(viajes$abono, viajes$jornada))$residuals, 1)\n            festivo laborable\n\
+      \  anual        -3.1       2.1\n  ocasional     4.0      -2.7"
+    en: "> round(chisq.test(table(trips$pass, trips$daytype))$residuals, 1)\n         holiday weekday\n\
+      \  annual    -3.1     2.1\n  casual     4.0    -2.7"
+opciones:
+- texto:
+    es: Los ocasionales hacen más viajes en laborable de los esperados
+    en: Casual users make more trips on weekdays than expected
+  porque:
+    es: Ese residuo es negativo.
+    en: That residual is negative.
+- texto:
+    es: Los abonados no viajan nunca en festivo
+    en: Pass holders never travel on holidays
+  porque:
+    es: Viajan menos de lo esperado, no nunca.
+    en: They travel less than expected, not never.
+- texto:
+    es: Los abonados y los ocasionales hacen los mismos viajes
+    en: Pass holders and casual users make the same trips
+  porque:
+    es: Hay residuos por encima de 2.
+    en: There are residuals over 2.
+- texto:
+    es: Los ocasionales hacen más viajes en festivo de los esperados
+    en: Casual users make more trips on holidays than expected
+  correcta: true
+  porque:
+    es: Es el residuo más grande, 4.
+    en: It is the largest residual, 4.
+pistas:
+- es: Busca los residuos positivos.
+  en: Look for the positive residuals.
+explicacion:
+  es: El signo dice si sobran o faltan casos ([[residuos-de-una-tabla]]).
+  en: The sign says whether there are too many or too few cases ([[residuos-de-una-tabla|residuals of
+    a table]]).

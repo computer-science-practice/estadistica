@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- bondad-de-ajuste
+enunciado:
+  es: Un modelo reparte tres categorías con probabilidades $0{,}5;\ 0{,}3;\ 0{,}2$. En una muestra salen
+    $55;\ 25;\ 20$. ¿Cuánto vale $\chi^2$?
+  en: A model gives three categories probabilities $0{,}5;\ 0{,}3;\ 0{,}2$. In a sample we get $55;\ 25;\
+    20$. What is $\chi^2$?
+respuesta:
+  valor: 1,333333
+etiqueta:
+  es: $\chi^2 =$
+  en: $\chi^2 =$
+decimales: 3
+pistas:
+- es: Las esperadas son $n \cdot p_i$.
+  en: The expected ones are $n \cdot p_i$.
+explicacion:
+  es: Con $n = 100$ se esperan $50;\ 30;\ 20$, y $\dfrac{(55 - 50)^2}{50} + \dfrac{(25 - 30)^2}{30} +
+    \dfrac{(20 - 20)^2}{20} \approx 1{,}3333$ ([[bondad-de-ajuste]]).
+  en: With $n = 100$ we expect $50;\ 30;\ 20$, and $\dfrac{(55 - 50)^2}{50} + \dfrac{(25 - 30)^2}{30}
+    + \dfrac{(20 - 20)^2}{20} \approx 1{,}3333$ ([[bondad-de-ajuste|goodness of fit]]).

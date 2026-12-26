@@ -1,0 +1,49 @@
+tipo: test
+dificultad: alta
+conceptos:
+- residuos-de-una-tabla
+enunciado:
+  es: ¿Qué barrio se aparta más de lo esperado y en qué sentido?
+  en: Which district is furthest from the expected and in which direction?
+figura:
+  codigo:
+    es: "> chisq.test(table(viajes$barrio, viajes$jornada))$p.value\n> round(chisq.test(table(viajes$barrio,\
+      \ viajes$jornada))$residuals, 2)\n[1] 0.05519764\n\n              festivo laborable\n  Centro  \
+      \      -0.60      0.41\n  Estacion      -0.83      0.56\n  Puerto         2.03     -1.38\n  Universidad\
+      \    0.19     -0.13"
+    en: "> chisq.test(table(trips$district, trips$daytype))$p.value\n> round(chisq.test(table(trips$district,\
+      \ trips$daytype))$residuals, 2)\n[1] 0.05519764\n\n             holiday weekday\n  Centre      \
+      \ -0.60    0.41\n  Harbour       2.03   -1.38\n  Station      -0.83    0.56\n  University    0.19\
+      \   -0.13"
+opciones:
+- texto:
+    es: Estacion, con menos viajes en festivo de los esperados
+    en: Station, with fewer holiday trips than expected
+  porque:
+    es: Su residuo es solo −0,83.
+    en: Its residual is only −0,83.
+- texto:
+    es: Puerto, con más viajes en laborable de los esperados
+    en: Harbour, with more weekday trips than expected
+  porque:
+    es: Ahí el residuo es negativo.
+    en: There the residual is negative.
+- texto:
+    es: Universidad, porque sus residuos son casi 0
+    en: University, because its residuals are almost 0
+  porque:
+    es: Es la que más se parece a lo esperado.
+    en: It is the closest to the expected.
+- texto:
+    es: Puerto, con más viajes en festivo de los esperados
+    en: Harbour, with more holiday trips than expected
+  correcta: true
+  porque:
+    es: Su residuo, 2,03, es el mayor.
+    en: Its residual, 2,03, is the largest.
+pistas:
+- es: Busca el residuo más grande en valor absoluto.
+  en: Look for the largest residual in absolute value.
+explicacion:
+  es: 'Aun así, el p-valor pasa de 0,05: puede ser azar ([[residuos-de-una-tabla]]).'
+  en: 'Even so, the p-value is over 0,05: it may be chance ([[residuos-de-una-tabla|residuals of a table]]).'

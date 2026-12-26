@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-chi-cuadrado
+enunciado:
+  es: Una prueba chi-cuadrado da $\chi^2 = 7{,}1$ con $3$ grados de libertad. Con la salida, ¿cuál es
+    el p-valor?
+  en: A chi-squared test gives $\chi^2 = 7{,}1$ with $3$ degrees of freedom. With the output, what is
+    the p-value?
+figura:
+  codigo:
+    es: '> round(pchisq(7.1, 3), 4)
+
+      [1] 0.9312'
+    en: '> round(pchisq(7.1, 3), 4)
+
+      [1] 0.9312'
+respuesta:
+  valor: 0,068778
+decimales: 4
+pistas:
+- es: '`pchisq` da la cola izquierda.'
+  en: '`pchisq` gives the left tail.'
+explicacion:
+  es: $1 - 0{,}9312 = 0{,}0688$, la cola derecha ([[distribucion-chi-cuadrado]]).
+  en: $1 - 0{,}9312 = 0{,}0688$, the right tail ([[distribucion-chi-cuadrado|chi-squared distribution]]).

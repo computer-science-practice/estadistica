@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- frecuencias-esperadas
+enunciado:
+  es: La mitad de los usuarios tiene abono. Si la opinión no depende del abono, ¿cuántas de las 70 opiniones
+    "malas" se esperan de abonados?
+  en: Half the users have a pass. If the opinion does not depend on the pass, how many of the 70 "bad"
+    opinions are expected to be from pass holders?
+respuesta:
+  valor: '35'
+pistas:
+- es: La misma proporción en cada opinión.
+  en: The same proportion in each opinion.
+explicacion:
+  es: $70 \cdot 0{,}5 = 35$ ([[frecuencias-esperadas]]).
+  en: $70 \cdot 0{,}5 = 35$ ([[frecuencias-esperadas|expected frequencies]]).

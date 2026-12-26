@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- estadistico-chi-cuadrado
+enunciado:
+  es: Las cuatro casillas de una tabla aportan 1,2, 0,8, 2,5 y 0,9. ¿Cuánto vale $\chi^2$?
+  en: The four cells of a table contribute 1,2, 0,8, 2,5 and 0,9. What is $\chi^2$?
+respuesta:
+  valor: 5,4
+etiqueta:
+  es: $\chi^2 =$
+  en: $\chi^2 =$
+pistas:
+- es: Se suman todas.
+  en: They are all added.
+explicacion:
+  es: $1{,}2 + 0{,}8 + 2{,}5 + 0{,}9 = 5{,}4$ ([[estadistico-chi-cuadrado]]).
+  en: $1{,}2 + 0{,}8 + 2{,}5 + 0{,}9 = 5{,}4$ ([[estadistico-chi-cuadrado|chi-squared statistic]]).

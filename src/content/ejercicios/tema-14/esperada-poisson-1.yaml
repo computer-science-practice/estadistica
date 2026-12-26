@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- bondad-de-ajuste
+enunciado:
+  es: Se quiere ver si los pinchazos por día siguen una Poisson de media $1$, con $200$ días. ¿Cuántos
+    días con **exactamente** $2$ pinchazos se esperan?
+  en: We want to see whether the punctures per day follow a Poisson with mean $1$, with $200$ days. How
+    many days with **exactly** $2$ punctures are expected?
+respuesta:
+  valor: 36,787944
+etiqueta:
+  es: $E =$
+  en: $E =$
+decimales: 2
+pistas:
+- es: $n \cdot P(X = k)$.
+  en: $n \cdot P(X = k)$.
+explicacion:
+  es: $200 \cdot e^{-1} \cdot \dfrac{1^{2}}{2!} \approx 36{,}79$ ([[bondad-de-ajuste]]).
+  en: $200 \cdot e^{-1} \cdot \dfrac{1^{2}}{2!} \approx 36{,}79$ ([[bondad-de-ajuste|goodness of fit]]).

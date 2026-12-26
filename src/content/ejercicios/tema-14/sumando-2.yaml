@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- estadistico-chi-cuadrado
+enunciado:
+  es: En una casilla hay $12$ casos y se esperaban $20$. ¿Cuánto aporta esa casilla a $\chi^2$?
+  en: A cell has $12$ cases and $20$ were expected. How much does that cell contribute to $\chi^2$?
+respuesta:
+  valor: 3,2
+pistas:
+- es: La diferencia al cuadrado, entre lo esperado.
+  en: The squared difference, over the expected one.
+explicacion:
+  es: $\dfrac{(12 - 20)^2}{20} = 3{,}2$ ([[estadistico-chi-cuadrado]]).
+  en: $\dfrac{(12 - 20)^2}{20} = 3{,}2$ ([[estadistico-chi-cuadrado|chi-squared statistic]]).

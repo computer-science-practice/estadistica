@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-de-independencia
+enunciado:
+  es: ¿Qué le pasa a $\chi^2$ si se cambia el orden de las filas o se cambian las filas por las columnas?
+  en: What happens to $\chi^2$ if the order of the rows is changed or rows and columns are swapped?
+opciones:
+- texto:
+    es: Cambia solo si la tabla no es cuadrada
+    en: It changes only if the table is not square
+  porque:
+    es: No cambia nunca.
+    en: It never changes.
+- texto:
+    es: 'Nada: sale lo mismo'
+    en: 'Nothing: it is the same'
+  correcta: true
+  porque:
+    es: Cada casilla conserva su $O$ y su $E$.
+    en: Each cell keeps its $O$ and its $E$.
+- texto:
+    es: Cambia, porque cambian los grados de libertad
+    en: It changes, because the degrees of freedom change
+  porque:
+    es: $(f - 1)(c - 1)$ es igual que $(c - 1)(f - 1)$.
+    en: $(f - 1)(c - 1)$ equals $(c - 1)(f - 1)$.
+- texto:
+    es: Cambia de signo
+    en: Its sign changes
+  porque:
+    es: No puede ser negativo.
+    en: It cannot be negative.
+pistas:
+- es: Se suman las mismas casillas.
+  en: The same cells are added.
+explicacion:
+  es: Las dos variables hacen el mismo papel ([[contraste-de-independencia]]).
+  en: Both variables play the same role ([[contraste-de-independencia|test of independence]]).

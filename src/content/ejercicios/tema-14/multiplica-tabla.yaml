@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estadistico-chi-cuadrado
+enunciado:
+  es: Una tabla da $\chi^2 = 2{,}1$ con 1 grado de libertad (no significativo). Se recogen 4 veces más
+    datos y salen **las mismas proporciones**. ¿Qué pasa?
+  en: A table gives $\chi^2 = 2{,}1$ with 1 degree of freedom (not significant). 4 times as many data
+    are collected and **the same proportions** come out. What happens?
+opciones:
+- texto:
+    es: $\chi^2 = 33{,}6$, y ahora se rechaza la independencia
+    en: $\chi^2 = 33{,}6$, and now independence is rejected
+  porque:
+    es: No se eleva el 4 al cuadrado.
+    en: The 4 is not squared.
+- texto:
+    es: $\chi^2 = 8{,}4$, y ahora se rechaza la independencia
+    en: $\chi^2 = 8{,}4$, and now independence is rejected
+  correcta: true
+  porque:
+    es: Todo se multiplica por 4.
+    en: Everything is multiplied by 4.
+- texto:
+    es: $\chi^2 = 2{,}1$, y sigue sin rechazarse
+    en: $\chi^2 = 2{,}1$, and it is still not rejected
+  porque:
+    es: Crece con el número de datos.
+    en: It grows with the number of data.
+- texto:
+    es: $\chi^2 = 4{,}2$, y ahora se rechaza la independencia
+    en: $\chi^2 = 4{,}2$, and now independence is rejected
+  porque:
+    es: Eso sería con el doble de datos.
+    en: That would be with twice as many data.
+pistas:
+- es: $\dfrac{(4O - 4E)^2}{4E}$.
+  en: $\dfrac{(4O - 4E)^2}{4E}$.
+explicacion:
+  es: $\dfrac{(4O - 4E)^2}{4E} = 4 \cdot \dfrac{(O - E)^2}{E}$. La relación es igual de débil, pero hay
+    más pruebas ([[estadistico-chi-cuadrado]]).
+  en: $\dfrac{(4O - 4E)^2}{4E} = 4 \cdot \dfrac{(O - E)^2}{E}$. The relation is just as weak, but there
+    is more evidence ([[estadistico-chi-cuadrado|chi-squared statistic]]).

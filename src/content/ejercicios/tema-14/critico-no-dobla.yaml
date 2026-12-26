@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- distribucion-chi-cuadrado
+enunciado:
+  es: ¿Por qué el valor crítico al 5 % con 1 grado de libertad es $3{,}8415 \approx 1{,}96^2$ y no $1{,}645^2$?
+  en: Why is the critical value at 5 % with 1 degree of freedom $3{,}8415 \approx 1{,}96^2$ and not $1{,}645^2$?
+opciones:
+- texto:
+    es: La cola derecha de $\chi^2$ junta las dos colas de $z$
+    en: The right tail of $\chi^2$ joins both tails of $z$
+  correcta: true
+  porque:
+    es: $z^2 > 3{,}84$ si $z > 1{,}96$ o si $z < -1{,}96$.
+    en: $z^2 > 3{,}84$ if $z > 1{,}96$ or if $z < -1{,}96$.
+- texto:
+    es: La chi-cuadrado es simétrica, como la normal
+    en: The chi-squared is symmetric, like the normal
+  porque:
+    es: Es asimétrica a la derecha.
+    en: It is skewed to the right.
+- texto:
+    es: La prueba chi-cuadrado usa siempre $\alpha = 0{,}025$
+    en: The chi-squared test always uses $\alpha = 0{,}025$
+  porque:
+    es: La cola es de 0,05 entera.
+    en: The tail is the full 0,05.
+- texto:
+    es: Es una casualidad de las tablas
+    en: It is a coincidence of the tables
+  porque:
+    es: $\chi^2$ con 1 grado es $z^2$.
+    en: $\chi^2$ with 1 degree is $z^2$.
+pistas:
+- es: ¿Qué valores de $z$ dan un $z^2$ grande?
+  en: Which values of $z$ give a large $z^2$?
+explicacion:
+  es: Por eso equivale al contraste bilateral de dos proporciones ([[distribucion-chi-cuadrado]]).
+  en: That is why it is equivalent to the two-sided test for two proportions ([[distribucion-chi-cuadrado|chi-squared
+    distribution]]).

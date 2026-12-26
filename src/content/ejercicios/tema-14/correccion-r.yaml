@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-de-independencia
+enunciado:
+  es: A mano sale $\chi^2 = 4{,}9$ en una tabla de $2 \times 2$ y `chisq.test` da 4,1. ¿A qué se debe?
+  en: By hand we get $\chi^2 = 4{,}9$ in a $2 \times 2$ table and `chisq.test` gives 4,1. Why?
+opciones:
+- texto:
+    es: R ha aplicado la corrección de continuidad
+    en: R has applied the continuity correction
+  correcta: true
+  porque:
+    es: Se quita con `correct = FALSE`.
+    en: It is removed with `correct = FALSE`.
+- texto:
+    es: R divide entre lo observado y no entre lo esperado
+    en: R divides by the observed and not by the expected
+  porque:
+    es: Usa la misma fórmula.
+    en: It uses the same formula.
+- texto:
+    es: R usa solo una parte de los datos al azar
+    en: R uses only a random part of the data
+  porque:
+    es: Los usa todos.
+    en: It uses them all.
+- texto:
+    es: Las cuentas a mano están mal, seguro
+    en: The calculations by hand must be wrong
+  porque:
+    es: Las dos cosas pueden estar bien.
+    en: Both may be right.
+pistas:
+- es: Pasa solo en tablas de $2 \times 2$.
+  en: It only happens in $2 \times 2$ tables.
+explicacion:
+  es: La corrección baja un poco el estadístico ([[contraste-de-independencia]]).
+  en: The correction lowers the statistic a little ([[contraste-de-independencia|test of independence]]).

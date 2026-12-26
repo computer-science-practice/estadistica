@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- estadistico-chi-cuadrado
+enunciado:
+  es: Alguien aplica la prueba a una tabla de **porcentajes** de 1000 personas (que suman 100). ¿Qué le
+    pasa a $\chi^2$?
+  en: Someone applies the test to a table of **percentages** of 1000 people (adding up to 100). What happens
+    to $\chi^2$?
+opciones:
+- texto:
+    es: Sale 10 veces más grande de lo debido
+    en: It is 10 times larger than it should be
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: Sale lo mismo, porque las proporciones no cambian
+    en: It is the same, because the proportions do not change
+  porque:
+    es: $\chi^2$ crece con el número de datos.
+    en: $\chi^2$ grows with the number of data.
+- texto:
+    es: Sale 10 veces más pequeño de lo debido
+    en: It is 10 times smaller than it should be
+  correcta: true
+  porque:
+    es: Es como si solo hubiera 100 personas.
+    en: It is as if there were only 100 people.
+- texto:
+    es: Sale siempre 0, porque suman 100
+    en: It is always 0, because they add up to 100
+  porque:
+    es: Solo sería 0 si coincidiera con lo esperado.
+    en: It would only be 0 if it matched the expected.
+pistas:
+- es: Divide entre 10 todas las $O$ y las $E$.
+  en: Divide all the $O$ and $E$ by 10.
+explicacion:
+  es: Con $O$ y $E$ entre 10, cada sumando queda entre 10 ([[estadistico-chi-cuadrado]]).
+  en: With $O$ and $E$ divided by 10, each term is divided by 10 ([[estadistico-chi-cuadrado|chi-squared
+    statistic]]).

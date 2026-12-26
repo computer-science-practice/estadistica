@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- distribucion-chi-cuadrado
+enunciado:
+  es: ¿Verdadero o falso? En una prueba chi-cuadrado, el p-valor es la cola de la izquierda si $\chi^2$
+    es pequeño.
+  en: True or false? In a chi-squared test, the p-value is the left tail if $\chi^2$ is small.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué valores van en contra de $H_0$?
+  en: Which values go against $H_0$?
+explicacion:
+  es: 'Siempre es la cola derecha: un $\chi^2$ pequeño quiere decir que los datos se parecen a lo esperado
+    ([[distribucion-chi-cuadrado]]).'
+  en: 'It is always the right tail: a small $\chi^2$ means that the data are close to the expected ([[distribucion-chi-cuadrado|chi-squared
+    distribution]]).'

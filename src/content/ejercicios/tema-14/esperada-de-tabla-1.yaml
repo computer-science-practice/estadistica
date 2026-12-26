@@ -1,0 +1,36 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- frecuencias-esperadas
+enunciado:
+  es: ¿Cuál es la frecuencia esperada de la casilla (A, 1) si las variables son independientes?
+  en: What is the expected frequency of the cell (A, 1) if the variables are independent?
+figura:
+  codigo:
+    es: '        1   2   3  Total
+
+      A      20  30  10     60
+
+      B      30  20  30     80
+
+      Total  50  50  40    140'
+    en: '        1   2   3  Total
+
+      A      20  30  10     60
+
+      B      30  20  30     80
+
+      Total  50  50  40    140'
+respuesta:
+  valor: 21,4286
+etiqueta:
+  es: $E =$
+  en: $E =$
+decimales: 3
+pistas:
+- es: Total de A por total de la columna 1, entre el total.
+  en: Total of A times total of column 1, over the total.
+explicacion:
+  es: $E = \dfrac{60 \cdot 50}{140} \approx 21{,}4286$, y hay $20$ ([[frecuencias-esperadas]]).
+  en: $E = \dfrac{60 \cdot 50}{140} \approx 21{,}4286$, and there are $20$ ([[frecuencias-esperadas|expected
+    frequencies]]).

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- frecuencias-esperadas
+enunciado:
+  es: ¿Qué enseña esta salida?
+  en: What does this output show?
+figura:
+  codigo:
+    es: "> chisq.test(table(viajes$abono, viajes$jornada))$expected\n            festivo laborable\n \
+      \ anual        47.5     102.5\n  ocasional    28.5      61.5"
+    en: "> chisq.test(table(trips$pass, trips$daytype))$expected\n         holiday weekday\n  annual \
+      \   47.5   102.5\n  casual    28.5    61.5"
+opciones:
+- texto:
+    es: Los viajes que habrá el año que viene
+    en: The trips there will be next year
+  porque:
+    es: '"Esperadas" no es una predicción.'
+    en: '"Expected" is not a prediction.'
+- texto:
+    es: La duración media de los viajes de cada casilla
+    en: The mean duration of the trips in each cell
+  porque:
+    es: Aquí no se usa la duración.
+    en: The duration is not used here.
+- texto:
+    es: Los viajes que habría en cada casilla sin relación
+    en: The trips there would be in each cell with no relation
+  correcta: true
+  porque:
+    es: Son las frecuencias esperadas.
+    en: They are the expected frequencies.
+- texto:
+    es: Los viajes que hay en cada casilla
+    en: The trips there are in each cell
+  porque:
+    es: 'Tienen decimales: no son recuentos.'
+    en: 'They have decimals: they are not counts.'
+pistas:
+- es: Fíjate en `$expected`.
+  en: Look at `$expected`.
+explicacion:
+  es: Salen de los totales de filas y columnas ([[frecuencias-esperadas]]).
+  en: They come from the row and column totals ([[frecuencias-esperadas|expected frequencies]]).

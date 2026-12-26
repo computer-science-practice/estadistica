@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- residuos-de-una-tabla
+enunciado:
+  es: En una casilla hay $60$ casos y se esperaban $49$. ¿Cuánto vale su residuo?
+  en: A cell has $60$ cases and $49$ were expected. What is its residual?
+respuesta:
+  valor: 1,571429
+decimales: 3
+pistas:
+- es: $\dfrac{O - E}{\sqrt{E}}$.
+  en: $\dfrac{O - E}{\sqrt{E}}$.
+explicacion:
+  es: $\dfrac{60 - 49}{\sqrt{49}} \approx 1{,}5714$ ([[residuos-de-una-tabla]]).
+  en: $\dfrac{60 - 49}{\sqrt{49}} \approx 1{,}5714$ ([[residuos-de-una-tabla|residuals of a table]]).

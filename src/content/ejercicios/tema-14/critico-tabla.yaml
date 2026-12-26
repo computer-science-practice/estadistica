@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-chi-cuadrado
+enunciado:
+  es: Con la [tabla de la chi-cuadrado](/estadistica/tablas/#chi-cuadrado), ¿cuál es el valor crítico
+    al 5 % con 2 grados de libertad?
+  en: With the [chi-squared table](/estadistica/en/tablas/#chi-squared), what is the critical value at
+    5 % with 2 degrees of freedom?
+respuesta:
+  valor: 5,9915
+decimales: 2
+pistas:
+- es: Fila 2, columna de 0,05.
+  en: Row 2, column 0,05.
+explicacion:
+  es: $P(\chi^2 > 5{,}9915) = 0{,}05$ ([[distribucion-chi-cuadrado]]).
+  en: $P(\chi^2 > 5{,}9915) = 0{,}05$ ([[distribucion-chi-cuadrado|chi-squared distribution]]).

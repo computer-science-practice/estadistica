@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contraste-de-independencia
+enunciado:
+  es: Con todos los datos, los ocasionales opinan peor que los abonados. Al separar por barrio, en **todos**
+    los barrios opinan mejor. ¿Cómo es posible?
+  en: With all the data, casual users have a worse opinion than pass holders. When split by district,
+    they have a better opinion in **every** district. How is that possible?
+opciones:
+- texto:
+    es: 'Es imposible: si pasa en todos los barrios, pasa en total'
+    en: 'It is impossible: if it happens in every district, it happens overall'
+  porque:
+    es: 'Puede pasar: es la paradoja de Simpson.'
+    en: 'It can happen: it is Simpson''s paradox.'
+- texto:
+    es: Hay un error, porque la prueba chi-cuadrado no admite barrios
+    en: There is a mistake, because the chi-squared test does not allow districts
+  porque:
+    es: No es cosa de la prueba.
+    en: It has nothing to do with the test.
+- texto:
+    es: Se debe a que hay pocos datos en cada barrio
+    en: It is because there are few data in each district
+  porque:
+    es: Puede pasar con millones de datos.
+    en: It can happen with millions of data.
+- texto:
+    es: Los ocasionales van más a los barrios donde todos opinan peor
+    en: Casual users go more to the districts where everyone has a worse opinion
+  correcta: true
+  porque:
+    es: Una tercera variable, el barrio, está mezclada.
+    en: A third variable, the district, is mixed in.
+pistas:
+- es: ¿Se reparten igual los dos grupos entre los barrios?
+  en: Are both groups equally distributed among the districts?
+explicacion:
+  es: 'Se llama paradoja de Simpson: la relación total depende de cómo se reparten los grupos ([[contraste-de-independencia]]).'
+  en: 'It is called Simpson''s paradox: the overall relation depends on how the groups are distributed
+    ([[contraste-de-independencia|test of independence]]).'

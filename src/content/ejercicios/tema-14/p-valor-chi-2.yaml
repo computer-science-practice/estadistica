@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-chi-cuadrado
+enunciado:
+  es: Una prueba chi-cuadrado da $\chi^2 = 9{,}2$ con $4$ grados de libertad. Con la salida, ¿cuál es
+    el p-valor?
+  en: A chi-squared test gives $\chi^2 = 9{,}2$ with $4$ degrees of freedom. With the output, what is
+    the p-value?
+figura:
+  codigo:
+    es: '> round(pchisq(9.2, 4), 4)
+
+      [1] 0.9437'
+    en: '> round(pchisq(9.2, 4), 4)
+
+      [1] 0.9437'
+respuesta:
+  valor: 0,05629
+decimales: 4
+pistas:
+- es: '`pchisq` da la cola izquierda.'
+  en: '`pchisq` gives the left tail.'
+explicacion:
+  es: $1 - 0{,}9437 = 0{,}0563$, la cola derecha ([[distribucion-chi-cuadrado]]).
+  en: $1 - 0{,}9437 = 0{,}0563$, the right tail ([[distribucion-chi-cuadrado|chi-squared distribution]]).

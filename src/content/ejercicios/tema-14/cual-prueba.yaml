@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- bondad-de-ajuste
+enunciado:
+  es: Una empresa dice que el 50 % de sus viajes son de abonados, el 30 % de turistas y el 20 % de otros.
+    ¿Con qué se comprueba, con una muestra de viajes?
+  en: A company says that 50 % of its trips are by pass holders, 30 % by tourists and 20 % by others.
+    How is it checked, with a sample of trips?
+opciones:
+- texto:
+    es: Con una prueba de bondad de ajuste
+    en: With a goodness of fit test
+  correcta: true
+  porque:
+    es: Una variable y un reparto dado.
+    en: One variable and a given distribution.
+- texto:
+    es: Con un contraste de datos apareados
+    en: With a paired test
+  porque:
+    es: No hay parejas ni medias.
+    en: There are no pairs or means.
+- texto:
+    es: Con un contraste de dos varianzas
+    en: With a test for two variances
+  porque:
+    es: No se comparan dispersiones.
+    en: Spreads are not being compared.
+- texto:
+    es: Con un contraste de independencia
+    en: With a test of independence
+  porque:
+    es: Harían falta dos variables.
+    en: Two variables would be needed.
+pistas:
+- es: ¿Cuántas variables hay?
+  en: How many variables are there?
+explicacion:
+  es: Las $p_i$ son 0,5, 0,3 y 0,2 ([[bondad-de-ajuste]]).
+  en: The $p_i$ are 0,5, 0,3 and 0,2 ([[bondad-de-ajuste|goodness of fit]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- bondad-de-ajuste
+enunciado:
+  es: Un modelo da a la categoría más rara una probabilidad de 0,04. ¿Cuántos datos hacen falta, como
+    mínimo, para poder hacer la prueba?
+  en: A model gives the rarest category a probability of 0,04. How many data are needed, at least, to
+    be able to do the test?
+respuesta:
+  valor: '125'
+pistas:
+- es: Su esperada tiene que llegar a 5.
+  en: Its expected frequency must reach 5.
+explicacion:
+  es: $n \cdot 0{,}04 \ge 5$ da $n \ge 125$ ([[bondad-de-ajuste]]).
+  en: $n \cdot 0{,}04 \ge 5$ gives $n \ge 125$ ([[bondad-de-ajuste|goodness of fit]]).

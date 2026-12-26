@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- bondad-de-ajuste
+enunciado:
+  es: Se tira un dado 60 veces y salen 10, 10, 10, 10, 10 y 10. ¿Queda demostrado que está equilibrado?
+  en: A die is rolled 60 times and we get 10, 10, 10, 10, 10 and 10. Does it prove that it is fair?
+opciones:
+- texto:
+    es: 'No: solo es compatible con los datos'
+    en: 'No: it is only compatible with the data'
+  correcta: true
+  porque:
+    es: También con uno casi equilibrado.
+    en: Also with an almost fair one.
+- texto:
+    es: Sí, si se repite otra vez y sale lo mismo
+    en: Yes, if it is repeated and gives the same
+  porque:
+    es: Más datos apoyan, pero no demuestran.
+    en: More data support it, but do not prove it.
+- texto:
+    es: 'No: hacen falta al menos 600 tiradas'
+    en: 'No: at least 600 rolls are needed'
+  porque:
+    es: Con ninguna cantidad se demuestra.
+    en: No amount proves it.
+- texto:
+    es: 'Sí: $\chi^2 = 0$ y el p-valor es 1'
+    en: 'Yes: $\chi^2 = 0$ and the p-value is 1'
+  porque:
+    es: El p-valor no es la probabilidad de $H_0$.
+    en: The p-value is not the probability of $H_0$.
+pistas:
+- es: No rechazar no es demostrar.
+  en: Not rejecting is not proving.
+explicacion:
+  es: Solo se puede decir que no hay pruebas en contra ([[bondad-de-ajuste]]).
+  en: We can only say that there is no evidence against it ([[bondad-de-ajuste|goodness of fit]]).

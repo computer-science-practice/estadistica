@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- frecuencias-esperadas
+enunciado:
+  es: Una casilla está en una fila que suma $36$ y en una columna que suma $75$. El total de la tabla
+    es $150$. ¿Cuál es su frecuencia **esperada** si las variables son independientes?
+  en: A cell is in a row that adds up to $36$ and in a column that adds up to $75$. The table total is
+    $150$. What is its **expected** frequency if the variables are independent?
+respuesta:
+  valor: '18'
+etiqueta:
+  es: $E =$
+  en: $E =$
+pistas:
+- es: Fila por columna entre total.
+  en: Row times column over total.
+explicacion:
+  es: $E = \dfrac{36 \cdot 75}{150} = 18$ ([[frecuencias-esperadas]]).
+  en: $E = \dfrac{36 \cdot 75}{150} = 18$ ([[frecuencias-esperadas|expected frequencies]]).

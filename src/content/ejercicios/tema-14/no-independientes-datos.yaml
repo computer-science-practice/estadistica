@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contraste-de-independencia
+enunciado:
+  es: A 50 personas se les pregunta si usan la bici **antes** y **después** de una campaña, y se hace
+    una tabla de $2 \times 2$ con 100 respuestas (momento, respuesta). ¿Qué falla?
+  en: 50 people are asked whether they use the bike **before** and **after** a campaign, and a $2 \times
+    2$ table is made with 100 answers (time, answer). What is wrong?
+opciones:
+- texto:
+    es: Con 100 respuestas no hay datos suficientes
+    en: With 100 answers there are not enough data
+  porque:
+    es: Basta con que las esperadas lleguen a 5.
+    en: It is enough for the expected ones to reach 5.
+- texto:
+    es: 'Cada persona está dos veces: los datos son apareados'
+    en: 'Each person appears twice: the data are paired'
+  correcta: true
+  porque:
+    es: La prueba supone 100 personas distintas.
+    en: The test assumes 100 different people.
+- texto:
+    es: 'Nada: es un contraste de homogeneidad correcto'
+    en: 'Nothing: it is a correct test of homogeneity'
+  porque:
+    es: Las dos muestras no son independientes.
+    en: The two samples are not independent.
+- texto:
+    es: La respuesta tendría que ser un número
+    en: The answer should be a number
+  porque:
+    es: La prueba es para variables cualitativas.
+    en: The test is for categorical variables.
+pistas:
+- es: ¿Son 100 personas?
+  en: Are there 100 people?
+explicacion:
+  es: Cada caso debe aparecer en una sola casilla ([[contraste-de-independencia]]).
+  en: Each case must appear in a single cell ([[contraste-de-independencia|test of independence]]).

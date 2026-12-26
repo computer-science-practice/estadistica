@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- frecuencias-esperadas
+enunciado:
+  es: En una tabla de $2 \times 2$, la casilla (1, 1) tiene 7 casos más de los esperados. ¿Cuántos tiene
+    la (1, 2) respecto de los esperados?
+  en: In a $2 \times 2$ table, cell (1, 1) has 7 cases more than expected. How many does (1, 2) have compared
+    with the expected?
+opciones:
+- texto:
+    es: 7 menos
+    en: 7 fewer
+  correcta: true
+  porque:
+    es: La fila tiene que sumar lo mismo.
+    en: The row must add up to the same.
+- texto:
+    es: Los mismos
+    en: The same
+  porque:
+    es: Lo que sobra en una casilla falta en la otra.
+    en: What one cell has in excess is missing in the other.
+- texto:
+    es: 7 más
+    en: 7 more
+  porque:
+    es: Entonces la fila sumaría 14 de más.
+    en: Then the row would add up to 14 too many.
+- texto:
+    es: No se puede saber
+    en: It cannot be known
+  porque:
+    es: Lo dicen los totales.
+    en: The totals say so.
+pistas:
+- es: Las dos tablas tienen los mismos totales.
+  en: Both tables have the same totals.
+explicacion:
+  es: Por eso solo hay 1 grado de libertad ([[frecuencias-esperadas]]).
+  en: That is why there is only 1 degree of freedom ([[frecuencias-esperadas|expected frequencies]]).

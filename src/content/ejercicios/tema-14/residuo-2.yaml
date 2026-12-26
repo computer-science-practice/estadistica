@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- residuos-de-una-tabla
+enunciado:
+  es: En una casilla hay $13$ casos y se esperaban $25$. ¿Cuánto vale su residuo?
+  en: A cell has $13$ cases and $25$ were expected. What is its residual?
+respuesta:
+  valor: -2,4
+decimales: 3
+pistas:
+- es: $\dfrac{O - E}{\sqrt{E}}$.
+  en: $\dfrac{O - E}{\sqrt{E}}$.
+explicacion:
+  es: $\dfrac{13 - 25}{\sqrt{25}} \approx -2{,}4$ ([[residuos-de-una-tabla]]).
+  en: $\dfrac{13 - 25}{\sqrt{25}} \approx -2{,}4$ ([[residuos-de-una-tabla|residuals of a table]]).

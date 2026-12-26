@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- bondad-de-ajuste
+enunciado:
+  es: Se quiere ver si los pinchazos por día siguen una Poisson de media $0{,}5$, con $400$ días. ¿Cuántos
+    días con **exactamente** $1$ pinchazos se esperan?
+  en: We want to see whether the punctures per day follow a Poisson with mean $0{,}5$, with $400$ days.
+    How many days with **exactly** $1$ punctures are expected?
+respuesta:
+  valor: 121,306132
+etiqueta:
+  es: $E =$
+  en: $E =$
+decimales: 2
+pistas:
+- es: $n \cdot P(X = k)$.
+  en: $n \cdot P(X = k)$.
+explicacion:
+  es: $400 \cdot e^{-0{,}5} \cdot \dfrac{0{,}5^{1}}{1!} \approx 121{,}31$ ([[bondad-de-ajuste]]).
+  en: $400 \cdot e^{-0{,}5} \cdot \dfrac{0{,}5^{1}}{1!} \approx 121{,}31$ ([[bondad-de-ajuste|goodness
+    of fit]]).

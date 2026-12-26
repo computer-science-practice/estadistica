@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- distribucion-chi-cuadrado
+enunciado:
+  es: ¿Por qué la distribución chi-cuadrado no toma valores negativos?
+  en: Why does the chi-squared distribution not take negative values?
+opciones:
+- texto:
+    es: Las probabilidades nunca son negativas
+    en: Probabilities are never negative
+  porque:
+    es: Sus valores no son probabilidades.
+    en: Its values are not probabilities.
+- texto:
+    es: Los recuentos nunca son negativos
+    en: Counts are never negative
+  porque:
+    es: $O - E$ sí puede ser negativo.
+    en: $O - E$ can indeed be negative.
+- texto:
+    es: Es una suma de cuadrados
+    en: It is a sum of squares
+  correcta: true
+  porque:
+    es: Un cuadrado nunca es negativo.
+    en: A square is never negative.
+- texto:
+    es: Se le quita el signo al final
+    en: The sign is removed at the end
+  porque:
+    es: No hay ningún signo que quitar.
+    en: There is no sign to remove.
+pistas:
+- es: Mira la fórmula del estadístico.
+  en: Look at the formula of the statistic.
+explicacion:
+  es: También por eso es asimétrica a la derecha ([[distribucion-chi-cuadrado]]).
+  en: That is also why it is skewed to the right ([[distribucion-chi-cuadrado|chi-squared distribution]]).

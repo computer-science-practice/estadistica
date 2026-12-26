@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- frecuencias-esperadas
+enunciado:
+  es: En 500 viajes, el 40 % son en festivo y el 30 %, en eléctrica. Si fueran independientes, ¿cuántos
+    se esperan en festivo **y** en eléctrica?
+  en: Out of 500 trips, 40 % are on holidays and 30 %, on electric bikes. If they were independent, how
+    many are expected on a holiday **and** on an electric bike?
+respuesta:
+  valor: '60'
+pistas:
+- es: Para sucesos independientes, las probabilidades se multiplican.
+  en: For independent events, probabilities are multiplied.
+explicacion:
+  es: $500 \cdot 0{,}4 \cdot 0{,}3 = 60$, igual que $\dfrac{200 \cdot 150}{500}$ ([[frecuencias-esperadas]]).
+  en: $500 \cdot 0{,}4 \cdot 0{,}3 = 60$, the same as $\dfrac{200 \cdot 150}{500}$ ([[frecuencias-esperadas|expected
+    frequencies]]).

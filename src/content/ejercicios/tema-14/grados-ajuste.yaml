@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- bondad-de-ajuste
+enunciado:
+  es: Se comprueba si un dado de 6 caras está equilibrado con 120 tiradas. ¿Cuántos grados de libertad
+    tiene la prueba?
+  en: We check whether a 6-sided die is fair with 120 rolls. How many degrees of freedom does the test
+    have?
+respuesta:
+  valor: '5'
+pistas:
+- es: Cuentan las categorías, no los datos.
+  en: The categories count, not the data.
+explicacion:
+  es: $k - 1 = 6 - 1 = 5$ ([[bondad-de-ajuste]]).
+  en: $k - 1 = 6 - 1 = 5$ ([[bondad-de-ajuste|goodness of fit]]).

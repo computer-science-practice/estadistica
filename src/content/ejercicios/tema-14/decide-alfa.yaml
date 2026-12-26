@@ -1,0 +1,49 @@
+tipo: test
+dificultad: media
+conceptos:
+- distribucion-chi-cuadrado
+enunciado:
+  es: Con 6 grados de libertad sale $\chi^2 = 13{,}5$. Con la salida de los valores críticos, ¿qué se
+    decide?
+  en: With 6 degrees of freedom we get $\chi^2 = 13{,}5$. With the output of the critical values, what
+    is decided?
+figura:
+  codigo:
+    es: '> round(qchisq(c(0.95, 0.99), 6), 3)
+
+      [1] 12.592 16.812'
+    en: '> round(qchisq(c(0.95, 0.99), 6), 3)
+
+      [1] 12.592 16.812'
+opciones:
+- texto:
+    es: No se rechaza $H_0$ ni al 5 % ni al 1 %
+    en: $H_0$ is rejected neither at 5 % nor at 1 %
+  porque:
+    es: Pasa del primer valor.
+    en: It exceeds the first value.
+- texto:
+    es: Se rechaza $H_0$ al 5 % y al 1 %
+    en: $H_0$ is rejected at 5 % and at 1 %
+  porque:
+    es: No llega al segundo valor.
+    en: It does not reach the second value.
+- texto:
+    es: Se rechaza $H_0$ al 5 % y no al 1 %
+    en: $H_0$ is rejected at 5 % and not at 1 %
+  correcta: true
+  porque:
+    es: Está entre los dos valores.
+    en: It lies between the two values.
+- texto:
+    es: Se rechaza $H_0$ al 1 % y no al 5 %
+    en: $H_0$ is rejected at 1 % and not at 5 %
+  porque:
+    es: Si se rechaza al 1 %, también al 5 %.
+    en: If rejected at 1 %, it is also at 5 %.
+pistas:
+- es: Compara con cada valor crítico.
+  en: Compare with each critical value.
+explicacion:
+  es: El p-valor está entre 0,01 y 0,05 ([[distribucion-chi-cuadrado]]).
+  en: The p-value is between 0,01 and 0,05 ([[distribucion-chi-cuadrado|chi-squared distribution]]).

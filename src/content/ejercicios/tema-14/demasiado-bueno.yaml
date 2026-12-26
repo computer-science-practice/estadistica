@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- bondad-de-ajuste
+enunciado:
+  es: Alguien dice haber tirado un dado 6000 veces y sus resultados dan $\chi^2 = 0{,}05$ con 5 grados
+    de libertad (p-valor de 0,99997). ¿Qué hace sospechar?
+  en: Someone claims to have rolled a die 6000 times and their results give $\chi^2 = 0{,}05$ with 5 degrees
+    of freedom (p-value of 0,99997). What is suspicious?
+opciones:
+- texto:
+    es: Que el p-valor pasa de 0,05
+    en: That the p-value is over 0,05
+  porque:
+    es: Eso es normal si el dado está bien.
+    en: That is usual if the die is fair.
+- texto:
+    es: Que el dado está cargado
+    en: That the die is loaded
+  porque:
+    es: Entonces $\chi^2$ sería grande.
+    en: Then $\chi^2$ would be large.
+- texto:
+    es: Que hay demasiadas tiradas para la prueba
+    en: That there are too many rolls for the test
+  porque:
+    es: Cuantas más, mejor.
+    en: The more, the better.
+- texto:
+    es: Que se parecen demasiado a lo esperado
+    en: That they are too close to the expected
+  correcta: true
+  porque:
+    es: El azar casi nunca acierta tanto.
+    en: Chance is almost never that accurate.
+pistas:
+- es: La media de $\chi^2$ sería 5.
+  en: The mean of $\chi^2$ would be 5.
+explicacion:
+  es: 'Un valor tan bajo saldría unas 3 veces de cada 100 000: quizá los datos son inventados ([[bondad-de-ajuste]]).'
+  en: 'Such a low value would come out about 3 times in 100 000: perhaps the data are made up ([[bondad-de-ajuste|goodness
+    of fit]]).'

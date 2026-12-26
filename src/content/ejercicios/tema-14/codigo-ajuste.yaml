@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- bondad-de-ajuste
+enunciado:
+  es: Se quiere saber si los viajes de `x <- c(48, 32, 20)` siguen un reparto del 50 %, 30 % y 20 %. ¿Qué
+    instrucción se usa?
+  en: We want to know whether the trips in `x <- c(48, 32, 20)` follow a distribution of 50 %, 30 % and
+    20 %. Which instruction is used?
+opciones:
+- texto:
+    es: '`chisq.test(x)`'
+    en: '`chisq.test(x)`'
+  porque:
+    es: Supone que las tres son igual de probables.
+    en: It assumes that the three are equally likely.
+- texto:
+    es: '`chisq.test(c(0.5, 0.3, 0.2), x)`'
+    en: '`chisq.test(c(0.5, 0.3, 0.2), x)`'
+  porque:
+    es: 'El orden importa: primero los recuentos.'
+    en: 'The order matters: first the counts.'
+- texto:
+    es: '`prop.test(x, c(0.5, 0.3, 0.2))`'
+    en: '`prop.test(x, c(0.5, 0.3, 0.2))`'
+  porque:
+    es: '`prop.test` pide los tamaños de las muestras.'
+    en: '`prop.test` asks for the sample sizes.'
+- texto:
+    es: '`chisq.test(x, p = c(0.5, 0.3, 0.2))`'
+    en: '`chisq.test(x, p = c(0.5, 0.3, 0.2))`'
+  correcta: true
+  porque:
+    es: '`p` son las probabilidades de $H_0$.'
+    en: '`p` holds the probabilities of $H_0$.'
+pistas:
+- es: Hay que decirle las probabilidades.
+  en: The probabilities must be given.
+explicacion:
+  es: Las $p_i$ tienen que sumar 1 ([[bondad-de-ajuste]]).
+  en: The $p_i$ must add up to 1 ([[bondad-de-ajuste|goodness of fit]]).

@@ -1,0 +1,39 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- estadistico-chi-cuadrado
+- contraste-de-independencia
+enunciado:
+  es: ¿Cuánto vale $\chi^2$ en esta tabla, sin corrección de continuidad?
+  en: What is $\chi^2$ in this table, without continuity correction?
+figura:
+  codigo:
+    es: '       Sí  No  Total
+
+      A      18  42     60
+
+      B      32  28     60
+
+      Total  50  70    120'
+    en: '       Yes  No  Total
+
+      A       18  42     60
+
+      B       32  28     60
+
+      Total   50  70    120'
+respuesta:
+  valor: 6,72
+etiqueta:
+  es: $\chi^2 =$
+  en: $\chi^2 =$
+decimales: 3
+pistas:
+- es: Calcula primero las cuatro esperadas.
+  en: Compute the four expected ones first.
+explicacion:
+  es: Las esperadas son $25;\ 35$ en A y $25;\ 35$ en B, y $\dfrac{(18 - 25)^2}{25} + \dfrac{(42 - 35)^2}{35}
+    + \dfrac{(32 - 25)^2}{25} + \dfrac{(28 - 35)^2}{35} \approx 6{,}72$ ([[estadistico-chi-cuadrado]]).
+  en: The expected ones are $25;\ 35$ in A and $25;\ 35$ in B, and $\dfrac{(18 - 25)^2}{25} + \dfrac{(42
+    - 35)^2}{35} + \dfrac{(32 - 25)^2}{25} + \dfrac{(28 - 35)^2}{35} \approx 6{,}72$ ([[estadistico-chi-cuadrado|chi-squared
+    statistic]]).

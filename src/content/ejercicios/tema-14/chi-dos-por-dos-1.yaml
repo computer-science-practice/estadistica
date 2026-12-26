@@ -1,0 +1,39 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- estadistico-chi-cuadrado
+- contraste-de-independencia
+enunciado:
+  es: ¿Cuánto vale $\chi^2$ en esta tabla, sin corrección de continuidad?
+  en: What is $\chi^2$ in this table, without continuity correction?
+figura:
+  codigo:
+    es: '       Sí  No  Total
+
+      A      30  20     50
+
+      B      20  30     50
+
+      Total  50  50    100'
+    en: '       Yes  No  Total
+
+      A       30  20     50
+
+      B       20  30     50
+
+      Total   50  50    100'
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $\chi^2 =$
+  en: $\chi^2 =$
+decimales: 3
+pistas:
+- es: Calcula primero las cuatro esperadas.
+  en: Compute the four expected ones first.
+explicacion:
+  es: Las esperadas son $25;\ 25$ en A y $25;\ 25$ en B, y $\dfrac{(30 - 25)^2}{25} + \dfrac{(20 - 25)^2}{25}
+    + \dfrac{(20 - 25)^2}{25} + \dfrac{(30 - 25)^2}{25} \approx 4$ ([[estadistico-chi-cuadrado]]).
+  en: The expected ones are $25;\ 25$ in A and $25;\ 25$ in B, and $\dfrac{(30 - 25)^2}{25} + \dfrac{(20
+    - 25)^2}{25} + \dfrac{(20 - 25)^2}{25} + \dfrac{(30 - 25)^2}{25} \approx 4$ ([[estadistico-chi-cuadrado|chi-squared
+    statistic]]).

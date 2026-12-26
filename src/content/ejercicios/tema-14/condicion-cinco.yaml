@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- frecuencias-esperadas
+enunciado:
+  es: ¿Qué tiene que ser al menos 5 para usar la prueba chi-cuadrado?
+  en: What must be at least 5 to use the chi-squared test?
+opciones:
+- texto:
+    es: Cada frecuencia observada
+    en: Each observed frequency
+  porque:
+    es: Puede haber una observada pequeña si la esperada llega a 5.
+    en: An observed one may be small if the expected one reaches 5.
+- texto:
+    es: Cada frecuencia esperada
+    en: Each expected frequency
+  correcta: true
+  porque:
+    es: Es la condición para que la aproximación sea buena.
+    en: It is the condition for the approximation to be good.
+- texto:
+    es: El estadístico $\chi^2$
+    en: The $\chi^2$ statistic
+  porque:
+    es: Puede ser cualquier número positivo.
+    en: It can be any positive number.
+- texto:
+    es: El número de categorías
+    en: The number of categories
+  porque:
+    es: Puede haber solo dos.
+    en: There may be only two.
+pistas:
+- es: Repasa la condición del contraste.
+  en: Go over the condition of the test.
+explicacion:
+  es: Con esperadas menores, se juntan categorías ([[frecuencias-esperadas]]).
+  en: With smaller expected ones, categories are merged ([[frecuencias-esperadas|expected frequencies]]).

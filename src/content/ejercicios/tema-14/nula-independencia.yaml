@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contraste-de-independencia
+enunciado:
+  es: Se estudia si el barrio y la opinión sobre el servicio tienen relación. ¿Cuál es $H_0$?
+  en: We study whether the district and the opinion about the service are related. What is $H_0$?
+opciones:
+- texto:
+    es: El barrio y la opinión tienen relación
+    en: The district and the opinion are related
+  porque:
+    es: Eso es $H_1$.
+    en: That is $H_1$.
+- texto:
+    es: El barrio y la opinión son independientes
+    en: The district and the opinion are independent
+  correcta: true
+  porque:
+    es: $H_0$ es "no hay relación".
+    en: $H_0$ is "there is no relation".
+- texto:
+    es: La opinión media es la misma en todos los barrios
+    en: The mean opinion is the same in all the districts
+  porque:
+    es: Aquí no hay medias, sino recuentos.
+    en: There are no means here, but counts.
+- texto:
+    es: Todos los barrios tienen el mismo número de viajes
+    en: All the districts have the same number of trips
+  porque:
+    es: Eso sería otra pregunta.
+    en: That would be another question.
+pistas:
+- es: '"No pasa nada".'
+  en: '"Nothing is going on".'
+explicacion:
+  es: Se rechaza si $\chi^2$ es grande ([[contraste-de-independencia]]).
+  en: It is rejected if $\chi^2$ is large ([[contraste-de-independencia|test of independence]]).

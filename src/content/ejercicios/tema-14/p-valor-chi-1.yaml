@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- distribucion-chi-cuadrado
+enunciado:
+  es: Una prueba chi-cuadrado da $\chi^2 = 4{,}6$ con $1$ grados de libertad. Con la salida, ¿cuál es
+    el p-valor?
+  en: A chi-squared test gives $\chi^2 = 4{,}6$ with $1$ degrees of freedom. With the output, what is
+    the p-value?
+figura:
+  codigo:
+    es: '> round(pchisq(4.6, 1), 4)
+
+      [1] 0.968'
+    en: '> round(pchisq(4.6, 1), 4)
+
+      [1] 0.968'
+respuesta:
+  valor: 0,031972
+decimales: 4
+pistas:
+- es: '`pchisq` da la cola izquierda.'
+  en: '`pchisq` gives the left tail.'
+explicacion:
+  es: $1 - 0{,}968 = 0{,}032$, la cola derecha ([[distribucion-chi-cuadrado]]).
+  en: $1 - 0{,}968 = 0{,}032$, the right tail ([[distribucion-chi-cuadrado|chi-squared distribution]]).

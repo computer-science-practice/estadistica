@@ -1,0 +1,35 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-de-independencia
+enunciado:
+  es: '¿Cuál es el p-valor del contraste de independencia de esta tabla, sin corrección? Pista: con 1
+    grado de libertad, $\chi^2 = z^2$ y vale la normal.'
+  en: 'What is the p-value of the test of independence for this table, without correction? Hint: with
+    1 degree of freedom, $\chi^2 = z^2$ and the normal works.'
+figura:
+  codigo:
+    es: '       Sí   No  Total
+
+      A      27   53     80
+
+      B      45   75    120
+
+      Total  72  128    200'
+    en: '       Yes   No  Total
+
+      A       27   53     80
+
+      B       45   75    120
+
+      Total   72  128    200'
+respuesta:
+  valor: 0,588324
+decimales: 2
+pistas:
+- es: $P(\chi^2 > c) = 2 \cdot P(Z > \sqrt{c})$.
+  en: $P(\chi^2 > c) = 2 \cdot P(Z > \sqrt{c})$.
+explicacion:
+  es: $\chi^2 \approx 0{,}293$, su raíz es $0{,}5413$ y las dos colas de la normal suman $0{,}5883$ ([[contraste-de-independencia]]).
+  en: $\chi^2 \approx 0{,}293$, its square root is $0{,}5413$ and the two tails of the normal add up to
+    $0{,}5883$ ([[contraste-de-independencia|test of independence]]).

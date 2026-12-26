@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- contraste-de-independencia
+enunciado:
+  es: Un contraste de dos proporciones da $z = -2{,}5$. ¿Cuánto vale $\chi^2$ en la tabla de $2 \times
+    2$ de los mismos datos?
+  en: A test for two proportions gives $z = -2{,}5$. What is $\chi^2$ in the $2 \times 2$ table of the
+    same data?
+respuesta:
+  valor: 6,25
+etiqueta:
+  es: $\chi^2 =$
+  en: $\chi^2 =$
+pistas:
+- es: $\chi^2 = z^2$.
+  en: $\chi^2 = z^2$.
+explicacion:
+  es: $(-2{,}5)^2 = 6{,}25$, sin corrección ([[contraste-de-independencia]]).
+  en: $(-2{,}5)^2 = 6{,}25$, without correction ([[contraste-de-independencia|test of independence]]).

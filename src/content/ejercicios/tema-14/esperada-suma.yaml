@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- frecuencias-esperadas
+enunciado:
+  es: En una fila que suma 90, las esperadas de las dos primeras columnas son 28,5 y 41,2. ¿Cuál es la
+    de la tercera y última?
+  en: In a row that adds up to 90, the expected ones of the first two columns are 28,5 and 41,2. What
+    is that of the third and last one?
+respuesta:
+  valor: 20,3
+pistas:
+- es: Las esperadas suman lo mismo que las observadas.
+  en: The expected ones add up to the same as the observed ones.
+explicacion:
+  es: $90 - 28{,}5 - 41{,}2 = 20{,}3$ ([[frecuencias-esperadas]]).
+  en: $90 - 28{,}5 - 41{,}2 = 20{,}3$ ([[frecuencias-esperadas|expected frequencies]]).

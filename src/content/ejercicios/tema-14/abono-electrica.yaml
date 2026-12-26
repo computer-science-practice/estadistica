@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-de-independencia
+enunciado:
+  es: De 150 viajes de abonados, 60 son en eléctrica; de 90 de ocasionales, 30. ¿Cuánto vale $\chi^2$,
+    sin corrección?
+  en: Out of 150 trips by pass holders, 60 are on electric bikes; out of 90 by casual users, 30. What
+    is $\chi^2$, without correction?
+respuesta:
+  valor: 1,0667
+etiqueta:
+  es: $\chi^2 =$
+  en: $\chi^2 =$
+decimales: 3
+pistas:
+- es: Falta poner los que no son en eléctrica.
+  en: Those that are not on electric bikes must be added.
+explicacion:
+  es: 'Las esperadas son 56,25, 93,75, 33,75 y 56,25, y todas las diferencias, 3,75: $\chi^2 \approx 1{,}0667$,
+    que es $1{,}0328^2$, con el $z$ de comparar las dos proporciones ([[contraste-de-independencia]]).'
+  en: 'The expected ones are 56,25, 93,75, 33,75 and 56,25, and all the differences, 3,75: $\chi^2 \approx
+    1{,}0667$, which is $1{,}0328^2$, with the $z$ from comparing the two proportions ([[contraste-de-independencia|test
+    of independence]]).'

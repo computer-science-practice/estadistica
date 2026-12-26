@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estadistico-chi-cuadrado
+enunciado:
+  es: Si $\chi^2 = 0$, ¿qué pasa en la tabla?
+  en: If $\chi^2 = 0$, what happens in the table?
+opciones:
+- texto:
+    es: Todas las casillas valen 0, así que no hay ningún dato
+    en: Every cell is 0, so there are no data
+  porque:
+    es: Lo que vale 0 son las diferencias.
+    en: What is 0 are the differences.
+- texto:
+    es: Lo observado coincide con lo esperado en todas las casillas
+    en: The observed matches the expected in every cell
+  correcta: true
+  porque:
+    es: Todos los sumandos son 0.
+    en: Every term is 0.
+- texto:
+    es: Todas las casillas observadas tienen el mismo número
+    en: All the observed cells have the same number
+  porque:
+    es: Pueden ser distintas, si coinciden con las esperadas.
+    en: They may differ, if they match the expected ones.
+- texto:
+    es: Las diferencias se cancelan unas con otras
+    en: The differences cancel each other out
+  porque:
+    es: Al cuadrado no se cancelan.
+    en: Squared, they do not cancel.
+pistas:
+- es: Es una suma de cuadrados.
+  en: It is a sum of squares.
+explicacion:
+  es: Una suma de cuadrados solo vale 0 si todos lo son ([[estadistico-chi-cuadrado]]).
+  en: A sum of squares is 0 only if all of them are ([[estadistico-chi-cuadrado|chi-squared statistic]]).

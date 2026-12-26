@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-de-independencia
+enunciado:
+  es: Se hacen 40 pruebas de independencia entre pares de variables **sin ninguna relación**, con $\alpha
+    = 0{,}05$. ¿Cuántas se espera que salgan significativas?
+  en: 40 tests of independence are run between pairs of variables **with no relation at all**, with $\alpha
+    = 0{,}05$. How many are expected to be significant?
+respuesta:
+  valor: '2'
+pistas:
+- es: Cada una se equivoca con probabilidad $\alpha$.
+  en: Each one is wrong with probability $\alpha$.
+explicacion:
+  es: '$40 \cdot 0{,}05 = 2$: buscar relaciones entre muchas variables siempre da alguna ([[contraste-de-independencia]]).'
+  en: '$40 \cdot 0{,}05 = 2$: searching for relations among many variables always turns up some ([[contraste-de-independencia|test
+    of independence]]).'

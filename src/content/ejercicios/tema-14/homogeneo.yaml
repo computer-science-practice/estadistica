@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-de-independencia
+enunciado:
+  es: 'Se encuesta a 100 personas de cada una de tres ciudades y se pregunta si usan bici: sí o no. ¿Qué
+    se contrasta con la tabla de $3 \times 2$?'
+  en: '100 people from each of three cities are surveyed and asked whether they use a bike: yes or no.
+    What is tested with the $3 \times 2$ table?'
+opciones:
+- texto:
+    es: Si las tres ciudades tienen el mismo número de habitantes
+    en: Whether the three cities have the same population
+  porque:
+    es: Los 100 los elige quien encuesta.
+    en: The 100 are chosen by the surveyor.
+- texto:
+    es: Si la proporción que usa bici es la misma en las tres
+    en: Whether the proportion using a bike is the same in all three
+  correcta: true
+  porque:
+    es: Es un contraste de homogeneidad, con el mismo cálculo.
+    en: It is a test of homogeneity, with the same calculation.
+- texto:
+    es: Si la mitad de la gente usa bici en cada ciudad
+    en: Whether half the people use a bike in each city
+  porque:
+    es: No se compara con el 50 %.
+    en: It is not compared with 50 %.
+- texto:
+    es: Si en cada ciudad se usa la bici el mismo tiempo medio
+    en: Whether the bike is used for the same mean time in each city
+  porque:
+    es: No se ha medido ningún tiempo.
+    en: No time has been measured.
+pistas:
+- es: Hay tres muestras y una pregunta.
+  en: There are three samples and one question.
+explicacion:
+  es: Tiene $(3 - 1) \cdot (2 - 1) = 2$ grados de libertad ([[contraste-de-independencia]]).
+  en: It has $(3 - 1) \cdot (2 - 1) = 2$ degrees of freedom ([[contraste-de-independencia|test of independence]]).

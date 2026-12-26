@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- contraste-de-independencia
+enunciado:
+  es: ¿Cuántos grados de libertad tiene el contraste de independencia en una tabla de $4$ filas y $4$
+    columnas?
+  en: How many degrees of freedom does the test of independence have in a table with $4$ rows and $4$
+    columns?
+respuesta:
+  valor: '9'
+pistas:
+- es: No cuentes los totales.
+  en: Do not count the totals.
+explicacion:
+  es: $(4 - 1) \cdot (4 - 1) = 9$ ([[contraste-de-independencia]]).
+  en: $(4 - 1) \cdot (4 - 1) = 9$ ([[contraste-de-independencia|test of independence]]).

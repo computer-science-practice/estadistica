@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contraste-de-independencia
+enunciado:
+  es: En una tabla de $2 \times 3$ sale $\chi^2 = 8{,}4$. El valor crítico al 5 % es 5,9915. ¿Qué se decide?
+  en: In a $2 \times 3$ table we get $\chi^2 = 8{,}4$. The critical value at 5 % is 5,9915. What is decided?
+opciones:
+- texto:
+    es: No se rechaza que las variables sean independientes
+    en: Independence of the variables is not rejected
+  porque:
+    es: El estadístico pasa del valor crítico.
+    en: The statistic exceeds the critical value.
+- texto:
+    es: Se rechaza que las variables sean independientes
+    en: Independence of the variables is rejected
+  correcta: true
+  porque:
+    es: $8{,}4 > 5{,}9915$.
+    en: $8{,}4 > 5{,}9915$.
+- texto:
+    es: La relación es muy fuerte
+    en: The relation is very strong
+  porque:
+    es: El tamaño de $\chi^2$ depende también de $n$.
+    en: The size of $\chi^2$ also depends on $n$.
+- texto:
+    es: Una variable es la causa de la otra
+    en: One variable is the cause of the other
+  porque:
+    es: La prueba no habla de causas.
+    en: The test says nothing about causes.
+pistas:
+- es: Compara con el valor crítico.
+  en: Compare with the critical value.
+explicacion:
+  es: Hay pruebas de que tienen relación ([[contraste-de-independencia]]).
+  en: There is evidence that they are related ([[contraste-de-independencia|test of independence]]).

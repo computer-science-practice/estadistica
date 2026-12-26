@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- bondad-de-ajuste
+enunciado:
+  es: 'Se anotan las averías de varias estaciones: $33;\ 21;\ 24;\ 18;\ 24$. ¿Cuánto vale $\chi^2$ para
+    $H_0$: se reparten **por igual**?'
+  en: 'The faults of several stations are recorded: $33;\ 21;\ 24;\ 18;\ 24$. What is $\chi^2$ for $H_0$:
+    they are **evenly** distributed?'
+respuesta:
+  valor: 5,25
+etiqueta:
+  es: $\chi^2 =$
+  en: $\chi^2 =$
+decimales: 3
+pistas:
+- es: En cada estación se espera la media.
+  en: The mean is expected at each station.
+explicacion:
+  es: Se esperan $24$ en cada una y $\chi^2 = \dfrac{126}{24} \approx 5{,}25$, con $4$ grados de libertad
+    ([[bondad-de-ajuste]]).
+  en: We expect $24$ at each one and $\chi^2 = \dfrac{126}{24} \approx 5{,}25$, with $4$ degrees of freedom
+    ([[bondad-de-ajuste|goodness of fit]]).

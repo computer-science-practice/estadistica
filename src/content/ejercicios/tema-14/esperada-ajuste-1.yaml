@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- bondad-de-ajuste
+enunciado:
+  es: Según un modelo, una categoría tiene probabilidad $0{,}15$. Con $200$ datos, ¿cuál es su frecuencia
+    esperada?
+  en: According to a model, a category has probability $0{,}15$. With $200$ data, what is its expected
+    frequency?
+respuesta:
+  valor: '30'
+etiqueta:
+  es: $E =$
+  en: $E =$
+pistas:
+- es: $E_i = n \cdot p_i$.
+  en: $E_i = n \cdot p_i$.
+explicacion:
+  es: $200 \cdot 0{,}15 = 30$ ([[bondad-de-ajuste]]).
+  en: $200 \cdot 0{,}15 = 30$ ([[bondad-de-ajuste|goodness of fit]]).

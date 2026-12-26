@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- frecuencias-esperadas
+enunciado:
+  es: ¿Verdadero o falso? Los totales de las filas y de las columnas son los mismos con las frecuencias
+    observadas que con las esperadas.
+  en: True or false? The row and column totals are the same with the observed frequencies as with the
+    expected ones.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Suma una fila de esperadas.
+  en: Add up a row of expected ones.
+explicacion:
+  es: Las esperadas reparten los mismos totales de otra manera; sirve para repasar las cuentas ([[frecuencias-esperadas]]).
+  en: The expected ones share out the same totals in a different way; it is useful to check the calculations
+    ([[frecuencias-esperadas|expected frequencies]]).

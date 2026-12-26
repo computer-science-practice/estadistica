@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- contraste-de-independencia
+enunciado:
+  es: ¿Cuántos grados de libertad tiene el contraste de independencia en una tabla de $2$ filas y $5$
+    columnas?
+  en: How many degrees of freedom does the test of independence have in a table with $2$ rows and $5$
+    columns?
+respuesta:
+  valor: '4'
+pistas:
+- es: No cuentes los totales.
+  en: Do not count the totals.
+explicacion:
+  es: $(2 - 1) \cdot (5 - 1) = 4$ ([[contraste-de-independencia]]).
+  en: $(2 - 1) \cdot (5 - 1) = 4$ ([[contraste-de-independencia|test of independence]]).

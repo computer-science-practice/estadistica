@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- residuos-de-una-tabla
+enunciado:
+  es: El residuo de la casilla (Puerto, festivo) es 3,1. ¿Qué quiere decir?
+  en: The residual of the cell (Harbour, holiday) is 3,1. What does it mean?
+opciones:
+- texto:
+    es: Hay bastantes menos viajes de los esperados
+    en: There are quite a few fewer trips than expected
+  porque:
+    es: Sería negativo.
+    en: It would be negative.
+- texto:
+    es: Hay bastantes más viajes de los esperados
+    en: There are quite a few more trips than expected
+  correcta: true
+  porque:
+    es: Es positivo y pasa de 2.
+    en: It is positive and over 2.
+- texto:
+    es: Hay el triple de viajes de los esperados
+    en: There are three times as many trips as expected
+  porque:
+    es: No es un cociente entre $O$ y $E$.
+    en: It is not a quotient of $O$ and $E$.
+- texto:
+    es: Hay 3,1 viajes más de los esperados
+    en: There are 3,1 more trips than expected
+  porque:
+    es: El residuo está dividido entre $\sqrt{E}$.
+    en: The residual is divided by $\sqrt{E}$.
+pistas:
+- es: Fíjate en el signo y en si pasa de 2.
+  en: Look at the sign and at whether it exceeds 2.
+explicacion:
+  es: Los residuos grandes dicen dónde está la relación ([[residuos-de-una-tabla]]).
+  en: Large residuals say where the relation is ([[residuos-de-una-tabla|residuals of a table]]).

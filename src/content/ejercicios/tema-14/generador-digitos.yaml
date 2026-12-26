@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- bondad-de-ajuste
+enunciado:
+  es: Un generador debería dar números del 0 al 9 con la misma probabilidad. En 500 números, el 7 sale
+    68 veces y los demás suman 432, 48 cada uno. ¿Cuánto vale $\chi^2$?
+  en: A generator should give numbers from 0 to 9 with the same probability. In 500 numbers, 7 comes out
+    68 times and the others add up to 432, 48 each. What is $\chi^2$?
+respuesta:
+  valor: 7,2
+etiqueta:
+  es: $\chi^2 =$
+  en: $\chi^2 =$
+pistas:
+- es: Se esperan 50 de cada uno, y hay diez sumandos.
+  en: 50 of each are expected, and there are ten terms.
+explicacion:
+  es: '$\dfrac{(68 - 50)^2}{50} + 9 \cdot \dfrac{(48 - 50)^2}{50} = 6{,}48 + 0{,}72 = 7{,}2$. Con 9 grados
+    de libertad no se rechaza: el valor crítico al 5 % es 16,919 ([[bondad-de-ajuste]]).'
+  en: '$\dfrac{(68 - 50)^2}{50} + 9 \cdot \dfrac{(48 - 50)^2}{50} = 6{,}48 + 0{,}72 = 7{,}2$. With 9 degrees
+    of freedom it is not rejected: the critical value at 5 % is 16,919 ([[bondad-de-ajuste|goodness of
+    fit]]).'

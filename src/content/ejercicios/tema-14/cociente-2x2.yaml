@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- estadistico-chi-cuadrado
+enunciado:
+  es: En una tabla de $2 \times 2$, todas las $|O - E|$ valen 6 y las esperadas son 18, 12, 36 y 24. ¿Cuánto
+    vale $\chi^2$?
+  en: In a $2 \times 2$ table, all the $|O - E|$ are 6 and the expected ones are 18, 12, 36 and 24. What
+    is $\chi^2$?
+respuesta:
+  valor: 7,5
+etiqueta:
+  es: $\chi^2 =$
+  en: $\chi^2 =$
+pistas:
+- es: Saca factor común $6^2$.
+  en: Factor out $6^2$.
+explicacion:
+  es: $36\left(\dfrac{1}{18} + \dfrac{1}{12} + \dfrac{1}{36} + \dfrac{1}{24}\right) = 7{,}5$ ([[estadistico-chi-cuadrado]]).
+  en: $36\left(\dfrac{1}{18} + \dfrac{1}{12} + \dfrac{1}{36} + \dfrac{1}{24}\right) = 7{,}5$ ([[estadistico-chi-cuadrado|chi-squared
+    statistic]]).

@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- estadistico-chi-cuadrado
+enunciado:
+  es: En una casilla hay $34$ casos y se esperaban $25$. ¿Cuánto aporta esa casilla a $\chi^2$?
+  en: A cell has $34$ cases and $25$ were expected. How much does that cell contribute to $\chi^2$?
+respuesta:
+  valor: 3,24
+pistas:
+- es: La diferencia al cuadrado, entre lo esperado.
+  en: The squared difference, over the expected one.
+explicacion:
+  es: $\dfrac{(34 - 25)^2}{25} = 3{,}24$ ([[estadistico-chi-cuadrado]]).
+  en: $\dfrac{(34 - 25)^2}{25} = 3{,}24$ ([[estadistico-chi-cuadrado|chi-squared statistic]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-de-independencia
+enunciado:
+  es: ¿Qué instrucción contrasta si el barrio y la jornada son independientes?
+  en: Which instruction tests whether the district and the type of day are independent?
+opciones:
+- texto:
+    es: '`t.test(viajes$barrio, viajes$jornada)`'
+    en: '`t.test(trips$district, trips$daytype)`'
+  porque:
+    es: '`t.test` es para medias.'
+    en: '`t.test` is for means.'
+- texto:
+    es: '`chisq.test(table(viajes$barrio, viajes$jornada))`'
+    en: '`chisq.test(table(trips$district, trips$daytype))`'
+  correcta: true
+  porque:
+    es: Usa la tabla de recuentos.
+    en: It uses the table of counts.
+- texto:
+    es: '`table(viajes$barrio, viajes$jornada)`'
+    en: '`table(trips$district, trips$daytype)`'
+  porque:
+    es: Solo hace la tabla.
+    en: It only makes the table.
+- texto:
+    es: '`chisq.test(viajes$barrio, viajes$duracion)`'
+    en: '`chisq.test(trips$district, trips$duration)`'
+  porque:
+    es: La duración es numérica, y no es lo que se pregunta.
+    en: The duration is numerical, and it is not what is asked.
+pistas:
+- es: Primero la tabla y luego la prueba.
+  en: First the table and then the test.
+explicacion:
+  es: Con $4 \times 2$ casillas hay 3 grados de libertad ([[contraste-de-independencia]]).
+  en: With $4 \times 2$ cells there are 3 degrees of freedom ([[contraste-de-independencia|test of independence]]).

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- bondad-de-ajuste
+enunciado:
+  es: ¿Se reparten por igual los viajes entre los cuatro barrios, con $\alpha = 0{,}05$?
+  en: Are the trips evenly distributed among the four districts, with $\alpha = 0{,}05$?
+figura:
+  codigo:
+    es: "> table(viajes$barrio)\n> chisq.test(table(viajes$barrio))$p.value\n     Centro    Estacion \
+      \     Puerto Universidad\n         89          76          33          42\n[1] 8.121255e-08"
+    en: "> table(trips$district)\n> chisq.test(table(trips$district))$p.value\n    Centre    Harbour \
+      \   Station University\n        89         33         76         42\n[1] 8.121255e-08"
+opciones:
+- texto:
+    es: 'Sí: el p-valor es mayor que 1'
+    en: 'Yes: the p-value is greater than 1'
+  porque:
+    es: 'Un p-valor nunca pasa de 1: mira el exponente.'
+    en: 'A p-value is never over 1: look at the exponent.'
+- texto:
+    es: 'No: el p-valor es casi 0'
+    en: 'No: the p-value is almost 0'
+  correcta: true
+  porque:
+    es: '`e-08` quiere decir $10^{-8}$.'
+    en: '`e-08` means $10^{-8}$.'
+- texto:
+    es: No se puede saber sin otra variable
+    en: It cannot be known without another variable
+  porque:
+    es: 'Es bondad de ajuste: basta una.'
+    en: 'It is goodness of fit: one is enough.'
+- texto:
+    es: 'Sí: hay viajes en los cuatro'
+    en: 'Yes: there are trips in all four'
+  porque:
+    es: Eso no quiere decir que haya los mismos.
+    en: That does not mean that there are the same number.
+pistas:
+- es: Mira cómo escribe R los números pequeños.
+  en: Look at how R writes small numbers.
+explicacion:
+  es: Se esperarían 60 en cada uno ([[bondad-de-ajuste]]).
+  en: 60 would be expected in each ([[bondad-de-ajuste|goodness of fit]]).

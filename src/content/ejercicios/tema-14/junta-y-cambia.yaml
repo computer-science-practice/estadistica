@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- bondad-de-ajuste
+enunciado:
+  es: Las esperadas de una Poisson en 50 días son 18,4 (0 averías), 18,4 (1), 9,2 (2) y 4 (3 o más). Las
+    observadas son 20, 15, 9 y 6. Se junta lo necesario. ¿Cuánto vale $\chi^2$?
+  en: The expected ones of a Poisson over 50 days are 18,4 (0 faults), 18,4 (1), 9,2 (2) and 4 (3 or more).
+    The observed ones are 20, 15, 9 and 6. What is needed is merged. What is $\chi^2$?
+respuesta:
+  valor: 1,0128
+etiqueta:
+  es: $\chi^2 =$
+  en: $\chi^2 =$
+decimales: 3
+pistas:
+- es: 'La última esperada no llega a 5: se junta con la anterior.'
+  en: 'The last expected one does not reach 5: it is merged with the previous one.'
+explicacion:
+  es: $\dfrac{(20 - 18{,}4)^2}{18{,}4} + \dfrac{(15 - 18{,}4)^2}{18{,}4} + \dfrac{(15 - 13{,}2)^2}{13{,}2}
+    \approx 1{,}0128$ ([[bondad-de-ajuste]]).
+  en: $\dfrac{(20 - 18{,}4)^2}{18{,}4} + \dfrac{(15 - 18{,}4)^2}{18{,}4} + \dfrac{(15 - 13{,}2)^2}{13{,}2}
+    \approx 1{,}0128$ ([[bondad-de-ajuste|goodness of fit]]).

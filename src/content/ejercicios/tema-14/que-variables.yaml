@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contraste-de-independencia
+enunciado:
+  es: ¿Con qué par de variables se usa la prueba chi-cuadrado de independencia?
+  en: With which pair of variables is the chi-squared test of independence used?
+opciones:
+- texto:
+    es: El barrio y la duración media de los viajes
+    en: The district and the mean duration of the trips
+  porque:
+    es: Se comparan medias, no recuentos.
+    en: Means are compared, not counts.
+- texto:
+    es: La temperatura y la lluvia de cada día
+    en: The temperature and the rainfall of each day
+  porque:
+    es: Las dos son numéricas.
+    en: Both are numerical.
+- texto:
+    es: El barrio y el tipo de abono de cada usuario
+    en: The district and the type of pass of each user
+  correcta: true
+  porque:
+    es: Las dos son cualitativas.
+    en: Both are categorical.
+- texto:
+    es: La distancia y la duración de cada viaje
+    en: The distance and the duration of each trip
+  porque:
+    es: Las dos son numéricas.
+    en: Both are numerical.
+pistas:
+- es: Hace falta una tabla de recuentos.
+  en: A table of counts is needed.
+explicacion:
+  es: Cada persona cae en una casilla de la tabla ([[contraste-de-independencia]]).
+  en: Each person falls into one cell of the table ([[contraste-de-independencia|test of independence]]).

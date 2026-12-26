@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- frecuencias-esperadas
+enunciado:
+  es: '`chisq.test` avisa de que "la aproximación puede ser incorrecta". ¿Qué hay que mirar?'
+  en: '`chisq.test` warns that "Chi-squared approximation may be incorrect". What should be looked at?'
+opciones:
+- texto:
+    es: Si las filas y las columnas suman lo mismo
+    en: Whether rows and columns add up to the same
+  porque:
+    es: Siempre suman lo mismo en total.
+    en: They always add up to the same total.
+- texto:
+    es: Si alguna frecuencia esperada es menor que 5
+    en: Whether some expected frequency is less than 5
+  correcta: true
+  porque:
+    es: Se ven con `$expected`.
+    en: They are shown with `$expected`.
+- texto:
+    es: Si el p-valor es mayor que 0,05
+    en: Whether the p-value is over 0,05
+  porque:
+    es: El aviso no depende del p-valor.
+    en: The warning does not depend on the p-value.
+- texto:
+    es: Si alguna frecuencia observada es mayor que 100
+    en: Whether some observed frequency is over 100
+  porque:
+    es: Las grandes no dan problemas.
+    en: Large ones cause no trouble.
+pistas:
+- es: Es la condición de la prueba.
+  en: It is the condition of the test.
+explicacion:
+  es: La solución suele ser juntar categorías ([[frecuencias-esperadas]]).
+  en: The solution is usually to merge categories ([[frecuencias-esperadas|expected frequencies]]).

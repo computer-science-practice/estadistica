@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- bondad-de-ajuste
+enunciado:
+  es: Según un modelo, una categoría tiene probabilidad $0{,}35$. Con $80$ datos, ¿cuál es su frecuencia
+    esperada?
+  en: According to a model, a category has probability $0{,}35$. With $80$ data, what is its expected
+    frequency?
+respuesta:
+  valor: '28'
+etiqueta:
+  es: $E =$
+  en: $E =$
+pistas:
+- es: $E_i = n \cdot p_i$.
+  en: $E_i = n \cdot p_i$.
+explicacion:
+  es: $80 \cdot 0{,}35 = 28$ ([[bondad-de-ajuste]]).
+  en: $80 \cdot 0{,}35 = 28$ ([[bondad-de-ajuste|goodness of fit]]).

@@ -1,0 +1,42 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- contraste-de-independencia
+enunciado:
+  es: ¿Cuál es el estadístico $\chi^2$ del contraste de independencia de esta tabla?
+  en: What is the $\chi^2$ statistic of the test of independence for this table?
+figura:
+  codigo:
+    es: '         1   2  Total
+
+      A       40  10     50
+
+      B       35  15     50
+
+      C       25  25     50
+
+      Total  100  50    150'
+    en: '         1   2  Total
+
+      A       40  10     50
+
+      B       35  15     50
+
+      C       25  25     50
+
+      Total  100  50    150'
+respuesta:
+  valor: 10,5
+etiqueta:
+  es: $\chi^2 =$
+  en: $\chi^2 =$
+decimales: 3
+pistas:
+- es: Calcula las seis esperadas y suma las seis casillas.
+  en: Compute the six expected ones and add the six cells.
+explicacion:
+  es: 'Las esperadas, fila a fila, son $33{,}333333;\ 16{,}666667;\ 33{,}333333;\ 16{,}666667;\ 33{,}333333;\
+    16{,}666667$; la suma es $10{,}5$, con 2 grados de libertad: al 5 % se rechaza la independencia ([[contraste-de-independencia]]).'
+  en: 'The expected ones, row by row, are $33{,}333333;\ 16{,}666667;\ 33{,}333333;\ 16{,}666667;\ 33{,}333333;\
+    16{,}666667$; the sum is $10{,}5$, with 2 degrees of freedom: at 5 % independence is rejected ([[contraste-de-independencia|test
+    of independence]]).'

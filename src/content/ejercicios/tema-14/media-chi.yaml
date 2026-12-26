@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- distribucion-chi-cuadrado
+enunciado:
+  es: ¿Cuál es la media de una distribución chi-cuadrado con 7 grados de libertad?
+  en: What is the mean of a chi-squared distribution with 7 degrees of freedom?
+respuesta:
+  valor: '7'
+pistas:
+- es: Son los propios grados de libertad.
+  en: It is the degrees of freedom themselves.
+explicacion:
+  es: Por eso un $\chi^2$ cercano a sus grados de libertad es normal por azar ([[distribucion-chi-cuadrado]]).
+  en: That is why a $\chi^2$ close to its degrees of freedom is usual by chance ([[distribucion-chi-cuadrado|chi-squared
+    distribution]]).

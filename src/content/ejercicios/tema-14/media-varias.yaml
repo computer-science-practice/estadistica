@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- distribucion-chi-cuadrado
+enunciado:
+  es: 'Sin mirar tablas: con 20 grados de libertad sale $\chi^2 = 19$. ¿Qué se puede decir?'
+  en: 'Without looking at any table: with 20 degrees of freedom we get $\chi^2 = 19$. What can be said?'
+opciones:
+- texto:
+    es: 'Se rechaza $H_0$: 19 es mucho mayor que 3,84'
+    en: '$H_0$ is rejected: 19 is much larger than 3,84'
+  porque:
+    es: Ese es el valor crítico con 1 grado.
+    en: That is the critical value with 1 degree.
+- texto:
+    es: No se puede decir nada sin saber $n$
+    en: Nothing can be said without knowing $n$
+  porque:
+    es: Bastan los grados de libertad.
+    en: The degrees of freedom are enough.
+- texto:
+    es: 'No se rechaza $H_0$: es un valor de lo más normal'
+    en: '$H_0$ is not rejected: it is a perfectly usual value'
+  correcta: true
+  porque:
+    es: La media es 20.
+    en: The mean is 20.
+- texto:
+    es: 'Se rechaza $H_0$: 19 es mucho mayor que 0'
+    en: '$H_0$ is rejected: 19 is much larger than 0'
+  porque:
+    es: Con 20 grados, por azar salen valores hacia 20.
+    en: With 20 degrees, values around 20 come out by chance.
+pistas:
+- es: ¿Cuál es la media de la chi-cuadrado?
+  en: What is the mean of the chi-squared?
+explicacion:
+  es: Cada casilla con su azar suma un poco ([[distribucion-chi-cuadrado]]).
+  en: Each cell adds a bit through chance ([[distribucion-chi-cuadrado|chi-squared distribution]]).

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- estadistico-chi-cuadrado
+enunciado:
+  es: Con 100 datos sale $\chi^2 = 1{,}5$ con 1 grado de libertad. Si las proporciones no cambian, ¿a
+    partir de cuántos datos se rechazaría al 5 % (valor crítico, 3,8415)?
+  en: With 100 data we get $\chi^2 = 1{,}5$ with 1 degree of freedom. If the proportions do not change,
+    from how many data on would it be rejected at 5 % (critical value, 3,8415)?
+respuesta:
+  valor: '257'
+etiqueta:
+  es: $n \ge$
+  en: $n \ge$
+pistas:
+- es: $\chi^2$ es proporcional a $n$.
+  en: $\chi^2$ is proportional to $n$.
+explicacion:
+  es: $1{,}5 \cdot \dfrac{n}{100} \ge 3{,}8415$ da $n \ge 256{,}1$ ([[estadistico-chi-cuadrado]]).
+  en: $1{,}5 \cdot \dfrac{n}{100} \ge 3{,}8415$ gives $n \ge 256{,}1$ ([[estadistico-chi-cuadrado|chi-squared
+    statistic]]).

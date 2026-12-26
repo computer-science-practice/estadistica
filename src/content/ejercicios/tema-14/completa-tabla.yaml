@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- frecuencias-esperadas
+enunciado:
+  es: En una tabla de $2 \times 2$ de 200 personas, la primera fila suma 80 y la primera columna, 50.
+    La casilla (1, 1) tiene 30. ¿Cuánto vale $\chi^2$?
+  en: In a $2 \times 2$ table of 200 people, the first row adds up to 80 and the first column, 50. Cell
+    (1, 1) has 30. What is $\chi^2$?
+respuesta:
+  valor: 11,1111
+etiqueta:
+  es: $\chi^2 =$
+  en: $\chi^2 =$
+decimales: 3
+pistas:
+- es: Las otras casillas son 50, 20 y 100.
+  en: The other cells are 50, 20 and 100.
+explicacion:
+  es: 'Las esperadas son 20, 60, 30 y 90, y todas las diferencias valen 10: $100\left(\dfrac{1}{20} +
+    \dfrac{1}{60} + \dfrac{1}{30} + \dfrac{1}{90}\right) \approx 11{,}1111$ ([[frecuencias-esperadas]]).'
+  en: 'The expected ones are 20, 60, 30 and 90, and all the differences are 10: $100\left(\dfrac{1}{20}
+    + \dfrac{1}{60} + \dfrac{1}{30} + \dfrac{1}{90}\right) \approx 11{,}1111$ ([[frecuencias-esperadas|expected
+    frequencies]]).'

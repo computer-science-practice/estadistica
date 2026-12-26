@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- estadistico-chi-cuadrado
+enunciado:
+  es: En una prueba de bondad de ajuste con 80 datos, $\sum \dfrac{O_i^2}{E_i} = 86{,}5$. ¿Cuánto vale
+    $\chi^2$?
+  en: In a goodness of fit test with 80 data, $\sum \dfrac{O_i^2}{E_i} = 86{,}5$. What is $\chi^2$?
+respuesta:
+  valor: 6,5
+etiqueta:
+  es: $\chi^2 =$
+  en: $\chi^2 =$
+pistas:
+- es: Desarrolla $(O - E)^2 = O^2 - 2 \cdot O \cdot E + E^2$ y divide entre $E$.
+  en: Expand $(O - E)^2 = O^2 - 2 \cdot O \cdot E + E^2$ and divide by $E$.
+explicacion:
+  es: $\sum \dfrac{O_i^2}{E_i} - 2n + n = 86{,}5 - 80 = 6{,}5$, porque las $O_i$ y las $E_i$ suman $n$
+    ([[estadistico-chi-cuadrado]]).
+  en: $\sum \dfrac{O_i^2}{E_i} - 2n + n = 86{,}5 - 80 = 6{,}5$, because the $O_i$ and the $E_i$ add up
+    to $n$ ([[estadistico-chi-cuadrado|chi-squared statistic]]).

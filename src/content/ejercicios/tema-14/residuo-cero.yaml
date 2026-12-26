@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- residuos-de-una-tabla
+enunciado:
+  es: ¿Verdadero o falso? Si en una casilla hay justo los casos esperados, su residuo es 0.
+  en: True or false? If a cell has exactly the expected cases, its residual is 0.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: $O - E$.
+  en: $O - E$.
+explicacion:
+  es: $\dfrac{O - E}{\sqrt{E}} = 0$ si $O = E$ ([[residuos-de-una-tabla]]).
+  en: $\dfrac{O - E}{\sqrt{E}} = 0$ if $O = E$ ([[residuos-de-una-tabla|residuals of a table]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- bondad-de-ajuste
+enunciado:
+  es: Se comprueba si unos datos siguen una Poisson, con la media **estimada** con esos mismos datos.
+    Quedan 6 categorías. ¿Cuántos grados de libertad hay?
+  en: We check whether some data follow a Poisson, with the mean **estimated** from those same data. 6
+    categories are left. How many degrees of freedom are there?
+respuesta:
+  valor: '4'
+pistas:
+- es: Se resta uno más por el parámetro.
+  en: One more is subtracted for the parameter.
+explicacion:
+  es: '$6 - 1 - 1 = 4$: al estimar la media, el modelo se acerca a los datos ([[bondad-de-ajuste]]).'
+  en: '$6 - 1 - 1 = 4$: by estimating the mean, the model gets closer to the data ([[bondad-de-ajuste|goodness
+    of fit]]).'

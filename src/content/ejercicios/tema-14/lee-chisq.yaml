@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contraste-de-independencia
+enunciado:
+  es: Con $\alpha = 0{,}05$, ¿qué dice esta salida?
+  en: With $\alpha = 0{,}05$, what does this output say?
+figura:
+  codigo:
+    es: '> chisq.test(table(viajes$barrio, viajes$electrica))$p.value
+
+      [1] 0.8249279'
+    en: '> chisq.test(table(trips$district, trips$electric))$p.value
+
+      [1] 0.8249279'
+opciones:
+- texto:
+    es: En algún barrio no hay bicis eléctricas
+    en: In some district there are no electric bikes
+  porque:
+    es: El p-valor no dice eso.
+    en: The p-value does not say that.
+- texto:
+    es: No hay pruebas de relación entre barrio y tipo de bici
+    en: There is no evidence of a relation between district and type of bike
+  correcta: true
+  porque:
+    es: El p-valor pasa de 0,05.
+    en: The p-value is over 0,05.
+- texto:
+    es: Queda demostrado que son variables independientes
+    en: It is proved that they are independent variables
+  porque:
+    es: No rechazar no es demostrar.
+    en: Not rejecting is not proving.
+- texto:
+    es: La prueba no vale, porque hay cuatro barrios
+    en: The test is not valid, because there are four districts
+  porque:
+    es: Vale con cualquier número de filas.
+    en: It works with any number of rows.
+pistas:
+- es: Compara el p-valor con $\alpha$.
+  en: Compare the p-value with $\alpha$.
+explicacion:
+  es: $H_0$ dice que son independientes ([[contraste-de-independencia]]).
+  en: $H_0$ says that they are independent ([[contraste-de-independencia|test of independence]]).

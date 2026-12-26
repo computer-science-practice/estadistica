@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraste-de-independencia
+enunciado:
+  es: ¿Por qué una tabla de $2 \times 3$ con los totales fijos tiene 2 grados de libertad?
+  en: Why does a $2 \times 3$ table with fixed totals have 2 degrees of freedom?
+opciones:
+- texto:
+    es: Porque dos casillas fijan las demás
+    en: Because two cells fix the rest
+  correcta: true
+  porque:
+    es: Si son de la misma fila, las otras cuatro se obtienen restando.
+    en: If they are in the same row, the other four are obtained by subtracting.
+- texto:
+    es: Porque compara dos variables
+    en: Because it compares two variables
+  porque:
+    es: Siempre son dos variables, y los grados cambian.
+    en: There are always two variables, and the degrees change.
+- texto:
+    es: Porque tiene dos filas
+    en: Because it has two rows
+  porque:
+    es: Una de $2 \times 5$ tiene 4.
+    en: A $2 \times 5$ one has 4.
+- texto:
+    es: Porque se estiman dos medias
+    en: Because two means are estimated
+  porque:
+    es: No se estima ninguna media.
+    en: No mean is estimated.
+pistas:
+- es: Intenta rellenarla con el menor número de casillas.
+  en: Try to fill it in with as few cells as possible.
+explicacion:
+  es: $(2 - 1) \cdot (3 - 1) = 2$ ([[contraste-de-independencia]]).
+  en: $(2 - 1) \cdot (3 - 1) = 2$ ([[contraste-de-independencia|test of independence]]).
