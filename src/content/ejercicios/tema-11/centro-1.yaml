@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- intervalo-de-confianza
+enunciado:
+  es: Un intervalo de confianza es $(12{,}4;\ 15{,}6)$. ¿Cuál era la **estimación puntual**?
+  en: A confidence interval is $(12{,}4;\ 15{,}6)$. What was the **point estimate**?
+respuesta:
+  valor: '14'
+pistas:
+- es: Está justo en el centro.
+  en: It is right at the centre.
+explicacion:
+  es: $\dfrac{12{,}4 + 15{,}6}{2} = 14$ ([[intervalo-de-confianza]]).
+  en: $\dfrac{12{,}4 + 15{,}6}{2} = 14$ ([[intervalo-de-confianza|confidence interval]]).

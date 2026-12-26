@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- margen-de-error
+enunciado:
+  es: Con $\sigma = 5$ conocida y una muestra de $100$ datos de media $20$, ¿cuál es el margen de error
+    con una confianza del $95$ %? Usa $z_{\alpha/2} = 1{,}96$.
+  en: With known $\sigma = 5$ and a sample of $100$ data with mean $20$, what is the margin of error with
+    $95$ % confidence? Use $z_{\alpha/2} = 1{,}96$.
+respuesta:
+  valor: 0,98
+decimales: 2
+pistas:
+- es: Valor crítico por error estándar.
+  en: Critical value times standard error.
+explicacion:
+  es: $1{,}96 \cdot \dfrac{5}{\sqrt{100}} = 0{,}98$ ([[margen-de-error]]).
+  en: $1{,}96 \cdot \dfrac{5}{\sqrt{100}} = 0{,}98$ ([[margen-de-error|margin of error]]).

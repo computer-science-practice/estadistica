@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- margen-de-error
+enunciado:
+  es: Un intervalo de confianza es $(0{,}42;\ 0{,}5)$. ¿Cuál es su margen de error?
+  en: A confidence interval is $(0{,}42;\ 0{,}5)$. What is its margin of error?
+respuesta:
+  valor: 0,04
+pistas:
+- es: El intervalo mide dos márgenes.
+  en: The interval is two margins long.
+explicacion:
+  es: $\dfrac{0{,}5 - 0{,}42}{2} = 0{,}04$ ([[margen-de-error]]).
+  en: $\dfrac{0{,}5 - 0{,}42}{2} = 0{,}04$ ([[margen-de-error|margin of error]]).

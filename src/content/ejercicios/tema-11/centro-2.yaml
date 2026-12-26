@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- intervalo-de-confianza
+enunciado:
+  es: Un intervalo de confianza es $(0{,}31;\ 0{,}39)$. ¿Cuál era la **estimación puntual**?
+  en: A confidence interval is $(0{,}31;\ 0{,}39)$. What was the **point estimate**?
+respuesta:
+  valor: 0,35
+pistas:
+- es: Está justo en el centro.
+  en: It is right at the centre.
+explicacion:
+  es: $\dfrac{0{,}31 + 0{,}39}{2} = 0{,}35$ ([[intervalo-de-confianza]]).
+  en: $\dfrac{0{,}31 + 0{,}39}{2} = 0{,}35$ ([[intervalo-de-confianza|confidence interval]]).

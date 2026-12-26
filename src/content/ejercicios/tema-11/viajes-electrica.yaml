@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- intervalo-para-una-proporcion
+enunciado:
+  es: Según la salida, ¿cuál es el margen de error del intervalo del 95 % para la proporción de viajes
+    en eléctrica?
+  en: According to the output, what is the margin of error of the 95 % interval for the proportion of
+    trips on electric bikes?
+figura:
+  codigo:
+    es: "> table(viajes$electrica)\n no  si\n150  90"
+    en: "> table(trips$electric)\n no yes\n150  90"
+respuesta:
+  valor: 0,06125
+decimales: 4
+pistas:
+- es: Hay 240 viajes en total.
+  en: There are 240 trips in total.
+explicacion:
+  es: $\hat{p} = \dfrac{90}{240} = 0{,}375$ y $1{,}96\sqrt{\dfrac{0{,}375 \cdot 0{,}625}{240}} \approx
+    0{,}0612$ ([[intervalo-para-una-proporcion]]).
+  en: $\hat{p} = \dfrac{90}{240} = 0{,}375$ and $1{,}96\sqrt{\dfrac{0{,}375 \cdot 0{,}625}{240}} \approx
+    0{,}0612$ ([[intervalo-para-una-proporcion|interval for a proportion]]).

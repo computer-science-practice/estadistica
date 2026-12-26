@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- intervalo-de-confianza
+enunciado:
+  es: 'Se encuesta a 5000 personas **dentro de la app** sobre si usan la app: $(0{,}97;\ 0{,}98)$. ¿Qué
+    falla?'
+  en: '5000 people are surveyed **inside the app** about whether they use the app: $(0{,}97;\ 0{,}98)$.
+    What is wrong?'
+opciones:
+- texto:
+    es: Falta usar la t de Student
+    en: Student's t should have been used
+  porque:
+    es: Con proporciones se usa la normal.
+    en: With proportions the normal is used.
+- texto:
+    es: El intervalo es demasiado estrecho para 5000
+    en: The interval is too narrow for 5000
+  porque:
+    es: Es lo normal con tantos datos.
+    en: It is normal with so many data.
+- texto:
+    es: Con una confianza del 99 % se arreglaría
+    en: With 99 % confidence it would be fixed
+  porque:
+    es: Seguiría siendo la misma mala muestra.
+    en: It would still be the same bad sample.
+- texto:
+    es: La muestra está sesgada y el margen no lo corrige
+    en: The sample is biased and the margin does not fix it
+  correcta: true
+  porque:
+    es: Solo cubre el error del azar.
+    en: It only covers the error due to chance.
+pistas:
+- es: ¿A quién se ha preguntado?
+  en: Who has been asked?
+explicacion:
+  es: Un intervalo estrecho puede estar en el sitio equivocado ([[intervalo-de-confianza]]).
+  en: A narrow interval may be in the wrong place ([[intervalo-de-confianza|confidence interval]]).

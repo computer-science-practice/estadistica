@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- intervalo-para-la-media
+enunciado:
+  es: $\bar{x} = 20$, $s = 5$ y $n = 25$. ¿Qué da los dos extremos del intervalo del 95 %?
+  en: $\bar{x} = 20$, $s = 5$ and $n = 25$. What gives both ends of the 95 % interval?
+opciones:
+- texto:
+    es: '`20 + c(-1, 1) * qt(0.975, 25) * 5 / sqrt(25)`'
+    en: '`20 + c(-1, 1) * qt(0.975, 25) * 5 / sqrt(25)`'
+  porque:
+    es: Son $n - 1 = 24$.
+    en: It is $n - 1 = 24$.
+- texto:
+    es: '`20 + c(-1, 1) * qt(0.95, 24) * 5 / sqrt(25)`'
+    en: '`20 + c(-1, 1) * qt(0.95, 24) * 5 / sqrt(25)`'
+  porque:
+    es: Eso es un 90 %.
+    en: That is 90 %.
+- texto:
+    es: '`20 + c(-1, 1) * qt(0.975, 24) * 5 / sqrt(25)`'
+    en: '`20 + c(-1, 1) * qt(0.975, 24) * 5 / sqrt(25)`'
+  correcta: true
+  porque:
+    es: La t con 24 grados de libertad y un 2,5 % en cada cola.
+    en: The t with 24 degrees of freedom and 2,5 % in each tail.
+- texto:
+    es: '`20 + c(-1, 1) * qt(0.975, 24) * 5`'
+    en: '`20 + c(-1, 1) * qt(0.975, 24) * 5`'
+  porque:
+    es: Falta dividir entre $\sqrt{n}$.
+    en: Dividing by $\sqrt{n}$ is missing.
+pistas:
+- es: Valor crítico, error estándar y grados de libertad.
+  en: Critical value, standard error and degrees of freedom.
+explicacion:
+  es: Sale $20 \pm 2{,}0639$ ([[intervalo-para-la-media]]).
+  en: It gives $20 \pm 2{,}0639$ ([[intervalo-para-la-media|interval for the mean]]).

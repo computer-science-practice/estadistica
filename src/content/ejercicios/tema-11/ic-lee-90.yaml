@@ -1,0 +1,45 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- intervalo-para-la-media
+enunciado:
+  es: Con esta salida, ¿cuál es el intervalo de confianza del **90 %**?
+  en: With this output, what is the **90 %** confidence interval?
+figura:
+  codigo:
+    es: '> mean(distancia)
+
+      > sd(distancia) / sqrt(length(distancia))
+
+      > qt(c(0.90, 0.95, 0.975), df = length(distancia) - 1)
+
+      [1] 3.153333
+
+      [1] 0.2280216
+
+      [1] 1.311434 1.699127 2.045230'
+    en: '> mean(distance)
+
+      > sd(distance) / sqrt(length(distance))
+
+      > qt(c(0.90, 0.95, 0.975), df = length(distance) - 1)
+
+      [1] 3.153333
+
+      [1] 0.2280216
+
+      [1] 1.311434 1.699127 2.045230'
+respuesta:
+  punto:
+  - 2,765896
+  - 3,540771
+etiqueta:
+  es: $IC =$
+  en: $IC =$
+decimales: 2
+pistas:
+- es: 'Para un 90 % sobra un 5 % en cada cola: el segundo valor.'
+  en: 'For 90 % there is 5 % left in each tail: the second value.'
+explicacion:
+  es: $3{,}1533 \pm 1{,}6991 \cdot 0{,}228$ ([[intervalo-para-la-media]]).
+  en: $3{,}1533 \pm 1{,}6991 \cdot 0{,}228$ ([[intervalo-para-la-media|interval for the mean]]).

@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tamano-de-la-muestra
+enunciado:
+  es: La fórmula del tamaño de la muestra da $n \ge 96{,}04$. ¿Cuántos datos se toman?
+  en: The sample size formula gives $n \ge 96{,}04$. How many data are taken?
+respuesta:
+  valor: '97'
+pistas:
+- es: Con 96 no se cumple.
+  en: With 96 it does not hold.
+explicacion:
+  es: Se redondea siempre hacia arriba ([[tamano-de-la-muestra]]).
+  en: It is always rounded up ([[tamano-de-la-muestra|sample size]]).

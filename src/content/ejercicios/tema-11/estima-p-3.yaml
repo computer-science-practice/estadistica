@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- estimacion-puntual
+enunciado:
+  es: De $40$ usuarios encuestados, $18$ quieren más estaciones. ¿Cuál es la estimación puntual de la
+    proporción $p$?
+  en: Of $40$ users surveyed, $18$ want more stations. What is the point estimate of the proportion $p$?
+respuesta:
+  valor: 0,45
+etiqueta:
+  es: $\hat{p} =$
+  en: $\hat{p} =$
+pistas:
+- es: La parte de la muestra.
+  en: The part of the sample.
+explicacion:
+  es: $\hat{p} = \dfrac{18}{40} = 0{,}45$ ([[estimacion-puntual]]).
+  en: $\hat{p} = \dfrac{18}{40} = 0{,}45$ ([[estimacion-puntual|point estimate]]).

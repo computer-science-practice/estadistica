@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- nivel-de-confianza
+enunciado:
+  es: El intervalo del 95 % para la media es $(16{,}3;\ 18{,}1)$. ¿Qué frase es correcta?
+  en: The 95 % interval for the mean is $(16{,}3;\ 18{,}1)$. Which sentence is correct?
+opciones:
+- texto:
+    es: Otra muestra dará el mismo intervalo el 95 % de las veces
+    en: Another sample will give the same interval 95 % of the time
+  porque:
+    es: Cada muestra da uno distinto.
+    en: Each sample gives a different one.
+- texto:
+    es: El método que lo ha calculado acierta el 95 % de las veces
+    en: The method that computed it is right 95 % of the time
+  correcta: true
+  porque:
+    es: Es lo que mide la confianza.
+    en: That is what confidence measures.
+- texto:
+    es: $\mu$ cambia y cae ahí con probabilidad 0,95
+    en: $\mu$ changes and falls there with probability 0,95
+  porque:
+    es: $\mu$ es fija.
+    en: $\mu$ is fixed.
+- texto:
+    es: La media de la muestra está ahí con probabilidad 0,95
+    en: The sample mean is there with probability 0,95
+  porque:
+    es: 'La media de la muestra está seguro: es el centro.'
+    en: 'The sample mean is there for sure: it is the centre.'
+pistas:
+- es: La confianza es del método.
+  en: Confidence is about the method.
+explicacion:
+  es: Este intervalo concreto contiene $\mu$ o no ([[nivel-de-confianza]]).
+  en: This particular interval contains $\mu$ or does not ([[nivel-de-confianza|confidence level]]).

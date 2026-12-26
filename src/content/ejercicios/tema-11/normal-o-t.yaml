@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- intervalo-para-la-media
+enunciado:
+  es: Hay 12 datos de una población normal y $\sigma$ no se conoce. ¿Qué valor crítico se usa?
+  en: There are 12 data from a normal population and $\sigma$ is unknown. Which critical value is used?
+opciones:
+- texto:
+    es: El de la t con 12 grados de libertad
+    en: That of the t with 12 degrees of freedom
+  porque:
+    es: Son $n - 1$.
+    en: They are $n - 1$.
+- texto:
+    es: El de la t con 11 grados de libertad
+    en: That of the t with 11 degrees of freedom
+  correcta: true
+  porque:
+    es: Se usa $s$ en lugar de $\sigma$.
+    en: $s$ is used instead of $\sigma$.
+- texto:
+    es: El de la normal estándar
+    en: That of the standard normal
+  porque:
+    es: Haría falta conocer $\sigma$.
+    en: $\sigma$ would have to be known.
+- texto:
+    es: El de la binomial con $n = 12$
+    en: That of the binomial with $n = 12$
+  porque:
+    es: No se está contando nada.
+    en: Nothing is being counted.
+pistas:
+- es: ¿Se conoce $\sigma$?
+  en: Is $\sigma$ known?
+explicacion:
+  es: $\bar{x} \pm t_{\alpha/2}\dfrac{s}{\sqrt{n}}$ ([[intervalo-para-la-media]]).
+  en: $\bar{x} \pm t_{\alpha/2}\dfrac{s}{\sqrt{n}}$ ([[intervalo-para-la-media|interval for the mean]]).

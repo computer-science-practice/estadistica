@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- intervalo-para-una-proporcion
+enunciado:
+  es: ¿Con cuál de estas muestras **no** vale el intervalo para una proporción con la normal?
+  en: With which of these samples is the interval for a proportion with the normal **not** valid?
+opciones:
+- texto:
+    es: Con 30 bicis averiadas de 60
+    en: With 30 faulty bikes out of 60
+  porque:
+    es: Hay 30 y 30.
+    en: There are 30 and 30.
+- texto:
+    es: Con 12 bicis averiadas de 60
+    en: With 12 faulty bikes out of 60
+  porque:
+    es: Hay 12 y 48.
+    en: There are 12 and 48.
+- texto:
+    es: Con 2 bicis averiadas de 60
+    en: With 2 faulty bikes out of 60
+  correcta: true
+  porque:
+    es: Hacen falta al menos 5.
+    en: At least 5 are needed.
+- texto:
+    es: Con 50 bicis averiadas de 60
+    en: With 50 faulty bikes out of 60
+  porque:
+    es: Hay 50 y 10.
+    en: There are 50 and 10.
+pistas:
+- es: Cuenta los que lo cumplen y los que no.
+  en: Count those that meet it and those that do not.
+explicacion:
+  es: Con tan pocos casos, $\hat{p}$ no se parece a una normal ([[intervalo-para-una-proporcion]]).
+  en: With so few cases, $\hat{p}$ is not close to a normal ([[intervalo-para-una-proporcion|interval
+    for a proportion]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- valor-critico
+enunciado:
+  es: ¿Qué valor crítico de la normal se usa para un intervalo del 95 %?
+  en: Which critical value of the normal is used for a 95 % interval?
+opciones:
+- texto:
+    es: 1,96, que deja un 2,5 % a la derecha
+    en: 1,96, which leaves 2,5 % on the right
+  correcta: true
+  porque:
+    es: Y otro 2,5 % a la izquierda de −1,96.
+    en: And another 2,5 % to the left of −1,96.
+- texto:
+    es: 0,95, que es la propia confianza
+    en: 0,95, which is the confidence itself
+  porque:
+    es: La confianza es una probabilidad, no un valor de $z$.
+    en: The confidence is a probability, not a value of $z$.
+- texto:
+    es: 1,645, que deja un 5 % a la derecha
+    en: 1,645, which leaves 5 % on the right
+  porque:
+    es: 'Con las dos colas sale un 10 %: es el del 90 %.'
+    en: 'With both tails it is 10 %: it is that of 90 %.'
+- texto:
+    es: 2,576, que deja un 0,5 % a la derecha
+    en: 2,576, which leaves 0,5 % on the right
+  porque:
+    es: Es el del 99 %.
+    en: It is that of 99 %.
+pistas:
+- es: El 5 % que sobra se reparte.
+  en: The 5 % left is shared.
+explicacion:
+  es: $P(Z \le 1{,}96) = 0{,}975$ ([[valor-critico]]).
+  en: $P(Z \le 1{,}96) = 0{,}975$ ([[valor-critico|critical value]]).

@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- intervalo-para-una-proporcion
+enunciado:
+  es: De $90$ usuarios, $36$ prefieren las bicis eléctricas. ¿Cuál es el intervalo de confianza del $90$ %
+    para la proporción?
+  en: Of $90$ users, $36$ prefer electric bikes. What is the $90$ % confidence interval for the proportion?
+respuesta:
+  punto:
+  - 0,315053
+  - 0,484947
+etiqueta:
+  es: $IC =$
+  en: $IC =$
+decimales: 3
+pistas:
+- es: 'Error estándar: $\sqrt{\dfrac{\hat{p}(1 - \hat{p})}{n}}$.'
+  en: 'Standard error: $\sqrt{\dfrac{\hat{p}(1 - \hat{p})}{n}}$.'
+explicacion:
+  es: '$\hat{p} = 0{,}4$ y el margen es $1{,}645\sqrt{\dfrac{0{,}4 \cdot 0{,}6}{90}} \approx 0{,}0849$:
+    $(0{,}315;\ 0{,}485)$ ([[intervalo-para-una-proporcion]]).'
+  en: '$\hat{p} = 0{,}4$ and the margin is $1{,}645\sqrt{\dfrac{0{,}4 \cdot 0{,}6}{90}} \approx 0{,}0849$:
+    $(0{,}315;\ 0{,}485)$ ([[intervalo-para-una-proporcion|interval for a proportion]]).'

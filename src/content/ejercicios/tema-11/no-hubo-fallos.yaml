@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- intervalo-para-una-proporcion
+enunciado:
+  es: Se revisan 50 frenos y **ninguno** falla. ¿Qué da la fórmula del intervalo, y qué se concluye?
+  en: 50 brakes are checked and **none** fails. What does the interval formula give, and what is the conclusion?
+opciones:
+- texto:
+    es: No se puede calcular porque se divide entre 0
+    en: It cannot be computed because of a division by 0
+  porque:
+    es: Se divide entre $n = 50$.
+    en: It is divided by $n = 50$.
+- texto:
+    es: Da $0 \pm 0$, y es seguro que no falla ningún freno
+    en: It gives $0 \pm 0$, and it is certain that no brake fails
+  porque:
+    es: 50 frenos no dicen eso de miles.
+    en: 50 brakes do not say that about thousands.
+- texto:
+    es: Da un intervalo con valores negativos
+    en: It gives an interval with negative values
+  porque:
+    es: Con $\hat{p} = 0$ el error estándar es 0.
+    en: With $\hat{p} = 0$ the standard error is 0.
+- texto:
+    es: 'Da $0 \pm 0$, pero la fórmula no vale: hay 0 casos'
+    en: 'It gives $0 \pm 0$, but the formula is not valid: there are 0 cases'
+  correcta: true
+  porque:
+    es: Hacen falta al menos 5 de cada clase.
+    en: At least 5 of each kind are needed.
+pistas:
+- es: Repasa la condición.
+  en: Go over the condition.
+explicacion:
+  es: Aunque fallara el 5 % de todos, en 50 no se vería ninguno con probabilidad $0{,}95^{50} \approx
+    0{,}0769$ ([[intervalo-para-una-proporcion]]).
+  en: Even if 5 % of all failed, none would be seen in 50 with probability $0{,}95^{50} \approx 0{,}0769$
+    ([[intervalo-para-una-proporcion|interval for a proportion]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- tamano-de-la-muestra
+enunciado:
+  es: Con $50$ datos el margen de error es $4$. ¿Cuántos datos **más** hacen falta, más o menos, para
+    bajarlo a $1$ con la misma confianza?
+  en: With $50$ data the margin of error is $4$. How many **more** data are needed, roughly, to lower
+    it to $1$ with the same confidence?
+respuesta:
+  valor: '750'
+pistas:
+- es: El tamaño se multiplica por el cuadrado de lo que se divide el margen.
+  en: The size is multiplied by the square of what the margin is divided by.
+explicacion:
+  es: 'El margen se divide entre $4$: hacen falta $50 \cdot 4^2 = 800$ en total, $750$ más ([[tamano-de-la-muestra]]).'
+  en: 'The margin is divided by $4$: $50 \cdot 4^2 = 800$ are needed in total, $750$ more ([[tamano-de-la-muestra|sample
+    size]]).'

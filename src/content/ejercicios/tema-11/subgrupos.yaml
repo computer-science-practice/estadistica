@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- margen-de-error
+enunciado:
+  es: Una encuesta a 1000 personas tiene un margen de unos 3,1 puntos. ¿Cuál es, más o menos, el margen
+    (en puntos) al mirar solo a las **100** que viven en el Puerto? Peor caso, 95 %.
+  en: A survey of 1000 people has a margin of about 3,1 points. What is, roughly, the margin (in points)
+    when looking only at the **100** who live at the Harbour? Worst case, 95 %.
+respuesta:
+  valor: 9,8
+pistas:
+- es: Para ese grupo, la muestra es de 100.
+  en: For that group, the sample is 100.
+explicacion:
+  es: '$1{,}96\sqrt{\dfrac{0{,}25}{100}} = 0{,}098$: los resultados por grupos son mucho menos fiables
+    ([[margen-de-error]]).'
+  en: '$1{,}96\sqrt{\dfrac{0{,}25}{100}} = 0{,}098$: results by group are much less reliable ([[margen-de-error|margin
+    of error]]).'

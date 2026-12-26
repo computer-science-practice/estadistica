@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- intervalo-para-la-media
+enunciado:
+  es: La media de peso de 36 bicis es 24 kg, con $\sigma = 1{,}2$ conocida. Una flota tiene 500 bicis.
+    ¿Cuál es el margen de error del 95 % para el peso **total** de la flota, en kg?
+  en: The mean weight of 36 bikes is 24 kg, with known $\sigma = 1{,}2$. A fleet has 500 bikes. What is
+    the 95 % margin of error for the **total** weight of the fleet, in kg?
+respuesta:
+  valor: '196'
+pistas:
+- es: El total es 500 por la media.
+  en: The total is 500 times the mean.
+explicacion:
+  es: El margen de la media es $1{,}96 \cdot \dfrac{1{,}2}{6} = 0{,}392$ y el del total, $500 \cdot 0{,}392
+    = 196$, sobre $12\,000$ kg ([[intervalo-para-la-media]]).
+  en: The margin of the mean is $1{,}96 \cdot \dfrac{1{,}2}{6} = 0{,}392$ and that of the total, $500
+    \cdot 0{,}392 = 196$, on $12\,000$ kg ([[intervalo-para-la-media|interval for the mean]]).

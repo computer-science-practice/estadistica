@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- nivel-de-confianza
+enunciado:
+  es: Con $\sigma = 6$ conocida y $n = 36$ sale el intervalo $(21{,}04;\ 24{,}96)$ para $\mu$. ¿Con qué
+    confianza se ha calculado, en porcentaje?
+  en: With known $\sigma = 6$ and $n = 36$ we get the interval $(21{,}04;\ 24{,}96)$ for $\mu$. With what
+    confidence was it computed, as a percentage?
+respuesta:
+  valor: '95'
+pistas:
+- es: 'Calcula el valor crítico: margen entre error estándar.'
+  en: 'Compute the critical value: margin over standard error.'
+explicacion:
+  es: 'El margen es $1{,}96$ y el error estándar, $1$: $z_{\alpha/2} = 1{,}96$ ([[nivel-de-confianza]]).'
+  en: 'The margin is $1{,}96$ and the standard error, $1$: $z_{\alpha/2} = 1{,}96$ ([[nivel-de-confianza|confidence
+    level]]).'

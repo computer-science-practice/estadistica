@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- tamano-de-la-muestra
+enunciado:
+  es: Se sabe seguro que $p$ está entre 0,6 y 0,8. ¿Cuántas personas hay que encuestar, como mínimo, para
+    **garantizar** un margen de 0,04 con un 95 %?
+  en: We know for sure that $p$ is between 0,6 and 0,8. How many people must be surveyed, at least, to
+    **guarantee** a margin of 0,04 with 95 %?
+respuesta:
+  valor: '577'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: De 0,6 a 0,8, ¿dónde es mayor $p(1 - p)$?
+  en: From 0,6 to 0,8, where is $p(1 - p)$ largest?
+explicacion:
+  es: 'El peor caso es el más cercano a 0,5: $p = 0{,}6$. $\dfrac{1{,}96^2 \cdot 0{,}6 \cdot 0{,}4}{0{,}04^2}
+    \approx 576{,}24$ ([[tamano-de-la-muestra]]).'
+  en: 'The worst case is the closest to 0,5: $p = 0{,}6$. $\dfrac{1{,}96^2 \cdot 0{,}6 \cdot 0{,}4}{0{,}04^2}
+    \approx 576{,}24$ ([[tamano-de-la-muestra|sample size]]).'

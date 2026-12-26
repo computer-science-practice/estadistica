@@ -1,0 +1,37 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- intervalo-para-la-media
+enunciado:
+  es: Según la salida, ¿cuál es el **margen de error**?
+  en: According to the output, what is the **margin of error**?
+figura:
+  codigo:
+    es: '> tiempos <- c(14, 18, 15, 21, 17)
+
+      > t.test(tiempos)$conf.int
+
+      [1] 13.59956 20.40044
+
+      attr(,"conf.level")
+
+      [1] 0.95'
+    en: '> times <- c(14, 18, 15, 21, 17)
+
+      > t.test(times)$conf.int
+
+      [1] 13.59956 20.40044
+
+      attr(,"conf.level")
+
+      [1] 0.95'
+respuesta:
+  valor: 3,400437
+decimales: 2
+pistas:
+- es: La mitad de lo que mide el intervalo.
+  en: Half the length of the interval.
+explicacion:
+  es: $\dfrac{20{,}4004 - 13{,}5996}{2} \approx 3{,}4004$, alrededor de la media, 17 ([[intervalo-para-la-media]]).
+  en: $\dfrac{20{,}4004 - 13{,}5996}{2} \approx 3{,}4004$, around the mean, 17 ([[intervalo-para-la-media|interval
+    for the mean]]).

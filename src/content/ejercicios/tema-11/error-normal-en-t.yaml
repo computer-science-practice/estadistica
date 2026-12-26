@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- intervalo-para-la-media
+enunciado:
+  es: Con 6 datos de una población normal, alguien usa $\bar{x} \pm 1{,}96\dfrac{s}{\sqrt{6}}$. ¿Cuál
+    es la confianza **real** de ese intervalo?
+  en: With 6 data from a normal population, someone uses $\bar{x} \pm 1{,}96\dfrac{s}{\sqrt{6}}$. What
+    is the **real** confidence of that interval?
+figura:
+  codigo:
+    es: '> round(pt(1.96, df = 5:6), 4)
+
+      [1] 0.9464 0.9512'
+    en: '> round(pt(1.96, df = 5:6), 4)
+
+      [1] 0.9464 0.9512'
+respuesta:
+  valor: 0,8927
+decimales: 3
+pistas:
+- es: Es $P(-1{,}96 \le T \le 1{,}96)$ con 5 grados de libertad.
+  en: It is $P(-1{,}96 \le T \le 1{,}96)$ with 5 degrees of freedom.
+explicacion:
+  es: '$2 \cdot 0{,}94636 - 1 \approx 0{,}8927$: falla más del doble de lo que promete ([[intervalo-para-la-media]]).'
+  en: '$2 \cdot 0{,}94636 - 1 \approx 0{,}8927$: it fails more than twice as often as it promises ([[intervalo-para-la-media|interval
+    for the mean]]).'

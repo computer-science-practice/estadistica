@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- intervalo-para-la-media
+enunciado:
+  es: En $36$ datos de una población normal, $\bar{x} = 7{,}8$ y $s = 1{,}5$. ¿Cuál es el intervalo de
+    confianza del $90$ % para $\mu$? Usa $t_{\alpha/2} = 1{,}6896$.
+  en: In $36$ data from a normal population, $\bar{x} = 7{,}8$ and $s = 1{,}5$. What is the $90$ % confidence
+    interval for $\mu$? Use $t_{\alpha/2} = 1{,}6896$.
+respuesta:
+  punto:
+  - 7,377607
+  - 8,222393
+etiqueta:
+  es: $IC =$
+  en: $IC =$
+decimales: 2
+pistas:
+- es: El error estándar estimado es $\dfrac{s}{\sqrt{n}}$.
+  en: The estimated standard error is $\dfrac{s}{\sqrt{n}}$.
+explicacion:
+  es: '$7{,}8 \pm 1{,}6896 \cdot \dfrac{1{,}5}{6} \approx 7{,}8 \pm 0{,}4224$, con $35$ grados de libertad:
+    $(7{,}38;\ 8{,}22)$ ([[intervalo-para-la-media]]).'
+  en: '$7{,}8 \pm 1{,}6896 \cdot \dfrac{1{,}5}{6} \approx 7{,}8 \pm 0{,}4224$, with $35$ degrees of freedom:
+    $(7{,}38;\ 8{,}22)$ ([[intervalo-para-la-media|interval for the mean]]).'

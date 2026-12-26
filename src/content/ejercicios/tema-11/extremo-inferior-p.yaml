@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- intervalo-para-una-proporcion
+enunciado:
+  es: De 400 cierres probados, 40 fallan. ¿Cuál es el extremo **superior** del intervalo del 95 % para
+    la proporción de cierres malos?
+  en: Of 400 locks tested, 40 fail. What is the **upper** end of the 95 % interval for the proportion
+    of bad locks?
+respuesta:
+  valor: 0,1294
+decimales: 4
+pistas:
+- es: El error estándar es 0,015.
+  en: The standard error is 0,015.
+explicacion:
+  es: $0{,}1 + 1{,}96 \cdot 0{,}015 = 0{,}1294$ ([[intervalo-para-una-proporcion]]).
+  en: $0{,}1 + 1{,}96 \cdot 0{,}015 = 0{,}1294$ ([[intervalo-para-una-proporcion|interval for a proportion]]).

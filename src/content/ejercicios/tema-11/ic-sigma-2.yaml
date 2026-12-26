@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- intervalo-para-la-media
+enunciado:
+  es: $\sigma = 40$ es conocida y la media de $100$ datos es $250$. ¿Cuál es el intervalo de confianza
+    del $95$ % para $\mu$?
+  en: $\sigma = 40$ is known and the mean of $100$ data is $250$. What is the $95$ % confidence interval
+    for $\mu$?
+respuesta:
+  punto:
+  - 242,16
+  - 257,84
+etiqueta:
+  es: $IC =$
+  en: $IC =$
+decimales: 2
+pistas:
+- es: El valor crítico es $1{,}96$.
+  en: The critical value is $1{,}96$.
+explicacion:
+  es: $250 \pm 1{,}96 \cdot \dfrac{40}{10} \approx 250 \pm 7{,}84$, es decir, $(242{,}16;\ 257{,}84)$
+    ([[intervalo-para-la-media]]).
+  en: $250 \pm 1{,}96 \cdot \dfrac{40}{10} \approx 250 \pm 7{,}84$, that is, $(242{,}16;\ 257{,}84)$ ([[intervalo-para-la-media|interval
+    for the mean]]).

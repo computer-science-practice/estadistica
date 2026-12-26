@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- intervalo-para-la-media
+enunciado:
+  es: $\sigma = 3$ es conocida y la media de $144$ datos es $12$. ¿Cuál es el intervalo de confianza del
+    $99$ % para $\mu$?
+  en: $\sigma = 3$ is known and the mean of $144$ data is $12$. What is the $99$ % confidence interval
+    for $\mu$?
+respuesta:
+  punto:
+  - 11,356
+  - 12,644
+etiqueta:
+  es: $IC =$
+  en: $IC =$
+decimales: 2
+pistas:
+- es: El valor crítico es $2{,}576$.
+  en: The critical value is $2{,}576$.
+explicacion:
+  es: $12 \pm 2{,}576 \cdot \dfrac{3}{12} \approx 12 \pm 0{,}644$, es decir, $(11{,}36;\ 12{,}64)$ ([[intervalo-para-la-media]]).
+  en: $12 \pm 2{,}576 \cdot \dfrac{3}{12} \approx 12 \pm 0{,}644$, that is, $(11{,}36;\ 12{,}64)$ ([[intervalo-para-la-media|interval
+    for the mean]]).

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tamano-de-la-muestra
+enunciado:
+  es: Un estudio anterior dio $\sigma \approx 20$. ¿Cuántos datos hacen falta, como mínimo, para estimar
+    la media con un margen de $2{,}5$ y una confianza del $90$ %?
+  en: A previous study gave $\sigma \approx 20$. How many data are needed, at least, to estimate the mean
+    with a margin of $2{,}5$ and $90$ % confidence?
+respuesta:
+  valor: '174'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: $n \ge \left(\dfrac{z_{\alpha/2}\,\sigma}{E}\right)^2$.
+  en: $n \ge \left(\dfrac{z_{\alpha/2}\,\sigma}{E}\right)^2$.
+explicacion:
+  es: '$\left(\dfrac{1{,}645 \cdot 20}{2{,}5}\right)^2 \approx 173{,}19$: hacen falta $174$ ([[tamano-de-la-muestra]]).'
+  en: '$\left(\dfrac{1{,}645 \cdot 20}{2{,}5}\right)^2 \approx 173{,}19$: $174$ are needed ([[tamano-de-la-muestra|sample
+    size]]).'

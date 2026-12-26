@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- valor-critico
+enunciado:
+  es: Con $s$ fija, ¿por qué el intervalo de la media se estrecha **más del doble** al pasar de 4 a 16
+    datos?
+  en: With fixed $s$, why does the interval for the mean narrow by **more than half** when going from
+    4 to 16 data?
+opciones:
+- texto:
+    es: Porque con 16 datos ya se usa la normal
+    en: Because with 16 data the normal is already used
+  porque:
+    es: Sin conocer $\sigma$ sigue siendo la t.
+    en: Without knowing $\sigma$ it is still the t.
+- texto:
+    es: Baja el error estándar y también el valor crítico de la t
+    en: The standard error falls and so does the critical value of the t
+  correcta: true
+  porque:
+    es: De 3,1824 a 2,1314.
+    en: From 3,1824 to 2,1314.
+- texto:
+    es: Porque la confianza sube al tener más datos
+    en: Because the confidence rises with more data
+  porque:
+    es: La confianza se elige y no cambia.
+    en: The confidence is chosen and does not change.
+- texto:
+    es: Porque el margen se divide entre 4 en lugar de entre 2
+    en: Because the margin is divided by 4 instead of by 2
+  porque:
+    es: $\sqrt{n}$ solo lo divide entre 2.
+    en: $\sqrt{n}$ only divides it by 2.
+pistas:
+- es: Hay dos factores en el margen.
+  en: There are two factors in the margin.
+explicacion:
+  es: '$\dfrac{3{,}1824}{2} \approx 1{,}5912$ frente a $\dfrac{2{,}1314}{4} \approx 0{,}5329$: casi tres
+    veces menos ([[valor-critico]]).'
+  en: '$\dfrac{3{,}1824}{2} \approx 1{,}5912$ against $\dfrac{2{,}1314}{4} \approx 0{,}5329$: almost three
+    times less ([[valor-critico|critical value]]).'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- intervalo-de-confianza
+enunciado:
+  es: La media de una muestra es 45,3 y el margen de error, 2,1. ¿Cuál es el intervalo de confianza?
+  en: The mean of a sample is 45,3 and the margin of error, 2,1. What is the confidence interval?
+respuesta:
+  punto:
+  - 43,2
+  - 47,4
+etiqueta:
+  es: $IC =$
+  en: $IC =$
+pistas:
+- es: Resta y suma el margen.
+  en: Subtract and add the margin.
+explicacion:
+  es: $45{,}3 \pm 2{,}1$ es $(43{,}2;\ 47{,}4)$ ([[intervalo-de-confianza]]).
+  en: $45{,}3 \pm 2{,}1$ is $(43{,}2;\ 47{,}4)$ ([[intervalo-de-confianza|confidence interval]]).

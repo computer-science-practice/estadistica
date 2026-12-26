@@ -1,0 +1,57 @@
+tipo: test
+dificultad: alta
+conceptos:
+- intervalo-para-la-media
+enunciado:
+  es: 'De 5 tiempos (14, 16, 15, 17 y 18), el último se escribe mal: **180**. ¿Qué le pasa al intervalo
+    del 95 % para la media?'
+  en: 'Of 5 times (14, 16, 15, 17 and 18), the last one is mistyped: **180**. What happens to the 95 %
+    interval for the mean?'
+figura:
+  codigo:
+    es: '> round(t.test(c(14, 16, 15, 17, 18))$conf.int[1:2], 1)
+
+      > round(t.test(c(14, 16, 15, 17, 180))$conf.int[1:2], 1)
+
+      [1] 14 18
+
+      [1] -43.0 139.8'
+    en: '> round(t.test(c(14, 16, 15, 17, 18))$conf.int[1:2], 1)
+
+      > round(t.test(c(14, 16, 15, 17, 180))$conf.int[1:2], 1)
+
+      [1] 14 18
+
+      [1] -43.0 139.8'
+opciones:
+- texto:
+    es: Avisa del error y no se calcula
+    en: It warns of the mistake and is not computed
+  porque:
+    es: R no sabe que es un error.
+    en: R does not know it is a mistake.
+- texto:
+    es: Se hace enorme y llega a tiempos negativos
+    en: It becomes huge and reaches negative times
+  correcta: true
+  porque:
+    es: El dato dispara la media y, sobre todo, $s$.
+    en: The value blows up the mean and, above all, $s$.
+- texto:
+    es: Se mueve hacia arriba con la misma anchura
+    en: It moves up with the same width
+  porque:
+    es: También cambia $s$.
+    en: $s$ changes too.
+- texto:
+    es: No cambia, porque solo es un dato de cinco
+    en: It does not change, because it is only one value out of five
+  porque:
+    es: La media y $s$ son muy sensibles.
+    en: The mean and $s$ are very sensitive.
+pistas:
+- es: Compara las dos líneas de la salida.
+  en: Compare the two lines of the output.
+explicacion:
+  es: Un intervalo absurdo es una señal para mirar los datos ([[intervalo-para-la-media]]).
+  en: An absurd interval is a sign to look at the data ([[intervalo-para-la-media|interval for the mean]]).

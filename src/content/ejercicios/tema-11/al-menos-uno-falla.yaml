@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- nivel-de-confianza
+enunciado:
+  es: ¿Con qué confianza hay que hacer **cada uno** de 5 intervalos independientes para que acierten los
+    cinco con probabilidad 0,95? Responde como probabilidad.
+  en: With what confidence must **each** of 5 independent intervals be made so that all five are right
+    with probability 0,95? Answer as a probability.
+respuesta:
+  valor: 0,9898
+decimales: 4
+pistas:
+- es: $c^5 = 0{,}95$.
+  en: $c^5 = 0{,}95$.
+explicacion:
+  es: '$c = \sqrt[5]{0{,}95} \approx 0{,}9898$: casi un 99 % en cada uno ([[nivel-de-confianza]]).'
+  en: '$c = \sqrt[5]{0{,}95} \approx 0{,}9898$: almost 99 % in each ([[nivel-de-confianza|confidence level]]).'

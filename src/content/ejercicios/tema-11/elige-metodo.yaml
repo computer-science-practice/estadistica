@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- intervalo-para-la-media
+enunciado:
+  es: ¿Qué se hace para estimar la **espera media** con 200 datos muy asimétricos y $\sigma$ desconocida?
+  en: What do we do to estimate the **mean wait** with 200 very skewed data and unknown $\sigma$?
+opciones:
+- texto:
+    es: 'El intervalo con la t: con 200 datos no importa la asimetría'
+    en: 'The interval with the t: with 200 data the skewness does not matter'
+  correcta: true
+  porque:
+    es: Por el teorema del límite central.
+    en: Because of the central limit theorem.
+- texto:
+    es: El intervalo para una proporción
+    en: The interval for a proportion
+  porque:
+    es: La espera es una medida, no un sí o un no.
+    en: The wait is a measurement, not a yes or no.
+- texto:
+    es: Quitar los valores altos hasta que haya simetría
+    en: Remove the high values until there is symmetry
+  porque:
+    es: Eso cambia la media que se busca.
+    en: That changes the mean we are looking for.
+- texto:
+    es: Nada, porque la población no es normal
+    en: Nothing, because the population is not normal
+  porque:
+    es: Solo importaría con pocos datos.
+    en: It would only matter with few data.
+pistas:
+- es: ¿Cuántos datos hay?
+  en: How many data are there?
+explicacion:
+  es: $\bar{X}$ es casi normal, y con 199 grados de libertad la t también lo es ([[intervalo-para-la-media]]).
+  en: $\bar{X}$ is almost normal, and with 199 degrees of freedom so is the t ([[intervalo-para-la-media|interval
+    for the mean]]).

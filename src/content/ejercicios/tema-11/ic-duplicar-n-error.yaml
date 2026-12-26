@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- margen-de-error
+enunciado:
+  es: Se pasa de 200 a 400 datos. ¿Por cuánto se **multiplica** el margen de error, más o menos?
+  en: We go from 200 to 400 data. By how much is the margin of error **multiplied**, roughly?
+respuesta:
+  valor: 0,7071
+decimales: 4
+pistas:
+- es: El margen va con $\dfrac{1}{\sqrt{n}}$.
+  en: The margin goes with $\dfrac{1}{\sqrt{n}}$.
+explicacion:
+  es: '$\dfrac{1}{\sqrt{2}} \approx 0{,}7071$: con el doble de datos solo baja un 29 % ([[margen-de-error]]).'
+  en: '$\dfrac{1}{\sqrt{2}} \approx 0{,}7071$: with twice the data it only falls by 29 % ([[margen-de-error|margin
+    of error]]).'

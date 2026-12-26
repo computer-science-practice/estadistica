@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tamano-de-la-muestra
+enunciado:
+  es: Un estudio anterior dio $\sigma \approx 15$. ¿Cuántos datos hacen falta, como mínimo, para estimar
+    la media con un margen de $3$ y una confianza del $95$ %?
+  en: A previous study gave $\sigma \approx 15$. How many data are needed, at least, to estimate the mean
+    with a margin of $3$ and $95$ % confidence?
+respuesta:
+  valor: '97'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: $n \ge \left(\dfrac{z_{\alpha/2}\,\sigma}{E}\right)^2$.
+  en: $n \ge \left(\dfrac{z_{\alpha/2}\,\sigma}{E}\right)^2$.
+explicacion:
+  es: '$\left(\dfrac{1{,}96 \cdot 15}{3}\right)^2 \approx 96{,}04$: hacen falta $97$ ([[tamano-de-la-muestra]]).'
+  en: '$\left(\dfrac{1{,}96 \cdot 15}{3}\right)^2 \approx 96{,}04$: $97$ are needed ([[tamano-de-la-muestra|sample
+    size]]).'

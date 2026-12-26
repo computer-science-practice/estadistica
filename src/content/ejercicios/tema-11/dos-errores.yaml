@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- margen-de-error
+enunciado:
+  es: Con los mismos datos, ¿qué cambio estrecha **más** el intervalo del 99 %?
+  en: With the same data, which change narrows the 99 % interval **the most**?
+opciones:
+- texto:
+    es: Bajar la confianza al 95 %
+    en: Lowering the confidence to 95 %
+  porque:
+    es: Se multiplica por $\dfrac{1{,}96}{2{,}576} \approx 0{,}76$.
+    en: It is multiplied by $\dfrac{1{,}96}{2{,}576} \approx 0{,}76$.
+- texto:
+    es: Bajar la confianza al 90 %
+    en: Lowering the confidence to 90 %
+  porque:
+    es: Se multiplica por $\dfrac{1{,}645}{2{,}576} \approx 0{,}64$.
+    en: It is multiplied by $\dfrac{1{,}645}{2{,}576} \approx 0{,}64$.
+- texto:
+    es: Pasar al doble de datos
+    en: Going to twice the data
+  porque:
+    es: Se multiplica por $\dfrac{1}{\sqrt{2}} \approx 0{,}71$.
+    en: It is multiplied by $\dfrac{1}{\sqrt{2}} \approx 0{,}71$.
+- texto:
+    es: Pasar a 4 veces más datos
+    en: Going to 4 times more data
+  correcta: true
+  porque:
+    es: El margen se divide entre 2.
+    en: The margin is divided by 2.
+pistas:
+- es: Calcula por cuánto se multiplica el margen en cada caso.
+  en: Compute what the margin is multiplied by in each case.
+explicacion:
+  es: $\dfrac{1}{\sqrt{4}} = 0{,}5$ es el menor de los cuatro ([[margen-de-error]]).
+  en: $\dfrac{1}{\sqrt{4}} = 0{,}5$ is the smallest of the four ([[margen-de-error|margin of error]]).

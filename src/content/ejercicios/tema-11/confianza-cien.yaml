@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- nivel-de-confianza
+enunciado:
+  es: ¿Qué intervalo para una media tendría una confianza del 100 %?
+  en: Which interval for a mean would have 100 % confidence?
+opciones:
+- texto:
+    es: Cualquiera, si la muestra pasa de 1000 datos
+    en: Any, if the sample has more than 1000 data
+  porque:
+    es: Se estrecha, pero la confianza no cambia.
+    en: It narrows, but the confidence does not change.
+- texto:
+    es: Uno con todos los números posibles, que no sirve de nada
+    en: One with all the possible numbers, which is useless
+  correcta: true
+  porque:
+    es: Para no fallar nunca hay que decir "cualquier valor".
+    en: To never fail we must say "any value".
+- texto:
+    es: Uno con el valor crítico igual a 3
+    en: One with a critical value equal to 3
+  porque:
+    es: Eso es un 99,7 %.
+    en: That is 99,7 %.
+- texto:
+    es: Uno de ancho 0, justo en la media de la muestra
+    en: One of width 0, right at the sample mean
+  porque:
+    es: Ese fallaría casi siempre.
+    en: That one would almost always fail.
+pistas:
+- es: ¿Qué le pasa a $z_{\alpha/2}$ cuando $\alpha$ tiende a 0?
+  en: What happens to $z_{\alpha/2}$ when $\alpha$ tends to 0?
+explicacion:
+  es: Hay que elegir entre seguridad y precisión ([[nivel-de-confianza]]).
+  en: We must choose between safety and precision ([[nivel-de-confianza|confidence level]]).

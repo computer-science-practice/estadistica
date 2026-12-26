@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- intervalo-para-la-media
+enunciado:
+  es: De $10$ datos de una población normal se sabe que $\sum x_i = 200$ y $\sum x_i^2 = 4090$. ¿Cuál
+    es el intervalo del $95$ % para la media? Usa $t_{\alpha/2} = 2{,}2622$.
+  en: Of $10$ data from a normal population we know that $\sum x_i = 200$ and $\sum x_i^2 = 4090$. What
+    is the $95$ % interval for the mean? Use $t_{\alpha/2} = 2{,}2622$.
+respuesta:
+  punto:
+  - 17,737843
+  - 22,262157
+etiqueta:
+  es: $IC =$
+  en: $IC =$
+decimales: 2
+pistas:
+- es: $s^2 = \dfrac{\sum x_i^2 - n\bar{x}^2}{n - 1}$.
+  en: $s^2 = \dfrac{\sum x_i^2 - n\bar{x}^2}{n - 1}$.
+explicacion:
+  es: $\bar{x} = 20$ y $s^2 = \dfrac{4090 - 10 \cdot 20^2}{9} = 10$. El margen es $2{,}2622 \cdot \dfrac{3{,}1623}{\sqrt{10}}
+    \approx 2{,}2622$ y el intervalo, $(17{,}74;\ 22{,}26)$ ([[intervalo-para-la-media]]).
+  en: $\bar{x} = 20$ and $s^2 = \dfrac{4090 - 10 \cdot 20^2}{9} = 10$. The margin is $2{,}2622 \cdot \dfrac{3{,}1623}{\sqrt{10}}
+    \approx 2{,}2622$ and the interval, $(17{,}74;\ 22{,}26)$ ([[intervalo-para-la-media|interval for
+    the mean]]).

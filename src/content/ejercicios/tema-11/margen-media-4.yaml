@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- margen-de-error
+enunciado:
+  es: Con $\sigma = 16$ conocida y una muestra de $64$ datos de media $120$, ¿cuál es el margen de error
+    con una confianza del $99$ %? Usa $z_{\alpha/2} = 2{,}576$.
+  en: With known $\sigma = 16$ and a sample of $64$ data with mean $120$, what is the margin of error
+    with $99$ % confidence? Use $z_{\alpha/2} = 2{,}576$.
+respuesta:
+  valor: 5,152
+decimales: 2
+pistas:
+- es: Valor crítico por error estándar.
+  en: Critical value times standard error.
+explicacion:
+  es: $2{,}576 \cdot \dfrac{16}{\sqrt{64}} = 5{,}152$ ([[margen-de-error]]).
+  en: $2{,}576 \cdot \dfrac{16}{\sqrt{64}} = 5{,}152$ ([[margen-de-error|margin of error]]).

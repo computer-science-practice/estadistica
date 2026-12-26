@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- intervalo-para-una-proporcion
+enunciado:
+  es: Un intervalo del $95$ % para una proporción es $(0{,}302;\ 0{,}498)$. ¿Cuántas personas había en
+    la muestra, más o menos?
+  en: A $95$ % interval for a proportion is $(0{,}302;\ 0{,}498)$. How many people were in the sample,
+    roughly?
+respuesta:
+  valor: '96'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: Halla $\hat{p}$ (el centro) y el margen, y despeja $n$.
+  en: Find $\hat{p}$ (the centre) and the margin, and solve for $n$.
+explicacion:
+  es: '$\hat{p} = 0{,}4$ y $E = 0{,}098$: $n = \dfrac{1{,}96^2 \cdot 0{,}4 \cdot 0{,}6}{0{,}098^2} \approx
+    96$ ([[intervalo-para-una-proporcion]]).'
+  en: '$\hat{p} = 0{,}4$ and $E = 0{,}098$: $n = \dfrac{1{,}96^2 \cdot 0{,}4 \cdot 0{,}6}{0{,}098^2} \approx
+    96$ ([[intervalo-para-una-proporcion|interval for a proportion]]).'

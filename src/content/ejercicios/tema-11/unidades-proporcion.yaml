@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- intervalo-para-una-proporcion
+enunciado:
+  es: El intervalo para la proporción de viajes ocasionales es $(0{,}314;\ 0{,}436)$. Este mes habrá 5000
+    viajes. ¿Cuál es el extremo **superior** del intervalo para el número de viajes ocasionales?
+  en: The interval for the proportion of casual trips is $(0{,}314;\ 0{,}436)$. This month there will
+    be 5000 trips. What is the **upper** end of the interval for the number of casual trips?
+respuesta:
+  valor: '2180'
+pistas:
+- es: Multiplica los extremos.
+  en: Multiply the ends.
+explicacion:
+  es: '$5000 \cdot 0{,}436 = 2180$: entre 1570 y 2180 viajes ([[intervalo-para-una-proporcion]]).'
+  en: '$5000 \cdot 0{,}436 = 2180$: between 1570 and 2180 trips ([[intervalo-para-una-proporcion|interval
+    for a proportion]]).'

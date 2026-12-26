@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- intervalo-para-la-media
+enunciado:
+  es: El fabricante dice que la batería dura 36 km de media. El intervalo del 95 % para la media es $(31{,}4;\
+    35{,}6)$. ¿Qué se puede decir?
+  en: The manufacturer says that the battery lasts 36 km on average. The 95 % interval for the mean is
+    $(31{,}4;\ 35{,}6)$. What can be said?
+opciones:
+- texto:
+    es: Los datos no encajan bien con los 36 km
+    en: The data do not fit the 36 km well
+  correcta: true
+  porque:
+    es: 36 queda fuera del intervalo.
+    en: 36 is outside the interval.
+- texto:
+    es: Ninguna batería dura 36 km
+    en: No battery lasts 36 km
+  porque:
+    es: El intervalo es para la media.
+    en: The interval is for the mean.
+- texto:
+    es: El fabricante miente seguro
+    en: The manufacturer is certainly lying
+  porque:
+    es: El 5 % de los intervalos falla.
+    en: 5 % of the intervals fail.
+- texto:
+    es: El fabricante tiene razón, porque está cerca
+    en: The manufacturer is right, because it is close
+  porque:
+    es: Está fuera, aunque sea por poco.
+    en: It is outside, even if only just.
+pistas:
+- es: ¿Está 36 dentro?
+  en: Is 36 inside?
+explicacion:
+  es: Es la idea del contraste de hipótesis, que se ve en el tema siguiente ([[intervalo-para-la-media]]).
+  en: It is the idea of hypothesis testing, which comes in the next topic ([[intervalo-para-la-media|interval
+    for the mean]]).

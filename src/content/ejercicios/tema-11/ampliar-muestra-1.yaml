@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- tamano-de-la-muestra
+enunciado:
+  es: Con $256$ datos el margen de error es $0{,}06$. ¿Cuántos datos **más** hacen falta, más o menos,
+    para bajarlo a $0{,}03$ con la misma confianza?
+  en: With $256$ data the margin of error is $0{,}06$. How many **more** data are needed, roughly, to
+    lower it to $0{,}03$ with the same confidence?
+respuesta:
+  valor: '768'
+pistas:
+- es: El tamaño se multiplica por el cuadrado de lo que se divide el margen.
+  en: The size is multiplied by the square of what the margin is divided by.
+explicacion:
+  es: 'El margen se divide entre $2$: hacen falta $256 \cdot 2^2 = 1024$ en total, $768$ más ([[tamano-de-la-muestra]]).'
+  en: 'The margin is divided by $2$: $256 \cdot 2^2 = 1024$ are needed in total, $768$ more ([[tamano-de-la-muestra|sample
+    size]]).'

@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- valor-critico
+enunciado:
+  es: Para un intervalo con una confianza del $80$ %, ¿qué probabilidad hay que darle a `qnorm`?
+  en: For an interval with $80$ % confidence, which probability must be given to `qnorm`?
+respuesta:
+  valor: 0,9
+pistas:
+- es: El resto se reparte entre las dos colas.
+  en: The rest is shared between the two tails.
+explicacion:
+  es: 'Sobra un $20$ %, la mitad a cada lado: $1 - 0{,}1 = 0{,}9$. Sale $z = 1{,}2816$ ([[valor-critico]]).'
+  en: '$20$ % is left, half on each side: $1 - 0{,}1 = 0{,}9$. It gives $z = 1{,}2816$ ([[valor-critico|critical
+    value]]).'

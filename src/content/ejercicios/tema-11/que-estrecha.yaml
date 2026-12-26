@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- margen-de-error
+enunciado:
+  es: ¿Qué hace **más estrecho** un intervalo de confianza?
+  en: What makes a confidence interval **narrower**?
+opciones:
+- texto:
+    es: Que los datos estén más dispersos
+    en: The data being more spread out
+  porque:
+    es: Un $s$ mayor lo ensancha.
+    en: A larger $s$ widens it.
+- texto:
+    es: Que la media de la muestra sea mayor
+    en: The sample mean being larger
+  porque:
+    es: Lo mueve, pero no cambia lo que mide.
+    en: It moves it, but does not change its length.
+- texto:
+    es: Tomar una muestra más grande
+    en: Taking a larger sample
+  correcta: true
+  porque:
+    es: El error estándar baja.
+    en: The standard error falls.
+- texto:
+    es: Pedir una confianza mayor
+    en: Asking for a higher confidence
+  porque:
+    es: Lo ensancha.
+    en: It widens it.
+pistas:
+- es: $z_{\alpha/2} \cdot \dfrac{\sigma}{\sqrt{n}}$.
+  en: $z_{\alpha/2} \cdot \dfrac{\sigma}{\sqrt{n}}$.
+explicacion:
+  es: $n$ está en el denominador ([[margen-de-error]]).
+  en: $n$ is in the denominator ([[margen-de-error|margin of error]]).

@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- nivel-de-confianza
+enunciado:
+  es: Con una confianza del 90 %, ¿cuánto vale $\dfrac{\alpha}{2}$?
+  en: With 90 % confidence, what is $\dfrac{\alpha}{2}$?
+respuesta:
+  valor: 0,05
+pistas:
+- es: $1 - \alpha = 0{,}9$.
+  en: $1 - \alpha = 0{,}9$.
+explicacion:
+  es: $\alpha = 0{,}1$, la mitad en cada cola ([[nivel-de-confianza]]).
+  en: $\alpha = 0{,}1$, half in each tail ([[nivel-de-confianza|confidence level]]).

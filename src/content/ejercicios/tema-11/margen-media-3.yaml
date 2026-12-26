@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- margen-de-error
+enunciado:
+  es: Con $\sigma = 10$ conocida y una muestra de $25$ datos de media $74$, ¿cuál es el margen de error
+    con una confianza del $90$ %? Usa $z_{\alpha/2} = 1{,}645$.
+  en: With known $\sigma = 10$ and a sample of $25$ data with mean $74$, what is the margin of error with
+    $90$ % confidence? Use $z_{\alpha/2} = 1{,}645$.
+respuesta:
+  valor: 3,29
+decimales: 2
+pistas:
+- es: Valor crítico por error estándar.
+  en: Critical value times standard error.
+explicacion:
+  es: $1{,}645 \cdot \dfrac{10}{\sqrt{25}} = 3{,}29$ ([[margen-de-error]]).
+  en: $1{,}645 \cdot \dfrac{10}{\sqrt{25}} = 3{,}29$ ([[margen-de-error|margin of error]]).

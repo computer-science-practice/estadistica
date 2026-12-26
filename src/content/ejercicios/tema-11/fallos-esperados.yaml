@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- nivel-de-confianza
+enunciado:
+  es: Se calculan 200 intervalos del 95 % con muestras independientes. ¿Cuántos se espera que **no** contengan
+    el parámetro?
+  en: 200 intervals with 95 % confidence are computed from independent samples. How many are expected
+    **not** to contain the parameter?
+respuesta:
+  valor: '10'
+pistas:
+- es: Falla el 5 %.
+  en: 5 % fail.
+explicacion:
+  es: $200 \cdot 0{,}05 = 10$ ([[nivel-de-confianza]]).
+  en: $200 \cdot 0{,}05 = 10$ ([[nivel-de-confianza|confidence level]]).

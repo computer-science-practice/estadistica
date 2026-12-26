@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- intervalo-para-la-media
+enunciado:
+  es: En $16$ datos de una población normal, $\bar{x} = 104$ y $s = 12$. ¿Cuál es el intervalo de confianza
+    del $99$ % para $\mu$? Usa $t_{\alpha/2} = 2{,}9467$.
+  en: In $16$ data from a normal population, $\bar{x} = 104$ and $s = 12$. What is the $99$ % confidence
+    interval for $\mu$? Use $t_{\alpha/2} = 2{,}9467$.
+respuesta:
+  punto:
+  - 95,159861
+  - 112,840139
+etiqueta:
+  es: $IC =$
+  en: $IC =$
+decimales: 2
+pistas:
+- es: El error estándar estimado es $\dfrac{s}{\sqrt{n}}$.
+  en: The estimated standard error is $\dfrac{s}{\sqrt{n}}$.
+explicacion:
+  es: '$104 \pm 2{,}9467 \cdot \dfrac{12}{4} \approx 104 \pm 8{,}8401$, con $15$ grados de libertad: $(95{,}16;\
+    112{,}84)$ ([[intervalo-para-la-media]]).'
+  en: '$104 \pm 2{,}9467 \cdot \dfrac{12}{4} \approx 104 \pm 8{,}8401$, with $15$ degrees of freedom:
+    $(95{,}16;\ 112{,}84)$ ([[intervalo-para-la-media|interval for the mean]]).'

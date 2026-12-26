@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- margen-de-error
+enunciado:
+  es: Un intervalo del 95 % con $\sigma$ conocida es $(20{,}08;\ 27{,}92)$. ¿Cuál es el error estándar
+    de la media?
+  en: A 95 % interval with known $\sigma$ is $(20{,}08;\ 27{,}92)$. What is the standard error of the
+    mean?
+respuesta:
+  valor: '2'
+pistas:
+- es: Margen entre valor crítico.
+  en: Margin over critical value.
+explicacion:
+  es: El margen es $3{,}92$ y $\dfrac{3{,}92}{1{,}96} = 2$ ([[margen-de-error]]).
+  en: The margin is $3{,}92$ and $\dfrac{3{,}92}{1{,}96} = 2$ ([[margen-de-error|margin of error]]).

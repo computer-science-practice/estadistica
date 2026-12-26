@@ -28,3 +28,4 @@ página y las [tablas](../tablas/).
 ## Inferencia
 
 10. [Distribución de la media y teorema del límite central](tema-10/) · [examen](tema-10/examen/)
+11. [Intervalos de confianza](tema-11/) · [examen](tema-11/examen/)

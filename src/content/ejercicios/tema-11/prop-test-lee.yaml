@@ -1,0 +1,47 @@
+tipo: test
+dificultad: media
+conceptos:
+- intervalo-para-una-proporcion
+enunciado:
+  es: ¿Qué dice esta salida, en porcentajes?
+  en: What does this output say, in percentages?
+figura:
+  codigo:
+    es: '> round(prop.test(120, 300)$conf.int[1:2], 3)
+
+      [1] 0.345 0.458'
+    en: '> round(prop.test(120, 300)$conf.int[1:2], 3)
+
+      [1] 0.345 0.458'
+opciones:
+- texto:
+    es: Que entre el 34,5 y el 45,8 % de la población lo cumple
+    en: That between 34,5 and 45,8 % of the population meets it
+  correcta: true
+  porque:
+    es: Con una confianza del 95 %.
+    en: With 95 % confidence.
+- texto:
+    es: Que hay un 34,5 % de probabilidad de acertar
+    en: That there is a 34,5 % probability of being right
+  porque:
+    es: La confianza es del 95 %.
+    en: The confidence is 95 %.
+- texto:
+    es: Que el 34,5 % lo cumple y el 45,8 % no
+    en: That 34,5 % meets it and 45,8 % does not
+  porque:
+    es: Son los dos extremos de un intervalo.
+    en: They are the two ends of an interval.
+- texto:
+    es: Que en la muestra lo cumple entre el 34,5 y el 45,8 %
+    en: That in the sample between 34,5 and 45,8 % meets it
+  porque:
+    es: 'En la muestra se sabe exactamente: el 40 %.'
+    en: 'In the sample it is known exactly: 40 %.'
+pistas:
+- es: 120 de 300 es el 40 %.
+  en: 120 out of 300 is 40 %.
+explicacion:
+  es: El 40 % queda cerca del centro ([[intervalo-para-una-proporcion]]).
+  en: 40 % is close to the centre ([[intervalo-para-una-proporcion|interval for a proportion]]).

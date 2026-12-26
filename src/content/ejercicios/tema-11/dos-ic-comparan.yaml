@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- margen-de-error
+enunciado:
+  es: Dos muestras de la misma población dan $18 \pm 0{,}8$ y $17{,}5 \pm 2{,}4$, las dos con un 95 %.
+    ¿Cuál era la más grande?
+  en: Two samples from the same population give $18 \pm 0{,}8$ and $17{,}5 \pm 2{,}4$, both with 95 %.
+    Which one was larger?
+opciones:
+- texto:
+    es: La segunda, porque abarca más
+    en: The second one, because it covers more
+  porque:
+    es: Un intervalo ancho indica pocos datos.
+    en: A wide interval indicates few data.
+- texto:
+    es: La primera, unas 3 veces mayor
+    en: The first one, about 3 times larger
+  porque:
+    es: El margen va con la raíz del tamaño.
+    en: The margin goes with the root of the size.
+- texto:
+    es: Son iguales, porque la confianza es la misma
+    en: They are equal, because the confidence is the same
+  porque:
+    es: El tamaño también cuenta.
+    en: The size counts too.
+- texto:
+    es: La primera, unas 9 veces mayor
+    en: The first one, about 9 times larger
+  correcta: true
+  porque:
+    es: El margen es 3 veces menor y $3^2 = 9$.
+    en: The margin is 3 times smaller and $3^2 = 9$.
+pistas:
+- es: Compara los márgenes.
+  en: Compare the margins.
+explicacion:
+  es: $\dfrac{2{,}4}{0{,}8} = 3$ ([[margen-de-error]]).
+  en: $\dfrac{2{,}4}{0{,}8} = 3$ ([[margen-de-error|margin of error]]).

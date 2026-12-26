@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- nivel-de-confianza
+enunciado:
+  es: Se calculan 10 intervalos del 95 % con muestras independientes. ¿Cuál es la probabilidad de que
+    **todos** contengan su parámetro?
+  en: 10 intervals with 95 % confidence are computed from independent samples. What is the probability
+    that **all** of them contain their parameter?
+respuesta:
+  valor: 0,5987
+decimales: 4
+pistas:
+- es: Son 10 intentos independientes.
+  en: They are 10 independent trials.
+explicacion:
+  es: '$0{,}95^{10} \approx 0{,}5987$: con muchos intervalos, lo normal es que falle alguno ([[nivel-de-confianza]]).'
+  en: '$0{,}95^{10} \approx 0{,}5987$: with many intervals, it is normal for one to fail ([[nivel-de-confianza|confidence
+    level]]).'

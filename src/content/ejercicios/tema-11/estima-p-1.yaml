@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- estimacion-puntual
+enunciado:
+  es: De $150$ usuarios encuestados, $60$ quieren más estaciones. ¿Cuál es la estimación puntual de la
+    proporción $p$?
+  en: Of $150$ users surveyed, $60$ want more stations. What is the point estimate of the proportion $p$?
+respuesta:
+  valor: 0,4
+etiqueta:
+  es: $\hat{p} =$
+  en: $\hat{p} =$
+pistas:
+- es: La parte de la muestra.
+  en: The part of the sample.
+explicacion:
+  es: $\hat{p} = \dfrac{60}{150} = 0{,}4$ ([[estimacion-puntual]]).
+  en: $\hat{p} = \dfrac{60}{150} = 0{,}4$ ([[estimacion-puntual|point estimate]]).

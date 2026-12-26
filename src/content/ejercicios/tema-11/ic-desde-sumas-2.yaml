@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- intervalo-para-la-media
+enunciado:
+  es: De $9$ datos de una población normal se sabe que $\sum x_i = 135$ y $\sum x_i^2 = 2097$. ¿Cuál es
+    el intervalo del $95$ % para la media? Usa $t_{\alpha/2} = 2{,}306$.
+  en: Of $9$ data from a normal population we know that $\sum x_i = 135$ and $\sum x_i^2 = 2097$. What
+    is the $95$ % interval for the mean? Use $t_{\alpha/2} = 2{,}306$.
+respuesta:
+  punto:
+  - 12,693996
+  - 17,306004
+etiqueta:
+  es: $IC =$
+  en: $IC =$
+decimales: 2
+pistas:
+- es: $s^2 = \dfrac{\sum x_i^2 - n\bar{x}^2}{n - 1}$.
+  en: $s^2 = \dfrac{\sum x_i^2 - n\bar{x}^2}{n - 1}$.
+explicacion:
+  es: $\bar{x} = 15$ y $s^2 = \dfrac{2097 - 9 \cdot 15^2}{8} = 9$. El margen es $2{,}306 \cdot \dfrac{3}{\sqrt{9}}
+    \approx 2{,}306$ y el intervalo, $(12{,}69;\ 17{,}31)$ ([[intervalo-para-la-media]]).
+  en: $\bar{x} = 15$ and $s^2 = \dfrac{2097 - 9 \cdot 15^2}{8} = 9$. The margin is $2{,}306 \cdot \dfrac{3}{\sqrt{9}}
+    \approx 2{,}306$ and the interval, $(12{,}69;\ 17{,}31)$ ([[intervalo-para-la-media|interval for the
+    mean]]).

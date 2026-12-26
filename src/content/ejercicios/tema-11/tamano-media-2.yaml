@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tamano-de-la-muestra
+enunciado:
+  es: Un estudio anterior dio $\sigma \approx 8$. ¿Cuántos datos hacen falta, como mínimo, para estimar
+    la media con un margen de $2$ y una confianza del $99$ %?
+  en: A previous study gave $\sigma \approx 8$. How many data are needed, at least, to estimate the mean
+    with a margin of $2$ and $99$ % confidence?
+respuesta:
+  valor: '107'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: $n \ge \left(\dfrac{z_{\alpha/2}\,\sigma}{E}\right)^2$.
+  en: $n \ge \left(\dfrac{z_{\alpha/2}\,\sigma}{E}\right)^2$.
+explicacion:
+  es: '$\left(\dfrac{2{,}576 \cdot 8}{2}\right)^2 \approx 106{,}17$: hacen falta $107$ ([[tamano-de-la-muestra]]).'
+  en: '$\left(\dfrac{2{,}576 \cdot 8}{2}\right)^2 \approx 106{,}17$: $107$ are needed ([[tamano-de-la-muestra|sample
+    size]]).'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estimacion-puntual
+enunciado:
+  es: ¿Qué quiere decir que $\bar{x}$ estima $\mu$ **sin sesgo**?
+  en: What does it mean that $\bar{x}$ is an **unbiased** estimate of $\mu$?
+opciones:
+- texto:
+    es: De media, acierta
+    en: On average, it is right
+  correcta: true
+  porque:
+    es: $E(\bar{X}) = \mu$.
+    en: $E(\bar{X}) = \mu$.
+- texto:
+    es: Siempre da un valor menor que $\mu$
+    en: It always gives a value less than $\mu$
+  porque:
+    es: Eso sería un sesgo.
+    en: That would be a bias.
+- texto:
+    es: La muestra se ha elegido al azar
+    en: The sample has been chosen at random
+  porque:
+    es: Hace falta, pero no es lo que significa.
+    en: It is needed, but it is not what it means.
+- texto:
+    es: En cada muestra da justo $\mu$
+    en: In each sample it gives exactly $\mu$
+  porque:
+    es: Casi nunca coincide.
+    en: It hardly ever coincides.
+pistas:
+- es: Unas veces se pasa y otras se queda corta.
+  en: Sometimes it is over and sometimes it falls short.
+explicacion:
+  es: Los errores por arriba y por abajo se compensan de media ([[estimacion-puntual]]).
+  en: Errors above and below are compensated on average ([[estimacion-puntual|point estimate]]).

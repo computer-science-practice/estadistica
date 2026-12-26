@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- margen-de-error
+enunciado:
+  es: Un intervalo de confianza es $(24{,}1;\ 27{,}7)$. ¿Cuál es su margen de error?
+  en: A confidence interval is $(24{,}1;\ 27{,}7)$. What is its margin of error?
+respuesta:
+  valor: 1,8
+pistas:
+- es: El intervalo mide dos márgenes.
+  en: The interval is two margins long.
+explicacion:
+  es: $\dfrac{27{,}7 - 24{,}1}{2} = 1{,}8$ ([[margen-de-error]]).
+  en: $\dfrac{27{,}7 - 24{,}1}{2} = 1{,}8$ ([[margen-de-error|margin of error]]).

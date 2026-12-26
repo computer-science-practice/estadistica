@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tamano-de-la-muestra
+enunciado:
+  es: Para calcular el tamaño de una encuesta sin saber nada de $p$, ¿qué valor se usa?
+  en: To compute the size of a survey without knowing anything about $p$, which value is used?
+respuesta:
+  valor: 0,5
+etiqueta:
+  es: $p =$
+  en: $p =$
+pistas:
+- es: El que pide más datos.
+  en: The one that needs the most data.
+explicacion:
+  es: '$p(1 - p)$ es máximo en $0{,}5$: así la muestra basta en cualquier caso ([[tamano-de-la-muestra]]).'
+  en: '$p(1 - p)$ is largest at $0{,}5$: that way the sample is enough in any case ([[tamano-de-la-muestra|sample
+    size]]).'

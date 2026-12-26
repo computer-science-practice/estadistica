@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- intervalo-para-una-proporcion
+enunciado:
+  es: ¿Qué calcula este código?
+  en: What does this code compute?
+figura:
+  codigo:
+    es: '> p <- mean(viajes$valoracion >= 4)
+
+      > p + c(-1, 1) * qnorm(0.95) * sqrt(p * (1 - p) / nrow(viajes))'
+    en: '> p <- mean(trips$rating >= 4)
+
+      > p + c(-1, 1) * qnorm(0.95) * sqrt(p * (1 - p) / nrow(trips))'
+opciones:
+- texto:
+    es: Un intervalo del 95 % para la valoración media
+    en: A 95 % interval for the mean rating
+  porque:
+    es: Ni es la media ni es el 95 %.
+    en: It is neither the mean nor 95 %.
+- texto:
+    es: Un intervalo del 95 % para la parte de viajes con 4 o más
+    en: A 95 % interval for the part of trips rated 4 or more
+  porque:
+    es: Sería `qnorm(0.975)`.
+    en: It would be `qnorm(0.975)`.
+- texto:
+    es: Un intervalo del 90 % para la valoración media
+    en: A 90 % interval for the mean rating
+  porque:
+    es: '`mean` se aplica a verdaderos y falsos: es una proporción.'
+    en: '`mean` is applied to trues and falses: it is a proportion.'
+- texto:
+    es: Un intervalo del 90 % para la parte de viajes con 4 o más
+    en: A 90 % interval for the part of trips rated 4 or more
+  correcta: true
+  porque:
+    es: '`qnorm(0.95)` deja un 5 % en cada cola.'
+    en: '`qnorm(0.95)` leaves 5 % in each tail.'
+pistas:
+- es: Fíjate en `>= 4` y en `0.95`.
+  en: Look at `>= 4` and `0.95`.
+explicacion:
+  es: Las dos trampas son el valor crítico y qué se promedia ([[intervalo-para-una-proporcion]]).
+  en: The two traps are the critical value and what is averaged ([[intervalo-para-una-proporcion|interval
+    for a proportion]]).

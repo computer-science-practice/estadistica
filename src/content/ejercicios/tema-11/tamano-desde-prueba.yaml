@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tamano-de-la-muestra
+enunciado:
+  es: En una prueba con 20 datos sale $s = 9$. ¿Cuántos datos en total harán falta, más o menos, para
+    un margen de 2 con un 95 %? Usa $z = 1{,}96$.
+  en: In a trial with 20 data we get $s = 9$. How many data in total will be needed, roughly, for a margin
+    of 2 with 95 %? Use $z = 1{,}96$.
+respuesta:
+  valor: '78'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: Usa $s$ en el lugar de $\sigma$.
+  en: Use $s$ in place of $\sigma$.
+explicacion:
+  es: '$\left(\dfrac{1{,}96 \cdot 9}{2}\right)^2 \approx 77{,}79$: 78 datos ([[tamano-de-la-muestra]]).'
+  en: '$\left(\dfrac{1{,}96 \cdot 9}{2}\right)^2 \approx 77{,}79$: 78 data ([[tamano-de-la-muestra|sample
+    size]]).'

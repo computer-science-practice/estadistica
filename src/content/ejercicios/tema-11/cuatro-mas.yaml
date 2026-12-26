@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- margen-de-error
+enunciado:
+  es: Con 100 datos el margen de error es 6. ¿Cuál será, más o menos, con 400 datos y la misma confianza?
+  en: With 100 data the margin of error is 6. What will it be, roughly, with 400 data and the same confidence?
+respuesta:
+  valor: '3'
+pistas:
+- es: El margen va con $\dfrac{1}{\sqrt{n}}$.
+  en: The margin goes with $\dfrac{1}{\sqrt{n}}$.
+explicacion:
+  es: $\dfrac{6}{\sqrt{4}} = 3$ ([[margen-de-error]]).
+  en: $\dfrac{6}{\sqrt{4}} = 3$ ([[margen-de-error|margin of error]]).

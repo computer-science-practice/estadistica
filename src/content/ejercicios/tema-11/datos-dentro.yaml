@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- intervalo-de-confianza
+enunciado:
+  es: ¿Verdadero o falso? El intervalo del 95 % para la duración media es $(16{,}3;\ 18{,}1)$. Entonces,
+    el 95 % de los viajes dura entre 16,3 y 18,1 minutos.
+  en: True or false? The 95 % interval for the mean duration is $(16{,}3;\ 18{,}1)$. So 95 % of the trips
+    last between 16,3 and 18,1 minutes.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿De qué es el intervalo?
+  en: What is the interval for?
+explicacion:
+  es: Es para la **media**. Los viajes sueltos están mucho más dispersos ([[intervalo-de-confianza]]).
+  en: It is for the **mean**. Individual trips are much more spread out ([[intervalo-de-confianza|confidence
+    interval]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nivel-de-confianza
+enunciado:
+  es: Con la misma muestra, un intervalo del 99 % es… que uno del 95 %.
+  en: With the same sample, a 99 % interval is… than a 95 % one.
+opciones:
+- texto:
+    es: más estrecho
+    en: narrower
+  porque:
+    es: Para acertar más hay que abarcar más.
+    en: To be right more often we must cover more.
+- texto:
+    es: más ancho
+    en: wider
+  correcta: true
+  porque:
+    es: El valor crítico pasa de 1,96 a 2,576.
+    en: The critical value goes from 1,96 to 2,576.
+- texto:
+    es: igual de ancho
+    en: equally wide
+  porque:
+    es: El valor crítico cambia.
+    en: The critical value changes.
+- texto:
+    es: más preciso
+    en: more precise
+  porque:
+    es: Es más seguro, pero menos preciso.
+    en: It is safer, but less precise.
+pistas:
+- es: Mira el valor crítico.
+  en: Look at the critical value.
+explicacion:
+  es: Más confianza cuesta precisión ([[nivel-de-confianza]]).
+  en: More confidence costs precision ([[nivel-de-confianza|confidence level]]).

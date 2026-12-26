@@ -1,0 +1,47 @@
+tipo: test
+dificultad: media
+conceptos:
+- nivel-de-confianza
+enunciado:
+  es: Uno de los dos intervalos es del 95 % y el otro, del 99 %. ¿Cuál es el del 99 %?
+  en: One of the two intervals is 95 % and the other, 99 %. Which one is the 99 %?
+figura:
+  codigo:
+    es: '[1] 2.861 3.283
+
+      [1] 2.912 3.232'
+    en: '[1] 2.861 3.283
+
+      [1] 2.912 3.232'
+opciones:
+- texto:
+    es: El primero, porque R lo escribe antes
+    en: The first one, because R writes it first
+  porque:
+    es: El orden no dice nada.
+    en: The order says nothing.
+- texto:
+    es: El primero, porque es más ancho
+    en: The first one, because it is wider
+  correcta: true
+  porque:
+    es: Más confianza, más ancho.
+    en: More confidence, wider.
+- texto:
+    es: No se sabe, porque falta el tamaño
+    en: It is unknown, because the size is missing
+  porque:
+    es: Es la misma muestra en los dos.
+    en: It is the same sample in both.
+- texto:
+    es: El segundo, porque es más estrecho
+    en: The second one, because it is narrower
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+pistas:
+- es: Compara lo que miden.
+  en: Compare their lengths.
+explicacion:
+  es: Para acertar más veces hay que abarcar más ([[nivel-de-confianza]]).
+  en: To be right more often we must cover more ([[nivel-de-confianza|confidence level]]).

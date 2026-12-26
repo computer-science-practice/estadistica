@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- intervalo-para-una-proporcion
+enunciado:
+  es: De $500$ usuarios, $300$ prefieren las bicis eléctricas. ¿Cuál es el intervalo de confianza del
+    $99$ % para la proporción?
+  en: Of $500$ users, $300$ prefer electric bikes. What is the $99$ % confidence interval for the proportion?
+respuesta:
+  punto:
+  - 0,543563
+  - 0,656437
+etiqueta:
+  es: $IC =$
+  en: $IC =$
+decimales: 3
+pistas:
+- es: 'Error estándar: $\sqrt{\dfrac{\hat{p}(1 - \hat{p})}{n}}$.'
+  en: 'Standard error: $\sqrt{\dfrac{\hat{p}(1 - \hat{p})}{n}}$.'
+explicacion:
+  es: '$\hat{p} = 0{,}6$ y el margen es $2{,}576\sqrt{\dfrac{0{,}6 \cdot 0{,}4}{500}} \approx 0{,}0564$:
+    $(0{,}544;\ 0{,}656)$ ([[intervalo-para-una-proporcion]]).'
+  en: '$\hat{p} = 0{,}6$ and the margin is $2{,}576\sqrt{\dfrac{0{,}6 \cdot 0{,}4}{500}} \approx 0{,}0564$:
+    $(0{,}544;\ 0{,}656)$ ([[intervalo-para-una-proporcion|interval for a proportion]]).'

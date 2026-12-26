@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- intervalo-para-la-media
+enunciado:
+  es: En $9$ datos de una población normal, $\bar{x} = 42$ y $s = 6$. ¿Cuál es el intervalo de confianza
+    del $95$ % para $\mu$? Usa $t_{\alpha/2} = 2{,}306$.
+  en: In $9$ data from a normal population, $\bar{x} = 42$ and $s = 6$. What is the $95$ % confidence
+    interval for $\mu$? Use $t_{\alpha/2} = 2{,}306$.
+respuesta:
+  punto:
+  - 37,387992
+  - 46,612008
+etiqueta:
+  es: $IC =$
+  en: $IC =$
+decimales: 2
+pistas:
+- es: El error estándar estimado es $\dfrac{s}{\sqrt{n}}$.
+  en: The estimated standard error is $\dfrac{s}{\sqrt{n}}$.
+explicacion:
+  es: '$42 \pm 2{,}306 \cdot \dfrac{6}{3} \approx 42 \pm 4{,}612$, con $8$ grados de libertad: $(37{,}39;\
+    46{,}61)$ ([[intervalo-para-la-media]]).'
+  en: '$42 \pm 2{,}306 \cdot \dfrac{6}{3} \approx 42 \pm 4{,}612$, with $8$ degrees of freedom: $(37{,}39;\
+    46{,}61)$ ([[intervalo-para-la-media|interval for the mean]]).'

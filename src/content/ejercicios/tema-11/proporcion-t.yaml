@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- intervalo-para-una-proporcion
+enunciado:
+  es: ¿Verdadero o falso? En el intervalo para una proporción se usa la t de Student si no se conoce $p$.
+  en: True or false? In the interval for a proportion, Student's t is used if $p$ is unknown.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Hay alguna $s$ en esa fórmula?
+  en: Is there any $s$ in that formula?
+explicacion:
+  es: Con proporciones se usa siempre la normal, con $\hat{p}$ en el error estándar ([[intervalo-para-una-proporcion]]).
+  en: With proportions the normal is always used, with $\hat{p}$ in the standard error ([[intervalo-para-una-proporcion|interval
+    for a proportion]]).

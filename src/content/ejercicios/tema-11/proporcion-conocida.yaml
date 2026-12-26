@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tamano-de-la-muestra
+enunciado:
+  es: Se sabe que la proporción ronda el 10 %. ¿Cuántas personas hacen falta para un margen de 0,03 con
+    un 95 %?
+  en: We know that the proportion is around 10 %. How many people are needed for a margin of 0,03 with
+    95 %?
+respuesta:
+  valor: '385'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: 'Ahora no hace falta el peor caso: $p = 0{,}1$.'
+  en: 'The worst case is not needed now: $p = 0{,}1$.'
+explicacion:
+  es: '$\dfrac{1{,}96^2 \cdot 0{,}1 \cdot 0{,}9}{0{,}03^2} \approx 384{,}16$: hacen falta 385, en lugar
+    de 1068 ([[tamano-de-la-muestra]]).'
+  en: '$\dfrac{1{,}96^2 \cdot 0{,}1 \cdot 0{,}9}{0{,}03^2} \approx 384{,}16$: 385 are needed, instead
+    of 1068 ([[tamano-de-la-muestra|sample size]]).'

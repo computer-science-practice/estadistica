@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- valor-critico
+enunciado:
+  es: Con los mismos datos y una confianza del 95 %, ¿cuántas veces es más ancho el intervalo con la t
+    de 4 grados de libertad (2,7764) que con la normal (1,96)?
+  en: With the same data and 95 % confidence, how many times wider is the interval with the t with 4 degrees
+    of freedom (2,7764) than with the normal (1,96)?
+respuesta:
+  valor: 1,4166
+decimales: 2
+pistas:
+- es: Divide los valores críticos.
+  en: Divide the critical values.
+explicacion:
+  es: '$\dfrac{2{,}7764}{1{,}96} \approx 1{,}4165$: un 42 % más ancho por no conocer $\sigma$ ([[valor-critico]]).'
+  en: '$\dfrac{2{,}7764}{1{,}96} \approx 1{,}4165$: 42 % wider for not knowing $\sigma$ ([[valor-critico|critical
+    value]]).'

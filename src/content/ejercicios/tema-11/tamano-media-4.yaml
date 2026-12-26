@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tamano-de-la-muestra
+enunciado:
+  es: Un estudio anterior dio $\sigma \approx 7$. ¿Cuántos datos hacen falta, como mínimo, para estimar
+    la media con un margen de $0{,}5$ y una confianza del $95$ %?
+  en: A previous study gave $\sigma \approx 7$. How many data are needed, at least, to estimate the mean
+    with a margin of $0{,}5$ and $95$ % confidence?
+respuesta:
+  valor: '753'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: $n \ge \left(\dfrac{z_{\alpha/2}\,\sigma}{E}\right)^2$.
+  en: $n \ge \left(\dfrac{z_{\alpha/2}\,\sigma}{E}\right)^2$.
+explicacion:
+  es: '$\left(\dfrac{1{,}96 \cdot 7}{0{,}5}\right)^2 \approx 752{,}95$: hacen falta $753$ ([[tamano-de-la-muestra]]).'
+  en: '$\left(\dfrac{1{,}96 \cdot 7}{0{,}5}\right)^2 \approx 752{,}95$: $753$ are needed ([[tamano-de-la-muestra|sample
+    size]]).'

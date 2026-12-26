@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- margen-de-error
+enunciado:
+  es: Con $\sigma = 12$ conocida, un intervalo del 95 % mide en total 7,84. ¿Cuántos datos tenía la muestra?
+  en: With known $\sigma = 12$, a 95 % interval is 7,84 long in total. How many data did the sample have?
+respuesta:
+  valor: '36'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: 'El margen es la mitad: 3,92.'
+  en: 'The margin is half: 3,92.'
+explicacion:
+  es: $1{,}96 \cdot \dfrac{12}{\sqrt{n}} = 3{,}92$, así que $\sqrt{n} = 6$ y $n = 36$ ([[margen-de-error]]).
+  en: $1{,}96 \cdot \dfrac{12}{\sqrt{n}} = 3{,}92$, so $\sqrt{n} = 6$ and $n = 36$ ([[margen-de-error|margin
+    of error]]).

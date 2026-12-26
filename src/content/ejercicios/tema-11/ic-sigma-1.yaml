@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- intervalo-para-la-media
+enunciado:
+  es: $\sigma = 6$ es conocida y la media de $81$ datos es $18$. ¿Cuál es el intervalo de confianza del
+    $95$ % para $\mu$?
+  en: $\sigma = 6$ is known and the mean of $81$ data is $18$. What is the $95$ % confidence interval
+    for $\mu$?
+respuesta:
+  punto:
+  - 16,6933
+  - 19,3067
+etiqueta:
+  es: $IC =$
+  en: $IC =$
+decimales: 2
+pistas:
+- es: El valor crítico es $1{,}96$.
+  en: The critical value is $1{,}96$.
+explicacion:
+  es: $18 \pm 1{,}96 \cdot \dfrac{6}{9} \approx 18 \pm 1{,}3067$, es decir, $(16{,}69;\ 19{,}31)$ ([[intervalo-para-la-media]]).
+  en: $18 \pm 1{,}96 \cdot \dfrac{6}{9} \approx 18 \pm 1{,}3067$, that is, $(16{,}69;\ 19{,}31)$ ([[intervalo-para-la-media|interval
+    for the mean]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nivel-de-confianza
+enunciado:
+  es: ¿Qué significa que un intervalo tenga una confianza del 95 %?
+  en: What does it mean for an interval to have 95 % confidence?
+opciones:
+- texto:
+    es: El 95 % de los datos de la muestra está dentro de él
+    en: 95 % of the data in the sample are inside it
+  porque:
+    es: El intervalo es para la media, no para los datos.
+    en: The interval is for the mean, not for the data.
+- texto:
+    es: El parámetro cambia y está dentro el 95 % de las veces
+    en: The parameter changes and is inside 95 % of the time
+  porque:
+    es: El parámetro es fijo; lo que cambia es el intervalo.
+    en: The parameter is fixed; what changes is the interval.
+- texto:
+    es: 95 de cada 100 intervalos hechos así contienen el parámetro
+    en: 95 out of 100 intervals made this way contain the parameter
+  correcta: true
+  porque:
+    es: Es el acierto del método.
+    en: It is the success rate of the method.
+- texto:
+    es: El 95 % de la población ha participado
+    en: 95 % of the population has taken part
+  porque:
+    es: Eso no tiene que ver con la confianza.
+    en: That has nothing to do with confidence.
+pistas:
+- es: ¿Qué cambia de una muestra a otra?
+  en: What changes from one sample to another?
+explicacion:
+  es: El intervalo depende de la muestra; $\mu$, no ([[nivel-de-confianza]]).
+  en: The interval depends on the sample; $\mu$ does not ([[nivel-de-confianza|confidence level]]).

@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- intervalo-de-confianza
+enunciado:
+  es: Un intervalo de confianza es $(78;\ 86)$. ¿Cuál era la **estimación puntual**?
+  en: A confidence interval is $(78;\ 86)$. What was the **point estimate**?
+respuesta:
+  valor: '82'
+pistas:
+- es: Está justo en el centro.
+  en: It is right at the centre.
+explicacion:
+  es: $\dfrac{78 + 86}{2} = 82$ ([[intervalo-de-confianza]]).
+  en: $\dfrac{78 + 86}{2} = 82$ ([[intervalo-de-confianza|confidence interval]]).

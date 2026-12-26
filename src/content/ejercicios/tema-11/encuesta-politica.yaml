@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- intervalo-para-una-proporcion
+enunciado:
+  es: 'Un periódico publica: "51 % a favor, margen de error de 3 puntos". ¿Se puede asegurar que gana
+    el sí?'
+  en: 'A newspaper publishes: "51 % in favour, margin of error of 3 points". Can we say for sure that
+    yes will win?'
+opciones:
+- texto:
+    es: 'No: el intervalo va del 48 al 54 %'
+    en: 'No: the interval goes from 48 to 54 %'
+  correcta: true
+  porque:
+    es: Contiene valores por debajo del 50 %.
+    en: It contains values below 50 %.
+- texto:
+    es: 'Sí: más de la mitad está a favor'
+    en: 'Yes: more than half are in favour'
+  porque:
+    es: En la muestra, pero no se sabe en la población.
+    en: In the sample, but we do not know in the population.
+- texto:
+    es: Sí, con una confianza del 97 %
+    en: Yes, with 97 % confidence
+  porque:
+    es: El margen no es lo que le falta a la confianza.
+    en: The margin is not what the confidence lacks.
+- texto:
+    es: 'No: hace falta preguntar a todos'
+    en: 'No: everyone must be asked'
+  porque:
+    es: Con un margen menor podría bastar.
+    en: With a smaller margin it could be enough.
+pistas:
+- es: Resta y suma el margen.
+  en: Subtract and add the margin.
+explicacion:
+  es: $51 \pm 3$ contiene el 50 ([[intervalo-para-una-proporcion]]).
+  en: $51 \pm 3$ contains 50 ([[intervalo-para-una-proporcion|interval for a proportion]]).

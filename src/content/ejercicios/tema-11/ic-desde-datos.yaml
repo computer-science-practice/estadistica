@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- intervalo-para-la-media
+enunciado:
+  es: Los tiempos de 4 viajes son 12, 15, 17 y 20 minutos (población normal). ¿Cuál es el **margen de
+    error** del intervalo del 95 % para la media? Usa $t_{0,025} = 3{,}1824$.
+  en: The times of 4 trips are 12, 15, 17 and 20 minutes (normal population). What is the **margin of
+    error** of the 95 % interval for the mean? Use $t_{0,025} = 3{,}1824$.
+respuesta:
+  valor: 5,356855
+decimales: 2
+pistas:
+- es: Calcula antes $s$, entre $n - 1$.
+  en: Compute $s$ first, over $n - 1$.
+explicacion:
+  es: $\bar{x} = 16$, $s = \sqrt{\dfrac{16 + 1 + 1 + 16}{3}} \approx 3{,}3665$ y $3{,}1824 \cdot \dfrac{3{,}3665}{2}
+    \approx 5{,}36$ ([[intervalo-para-la-media]]).
+  en: $\bar{x} = 16$, $s = \sqrt{\dfrac{16 + 1 + 1 + 16}{3}} \approx 3{,}3665$ and $3{,}1824 \cdot \dfrac{3{,}3665}{2}
+    \approx 5{,}36$ ([[intervalo-para-la-media|interval for the mean]]).

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- intervalo-para-la-media
+enunciado:
+  es: En $25$ datos de una población normal, $\bar{x} = 15{,}2$ y $s = 2{,}5$. ¿Cuál es el intervalo de
+    confianza del $95$ % para $\mu$? Usa $t_{\alpha/2} = 2{,}0639$.
+  en: In $25$ data from a normal population, $\bar{x} = 15{,}2$ and $s = 2{,}5$. What is the $95$ % confidence
+    interval for $\mu$? Use $t_{\alpha/2} = 2{,}0639$.
+respuesta:
+  punto:
+  - 14,168051
+  - 16,231949
+etiqueta:
+  es: $IC =$
+  en: $IC =$
+decimales: 2
+pistas:
+- es: El error estándar estimado es $\dfrac{s}{\sqrt{n}}$.
+  en: The estimated standard error is $\dfrac{s}{\sqrt{n}}$.
+explicacion:
+  es: '$15{,}2 \pm 2{,}0639 \cdot \dfrac{2{,}5}{5} \approx 15{,}2 \pm 1{,}0319$, con $24$ grados de libertad:
+    $(14{,}17;\ 16{,}23)$ ([[intervalo-para-la-media]]).'
+  en: '$15{,}2 \pm 2{,}0639 \cdot \dfrac{2{,}5}{5} \approx 15{,}2 \pm 1{,}0319$, with $24$ degrees of
+    freedom: $(14{,}17;\ 16{,}23)$ ([[intervalo-para-la-media|interval for the mean]]).'

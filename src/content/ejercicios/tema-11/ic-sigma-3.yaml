@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- intervalo-para-la-media
+enunciado:
+  es: $\sigma = 8$ es conocida y la media de $64$ datos es $35$. ¿Cuál es el intervalo de confianza del
+    $90$ % para $\mu$?
+  en: $\sigma = 8$ is known and the mean of $64$ data is $35$. What is the $90$ % confidence interval
+    for $\mu$?
+respuesta:
+  punto:
+  - 33,355
+  - 36,645
+etiqueta:
+  es: $IC =$
+  en: $IC =$
+decimales: 2
+pistas:
+- es: El valor crítico es $1{,}645$.
+  en: The critical value is $1{,}645$.
+explicacion:
+  es: $35 \pm 1{,}645 \cdot \dfrac{8}{8} \approx 35 \pm 1{,}645$, es decir, $(33{,}36;\ 36{,}65)$ ([[intervalo-para-la-media]]).
+  en: $35 \pm 1{,}645 \cdot \dfrac{8}{8} \approx 35 \pm 1{,}645$, that is, $(33{,}36;\ 36{,}65)$ ([[intervalo-para-la-media|interval
+    for the mean]]).

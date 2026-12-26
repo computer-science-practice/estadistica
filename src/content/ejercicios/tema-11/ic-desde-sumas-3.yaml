@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- intervalo-para-la-media
+enunciado:
+  es: De $16$ datos de una población normal se sabe que $\sum x_i = 320$ y $\sum x_i^2 = 6640$. ¿Cuál
+    es el intervalo del $99$ % para la media? Usa $t_{\alpha/2} = 2{,}9467$.
+  en: Of $16$ data from a normal population we know that $\sum x_i = 320$ and $\sum x_i^2 = 6640$. What
+    is the $99$ % interval for the mean? Use $t_{\alpha/2} = 2{,}9467$.
+respuesta:
+  punto:
+  - 17,053287
+  - 22,946713
+etiqueta:
+  es: $IC =$
+  en: $IC =$
+decimales: 2
+pistas:
+- es: $s^2 = \dfrac{\sum x_i^2 - n\bar{x}^2}{n - 1}$.
+  en: $s^2 = \dfrac{\sum x_i^2 - n\bar{x}^2}{n - 1}$.
+explicacion:
+  es: $\bar{x} = 20$ y $s^2 = \dfrac{6640 - 16 \cdot 20^2}{15} = 16$. El margen es $2{,}9467 \cdot \dfrac{4}{\sqrt{16}}
+    \approx 2{,}9467$ y el intervalo, $(17{,}05;\ 22{,}95)$ ([[intervalo-para-la-media]]).
+  en: $\bar{x} = 20$ and $s^2 = \dfrac{6640 - 16 \cdot 20^2}{15} = 16$. The margin is $2{,}9467 \cdot
+    \dfrac{4}{\sqrt{16}} \approx 2{,}9467$ and the interval, $(17{,}05;\ 22{,}95)$ ([[intervalo-para-la-media|interval
+    for the mean]]).

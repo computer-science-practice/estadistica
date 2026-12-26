@@ -28,3 +28,4 @@ the page and the [tables](../tablas/).
 ## Inference
 
 10. [Distribution of the mean and the central limit theorem](tema-10/) · [exam](tema-10/examen/)
+11. [Confidence intervals](tema-11/) · [exam](tema-11/examen/)

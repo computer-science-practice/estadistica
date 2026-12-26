@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tamano-de-la-muestra
+enunciado:
+  es: Se prepara una encuesta para estimar una proporción de la que no se sabe nada. ¿A cuántas personas
+    hay que preguntar, como mínimo, para un margen de $0{,}02$ con una confianza del $95$ %?
+  en: A survey is being prepared to estimate a proportion about which nothing is known. How many people
+    must be asked, at least, for a margin of $0{,}02$ with $95$ % confidence?
+respuesta:
+  valor: '2401'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: Usa $p = 0{,}5$.
+  en: Use $p = 0{,}5$.
+explicacion:
+  es: '$\dfrac{1{,}96^2 \cdot 0{,}25}{0{,}02^2} \approx 2401$: hacen falta $2401$ ([[tamano-de-la-muestra]]).'
+  en: '$\dfrac{1{,}96^2 \cdot 0{,}25}{0{,}02^2} \approx 2401$: $2401$ are needed ([[tamano-de-la-muestra|sample
+    size]]).'
